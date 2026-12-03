@@ -136,6 +136,8 @@
         .btn-revoke:hover { background: var(--danger); color: white; }
         .btn-inspect { background: rgba(245, 158, 11, 0.1); color: var(--warning); border: 1px solid transparent; }
         .btn-inspect:hover { background: var(--warning); color: #000; }
+        .btn-copy-uid { background: rgba(255,255,255,0.06); border: 1px solid var(--border-color); color: var(--text-sec); padding: 2px 6px; border-radius: 4px; font-size: 0.62rem; cursor: pointer; margin-left: 4px; transition: 0.2s; }
+        .btn-copy-uid:hover { color: #fff; border-color: var(--primary); }
 
         .panel-box { background: var(--panel-bg); border: 1px solid var(--border-color); padding: 15px; border-radius: var(--radius-lg); margin-bottom: 15px;}
         .form-group { margin-bottom: 10px; }
@@ -145,6 +147,7 @@
         .form-control option { background-color: #1e293b; color: #f8fafc; padding: 8px; }
 
         .manual-grant-actions { display: grid; grid-template-columns: 2fr 1.2fr 1fr; gap: 8px; }
+        .vault-split-grid { display: grid; grid-template-columns: 1fr 2fr; gap: 16px; }
 
         .tx-amount { font-family: monospace; font-weight: 800; font-size: 0.85rem; color: var(--text-main); }
         .tx-id { font-family: monospace; font-size: 0.65rem; color: var(--warning); display: block; margin-top: 2px;}
@@ -180,7 +183,7 @@
             .table-wrapper { max-height: 500px; }
             .top-header { flex-direction: column; align-items: flex-start; gap: 12px; }
             .admin-actions { width: 100%; justify-content: space-between; }
-            .manual-grant-actions { grid-template-columns: 1fr; }
+            .manual-grant-actions, .vault-split-grid { grid-template-columns: 1fr; }
         }
 
         @media (max-width: 600px) {
@@ -229,11 +232,11 @@
         <div class="nav-item active" onclick="switchTab('overview', this)" title="Command Center: Financial overview, quick pass activation, and growth statistics.">
             <i class="fa-solid fa-bolt"></i> Command Center
         </div>
-        <div class="nav-item" onclick="switchTab('rewards', this)" title="Rewards & Claims Vault: Validate student claim tokens, convert achievement vouchers to VIP passes, and moderate leaderboard anti-cheat.">
+        <div class="nav-item" onclick="switchTab('rewards', this)" title="Rewards & Claims Vault: Validate student claim tokens and convert achievement vouchers to VIP passes.">
             <i class="fa-solid fa-gift" style="color:var(--warning);"></i> Rewards & Claims
-            <span class="badge-count">NEW</span>
+            <span class="badge-count">VIP</span>
         </div>
-        <div class="nav-item" onclick="switchTab('matrix', this)" title="User Matrix: Full directory of all registered students, engagement XP, pass statuses, and quick extensions.">
+        <div class="nav-item" onclick="switchTab('matrix', this)" title="User Matrix: Full directory of all registered students, pass statuses, and quick extensions.">
             <i class="fa-solid fa-users-viewfinder"></i> User Matrix
         </div>
         <div class="nav-item" onclick="switchTab('payments', this)" title="Payment Desk: Real-time ledger of Razorpay webhooks, manual grants, and CSV exports.">
@@ -292,7 +295,7 @@
             <div class="stat-card">
                 <div class="stat-card-header">
                     <i class="fa-solid fa-database main-icon" style="color: var(--primary);"></i>
-                    <h3>Total Registered Users <i class="fa-solid fa-circle-info info-help" title="Total unique student profiles detected across Leaderboard & User collections."></i></h3>
+                    <h3>Total Registered Users <i class="fa-solid fa-circle-info info-help" title="Total unique student profiles registered in Firestore."></i></h3>
                 </div>
                 <p id="stat-total">0</p>
             </div>
@@ -422,14 +425,16 @@
             <div id="mod-msg" style="font-size:0.75rem; font-weight:700;"></div>
         </div>
 
+    <!-- TAB 2: REWARDS & TOKEN CLAIMS VAULT -->
+    <div id="tab-rewards" class="tab-content">
         <!-- STUDENT REWARD CLAIMS & TOKEN CONVERTER -->
         <div class="panel-box">
             <h2 style="margin: 0 0 8px 0; font-size: 1rem; color: var(--text-main); display: inline-flex; align-items: center; gap: 8px;">
                 <i class="fa-solid fa-gift" style="color:var(--warning);"></i> Student Reward Claims & Token Converter
             </h2>
-            <p style="font-size:0.75rem; color:var(--text-sec); margin-bottom:16px;">Approve earned tokens and convert student achievements into active Mock Master VIP Passes with 1-click verification.</p>
+            <p style="font-size:0.75rem; color:var(--text-sec); margin-bottom:16px;">Approve earned dashboard XP claim tokens and convert student achievements into active Mock Master VIP Passes with 1-click verification.</p>
 
-            <div style="display:grid; grid-template-columns: 1fr 2fr; gap:16px;">
+            <div class="vault-split-grid">
                 <div style="background:rgba(0,0,0,0.2); border:1px solid var(--border-color); padding:16px; border-radius:var(--radius-lg);">
                     <div class="form-group">
                         <label>Claim Token</label>
@@ -502,7 +507,7 @@
                             <th>Student Profile <i class="fa-solid fa-circle-info info-help" title="Student name, photo, and authenticated Google email address."></i></th>
                             <th>Identifier (UID) <i class="fa-solid fa-circle-info info-help" title="Unique Firebase User Identifier string."></i></th>
                             <th>Current Plan / Expiry <i class="fa-solid fa-circle-info info-help" title="Active subscription plan badge and calculated expiration date."></i></th>
-                            <th>Engagement (XP) <i class="fa-solid fa-circle-info info-help" title="Total Experience Points earned from MCQ and Mock Test accuracy."></i></th>
+                            <th>Last Active <i class="fa-solid fa-circle-info info-help" title="Last recorded login or activity date."></i></th>
                             <th>Quick Actions <i class="fa-solid fa-circle-info info-help" title="Tools: Inspect History, Quick Extend (+7d), WhatsApp Chat, Revoke Pass."></i></th>
                         </tr>
                     </thead>
@@ -813,7 +818,7 @@
         
         const titleMap = {
             'overview': '<i class="fa-solid fa-bolt"></i> Command Center',
-            'rewards': '<i class="fa-solid fa-gift" style="color:var(--warning);"></i> Rewards, Claims & Moderation',
+            'rewards': '<i class="fa-solid fa-gift" style="color:var(--warning);"></i> Rewards & Token Claims Vault',
             'matrix': '<i class="fa-solid fa-users-viewfinder"></i> User Matrix Directory',
             'payments': '<i class="fa-solid fa-money-bill-transfer"></i> Payment Desk & Ledger',
             'marketing': '<i class="fa-solid fa-bullhorn"></i> Growth & Export Center',
@@ -828,8 +833,8 @@
 
     onAuthStateChanged(auth, async (user) => {
         if (user) {
-            if(!ADMIN_EMAILS.includes(user.email)) {
-                showAdminToast("Unauthorized Access. Intrusion Attempt Logged.");
+            if (!ADMIN_EMAILS.includes(user.email) || !user.emailVerified) {
+                showAdminToast("Unauthorized or unverified email. Access restricted.");
                 return;
             } 
             window.currentAdminEmail = user.email;
@@ -1036,18 +1041,12 @@
         txBody.innerHTML = `<tr><td colspan="6" style="text-align:center; padding: 30px;"><i class="fa-solid fa-circle-notch fa-spin"></i> Extracting Transactions...</td></tr>`;
         
         try {
-            const [lbSnap, usersSnap] = await Promise.all([
-                getDocs(collection(db, 'artifacts', 'hpgk-quiz', 'public', 'data', 'leaderboard')),
-                getDocs(collection(db, 'artifacts', 'hpgk-quiz', 'users'))
-            ]);
-            
-            const lbMap = {};
-            lbSnap.forEach(d => { lbMap[d.id] = d.data(); });
+            const usersSnap = await getDocs(collection(db, 'artifacts', 'hpgk-quiz', 'users'));
             
             const usersMap = {};
             usersSnap.forEach(d => { usersMap[d.id] = d.data(); });
 
-            const allUids = new Set([...Object.keys(lbMap), ...Object.keys(usersMap)]);
+            const allUids = new Set(Object.keys(usersMap));
             
             const txEmailMap = {};
             usersSnap.forEach(d => {
@@ -1075,12 +1074,11 @@
             const now = Date.now();
 
             allUids.forEach(uid => {
-                let lb = lbMap[uid] || {};
                 let uData = usersMap[uid] || {};
 
-                let userName = uData.name || uData.displayName || lb.name || uData.userName || 'Student';
-                let userEmail = uData.email || uData.userEmail || uData.mail || lb.email || lb.userEmail || txEmailMap[uid] || '';
-                let userPhoto = uData.photo || uData.photoURL || lb.photo || lb.photoURL || 'https://ui-avatars.com/api/?name=' + encodeURIComponent(userName) + '&background=334155&color=fff';
+                let userName = uData.name || uData.displayName || uData.userName || 'Student';
+                let userEmail = uData.email || uData.userEmail || uData.mail || txEmailMap[uid] || '';
+                let userPhoto = uData.photo || uData.photoURL || 'https://ui-avatars.com/api/?name=' + encodeURIComponent(userName) + '&background=334155&color=fff';
 
                 let passType = 'free';
                 let isPro = false;
@@ -1156,14 +1154,15 @@
                 if(isPro) proCount++;
                 if(isExpiringSoon) expiringSoonCount++;
 
-                let daysInactive = lb.lastUpdated ? Math.floor((now - lb.lastUpdated) / (1000 * 60 * 60 * 24)) : 0;
+                const lastSeenMs = Number(uData.lastSeen) || 0;
+                let daysInactive = lastSeenMs ? Math.floor((now - lastSeenMs) / (1000 * 60 * 60 * 24)) : 0;
 
                 rawData.push({
                     uid: uid,
                     name: userName,
                     email: userEmail,
                     photo: userPhoto,
-                    xp: (lb.mockXP || 0) + (lb.mcqXP || 0),
+                    lastSeenMs: lastSeenMs,
                     passType: passType,
                     isPro: isPro,
                     isExpiringSoon: isExpiringSoon,
@@ -1171,12 +1170,12 @@
                     passes: userPasses,
                     adminNote: uData.adminNote || '',
                     daysInactive: daysInactive,
-                    lastSeen: lb.lastUpdated ? new Date(lb.lastUpdated).toLocaleDateString('en-IN', {day:'2-digit', month:'short'}) : 'N/A',
+                    lastSeen: lastSeenMs ? new Date(lastSeenMs).toLocaleDateString('en-IN', {day:'2-digit', month:'short'}) : 'N/A',
                     rawText: `${userName} ${uid} ${userEmail}`.toLowerCase()
                 });
             });
 
-            window.AdminGlobalData = rawData.sort((a,b) => b.xp - a.xp);
+            window.AdminGlobalData = rawData.sort((a,b) => (b.lastSeenMs || 0) - (a.lastSeenMs || 0));
             window.AdminTxData = txList.sort((a,b) => b.timestamp - a.timestamp);
             
             document.getElementById('stat-total').innerText = rawData.length;
@@ -1247,14 +1246,17 @@
                     <div class="u-profile" onclick="inspectUser('${u.uid}')" title="Click to inspect student profile & scores">
                         <img src="${u.photo}" onerror="this.src='https://ui-avatars.com/api/?name=S&background=334155&color=fff'">
                         <div>
-                            <strong style="font-size:0.8rem; color:var(--text-main); display:block;">${u.name}</strong> ${noteIndicator}
+                            <strong style="font-size:0.8rem; color:var(--text-main); display:block;">${u.name} ${noteIndicator}</strong>
                             <span class="u-email">${emailDisplay}</span>
                         </div>
                     </div>
                 </td>
-                <td><span class="uid-pill" title="Unique User ID">${u.uid}</span></td>
+                <td>
+                    <span class="uid-pill" title="Unique User ID">${u.uid}</span>
+                    <button class="btn-copy-uid" onclick="copyTextAdmin('${u.uid}')" title="Copy UID"><i class="fa-regular fa-copy"></i></button>
+                </td>
                 <td>${badge} ${expiringTag}</td>
-                <td><strong style="color:var(--warning);">${u.xp} XP</strong> ${inactiveTag}</td>
+                <td><span style="color:var(--text-sec); font-weight:700;">${u.lastSeen}</span> ${inactiveTag}</td>
                 <td>
                     <div style="display:flex; gap:4px; align-items:center;">
                         ${actionBtns}
@@ -1265,143 +1267,17 @@
         tbody.innerHTML = html;
     };
 
-    window.renderTxTable = function(txArr) {
-        const txBody = document.getElementById('tx-table-body');
-        if (txArr.length === 0) {
-            txBody.innerHTML = `<tr><td colspan="6" style="text-align:center; padding: 20px; color:var(--text-sec);">No transaction records match this filter.</td></tr>`;
-            return;
-        }
-
-        let html = '';
-        txArr.forEach(tx => {
-            let dateStr = tx.timestamp ? new Date(tx.timestamp).toLocaleString('en-IN', {day:'2-digit', month:'short', year:'numeric', hour:'2-digit', minute:'2-digit'}) : 'N/A';
-            let planBadge = tx.planId === 'mock_master_pass' ? '<span class="badge bg-pro"><i class="fa-solid fa-crown"></i> Mock Master</span>' : '<span class="badge bg-mcq"><i class="fa-solid fa-bolt"></i> Legacy MCQ Pro</span>';
-            let amountStr = tx.amount > 0 ? `₹${tx.amount}` : '<span style="color:var(--text-sec); font-size:0.65rem;">Complimentary</span>';
-
-            html += `
-            <tr>
-                <td style="font-family:monospace; font-size:0.65rem;">${dateStr}</td>
-                <td>
-                    <div class="u-profile" onclick="inspectUser('${tx.uid}')" title="Inspect Student Profile">
-                        <img src="${tx.photo}" onerror="this.src='https://ui-avatars.com/api/?name=S&background=334155&color=fff'">
-                        <div>
-                            <strong style="color:var(--text-main); font-size:0.75rem;">${tx.name}</strong>
-                            <span class="u-email">${tx.email}</span>
-                        </div>
-                    </div>
-                </td>
-                <td>
-                    <span class="tx-id">${tx.paymentId}</span>
-                    <span style="font-size:0.6rem; color:var(--text-sec);">${tx.mode}</span>
-                </td>
-                <td>${planBadge}</td>
-                <td><span class="tx-amount">${amountStr}</span></td>
-                <td>${tx.statusHtml}</td>
-            </tr>`;
-        });
-        txBody.innerHTML = html;
-    };
-
-    window.applyFilter = function(filterType, btnEl) {
-        window.currentUserFilter = filterType;
-        if (btnEl) {
-            document.querySelectorAll('#user-filter-group .filter-btn').forEach(b => b.classList.remove('active'));
-            btnEl.classList.add('active');
-        }
-        
-        let filtered = [...window.AdminGlobalData];
-        if (filterType === 'pro') filtered = filtered.filter(u => u.isPro);
-        else if (filterType === 'expiring') filtered = filtered.filter(u => u.isExpiringSoon);
-        else if (filterType === 'free') filtered = filtered.filter(u => !u.isPro);
-        else if (filterType === 'inactive') filtered = filtered.filter(u => u.daysInactive > 30);
-
-        const query = document.getElementById('user-search')?.value.toLowerCase().trim();
-        if (query) {
-            filtered = filtered.filter(u => u.rawText.includes(query));
-        }
-
-        renderTable(filtered);
-    };
-
-    window.handleSearch = function() {
-        applyFilter(window.currentUserFilter || 'all', null);
-    };
-
-    window.applyTxFilter = function(filterType, btnEl) {
-        window.currentTxFilter = filterType;
-        if (btnEl) {
-            document.querySelectorAll('#tx-filter-group .filter-btn').forEach(b => b.classList.remove('active'));
-            btnEl.classList.add('active');
-        }
-
-        let filtered = [...window.AdminTxData];
-        if (filterType === 'mock') filtered = filtered.filter(t => t.planId === 'mock_master_pass');
-        else if (filterType === 'mcq') filtered = filtered.filter(t => t.planId === 'mcq_pro_pass');
-        else if (filterType === 'webhook') filtered = filtered.filter(t => t.mode.includes('Razorpay') || t.mode.includes('Webhook'));
-        else if (filterType === 'manual') filtered = filtered.filter(t => t.mode.includes('Manual') || t.mode.includes('Admin'));
-
-        const query = document.getElementById('tx-search')?.value.toLowerCase().trim();
-        if (query) {
-            filtered = filtered.filter(t => t.rawText.includes(query));
-        }
-
-        renderTxTable(filtered);
-    };
-
-    window.handleTxSearch = function() {
-        applyTxFilter(window.currentTxFilter || 'all', null);
-    };
-
-    window.inspectUser = async function(uid) {
-        window.activeInspectedUid = uid;
-        const user = window.AdminGlobalData.find(u => u.uid === uid) || { uid: uid, name: 'Student', email: '', passes: {} };
-        
-        document.getElementById('modal-u-name').innerText = user.name;
-        document.getElementById('modal-u-email').innerText = user.email || 'No email registered';
-        document.getElementById('modal-u-uid').innerText = user.uid;
-        document.getElementById('modal-admin-note').value = user.adminNote || '';
-        document.getElementById('note-saved-status').innerText = '';
-        document.getElementById('modal-quick-ext-msg').innerText = '';
-
-        let passListStr = 'No Active Passes';
-        if (user.passes && Object.keys(user.passes).length > 0) {
-            passListStr = Object.keys(user.passes).map(k => `${user.passes[k].name || k} (Exp: ${user.passes[k].expiryDate || 'Active'})`).join('<br>');
-        }
-        document.getElementById('modal-u-passes').innerHTML = passListStr;
-
-        document.getElementById('userModal').style.display = 'flex';
-
-        const scoresContainer = document.getElementById('modal-u-scores');
-        scoresContainer.innerHTML = '<div style="text-align:center; padding:20px; color:var(--text-sec);"><i class="fa-solid fa-circle-notch fa-spin"></i> Fetching activity history...</div>';
-
+    window.copyTextAdmin = function(text) {
         try {
-            const scoresSnap = await getDocs(collection(db, 'artifacts', 'hpgk-quiz', 'users', uid, 'scores'));
-            let history = [];
-            scoresSnap.forEach(d => history.push(d.data()));
-            history.sort((a,b) => (b.timestamp || 0) - (a.timestamp || 0));
-
-            if (history.length === 0) {
-                scoresContainer.innerHTML = '<div style="text-align:center; padding:15px; color:var(--text-sec);">No quiz scores recorded in cloud yet.</div>';
-                return;
-            }
-
-            let html = history.map(h => {
-                let dt = h.timestamp ? new Date(h.timestamp).toLocaleDateString('en-IN', {day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit'}) : 'N/A';
-                return `
-                    <div style="display:flex; justify-content:space-between; align-items:center; padding:6px 0; border-bottom:1px solid rgba(255,255,255,0.05); font-size:0.72rem;">
-                        <div>
-                            <strong style="color:var(--text-main);">${h.category || 'Quiz'}</strong>
-                            <span style="font-size:0.6rem; color:var(--text-sec); display:block;">${dt}</span>
-                        </div>
-                        <div>
-                            <strong style="color:var(--success);">${h.score || 0} / ${h.total || 0}</strong>
-                        </div>
-                    </div>
-                `;
-            }).join('');
-            scoresContainer.innerHTML = html;
-        } catch(e) {
-            scoresContainer.innerHTML = '<div style="text-align:center; color:var(--danger);">Failed to load history.</div>';
+            const temp = document.createElement('textarea');
+            temp.value = text;
+            document.body.appendChild(temp);
+            temp.select();
+            document.execCommand('copy');
+            document.body.removeChild(temp);
+            showAdminToast('Copied UID: ' + text);
+        } catch (e) {
+            showAdminToast('Could not copy UID.');
         }
     };
 
@@ -1499,7 +1375,7 @@
             return;
         }
 
-        const rows = ["UID,Name,Email,PassType,IsMockVIP,XP,LastSeen"];
+        const rows = ["UID,Name,Email,PassType,IsMockVIP,LastSeen"];
         window.AdminGlobalData.forEach(u => {
             rows.push([
                 sanitizeCsvCell(u.uid),
@@ -1507,7 +1383,6 @@
                 sanitizeCsvCell(u.email),
                 sanitizeCsvCell(u.passType),
                 u.isPro,
-                u.xp,
                 sanitizeCsvCell(u.lastSeen)
             ].join(','));
         });
