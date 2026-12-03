@@ -222,55 +222,7 @@
         }
     }
 
-    // 3. GLOBAL UI SECURITY
-    function enforceGlobalSecurity() {
-        document.addEventListener('contextmenu', function(e) { e.preventDefault(); });
-
-        document.addEventListener('keydown', function(e) {
-            if (e.key === 'F12' || e.keyCode === 123) { e.preventDefault(); }
-            if (e.ctrlKey || e.metaKey) {
-                if (e.key === 'u' || e.key === 'U' || e.keyCode === 85) e.preventDefault();
-                if (e.key === 's' || e.key === 'S' || e.keyCode === 83) e.preventDefault();
-                if (e.key === 'c' || e.key === 'C' || e.keyCode === 67) e.preventDefault();
-                if (e.key === 'x' || e.key === 'X' || e.keyCode === 88) e.preventDefault();
-                if (e.key === 'v' || e.key === 'V' || e.keyCode === 86) e.preventDefault();
-                if (e.key === 'a' || e.key === 'A' || e.keyCode === 65) e.preventDefault();
-                if (e.shiftKey) {
-                    if (e.key === 'i' || e.key === 'I' || e.keyCode === 73) e.preventDefault();
-                    if (e.key === 'j' || e.key === 'J' || e.keyCode === 74) e.preventDefault();
-                    if (e.key === 'c' || e.key === 'C' || e.keyCode === 67) e.preventDefault();
-                }
-            }
-        });
-
-        document.addEventListener('dragstart', function(e) { e.preventDefault(); });
-        document.addEventListener('copy', function(e) { e.preventDefault(); });
-        document.addEventListener('cut', function(e) { e.preventDefault(); });
-        document.addEventListener('paste', function(e) { e.preventDefault(); });
-        document.addEventListener('selectstart', function(e) { e.preventDefault(); });
-
-        const noSelectStyle = document.createElement('style');
-        noSelectStyle.innerHTML = `
-            * {
-                -webkit-touch-callout: none !important;
-                -webkit-user-select: none !important;
-                -khtml-user-select: none !important;
-                -moz-user-select: none !important;
-                -ms-user-select: none !important;
-                user-select: none !important;
-            }
-            input, textarea, select {
-                -webkit-user-select: auto !important;
-                -khtml-user-select: auto !important;
-                -moz-user-select: auto !important;
-                -ms-user-select: auto !important;
-                user-select: auto !important;
-            }
-        `;
-        document.head.appendChild(noSelectStyle);
-    }
-
-    // 4. UNIVERSAL DECOY INJECTOR
+    // 3. UNIVERSAL DECOY INJECTOR
     function injectDecoyTokens() {
         const tokenParam = '_secToken=';
 
@@ -302,12 +254,10 @@
 
     if (document.readyState === 'loading') {
         document.addEventListener('DOMContentLoaded', () => {
-            enforceGlobalSecurity();
             injectDecoyTokens();
             initCore();
         });
     } else {
-        enforceGlobalSecurity();
         injectDecoyTokens();
         initCore();
     }
