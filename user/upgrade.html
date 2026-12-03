@@ -13,7 +13,7 @@
     <link rel="icon" type="image/png" sizes="512x512" href="../js/favicon/web-app-manifest-512x512.png">
     <link rel="icon" type="image/png" sizes="192x192" href="../js/favicon/web-app-manifest-192x192.png">
     <link rel="shortcut icon" href="../js/favicon/favicon.ico">
-    <meta name="theme-color" content="#ffffff">
+    <meta name="theme-color" content="#f8fafc">
 
     <!-- JSON-LD Breadcrumb Schema -->
     <script type="application/ld+json">
@@ -148,29 +148,201 @@
 
     <style>
         :root {
-            --primary: #047857;        
-            --primary-hover: #065f46; 
-            --primary-light: rgba(4, 120, 87, 0.1); 
-            --primary-dark: #022c22;  
-            --accent: #B45309;        
-            
-            --bg-gradient: linear-gradient(135deg, #e0f2fe 0%, #dcfce7 50%, #f3e8ff 100%);
-            --card-bg: rgba(255, 255, 255, 0.95); 
-            --card-border: rgba(148, 163, 184, 0.45); 
-            --glass-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
-            
-            --text-main: #1f2937;     
-            --text-body: #374151;     
-            --text-sec: #475569;      
-            
+            --site-width: 1100px;
+            --primary: #2563eb;
+            --primary-hover: #1d4ed8;
+            --primary-light: rgba(37, 99, 235, 0.09);
+            --primary-dark: #1e3a8a;
+            --accent: #ea580c;
+
+            --bg-gradient:
+                radial-gradient(ellipse 80% 45% at 50% -10%, rgba(37, 99, 235, 0.14), transparent 70%),
+                linear-gradient(135deg, #f8fafc 0%, #eff6ff 50%, #f5f3ff 100%);
+            --card-bg: rgba(255, 255, 255, 0.96);
+            --card-bg-soft: rgba(255, 255, 255, 0.8);
+            --card-border: rgba(15, 23, 42, 0.09);
+            --card-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.9);
+            --glass-shadow: 0 2px 6px rgba(15, 23, 42, 0.04), 0 10px 26px -6px rgba(15, 23, 42, 0.07);
+            --input-bg: rgba(241, 245, 249, 0.88);
+
+            --text-main: #0f172a;
+            --text-body: #1e293b;
+            --text-sec: #475569;
+
             --correct-bg: #dcfce7;
             --correct-border: #22c55e;
-            --correct-text: #14532d;
-            
-            --radius-md: 6px;
-            --radius-lg: 10px;
-            --radius-xl: 14px;
-            --site-width: 1100px;
+            --correct-text: #166534;
+
+            --radius-md: 10px;
+            --radius-lg: 14px;
+            --radius-xl: 18px;
+        }
+
+        [data-theme="dark"] {
+            --primary: #60a5fa;
+            --primary-hover: #93c5fd;
+            --primary-light: rgba(96, 165, 250, 0.14);
+            --primary-dark: #bfdbfe;
+            --accent: #fbbf24;
+
+            --bg-gradient:
+                radial-gradient(ellipse 80% 45% at 50% -10%, rgba(59, 130, 246, 0.2), transparent 70%),
+                linear-gradient(135deg, #090d1a 0%, #0f172a 50%, #111827 100%);
+            --card-bg: rgba(30, 41, 59, 0.88);
+            --card-bg-soft: rgba(30, 41, 59, 0.62);
+            --card-border: rgba(255, 255, 255, 0.1);
+            --card-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+            --glass-shadow: 0 4px 12px rgba(0, 0, 0, 0.28), 0 12px 28px -8px rgba(0, 0, 0, 0.45);
+            --input-bg: rgba(15, 23, 42, 0.6);
+
+            --text-main: #f8fafc;
+            --text-body: #e2e8f0;
+            --text-sec: #94a3b8;
+
+            --correct-bg: rgba(6, 78, 59, 0.9);
+            --correct-border: #059669;
+            --correct-text: #6ee7b7;
+        }
+
+        body, button, input, select, textarea, div, p, h1, h2, h3, h4, span, a {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            text-rendering: optimizeLegibility;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--bg-gradient);
+            color: var(--text-body);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            margin: 0;
+        }
+
+        /* Compact Layout Padding */
+        main { flex: 1; width: 100%; padding: 12px 0 28px 0 !important; box-sizing: border-box; }
+        .container { max-width: var(--site-width); margin: 0 auto; padding: 0 15px; box-sizing: border-box;}
+
+        .glass-panel {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            box-shadow: var(--card-highlight), var(--glass-shadow);
+        }
+
+        .top-meta-bar { 
+            display: flex; justify-content: space-between; align-items: center; 
+            width: 100%; margin: 0 auto 12px auto; flex-wrap: nowrap; gap: 10px; box-sizing: border-box;
+        }
+
+        .breadcrumb-nav { margin: 0; flex-shrink: 1; display: flex; align-items: center; height: 22px; }
+        
+        .breadcrumb-list { 
+            list-style: none; padding: 0 10px; margin: 0; display: flex; flex-wrap: nowrap; 
+            align-items: center; gap: 4px; background: var(--card-bg-soft); border-radius: 999px; 
+            border: 1px solid var(--card-border); box-shadow: 0 1px 2px rgba(0,0,0,0.04); 
+            height: 100%; box-sizing: border-box;
+        }
+        
+        .breadcrumb-item { font-size: 0.62rem; font-weight: 700; color: var(--text-sec); display: flex; align-items: center; white-space: nowrap; height: 100%; }
+        .breadcrumb-item a { color: var(--text-sec); text-decoration: none; transition: color 0.2s; display: flex; align-items: center; gap: 4px; }
+        .breadcrumb-item a:hover { color: var(--primary); }
+        .breadcrumb-item.active { color: var(--primary); pointer-events: none; }
+        .breadcrumb-separator { font-size: 0.52rem; color: var(--text-sec); opacity: 0.6; margin: 0 2px; }
+
+        /* Compact Top-Right Badge */
+        .hero-badge { 
+            display: inline-flex; align-items: center; justify-content: center; height: 22px; 
+            background: var(--primary-light); color: var(--primary); padding: 0 10px; 
+            border-radius: 999px; font-size: 0.62rem; font-weight: 800; text-transform: uppercase; 
+            margin: 0; border: 1px solid rgba(37, 99, 235, 0.22); letter-spacing: 0.4px; white-space: nowrap; 
+            flex-shrink: 0; box-sizing: border-box;
+        }
+        [data-theme="dark"] .hero-badge { border-color: rgba(96, 165, 250, 0.3); }
+
+        /* Hero Section */
+        .upgrade-header { text-align: center; margin-bottom: 24px; margin-top: 0; }
+        .upgrade-header h1 { 
+            font-size: clamp(1.45rem, 4vw, 2rem); 
+            font-weight: 900; 
+            color: var(--text-main); 
+            margin: 0 0 8px 0; 
+            letter-spacing: -0.5px; 
+            line-height: 1.2; 
+            font-family: 'Poppins', sans-serif;
+        }
+        .upgrade-header p { 
+            font-size: 0.86rem; 
+            color: var(--text-sec); 
+            max-width: 620px; 
+            margin: 0 auto 12px auto; 
+            line-height: 1.5; 
+            font-weight: 500;
+        }
+        
+        .trust-badge {
+            display: inline-flex; align-items: center; gap: 6px;
+            background: var(--primary-light); color: var(--primary);
+            padding: 5px 13px; border-radius: 999px; font-size: 0.72rem; font-weight: 800;
+            border: 1px solid rgba(37, 99, 235, 0.2);
+        }
+        [data-theme="dark"] .trust-badge { border-color: rgba(96, 165, 250, 0.3); }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.25fr;
+            gap: 20px; 
+            align-items: stretch;
+            margin: 0 auto 24px auto;
+            max-width: 850px;
+        }
+
+        .price-card {
+            border-radius: var(--radius-xl);
+            padding: 20px 18px; 
+            display: flex;
+            flex-direction: column;
+            text-align: left;        
+            position: relative;
+            transition: border-color 0.2s ease, box-shadow 0.2s ease;
+            box-sizing: border-box;
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            z-index: 1;
+            width: 100%;
+            box-shadow: var(--card-highlight), var(--glass-shadow);
+        }
+
+        .price-card:hover {
+            border-color: rgba(37, 99, 235, 0.4);
+            box-shadow: var(--card-highlight), 0 12px 26px -8px rgba(37, 99, 235, 0.14);
+        }
+        [data-theme="dark"] .price-card:hover {
+            border-color: rgba(96, 165, 250, 0.45);
+            box-shadow: var(--card-highlight), 0 12px 26px -8px rgba(0, 0, 0, 0.45);
+        }
+
+        /* VIBRANT COMBO CARD */
+        .price-card.premium-combo {
+            background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%); 
+            border: 1px solid #60a5fa;
+            color: #ffffff;
+            box-shadow: 0 10px 26px -6px rgba(37, 99, 235, 0.32);
+            z-index: 2;
+        }
+        [data-theme="dark"] .price-card.premium-combo {
+            background: linear-gradient(135deg, #090d1a 0%, #1e3a8a 100%);
+            border-color: #3b82f6;
+            box-shadow: 0 12px 28px -8px rgba(59, 130, 246, 0.35);
+        }
+        
+        .popular-ribbon {
+            position: absolute; top: -10px; left: 50%; transform: translateX(-50%);
+            background: #f59e0b; 
+            color: #0f172a;
+            padding: 2px 12px; border-radius: 999px; font-size: 0.64rem; font-weight: 900;
+            text-transform: uppercase; letter-spacing: 0.5px;
+            white-space: nowrap; box-shadow: 0 2px 6px rgba(245, 158, 11, 0.35);
         }
 
         [data-theme="dark"] {
@@ -415,15 +587,11 @@
         /* Distinct Trust Pillars Pill Box Container */
         .minimal-features {
             display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px 24px;
-            margin: 0 auto 25px auto; max-width: 850px; padding: 12px 20px;
+            margin: 0 auto 24px auto; max-width: 850px; padding: 12px 20px;
             border-radius: var(--radius-xl); box-sizing: border-box;
-            background: rgba(255, 255, 255, 0.6);
+            background: var(--card-bg-soft);
             border: 1px solid var(--card-border);
-            backdrop-filter: blur(10px);
-            -webkit-backdrop-filter: blur(10px);
-        }
-        [data-theme="dark"] .minimal-features {
-            background: rgba(30, 41, 59, 0.6);
+            box-shadow: var(--card-highlight), var(--glass-shadow);
         }
         .minimal-features span {
             font-size: 0.78rem; font-weight: 800; color: var(--text-main);
@@ -495,12 +663,12 @@
         }
 
         @media (max-width: 600px) {
-            main { padding: 15px 0 !important; }
+            main { padding: 10px 0 24px 0 !important; }
             .container { padding: 0 12px !important; }
             
             .upgrade-header { margin-bottom: 18px; }
             .upgrade-header h1 { font-size: 22px; }
-            .upgrade-header p { font-size: 0.82rem; margin-bottom: 10px; }
+            .upgrade-header p { font-size: 0.8rem; line-height: 1.42; margin-bottom: 10px; }
             
             .pricing-grid { gap: 15px; margin-bottom: 20px; }
             .price-card { padding: 18px 14px; }
@@ -907,7 +1075,7 @@
                 "planId": planId
             },
             "theme": {
-                "color": "#047857"
+                "color": "#2563eb"
             }
         };
 
