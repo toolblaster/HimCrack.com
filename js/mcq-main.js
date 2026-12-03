@@ -41,16 +41,8 @@
     let quickSessionScore = 0;
     const QUICK_LIMIT = 10;
 
-    const cardArea = document.getElementById('cardArea');
-    const quizContent = document.getElementById('quizContent');
-    const prevBtn = document.getElementById('prevBtn');
-    const nextBtn = document.getElementById('nextBtn');
-    const progressText = document.getElementById('progressText');
-    const progressFill = document.getElementById('progressFill');
-    const searchInput = document.getElementById('searchInput');
-    const searchContainer = document.getElementById('searchContainer');
-    const jumpTrigger = document.getElementById('jumpTrigger');
-    const quizWidgetWrapper = document.querySelector('.quiz-widget-wrapper');
+    function getEl(id) { return document.getElementById(id); }
+    const quizWidgetWrapper = () => document.querySelector('.quiz-widget-wrapper');
 
     let bookmarkFilterBtn, mistakeFilterBtn, shuffleBtn, quickModeBtn;
 
@@ -76,6 +68,10 @@
         loadFromStorage();
         const { validDoneCount } = getValidProgressStats();
         lastSyncedCount = validDoneCount;
+        if (!currentList || currentList.length === 0) {
+            initQuizNow();
+            return;
+        }
         applyFilters(false);
         updateStats();
         protectQuick10Button();
@@ -166,11 +162,12 @@
     }
 
     window.addEventListener('DOMContentLoaded', () => {
+        const jumpTrigger = getEl('jumpTrigger');
         if (jumpTrigger) jumpTrigger.style.display = 'none';
-        bookmarkFilterBtn = document.getElementById('bookmarkFilterBtn');
-        mistakeFilterBtn = document.getElementById('mistakeFilterBtn');
-        shuffleBtn = document.getElementById('shuffleBtn');
-        quickModeBtn = document.getElementById('quickModeBtn');
+        bookmarkFilterBtn = getEl('bookmarkFilterBtn');
+        mistakeFilterBtn = getEl('mistakeFilterBtn');
+        shuffleBtn = getEl('shuffleBtn');
+        quickModeBtn = getEl('quickModeBtn');
 
         protectQuick10Button();
         setTimeout(() => { initQuizNow(); }, 100);
@@ -264,6 +261,8 @@
     };
 
     function loadQuestion(index) {
+        const quizContent = getEl('quizContent');
+        const cardArea = getEl('cardArea');
         if (!quizContent || !cardArea) return;
         quizContent.scrollTop = 0;
 
@@ -467,8 +466,9 @@
         if (quickModeBtn) quickModeBtn.classList.toggle('active', isQuickModeActive);
         quickSessionScore = 0;
         disableOtherFilters('quick');
-        if (isQuickModeActive && quizWidgetWrapper) {
-            quizWidgetWrapper.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        const wrapper = quizWidgetWrapper();
+        if (isQuickModeActive && wrapper) {
+            wrapper.scrollIntoView({ behavior: 'smooth', block: 'start' });
         }
 
         applyFilters(true);
@@ -626,8 +626,9 @@
         }
     };
 
-    if (nextBtn) {
-        nextBtn.addEventListener('click', () => {
+    document.addEventListener('click', (e) => {
+        if (e.target.closest('#nextBtn')) {
+            const cardArea = getEl('cardArea');
             const currentQ = currentList[currentIndex];
             const isAnswered = currentQ && historyState.answers[currentQ.id] !== undefined;
             if (!isAnswered && !isQuickModeActive && !isWeakSpotModeActive) {
@@ -645,19 +646,19 @@
                 currentIndex++;
                 loadQuestion(currentIndex);
             }
-        });
-    }
-
-    if (prevBtn) {
-        prevBtn.addEventListener('click', () => {
+        } else if (e.target.closest('#prevBtn')) {
             if (currentIndex > 0) {
                 currentIndex--;
                 loadQuestion(currentIndex);
             }
-        });
-    }
+        }
+    });
 
     document.addEventListener('keydown', (e) => {
+        const searchInput = getEl('searchInput');
+        const cardArea = getEl('cardArea');
+        const nextBtn = getEl('nextBtn');
+        const prevBtn = getEl('prevBtn');
         const isSearchFocused = searchInput && document.activeElement === searchInput;
         if (!isSearchFocused) {
             if (e.key === 'ArrowRight') {
@@ -678,6 +679,10 @@
     });
 
     function updateControls(isLocked = false) {
+        const prevBtn = getEl('prevBtn');
+        const nextBtn = getEl('nextBtn');
+        const progressText = getEl('progressText');
+        const progressFill = getEl('progressFill');
         if (!prevBtn || !nextBtn || !progressText) return;
 
         if (isLocked) {
@@ -699,23 +704,29 @@
         const isAnswered = currentQ && historyState.answers[currentQ.id] !== undefined;
         nextBtn.disabled = (currentIndex === currentList.length - 1 && !isQuickModeActive && !isWeakSpotModeActive) || isDone || !isAnswered;
         progressText.innerText = isDone ? "Done" : `${currentIndex + 1} / ${currentList.length}`;
-
-        if (progressFill) {
-            progressFill.style.width = isDone ? "100%" : `${((currentIndex + 1) / currentList.length) * 100}%`;
+        if (progressFill && currentList.length > 0) {
+            const pct = isDone ? 100 : Math.round(((currentIndex + 1) / currentList.length) * 100);
+            progressFill.style.width = `${pct}%`;
         }
     }
 
-    if (searchInput) {
-        searchInput.addEventListener('input', (e) => {
-            currentSearchTerm = e.target.value.toLowerCase().trim();
-            if (searchContainer) {
-                searchContainer.classList.toggle('active', currentSearchTerm.length > 0);
-            }
-            applyFilters(true);
-        });
+    function bindSearchInput() {
+        const searchInput = getEl('searchInput');
+        const searchContainer = getEl('searchContainer');
+        if (searchInput && !searchInput.dataset.bound) {
+            searchInput.dataset.bound = 'true';
+            searchInput.addEventListener('input', (e) => {
+                currentSearchTerm = e.target.value.toLowerCase().trim();
+                if (searchContainer) {
+                    searchContainer.classList.toggle('active', currentSearchTerm.length > 0);
+                }
+                applyFilters(true);
+            });
+        }
     }
 
     window.clearSearch = function() {
+        const searchInput = getEl('searchInput');
         if (searchInput) {
             searchInput.value = '';
             searchInput.dispatchEvent(new Event('input'));
@@ -751,6 +762,8 @@
     };
 
     function initQuizNow() {
+        const cardArea = getEl('cardArea');
+        bindSearchInput();
         migrateGuestProgressIfNeeded();
         loadFromStorage();
         if (window.quizData && window.quizData.length > 0) {
