@@ -144,7 +144,7 @@
     <meta name="theme-color" content="#f8fafc">
 
     <!-- Fonts & Icons -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Poppins:wght@600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <!-- Global CSS -->
@@ -152,7 +152,7 @@
 
     <style>
         :root {
-            --site-width: 1120px;
+            --site-width: 1100px;
             --bg-gradient:
                 radial-gradient(ellipse 80% 45% at 50% -10%, rgba(37, 99, 235, 0.14), transparent 70%),
                 linear-gradient(135deg, #f8fafc 0%, #eff6ff 50%, #f5f3ff 100%);
@@ -165,6 +165,7 @@
             --input-bg: rgba(241, 245, 249, 0.85);
 
             --primary: #2563eb;
+            --primary-hover: #1d4ed8;
             --primary-light: rgba(37, 99, 235, 0.09);
             --primary-dark: #1e40af;
             --accent: #7c3aed;
@@ -192,7 +193,9 @@
             --input-bg: rgba(15, 23, 42, 0.55);
 
             --primary: #60a5fa;
+            --primary-hover: #93c5fd;
             --primary-light: rgba(96, 165, 250, 0.15);
+            --primary-dark: #bfdbfe;
             --accent: #a78bfa;
             --accent-light: rgba(167, 139, 250, 0.15);
             --warning: #fbbf24;
@@ -204,7 +207,7 @@
 
         body {
             background: var(--bg-gradient);
-            font-family: 'Inter', sans-serif;
+            font-family: 'Inter', 'Noto Sans Devanagari', sans-serif;
             margin: 0;
             min-height: 100vh;
             display: flex;
@@ -213,7 +216,6 @@
             -moz-osx-font-smoothing: grayscale;
         }
 
-        /* Prevent layout jump while header injects */
         #site-header {
             min-height: 64px;
         }
@@ -221,26 +223,32 @@
         main {
             flex: 1;
             width: 100%;
-            padding: 10px 12px;
+            padding: 8px 15px 36px 15px;
             box-sizing: border-box;
             max-width: var(--site-width);
             margin: 0 auto;
             display: flex;
             flex-direction: column;
-            gap: 12px;
+            gap: 14px;
         }
 
-                /* Meta Breadcrumbs Bar - Micro Height */
-        .top-meta-bar { display: flex; justify-content: space-between; align-items: center; width: 100%; margin: 0 auto; padding: 0; flex-wrap: nowrap; gap: 8px; box-sizing: border-box; }
-        .breadcrumb-nav { margin: 0; flex-shrink: 1; display: flex; align-items: center; height: 21px; }
-        .breadcrumb-list { list-style: none; padding: 0 8px; margin: 0; display: flex; flex-wrap: nowrap; align-items: center; gap: 4px; background: var(--card-bg); border-radius: 20px; border: 1px solid var(--card-border); box-shadow: var(--card-shadow); height: 100%; box-sizing: border-box; }
-        .breadcrumb-item { font-size: 0.6rem; font-weight: 600; color: var(--text-sec); display: flex; align-items: center; white-space: nowrap; height: 100%; }
-        .breadcrumb-item a { color: var(--text-sec); text-decoration: none; transition: color 0.2s; display: flex; align-items: center; gap: 3px; }
-        .breadcrumb-item a:hover { color: var(--primary); }
-        .breadcrumb-item.active { color: var(--primary); pointer-events: none; }
-        .breadcrumb-separator { font-size: 0.5rem; color: var(--text-sec); opacity: 0.6; margin: 0 1px; }
+        @media (max-width: 480px) {
+            main { padding: 8px 12px 28px 12px; }
+        }
 
-        .hero-badge { display: inline-flex; align-items: center; justify-content: center; height: 20px; background: var(--primary-light); color: var(--primary); padding: 0 8px; border-radius: 20px; font-size: 0.58rem; font-weight: 800; text-transform: uppercase; margin: 0; border: 1px solid var(--card-border); letter-spacing: 0.4px; white-space: nowrap; flex-shrink: 0; box-sizing: border-box; }
+        /* Meta Breadcrumbs Bar */
+        .top-meta-bar { display: flex; justify-content: space-between; align-items: center; width: 100%; margin: 0 auto; padding: 0; flex-wrap: nowrap; gap: 8px; box-sizing: border-box; }
+        .breadcrumb-nav { margin: 0; flex-shrink: 1; display: flex; align-items: center; height: 22px; overflow-x: auto; scrollbar-width: none; }
+        .breadcrumb-nav::-webkit-scrollbar { display: none; }
+        .breadcrumb-list { list-style: none; padding: 0 10px; margin: 0; display: flex; flex-wrap: nowrap; align-items: center; gap: 4px; background: var(--card-bg-soft); border-radius: 999px; border: 1px solid var(--card-border); box-shadow: 0 1px 2px rgba(0,0,0,0.04); height: 100%; box-sizing: border-box; }
+        [data-theme="dark"] .breadcrumb-list { background: rgba(30, 41, 59, 0.7); }
+        .breadcrumb-item { font-size: 0.62rem; font-weight: 600; color: var(--text-sec); display: flex; align-items: center; white-space: nowrap; height: 100%; }
+        .breadcrumb-item a { color: var(--text-sec); text-decoration: none; transition: color 0.2s; display: flex; align-items: center; gap: 4px; }
+        .breadcrumb-item a:hover { color: var(--primary); }
+        .breadcrumb-item.active { color: var(--primary); pointer-events: none; font-weight: 700; }
+        .breadcrumb-separator { font-size: 0.52rem; color: var(--text-sec); opacity: 0.6; margin: 0 2px; }
+
+        .hero-badge { display: inline-flex; align-items: center; justify-content: center; height: 22px; background: var(--primary-light); color: var(--primary); padding: 0 10px; border-radius: 999px; font-size: 0.62rem; font-weight: 800; text-transform: uppercase; margin: 0; border: 1px solid rgba(37, 99, 235, 0.22); letter-spacing: 0.4px; white-space: nowrap; flex-shrink: 0; box-sizing: border-box; }
 
         /* HERO CONTAINER */
         .hero-glass-card {
@@ -248,7 +256,7 @@
             border: 1px solid var(--card-border);
             box-shadow: var(--card-highlight), var(--card-shadow);
             border-radius: var(--radius-xl);
-            padding: 18px 18px;
+            padding: 18px 16px;
             text-align: center;
             display: flex;
             flex-direction: column;
@@ -258,100 +266,118 @@
 
         .hero-title-wrap { max-width: 780px; }
         .hero-title {
-            font-size: clamp(1.35rem, 3vw, 2rem);
-            font-weight: 900;
-            margin: 0 0 5px 0;
-            line-height: 1.2;
+            font-size: 26px !important;
+            font-weight: 800;
+            margin: 0 0 6px 0;
+            line-height: 1.25;
             letter-spacing: -0.5px;
-            background: linear-gradient(135deg, var(--text-main) 20%, var(--primary) 100%);
+            background: linear-gradient(135deg, var(--text-main) 10%, var(--primary) 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             background-clip: text;
             color: var(--primary);
         }
         .hero-desc {
-            font-size: 0.85rem;
+            font-size: 13.5px;
             color: var(--text-sec);
             margin: 0 auto;
-            line-height: 1.45;
+            line-height: 1.5;
             font-weight: 500;
             max-width: 680px;
         }
-
-        /* Trust Pillars Grid */
-        .trust-pillars {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 8px;
-            width: 100%;
-            max-width: 920px;
+        .hero-desc span.hi-desc {
+            font-family: 'Noto Sans Devanagari', sans-serif;
+            font-size: 0.82rem;
+            color: var(--text-sec);
+            display: block;
+            margin-top: 3px;
         }
-        .trust-pillar-card {
+
+        /* 6 AT-A-GLANCE INDICATOR CHIPS */
+        .key-indicators-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 6px;
+            width: 100%;
+        }
+        @media (min-width: 900px) {
+            .key-indicators-grid { grid-template-columns: repeat(6, 1fr); gap: 8px; }
+        }
+
+        .indicator-card {
             background: var(--card-bg);
             border: 1px solid var(--card-border);
-            box-shadow: var(--card-highlight);
             border-radius: var(--radius-md);
-            padding: 8px 11px;
+            padding: 8px 10px;
             display: flex;
             align-items: center;
-            gap: 10px;
-            text-align: left;
+            gap: 8px;
+            box-shadow: var(--card-highlight), 0 2px 6px rgba(0,0,0,0.02);
         }
-        .trust-pillar-icon {
+        .indicator-icon {
+            width: 30px;
+            height: 30px;
+            border-radius: 8px;
             background: var(--primary-light);
             color: var(--primary);
-            width: 32px;
-            height: 32px;
-            border-radius: 8px;
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 0.85rem;
+            font-size: 0.9rem;
             flex-shrink: 0;
-            border: 1px solid rgba(37, 99, 235, 0.14);
         }
-        .trust-pillar-text { display: flex; flex-direction: column; gap: 1px; }
-        .trust-pillar-title { margin: 0; font-size: 0.76rem; font-weight: 800; color: var(--text-main); }
-        .trust-pillar-text p { margin: 0; font-size: 0.68rem; color: var(--text-sec); line-height: 1.3; font-weight: 500; }
+        [data-theme="dark"] .indicator-icon { color: #60a5fa; background: rgba(96, 165, 250, 0.15); }
+        .indicator-content { text-align: left; min-width: 0; }
+        .indicator-value { font-size: 0.88rem; font-weight: 800; color: var(--primary-dark); line-height: 1.1; white-space: nowrap; }
+        [data-theme="dark"] .indicator-value { color: #60a5fa; }
+        .indicator-label { font-size: 0.63rem; font-weight: 600; color: var(--text-sec); margin-top: 2px; line-height: 1.15; }
 
-        /* SECTION CONTAINER PANEL */
-        .section-glass-panel {
-            background: var(--card-bg-soft);
-            border: 1px solid var(--card-border);
-            box-shadow: var(--card-highlight), var(--card-shadow);
-            border-radius: var(--radius-xl);
-            padding: 16px 18px;
-            display: flex;
-            flex-direction: column;
-            gap: 12px;
-        }
-
-        .section-header-box {
+        /* Section Heading Divider */
+        .section-heading-divider {
             display: flex;
             align-items: center;
-            justify-content: space-between;
-            gap: 8px;
-            flex-wrap: wrap;
-            border-bottom: 1px solid var(--card-border);
-            padding-bottom: 10px;
+            justify-content: center;
+            margin: 12px 0 6px 0;
+            position: relative;
+            text-align: center;
+            width: 100%;
         }
-
-        .section-title-group h2 {
-            margin: 0 0 2px 0;
-            font-size: 1.05rem;
+        .section-heading-divider::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--primary), transparent);
+            opacity: 0.35;
+            z-index: 1;
+        }
+        .divider-tag {
+            position: relative;
+            z-index: 2;
+            background: var(--card-bg);
+            border: 1px solid var(--primary);
+            color: var(--primary-dark);
+            padding: 6px 18px;
+            border-radius: 20px;
+            font-size: 0.8rem;
             font-weight: 800;
-            color: var(--text-main);
-            display: flex;
+            letter-spacing: 0.4px;
+            box-shadow: 0 4px 12px rgba(37, 99, 235, 0.08);
+            display: inline-flex;
             align-items: center;
             gap: 8px;
+            max-width: 92%;
+            box-sizing: border-box;
         }
-        .section-title-group p { margin: 0; font-size: 0.75rem; color: var(--text-sec); font-weight: 500; }
+        [data-theme="dark"] .divider-tag { color: #60a5fa; background: #1e293b; border-color: #3b82f6; }
 
         /* SERIES GRID (3-COLUMN) */
         .series-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 12px;
+            gap: 14px;
             width: 100%;
         }
 
@@ -361,7 +387,7 @@
             border-top: 3px solid var(--series-color, var(--primary));
             box-shadow: var(--card-highlight), var(--card-shadow);
             border-radius: var(--radius-lg);
-            padding: 14px 15px;
+            padding: 16px;
             text-decoration: none;
             color: var(--text-main);
             transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
@@ -380,21 +406,36 @@
             box-shadow: var(--card-highlight), 0 12px 26px -8px rgba(0, 0, 0, 0.5);
         }
 
+        .card-arrow {
+            position: absolute;
+            top: 12px;
+            right: 12px;
+            font-size: 0.72rem;
+            color: var(--text-sec);
+            opacity: 0.6;
+            transition: opacity 0.2s ease, color 0.2s ease;
+        }
+        .series-card:hover .card-arrow {
+            opacity: 1;
+            color: var(--series-color, var(--primary));
+        }
+
         .sc-header {
             display: flex;
             align-items: center;
-            gap: 10px;
-            margin-bottom: 8px;
+            gap: 11px;
+            margin-bottom: 9px;
+            padding-right: 16px;
         }
 
         .sc-icon-wrapper {
-            width: 36px;
-            height: 36px;
-            border-radius: 10px;
+            width: 40px;
+            height: 40px;
+            border-radius: 11px;
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 0.95rem;
+            font-size: 1.05rem;
             flex-shrink: 0;
             border: 1px solid var(--card-border);
         }
@@ -406,7 +447,7 @@
         }
 
         .sc-title {
-            font-size: 0.96rem;
+            font-size: 0.98rem;
             font-weight: 800;
             margin: 0;
             color: var(--text-main);
@@ -414,16 +455,16 @@
         }
 
         .sc-subtag {
-            font-size: 0.64rem;
+            font-size: 0.66rem;
             font-weight: 700;
             color: var(--text-sec);
         }
 
         .sc-desc {
-            font-size: 0.75rem;
+            font-size: 0.76rem;
             color: var(--text-sec);
-            margin: 0 0 10px 0;
-            line-height: 1.4;
+            margin: 0 0 12px 0;
+            line-height: 1.42;
             flex-grow: 1;
             font-weight: 500;
         }
@@ -431,16 +472,16 @@
         .sc-stats {
             display: flex;
             gap: 6px;
-            margin-bottom: 10px;
+            margin-bottom: 12px;
             flex-wrap: wrap;
         }
 
         .sc-stat-pill {
             background: var(--input-bg);
             border: 1px solid var(--card-border);
-            padding: 3px 8px;
+            padding: 3px 9px;
             border-radius: 999px;
-            font-size: 0.64rem;
+            font-size: 0.65rem;
             font-weight: 700;
             color: var(--text-main);
             display: inline-flex;
@@ -448,14 +489,20 @@
             gap: 4px;
         }
 
+        .sc-stat-pill.free-demo {
+            background: rgba(5, 150, 105, 0.12);
+            color: var(--success);
+            border-color: rgba(5, 150, 105, 0.25);
+        }
+
         .sc-action {
             display: flex;
             align-items: center;
             justify-content: space-between;
             border-top: 1px solid var(--card-border);
-            padding-top: 9px;
+            padding-top: 10px;
             font-weight: 800;
-            font-size: 0.74rem;
+            font-size: 0.76rem;
             color: var(--series-color, var(--primary));
         }
 
@@ -464,12 +511,23 @@
             transition: transform 0.2s ease;
         }
 
+        /* SECTION CONTAINER PANEL */
+        .section-glass-panel {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            box-shadow: var(--card-highlight), var(--card-shadow);
+            border-radius: var(--radius-xl);
+            padding: 16px 18px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
         /* 4-Column Feature Grid */
         .seo-prose {
             display: grid;
             grid-template-columns: 1fr;
             gap: 10px;
-            margin-top: 2px;
         }
         @media (min-width: 560px) {
             .seo-prose { grid-template-columns: repeat(2, 1fr); }
@@ -479,16 +537,15 @@
         }
 
         .seo-block {
-            background: var(--card-bg);
-            padding: 11px 12px;
+            background: var(--input-bg);
+            padding: 12px 13px;
             border-radius: var(--radius-md);
             border: 1px solid var(--card-border);
             border-left: 3px solid var(--primary);
-            box-shadow: var(--card-highlight);
         }
 
         .seo-block h3 {
-            font-size: 0.82rem;
+            font-size: 0.83rem;
             font-weight: 800;
             color: var(--text-main);
             margin: 0 0 4px 0;
@@ -498,17 +555,95 @@
         }
 
         .seo-block h3 i { font-size: 0.8rem; }
-        .seo-block p { margin: 0; font-size: 0.72rem; line-height: 1.4; color: var(--text-sec); font-weight: 500; }
+        .seo-block p { margin: 0; font-size: 0.73rem; line-height: 1.42; color: var(--text-sec); font-weight: 500; }
+
+        /* 2-Column FAQ Grid */
+        .faq-grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
+        @media (min-width: 768px) { .faq-grid { grid-template-columns: repeat(2, 1fr); } }
+
+        .faq-static-card {
+            background: var(--input-bg);
+            border: 1px solid var(--card-border);
+            border-radius: var(--radius-lg);
+            padding: 12px 14px;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+        .faq-q { font-size: 0.83rem; font-weight: 700; color: var(--text-main); display: flex; align-items: flex-start; gap: 8px; line-height: 1.35; }
+        .faq-q i { color: var(--primary); margin-top: 2px; flex-shrink: 0; font-size: 0.82rem; }
+        .faq-a { font-size: 0.78rem; color: var(--text-body); line-height: 1.42; padding-left: 20px; }
+        .faq-a strong { color: var(--primary-dark); font-weight: 700; }
+        [data-theme="dark"] .faq-a strong { color: #60a5fa; }
+
+        /* Bottom Interlinked Modules Box */
+        .related-modules-box {
+            width: 100%;
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: var(--radius-xl);
+            padding: 18px 20px;
+            text-align: center;
+            box-shadow: var(--card-highlight), var(--card-shadow);
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+        }
+        .related-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 0.65rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            color: var(--primary);
+            background: var(--primary-light);
+            border: 1px solid rgba(37, 99, 235, 0.2);
+            padding: 4px 12px;
+            border-radius: 999px;
+        }
+        .tools-strip-title { font-weight: 800; color: var(--text-main); font-size: 1.02rem; }
+        .tools-strip-desc { font-size: 0.78rem; color: var(--text-sec); margin-top: 3px; font-weight: 500; }
+        .tools-strip-btn-group { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; justify-content: center; }
+
+        .tools-strip-btn {
+            background: var(--primary);
+            color: #ffffff !important;
+            padding: 8px 16px;
+            border-radius: 10px;
+            font-size: 0.78rem;
+            font-weight: 700;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            box-shadow: 0 2px 8px rgba(37, 99, 235, 0.14);
+            transition: transform 0.18s ease, background-color 0.18s ease;
+            white-space: nowrap;
+        }
+        .tools-strip-btn:hover { background: var(--primary-hover); transform: translateY(-2px); }
+        .tools-strip-btn.outline {
+            background: var(--input-bg);
+            color: var(--text-main) !important;
+            border: 1px solid var(--card-border);
+            box-shadow: none;
+        }
+        .tools-strip-btn.outline:hover { border-color: var(--primary); color: var(--primary) !important; background: var(--primary-light); }
 
         @media (max-width: 600px) {
-            main { padding: 8px 6px; gap: 10px; }
-            .hide-mobile { display: none; }
             .hero-glass-card { padding: 14px 12px; gap: 10px; }
-            .hero-title { font-size: 22px; }
-            .hero-desc { font-size: 0.78rem; }
-            .trust-pillars { grid-template-columns: 1fr; gap: 6px; }
-            .section-glass-panel { padding: 12px 10px; gap: 10px; }
-            .series-card { padding: 12px 12px; }
+            .hero-title { font-size: 22px !important; line-height: 1.2 !important; }
+            .hero-desc { font-size: 12px !important; line-height: 1.4 !important; }
+            .hero-desc span.hi-desc { font-size: 11px !important; line-height: 1.35 !important; }
+            .indicator-card { padding: 6px 5px; gap: 5px; }
+            .indicator-icon { width: 24px; height: 24px; font-size: 0.75rem; border-radius: 6px; }
+            .indicator-value { font-size: 0.75rem; }
+            .indicator-label { font-size: 0.56rem; }
+            .section-glass-panel { padding: 14px 12px; }
+            .series-card { padding: 13px 12px; }
         }
     </style>
 
@@ -529,7 +664,7 @@
 <div id="site-header"></div>
 
 <main>
-        <!-- Top Breadcrumbs Navigation -->
+    <!-- Top Breadcrumbs Navigation -->
     <div class="top-meta-bar">
         <nav aria-label="breadcrumb" class="breadcrumb-nav">
             <ol class="breadcrumb-list">
@@ -546,125 +681,151 @@
         <div class="hero-title-wrap">
             <h1 class="hero-title">HP Full Mock Test Series Hub</h1>
             <p class="hero-desc">
-                Experience real exam pressure with strictly syllabus-aligned full-length mock tests and authentic official Previous Year Papers (PYPs).
+                Practice syllabus-aligned full-length mock tests &amp; official PYPs for HP Patwari, Police &amp; HRTC.
+                <span class="hi-desc">हिमाचल पटवारी, पुलिस कांस्टेबल और HRTC कंडक्टर परीक्षाओं के लिए द्विभाषी फुल मॉक टेस्ट व पिछले प्रश्न पत्र।</span>
             </p>
         </div>
 
-        <!-- Trust Pillars -->
-        <div class="trust-pillars">
-            <div class="trust-pillar-card">
-                <div class="trust-pillar-icon"><i class="fa-solid fa-language"></i></div>
-                <div class="trust-pillar-text">
-                    <div class="trust-pillar-title">Bilingual Format</div>
-                    <p>Questions simultaneously in English &amp; Hindi.</p>
+        <!-- 6 AT-A-GLANCE INDICATOR CHIPS -->
+        <div class="key-indicators-grid">
+            <div class="indicator-card">
+                <div class="indicator-icon"><i class="fa-solid fa-clipboard-list"></i></div>
+                <div class="indicator-content">
+                    <div class="indicator-value">34 Mocks</div>
+                    <div class="indicator-label">Full-Length Sets</div>
                 </div>
             </div>
-            <div class="trust-pillar-card">
-                <div class="trust-pillar-icon"><i class="fa-solid fa-stopwatch"></i></div>
-                <div class="trust-pillar-text">
-                    <div class="trust-pillar-title">Real Interface</div>
-                    <p>Simulates exact exam timer and negative marking.</p>
+            <div class="indicator-card">
+                <div class="indicator-icon"><i class="fa-solid fa-clock-rotate-left"></i></div>
+                <div class="indicator-content">
+                    <div class="indicator-value">18 PYPs</div>
+                    <div class="indicator-label">Official Papers</div>
                 </div>
             </div>
-            <div class="trust-pillar-card">
-                <div class="trust-pillar-icon"><i class="fa-solid fa-chart-pie"></i></div>
-                <div class="trust-pillar-text">
-                    <div class="trust-pillar-title">Detailed Analytics</div>
-                    <p>Get in-depth subject mastery reports instantly.</p>
+            <div class="indicator-card">
+                <div class="indicator-icon"><i class="fa-solid fa-gift"></i></div>
+                <div class="indicator-content">
+                    <div class="indicator-value">1st Free</div>
+                    <div class="indicator-label">Every Series</div>
+                </div>
+            </div>
+            <div class="indicator-card">
+                <div class="indicator-icon"><i class="fa-solid fa-language"></i></div>
+                <div class="indicator-content">
+                    <div class="indicator-value">Bilingual</div>
+                    <div class="indicator-label">English &amp; Hindi</div>
+                </div>
+            </div>
+            <div class="indicator-card">
+                <div class="indicator-icon"><i class="fa-solid fa-stopwatch"></i></div>
+                <div class="indicator-content">
+                    <div class="indicator-value">TCS / NTA</div>
+                    <div class="indicator-label">Exam Simulator</div>
+                </div>
+            </div>
+            <div class="indicator-card">
+                <div class="indicator-icon"><i class="fa-solid fa-chart-pie"></i></div>
+                <div class="indicator-content">
+                    <div class="indicator-value">Analytics</div>
+                    <div class="indicator-label">Subject Report</div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- MAIN EXAM SERIES COLLECTION GRID PANEL -->
-    <section class="section-glass-panel">
-        <div class="section-header-box">
-            <div class="section-title-group">
-                <h2><i class="fa-solid fa-layer-group" style="color:var(--primary);"></i> Select Your Target Exam Series</h2>
-                <p>Choose an examination below to view free demo tests, full mocks, and official previous year papers.</p>
+    <!-- SECTION HEADING DIVIDER: EXAM SERIES -->
+    <div class="section-heading-divider">
+        <span class="divider-tag">
+            <i class="fa-solid fa-layer-group"></i> Select Your Target Exam Series
+        </span>
+    </div>
+
+    <!-- MAIN EXAM SERIES COLLECTION GRID -->
+    <div class="series-grid">
+
+        <!-- Patwari Series -->
+        <a href="hp-patwari-mock/" class="series-card" style="--series-color: var(--primary);" data-quiz-id="patwari-series">
+            <i class="fa-solid fa-arrow-up-right-from-square card-arrow" aria-hidden="true"></i>
+            <div class="sc-header">
+                <div class="sc-icon-wrapper" style="background: rgba(37, 99, 235, 0.1); color: var(--primary);">
+                    <i class="fa-solid fa-file-signature"></i>
+                </div>
+                <div class="sc-title-wrap">
+                    <h2 class="sc-title">HP Patwari Series</h2>
+                    <span class="sc-subtag">120 Qs • -0.25 Negative Marking</span>
+                </div>
             </div>
-        </div>
+            <p class="sc-desc">Covers Arithmetic, Hindi, English, and General Knowledge aligned with the latest official syllabus.</p>
+            <div class="sc-stats">
+                <span class="sc-stat-pill"><i class="fa-solid fa-clipboard-list" style="color:var(--primary);"></i> 12 Mocks</span>
+                <span class="sc-stat-pill"><i class="fa-solid fa-clock-rotate-left" style="color:var(--accent);"></i> 5 PYPs</span>
+                <span class="sc-stat-pill free-demo"><i class="fa-solid fa-unlock"></i> 1st Free</span>
+            </div>
+            <div class="sc-action">
+                <span class="sc-action-label">Explore Series</span>
+                <i class="fa-solid fa-arrow-right"></i>
+            </div>
+        </a>
 
-        <div class="series-grid">
+        <!-- Police Constable Series -->
+        <a href="hp-police-constable-mock/" class="series-card" style="--series-color: var(--success);" data-quiz-id="police-series">
+            <i class="fa-solid fa-arrow-up-right-from-square card-arrow" aria-hidden="true"></i>
+            <div class="sc-header">
+                <div class="sc-icon-wrapper" style="background: rgba(16, 185, 129, 0.1); color: var(--success);">
+                    <i class="fa-solid fa-shield-halved"></i>
+                </div>
+                <div class="sc-title-wrap">
+                    <h2 class="sc-title">HP Police Constable</h2>
+                    <span class="sc-subtag">90 Qs • -0.25 Negative Marking</span>
+                </div>
+            </div>
+            <p class="sc-desc">Practice GK, Hindi, English, Math/Science, and Reasoning on the latest HP Police Constable pattern.</p>
+            <div class="sc-stats">
+                <span class="sc-stat-pill"><i class="fa-solid fa-clipboard-list" style="color:var(--success);"></i> 10 Mocks</span>
+                <span class="sc-stat-pill"><i class="fa-solid fa-clock-rotate-left" style="color:var(--accent);"></i> 9 PYPs</span>
+                <span class="sc-stat-pill free-demo"><i class="fa-solid fa-unlock"></i> 1st Free</span>
+            </div>
+            <div class="sc-action">
+                <span class="sc-action-label">Explore Series</span>
+                <i class="fa-solid fa-arrow-right"></i>
+            </div>
+        </a>
 
-            <!-- Patwari Series -->
-            <a href="hp-patwari-mock/" class="series-card" style="--series-color: var(--primary);" data-quiz-id="patwari-series">
-                <div class="sc-header">
-                    <div class="sc-icon-wrapper" style="background: rgba(37, 99, 235, 0.1); color: var(--primary);">
-                        <i class="fa-solid fa-file-signature"></i>
-                    </div>
-                    <div class="sc-title-wrap">
-                        <h3 class="sc-title">HP Patwari Series</h3>
-                        <span class="sc-subtag">120 Qs • -0.25 Negative Marking</span>
-                    </div>
+        <!-- HRTC Conductor Series -->
+        <a href="hp-hrtc-conductor-mock/" class="series-card" style="--series-color: var(--accent);" data-quiz-id="hrtc-series">
+            <i class="fa-solid fa-arrow-up-right-from-square card-arrow" aria-hidden="true"></i>
+            <div class="sc-header">
+                <div class="sc-icon-wrapper" style="background: rgba(124, 58, 237, 0.1); color: var(--accent);">
+                    <i class="fa-solid fa-bus"></i>
                 </div>
-                <p class="sc-desc">Covers Arithmetic, Hindi, English, and General Knowledge aligned with the latest official syllabus.</p>
-                <div class="sc-stats">
-                    <span class="sc-stat-pill"><i class="fa-solid fa-clipboard-list" style="color:var(--primary);"></i> 12 Mocks</span>
-                    <span class="sc-stat-pill"><i class="fa-solid fa-clock-rotate-left" style="color:var(--accent);"></i> 5 PYPs</span>
+                <div class="sc-title-wrap">
+                    <h2 class="sc-title">HP HRTC Conductor</h2>
+                    <span class="sc-subtag">100 Qs • No Negative Marking</span>
                 </div>
-                <div class="sc-action">
-                    <span class="sc-action-label">Explore Series</span>
-                    <i class="fa-solid fa-arrow-right"></i>
-                </div>
-            </a>
+            </div>
+            <p class="sc-desc">Specialized mocks featuring First Aid, Motor Vehicle Act, IT Tools, and Core HP GK.</p>
+            <div class="sc-stats">
+                <span class="sc-stat-pill"><i class="fa-solid fa-clipboard-list" style="color:var(--accent);"></i> 12 Mocks</span>
+                <span class="sc-stat-pill"><i class="fa-solid fa-clock-rotate-left" style="color:var(--primary);"></i> 4 PYPs</span>
+                <span class="sc-stat-pill free-demo"><i class="fa-solid fa-unlock"></i> 1st Free</span>
+            </div>
+            <div class="sc-action">
+                <span class="sc-action-label">Explore Series</span>
+                <i class="fa-solid fa-arrow-right"></i>
+            </div>
+        </a>
 
-            <!-- Police Constable Series -->
-            <a href="hp-police-constable-mock/" class="series-card" style="--series-color: var(--success);" data-quiz-id="police-series">
-                <div class="sc-header">
-                    <div class="sc-icon-wrapper" style="background: rgba(16, 185, 129, 0.1); color: var(--success);">
-                        <i class="fa-solid fa-shield-halved"></i>
-                    </div>
-                    <div class="sc-title-wrap">
-                        <h3 class="sc-title">HP Police Constable</h3>
-                        <span class="sc-subtag">90 Qs • -0.25 Negative Marking</span>
-                    </div>
-                </div>
-                <p class="sc-desc">Practice GK, Hindi, English, Math/Science, and Reasoning on the latest HP Police Constable pattern.</p>
-                <div class="sc-stats">
-                    <span class="sc-stat-pill"><i class="fa-solid fa-clipboard-list" style="color:var(--success);"></i> 10 Mocks</span>
-                    <span class="sc-stat-pill"><i class="fa-solid fa-clock-rotate-left" style="color:var(--accent);"></i> 9 PYPs</span>
-                </div>
-                <div class="sc-action">
-                    <span class="sc-action-label">Explore Series</span>
-                    <i class="fa-solid fa-arrow-right"></i>
-                </div>
-            </a>
+    </div>
 
-            <!-- HRTC Conductor Series -->
-            <a href="hp-hrtc-conductor-mock/" class="series-card" style="--series-color: var(--accent);" data-quiz-id="hrtc-series">
-                <div class="sc-header">
-                    <div class="sc-icon-wrapper" style="background: rgba(124, 58, 237, 0.1); color: var(--accent);">
-                        <i class="fa-solid fa-bus"></i>
-                    </div>
-                    <div class="sc-title-wrap">
-                        <h3 class="sc-title">HP HRTC Conductor</h3>
-                        <span class="sc-subtag">100 Qs • No Negative Marking</span>
-                    </div>
-                </div>
-                <p class="sc-desc">Specialized mocks featuring First Aid, Motor Vehicle Act, IT Tools, and Core HP GK.</p>
-                <div class="sc-stats">
-                    <span class="sc-stat-pill"><i class="fa-solid fa-clipboard-list" style="color:var(--accent);"></i> 12 Mocks</span>
-                    <span class="sc-stat-pill"><i class="fa-solid fa-clock-rotate-left" style="color:var(--primary);"></i> 4 PYPs</span>
-                </div>
-                <div class="sc-action">
-                    <span class="sc-action-label">Explore Series</span>
-                    <i class="fa-solid fa-arrow-right"></i>
-                </div>
-            </a>
-
-        </div>
-    </section>
+    <!-- SECTION HEADING DIVIDER: WHY ATTEMPT -->
+    <div class="section-heading-divider">
+        <span class="divider-tag">
+            <i class="fa-solid fa-circle-check"></i> Exam Simulator Features
+        </span>
+    </div>
 
     <!-- WHY ATTEMPT MOCK TESTS SECTION PANEL -->
-    <section class="section-glass-panel" style="padding: 14px 16px; gap: 10px;">
-        <div class="section-header-box" style="border-bottom: none; padding-bottom: 0;">
-            <div class="section-title-group">
-                <h2><i class="fa-solid fa-circle-check" style="color:var(--success);"></i> Why Attempt Our Mock Test Series?</h2>
-                <p>Engineered to replicate the exact pressure, layout, and scoring system of HP state exams.</p>
-            </div>
-        </div>
-
+    <section class="section-glass-panel">
         <div class="seo-prose">
             <div class="seo-block" style="border-left-color: #3b82f6;">
                 <h3><i class="fa-solid fa-server" style="color: #3b82f6;"></i> NTA/TCS Style Interface</h3>
@@ -687,6 +848,59 @@
             </div>
         </div>
     </section>
+
+    <!-- SECTION HEADING DIVIDER: FAQS -->
+    <div class="section-heading-divider">
+        <span class="divider-tag">
+            <i class="fa-solid fa-circle-question"></i> Frequently Asked Questions
+        </span>
+    </div>
+
+    <section class="section-glass-panel">
+        <div class="faq-grid">
+            <div class="faq-static-card">
+                <div class="faq-q"><i class="fa-solid fa-circle-question"></i> <span>1. Are these mock tests based on the latest syllabus?</span></div>
+                <div class="faq-a"><strong>Yes.</strong> All mocks for HP Patwari, HP Police Constable, and HRTC Conductor follow the latest official patterns and section weights.</div>
+            </div>
+
+            <div class="faq-static-card">
+                <div class="faq-q"><i class="fa-solid fa-circle-question"></i> <span>2. Is there negative marking in the mock test engine?</span></div>
+                <div class="faq-a">Our simulator applies <strong>-0.25 negative marking</strong> for HP Patwari &amp; Police Constable, and <strong>zero negative marking</strong> for HRTC Conductor.</div>
+            </div>
+
+            <div class="faq-static-card">
+                <div class="faq-q"><i class="fa-solid fa-circle-question"></i> <span>3. Can I attempt the free demo mock tests multiple times?</span></div>
+                <div class="faq-a"><strong>Yes!</strong> The 1st mock test of every series is free to attempt and re-attempt anytime, with scores saved in your dashboard.</div>
+            </div>
+
+            <div class="faq-static-card">
+                <div class="faq-q"><i class="fa-solid fa-circle-question"></i> <span>4. How do I unlock all full-length mocks and PYPs?</span></div>
+                <div class="faq-a">Upgrade to the <strong>Mock Master Pass (₹89/month)</strong> to unlock all 34 full mocks and 18 official previous year papers instantly.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BOTTOM INTERLINKED MODULES BOX -->
+    <div class="related-modules-box">
+        <div>
+            <span class="related-tag"><i class="fa-solid fa-network-wired"></i> Related Study Guides</span>
+        </div>
+        <div>
+            <h2 class="tools-strip-title" style="margin:0;">Prepare Topic-Wise Before Taking Full Mocks</h2>
+            <div class="tools-strip-desc">Practice 6,500+ free HP GK MCQs, 2250+ One-Liners, or HP Revenue Laws Quiz</div>
+        </div>
+        <div class="tools-strip-btn-group">
+            <a href="../himachal-pradesh-gk/" class="tools-strip-btn">
+                <i class="fa-solid fa-layer-group"></i> HP GK Topic MCQs <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 10px; opacity: 0.7;"></i>
+            </a>
+            <a href="../study-notes/hpgk-one-liners/" class="tools-strip-btn outline">
+                <i class="fa-solid fa-bolt"></i> 2250+ One-Liners <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 10px; opacity: 0.7;"></i>
+            </a>
+            <a href="../study-notes/hp-revenue-and-land-laws/quiz/" class="tools-strip-btn outline">
+                <i class="fa-solid fa-gavel"></i> Revenue Laws Quiz <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 10px; opacity: 0.7;"></i>
+            </a>
+        </div>
+    </div>
 
 </main>
 
