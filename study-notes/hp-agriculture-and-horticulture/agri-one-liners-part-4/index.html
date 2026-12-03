@@ -76,179 +76,104 @@
     <!-- Global CSS (3 levels up) -->
     <link rel="stylesheet" href="../../../js/style.css">
 
-    <!-- PAGE SPECIFIC STYLESHEET (Green Agriculture Theme) -->
+    <!-- Theme & Zero-Flicker Engine Initialization in <head> -->
+    <script>
+        document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') || 'light');
+        window.TOPIC_META = {
+            category: 'agri-one-liners-4',
+            title: 'HP Agri One Liners',
+            subtitle: 'Part 4 (451-600)',
+            iconClass: 'fa-solid fa-seedling',
+            headerLink: '../',
+            isQuizPage: false,
+            showPrint: false,
+            rootPath: '../../..'
+        };
+    </script>
+    <script src="../../../js/topic-page-engine.js"></script>
+
+    <!-- PAGE SPECIFIC STYLESHEET (One-Liner List & Parts Strip Only) -->
     <style>
-        :root {
-            --site-width: 1100px;
-            
-            --primary: #16a34a;        
-            --primary-hover: #15803d; 
-            --primary-light: rgba(22, 163, 74, 0.1); 
-            --primary-dark: #14532d;  
-            --accent: #ea580c;        
-            
-            --bg-gradient: linear-gradient(135deg, #f0fdf4 0%, #ecfdf5 50%, #eff6ff 100%);
-            
-            --card-bg: rgba(255, 255, 255, 0.85); 
-            --card-border: rgba(148, 163, 184, 0.4); 
-            --glass-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.05);
-            
-            --text-main: #0f172a;     
-            --text-body: #334155;     
-            --text-sec: #475569;      
-            
-            --radius-md: 8px;
-            --radius-lg: 12px;
-        }
-
-        [data-theme="dark"] {
-            --primary: #4ade80;        
-            --primary-hover: #22c55e; 
-            --primary-light: rgba(74, 222, 128, 0.15); 
-            --primary-dark: #064e3b;  
-            --accent: #fbbf24;        
-            
-            --bg-gradient: linear-gradient(135deg, #022c22 0%, #064e3b 50%, #0f172a 100%);
-            
-            --card-bg: rgba(30, 41, 59, 0.7); 
-            --card-border: rgba(255, 255, 255, 0.08); 
-            --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
-            
-            --text-main: #f8fafc;     
-            --text-body: #cbd5e1;     
-            --text-sec: #94a3b8;      
-        }
-
-        body {
-            background: var(--bg-gradient);
-            color: var(--text-body);
-            font-family: 'Inter', 'Noto Sans Devanagari', sans-serif;
-            min-height: 100vh;
+        .oneliner-parts-strip {
+            background: var(--card-bg);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--card-border);
+            border-radius: var(--radius-lg);
+            padding: 10px 14px;
+            margin: 14px auto 0 auto;
+            width: 100%;
             display: flex;
-            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            flex-wrap: wrap;
+            box-shadow: var(--glass-shadow);
+            box-sizing: border-box;
         }
-
-        .font-sans { font-family: 'Inter', sans-serif; }
-        .font-heading { font-family: 'Poppins', sans-serif; }
-        .font-hindi { font-family: 'Noto Sans Devanagari', sans-serif; }
-
-        .hub-main-wrapper { flex: 1; width: 100%; padding: 15px 0 40px 0 !important; box-sizing: border-box; }
-        .page-layout, .top-meta-bar { width: 100%; max-width: var(--site-width); margin: 0 auto; padding: 0 15px; box-sizing: border-box; display: block !important; }
-        @media (max-width: 480px) { .page-layout, .top-meta-bar { padding: 0 12px !important; } }
-
-        .top-meta-bar { display: flex !important; justify-content: space-between; align-items: center; margin: 0 auto 5px auto; flex-wrap: nowrap; gap: 10px; }
-        .top-meta-right { display: flex; align-items: center; gap: 8px; }
-
-        .breadcrumb-nav { margin: 0; flex-shrink: 1; display: flex; align-items: center; height: 20px; overflow-x: auto; scrollbar-width: none;}
-        .breadcrumb-nav::-webkit-scrollbar { display: none; }
-        
-        .breadcrumb-list { 
-            list-style: none; padding: 0 8px; margin: 0; display: flex; flex-wrap: nowrap; 
-            align-items: center; gap: 4px; background: rgba(255, 255, 255, 0.35); border-radius: 10px; 
-            border: 1px solid var(--card-border); backdrop-filter: blur(8px); 
-            box-shadow: 0 1px 2px rgba(0,0,0,0.05); height: 100%; box-sizing: border-box;
+        .oneliner-parts-label {
+            font-size: 0.78rem;
+            font-weight: 800;
+            color: var(--text-main);
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
         }
-        [data-theme="dark"] .breadcrumb-list { background: rgba(30, 41, 59, 0.4); box-shadow: 0 1px 3px rgba(0,0,0,0.2); }
-        .breadcrumb-item { font-size: 0.58rem; font-weight: 600; color: var(--text-sec); display: flex; align-items: center; white-space: nowrap; height: 100%; }
-        .breadcrumb-item a { color: var(--text-sec); text-decoration: none; transition: color 0.2s; display: flex; align-items: center; gap: 4px; }
-        .breadcrumb-item a:hover { color: var(--primary); }
-        .breadcrumb-item.active { color: var(--primary); pointer-events: none; }
-        .breadcrumb-separator { font-size: 0.52rem; color: var(--text-sec); opacity: 0.6; margin: 0 2px; }
-
-        .hero-badge { 
-            display: inline-flex; align-items: center; justify-content: center; height: 18px; 
-            background: var(--primary); color: white; padding: 0 8px; border-radius: 9px; 
-            font-size: 0.55rem; font-weight: 800; text-transform: uppercase; margin: 0; 
-            border: 1px solid var(--primary-dark); letter-spacing: 0.3px; white-space: nowrap; flex-shrink: 0; box-sizing: border-box; line-height: 1;
+        .oneliner-parts-label i { color: var(--primary); }
+        .oneliner-parts-btns {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            flex-wrap: wrap;
         }
-
-        .print-btn {
-            display: inline-flex; align-items: center; gap: 5px; height: 20px;
-            background: var(--card-bg); color: var(--text-sec); border: 1px solid var(--card-border);
-            padding: 0 8px; border-radius: 10px; font-size: 0.58rem; font-weight: 700;
-            cursor: pointer; transition: all 0.2s ease; box-sizing: border-box; white-space: nowrap;
+        .part-pill-btn {
+            background: var(--input-bg);
+            color: var(--text-main);
+            border: 1px solid var(--card-border);
+            padding: 5px 11px;
+            border-radius: 999px;
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            transition: all 0.18s ease;
         }
-        .print-btn:hover { color: var(--primary); border-color: var(--primary); background: var(--primary-light); }
-
-        .page-header-top { text-align: center; margin-bottom: 25px; margin-top: 0; padding-top: 0; width: 100%; }
-        
-        .hero-title { 
-            margin: 0 0 8px 0; letter-spacing: -0.8px; background: linear-gradient(135deg, var(--text-main) 0%, var(--primary) 100%);
-            -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
-            color: var(--primary); font-size: 32px; font-weight: 800; line-height: 1.2;
+        .part-pill-btn:hover {
+            background: var(--primary);
+            color: #ffffff;
+            border-color: var(--primary);
         }
-
-        .hero-desc { font-size: 14px !important; color: var(--text-sec); line-height: 1.6; margin: 0 auto; max-width: 700px; font-weight: 500; }
-        .hero-desc span.hi-desc { font-family: 'Noto Sans Devanagari', sans-serif; font-size: 0.85rem; color: var(--text-sec); display: block; margin-top: 4px; font-weight: 500; }
-        [data-theme="dark"] .hero-desc span.hi-desc { color: #e2e8f0; }
-
-        /* HIGH-CONTRAST INTERLINKING PILL (EXACTLY 3 LINKS) */
-        .hero-interlinks {
-            display: inline-flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 8px;
-            margin-top: 15px; padding: 10px 20px; background: var(--card-bg); border: 1px solid var(--card-border);
-            border-radius: 30px; box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        .part-pill-btn.active {
+            background: var(--primary);
+            color: #ffffff;
+            border-color: var(--primary);
         }
-        [data-theme="dark"] .hero-interlinks { background: #1e293b; border-color: #334155; box-shadow: 0 4px 15px rgba(0,0,0,0.2); }
-        .hero-interlinks .interlink-label { font-size: 0.8rem; font-weight: 800; color: var(--text-sec); text-transform: uppercase; letter-spacing: 0.5px; }
-        .hero-interlinks .interlink-label i { color: var(--primary); margin-right: 4px; }
-        .hero-interlinks a { font-size: 0.9rem; font-weight: 700; color: #16a34a; text-decoration: none; transition: all 0.2s ease; }
-        .hero-interlinks a:hover { color: #15803d; text-decoration: underline; }
-        [data-theme="dark"] .hero-interlinks a { color: #4ade80; }
-        [data-theme="dark"] .hero-interlinks a:hover { color: #22c55e; }
-        .hero-interlinks .dot { color: var(--text-sec); font-size: 0.8rem; opacity: 0.6; }
-
-        /* GREEN TOOLS STRIP */
-        .tools-strip {
-            margin-top: 20px; background: rgba(22, 163, 74, 0.08); border: 1px solid rgba(22, 163, 74, 0.3);
-            border-radius: var(--radius-lg); padding: 8px 14px; display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap;
-            width: 100%; transition: all 0.3s ease; box-sizing: border-box;
+        .part-pill-btn.quiz-pill-btn {
+            background: linear-gradient(135deg, #059669 0%, #047857 100%);
+            color: #ffffff;
+            border-color: #047857;
+            font-weight: 800;
+            box-shadow: 0 3px 10px rgba(5, 150, 105, 0.25);
         }
-        .tools-strip:hover { border-color: var(--primary); box-shadow: 0 4px 12px rgba(22, 163, 74, 0.15); }
-        .tools-strip-left { display: flex; align-items: center; gap: 12px; flex: 1 1 auto; min-width: 260px; }
-        .tools-strip-title { font-weight: 800; color: var(--text-main); font-size: 0.95rem; text-align: left; font-family: 'Inter', sans-serif;}
-        .tools-strip-desc { font-size: 0.75rem; color: var(--text-sec); margin-top: 2px; text-align: left; font-weight: 500;}
-        .tools-strip-btn-group { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; justify-content: flex-end;}
-        
-        .tools-strip-btn {
-            background: #16a34a; color: white !important; padding: 5px 12px; border-radius: 6px;
-            font-size: 12px; font-weight: 700; text-decoration: none; display: flex; align-items: center; gap: 5px;
-            transition: all 0.2s; white-space: nowrap; letter-spacing: 0.2px;
+        .part-pill-btn.quiz-pill-btn:hover {
+            background: linear-gradient(135deg, #047857 0%, #065f46 100%);
+            color: #ffffff;
+            border-color: #065f46;
         }
-        .tools-strip-btn:hover { background: #15803d; }
-        [data-theme="dark"] .tools-strip-btn { background: #22c55e; }
-        [data-theme="dark"] .tools-strip-btn:hover { background: #16a34a; }
-        
-        .tools-strip-btn.outline {
-            background: transparent; color: #16a34a !important; border: 1px solid #16a34a;
+        [data-theme="dark"] .part-pill-btn.quiz-pill-btn {
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            color: #ffffff;
+            border-color: #34d399;
         }
-        .tools-strip-btn.outline:hover { background: rgba(22, 163, 74, 0.1); color: #15803d !important; }
-        [data-theme="dark"] .tools-strip-btn.outline { color: #4ade80 !important; border-color: #4ade80; }
-        [data-theme="dark"] .tools-strip-btn.outline:hover { background: rgba(74, 222, 128, 0.15); color: #4ade80 !important;}
-
-        /* 6 KEY INDICATORS AT-A-GLANCE STRIP */
-        .key-indicators-grid {
-            display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-top: 16px; width: 100%;
+        [data-theme="dark"] .part-pill-btn.quiz-pill-btn:hover {
+            background: linear-gradient(135deg, #059669 0%, #047857 100%);
+            color: #ffffff;
         }
-        @media (min-width: 600px) { .key-indicators-grid { grid-template-columns: repeat(3, 1fr); } }
-        @media (min-width: 900px) { .key-indicators-grid { grid-template-columns: repeat(6, 1fr); } }
-
-        .indicator-card {
-            background: var(--card-bg); border: 1px solid var(--card-border); border-radius: var(--radius-lg);
-            padding: 8px 10px; display: flex; align-items: center; gap: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.02); transition: all 0.2s ease;
-        }
-        .indicator-card:hover { border-color: var(--primary); transform: translateY(-2px); }
-        .indicator-icon {
-            width: 32px; height: 32px; border-radius: 8px; background: var(--primary-light); color: var(--primary);
-            display: flex; align-items: center; justify-content: center; font-size: 0.95rem; flex-shrink: 0;
-        }
-        [data-theme="dark"] .indicator-icon { color: #4ade80; background: rgba(74, 222, 128, 0.15); }
-        .indicator-content { text-align: left; min-width: 0; }
-        .indicator-value { font-size: 0.95rem; font-weight: 800; color: var(--primary-dark); line-height: 1.1; white-space: nowrap; }
-        [data-theme="dark"] .indicator-value { color: #4ade80; }
-        .indicator-label { font-size: 0.65rem; font-weight: 600; color: var(--text-sec); margin-top: 2px; line-height: 1.15; }
 
         /* 1100px 2-COLUMN LIST LAYOUT */
-        .one-liner-container { max-width: 1100px; margin: 0 auto; padding: 0 15px; width: 100%; box-sizing: border-box; }
+        .one-liner-container { max-width: var(--site-width); margin: 0 auto; padding: 0 15px; width: 100%; box-sizing: border-box; }
         .one-liner-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
         @media (min-width: 900px) { .one-liner-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; } }
 
@@ -266,8 +191,8 @@
 
         .content-en { margin-bottom: 8px; padding-right: 50px; }
         .q-en { font-size: 0.9rem; font-weight: 700; color: var(--text-main); margin-bottom: 4px; line-height: 1.4; }
-        .a-en { font-size: 0.85rem; font-weight: 700; color: var(--primary-dark); }
-        [data-theme="dark"] .a-en { color: #4ade80; }
+        .a-en { font-size: 0.85rem; font-weight: 700; color: var(--primary); }
+        [data-theme="dark"] .a-en { color: #93c5fd; }
 
         .content-hi { padding-top: 8px; border-top: 1px dashed var(--card-border); }
         .q-hi { font-size: 0.85rem; font-weight: 600; color: var(--text-sec); font-family: 'Noto Sans Devanagari', sans-serif; margin-bottom: 4px; line-height: 1.4; }
@@ -276,59 +201,21 @@
         [data-theme="dark"] .a-hi { color: #fbbf24; }
 
         @media (max-width: 600px) {
-            .page-header-top { margin-top: 25px; margin-bottom: 20px; padding-top: 0; }
-            .hero-title { font-size: 25px !important; white-space: normal; padding: 0 10px; line-height: 1.2; }
-            .top-meta-bar { flex-wrap: nowrap; justify-content: space-between; }
-            .breadcrumb-nav { height: 18px; }
-            .hero-badge { height: 16px; padding: 0 6px; border-radius: 8px; font-size: 0.50rem; }
-            .print-btn { height: 19px; padding: 0 6px; font-size: 0.55rem; }
-
-            .indicator-card { padding: 6px 8px; gap: 6px; }
-            .indicator-icon { width: 28px; height: 28px; font-size: 0.85rem; border-radius: 6px; }
-            .indicator-value { font-size: 0.85rem; }
-            .indicator-label { font-size: 0.6rem; }
-
+            .one-liner-container { padding: 0 12px; }
+            .oneliner-parts-strip { flex-direction: column; align-items: center; text-align: center; padding: 10px 12px; }
+            .oneliner-parts-label { justify-content: center; width: 100%; }
+            .oneliner-parts-btns { width: 100%; display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; }
+            .part-pill-btn { justify-content: center; }
+            .part-pill-btn.quiz-pill-btn { width: 100%; justify-content: center; }
             .fact-row { padding: 10px 12px; }
-            .content-en { padding-right: 45px; } 
+            .content-en { padding-right: 45px; }
             .q-en { font-size: 0.85rem; }
             .q-hi { font-size: 0.8rem; }
             .a-en { font-size: 0.8rem; }
             .a-hi { font-size: 0.8rem; }
             .fact-id { top: 10px; right: 12px; font-size: 0.6rem; }
-            
-            .hero-interlinks { flex-direction: row; flex-wrap: wrap; gap: 6px; padding: 8px 12px; border-radius: 30px; }
-            .hero-interlinks .dot { font-size: 0.7rem; }
-            .hero-interlinks a { font-size: calc(0.8rem + 1.5px); }
-            .hero-interlinks .interlink-label { font-size: 0.75rem; }
-            
-            .tools-strip { flex-direction: column; align-items: stretch; gap: 12px; }
-            .tools-strip-left { flex-direction: column; text-align: center; justify-content: center; width: 100%; }
-            .tools-strip-title, .tools-strip-desc { text-align: center !important; }
-            .tools-strip-btn-group { width: 100%; justify-content: center; display: flex; gap: 8px; flex-wrap: wrap; }
-            .tools-strip-btn { justify-content: center; padding: 6px 12px; font-size: 11.5px; width: fit-content; margin: 0; }
-        }
-
-        @media print {
-            #site-header, #site-footer, .top-meta-bar, .hero-interlinks, .tools-strip, .print-btn {
-                display: none !important;
-            }
-            body { background: #ffffff !important; color: #000000 !important; font-size: 11pt !important; }
-            main, .page-layout, .one-liner-container { max-width: 100% !important; padding: 0 !important; margin: 0 !important; }
-            .hero-title { color: #000000 !important; -webkit-text-fill-color: #000000 !important; font-size: 20pt !important; text-align: left !important; }
-            .hero-desc { color: #333333 !important; text-align: left !important; margin-bottom: 20px !important; }
-            .key-indicators-grid { grid-template-columns: repeat(3, 1fr) !important; gap: 10px !important; margin-bottom: 20px !important; }
-            .indicator-card { border: 1px solid #ccc !important; box-shadow: none !important; padding: 8px !important; }
-            .one-liner-grid { grid-template-columns: repeat(2, 1fr) !important; gap: 10px !important; }
-            .fact-row { border: 1px solid #cccccc !important; box-shadow: none !important; page-break-inside: avoid !important; break-inside: avoid !important; background: #ffffff !important; }
-            .q-en, .q-hi, .a-en, .a-hi { color: #222222 !important; }
         }
     </style>
-
-    <!-- Theme Initialization Script -->
-    <script>
-        const savedTheme = localStorage.getItem('theme') || 'light';
-        document.documentElement.setAttribute('data-theme', savedTheme);
-    </script>
 </head>
 <body>
 
@@ -338,7 +225,6 @@
     </div>
 </noscript>
 
-<!-- Dynamic Header Container -->
 <div id="site-header"></div>
 
 <main class="hub-main-wrapper">
@@ -346,111 +232,97 @@
     <div class="top-meta-bar">
         <nav aria-label="breadcrumb" class="breadcrumb-nav">
             <ol class="breadcrumb-list">
-                <li class="breadcrumb-item"><a href="../../../../"><i class="fa-solid fa-house"></i> Home</a></li>
+                <li class="breadcrumb-item"><a href="../../../"><i class="fa-solid fa-house"></i> Home</a></li>
                 <li class="breadcrumb-separator"><i class="fa-solid fa-chevron-right"></i></li>
-                <li class="breadcrumb-item"><a href="../../../">Study Notes</a></li>
+                <li class="breadcrumb-item"><a href="../../">Study Notes</a></li>
                 <li class="breadcrumb-separator"><i class="fa-solid fa-chevron-right"></i></li>
                 <li class="breadcrumb-item"><a href="../">HP Agriculture</a></li>
                 <li class="breadcrumb-separator"><i class="fa-solid fa-chevron-right"></i></li>
                 <li class="breadcrumb-item active" aria-current="page">One Liners P-4</li>
             </ol>
         </nav>
-        <div class="top-meta-right">
-            <button onclick="window.print()" class="print-btn" title="Print or Save Page as PDF">
-                <i class="fa-solid fa-print"></i> Print / PDF
-            </button>
-            <span class="hero-badge"><span class="hide-mobile">Agri </span>One-Liners</span>
-        </div>
     </div>
 
-    <div class="page-layout">
-        <!-- Compact Uniform Hero Section -->
-        <div class="page-header-top">
-            <h1 class="hero-title">HP Agri & Horti One Liners (Part 4)</h1>
+    <!-- Compact Uniform Hero Section (Direct Child of <main>, Exact Topic-Page Width) -->
+    <div class="page-header-top">
+        <div class="hero-glass-section">
+            <h1 class="hero-title">HP Agri &amp; Horti One Liners (Part 4)</h1>
             <p class="hero-desc">
-                The final masterclass part. Continuous, rapid-reading bilingual facts extracted from HP's advanced agriculture, horticulture, livestock, and schemes. Questions 451 to 600.
-                <span class="hi-desc">अंतिम मास्टरक्लास भाग। हिमाचल प्रदेश की उन्नत कृषि, बागवानी, पशुधन और योजनाओं से निकाले गए 150 उच्च-उपज (High-Yield) द्विभाषी वन-लाइनर्स।</span>
+                The final masterclass part. Continuous, rapid-reading bilingual facts 100% focused on Himachal Pradesh's Regional Research Stations, Irrigation Kuhls, GI-Tagged Crops, Livestock, Forestry, and Agri Schemes. Questions 451 to 600.
+                <span class="hi-desc">अंतिम मास्टरक्लास भाग। हिमाचल प्रदेश के क्षेत्रीय अनुसंधान केंद्रों, सिंचाई कूहलों, जीआई-टैग फसलों, पशुधन, वानिकी और राज्य कृषि योजनाओं पर आधारित 150 अद्वितीय (100% HP-Specific) द्विभाषी वन-लाइनर्स।</span>
             </p>
-            
-            <!-- High-Contrast Interlinking Hook (EXACTLY 3 LINKS) -->
-            <div class="hero-interlinks">
-                <span class="interlink-label"><i class="fa-solid fa-layer-group"></i> Explore:</span>
-                <a href="../">Agri Masterclass</a>
-                <span class="dot">•</span>
-                <a href="../../govt-schemes/">Govt Schemes</a>
-                <span class="dot">•</span>
-                <a href="../quiz/">Agri Mock Test</a>
-            </div>
-
-            <!-- DEDICATED GREEN TOOLS STRIP FOR PARTS NAVIGATION -->
-            <div class="tools-strip">
-                <div class="tools-strip-left">
-                    <div>
-                        <div class="tools-strip-title font-heading">Agri One-Liners Series & Quiz</div>
-                        <div class="tools-strip-desc font-sans">Read Rapid Revision Facts & Practice Test</div>
-                    </div>
-                </div>
-                <div class="tools-strip-btn-group">
-                    <a href="../agri-one-liners-part-1/" class="tools-strip-btn outline">Part 1</a>
-                    <a href="../agri-one-liners-part-2/" class="tools-strip-btn outline">Part 2</a>
-                    <a href="../agri-one-liners-part-3/" class="tools-strip-btn outline">Part 3</a>
-                    <a href="#" class="tools-strip-btn" style="background: var(--primary-dark);">Part 4 (Current)</a>
-                    <a href="../quiz/" class="tools-strip-btn">
-                        <i class="fa-solid fa-brain"></i> Mock Quiz
-                    </a>
-                </div>
-            </div>
 
             <!-- 6 AT-A-GLANCE INDICATOR CHIPS -->
             <div class="key-indicators-grid">
                 <div class="indicator-card">
                     <div class="indicator-icon"><i class="fa-solid fa-list-check"></i></div>
                     <div class="indicator-content">
-                        <div class="indicator-value">150 Facts</div>
+                        <div class="indicator-value">150 HP Facts</div>
                         <div class="indicator-label">Part 4 Coverage</div>
                     </div>
                 </div>
                 <div class="indicator-card">
-                    <div class="indicator-icon"><i class="fa-solid fa-mountain"></i></div>
+                    <div class="indicator-icon"><i class="fa-solid fa-flask-vial"></i></div>
                     <div class="indicator-content">
-                        <div class="indicator-value">4 Zones</div>
-                        <div class="indicator-label">Agro-Climatic</div>
+                        <div class="indicator-value">CSKHPKV &amp; UHF</div>
+                        <div class="indicator-label">HP Agri Unis</div>
                     </div>
                 </div>
                 <div class="indicator-card">
-                    <div class="indicator-icon"><i class="fa-solid fa-tents"></i></div>
+                    <div class="indicator-icon"><i class="fa-solid fa-seedling"></i></div>
                     <div class="indicator-content">
-                        <div class="indicator-value">85% Sub</div>
-                        <div class="indicator-label">Polyhouse Grant</div>
+                        <div class="indicator-value">M-9 / MM</div>
+                        <div class="indicator-label">HP Apple Stocks</div>
                     </div>
                 </div>
                 <div class="indicator-card">
-                    <div class="indicator-icon"><i class="fa-solid fa-sun"></i></div>
+                    <div class="indicator-icon"><i class="fa-solid fa-faucet-drip"></i></div>
                     <div class="indicator-content">
-                        <div class="indicator-value">90% Sub</div>
-                        <div class="indicator-label">Solar Irrigation Pump</div>
+                        <div class="indicator-value">70%+ Kuhls</div>
+                        <div class="indicator-label">HP Irrigation</div>
                     </div>
                 </div>
                 <div class="indicator-card">
-                    <div class="indicator-icon"><i class="fa-solid fa-briefcase"></i></div>
+                    <div class="indicator-icon"><i class="fa-solid fa-award"></i></div>
                     <div class="indicator-content">
-                        <div class="indicator-value">35% Sub</div>
-                        <div class="indicator-label">Widow MMSY Grant</div>
+                        <div class="indicator-value">EU GI 2023</div>
+                        <div class="indicator-label">Kangra Tea</div>
                     </div>
                 </div>
                 <div class="indicator-card">
-                    <div class="indicator-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                    <div class="indicator-icon"><i class="fa-solid fa-fish-fins"></i></div>
                     <div class="indicator-content">
-                        <div class="indicator-value">100% Free</div>
-                        <div class="indicator-label">Sukh Ashray Tuition</div>
+                        <div class="indicator-value">Deoli &amp; Barot</div>
+                        <div class="indicator-label">HP Fish Farms</div>
                     </div>
                 </div>
             </div>
         </div>
+
+        <!-- CLEAN PARTS NAVIGATION STRIP (Full 1100px Width Below Hero Card) -->
+        <div class="oneliner-parts-strip">
+            <span class="oneliner-parts-label">
+                <i class="fa-solid fa-layer-group"></i> Agri One-Liners Series (600 Facts):
+            </span>
+            <div class="oneliner-parts-btns">
+                <a href="../agri-one-liners-part-1/" class="part-pill-btn">Part 1 (1–150)</a>
+                <a href="../agri-one-liners-part-2/" class="part-pill-btn">Part 2 (151–300)</a>
+                <a href="../agri-one-liners-part-3/" class="part-pill-btn">Part 3 (301–450)</a>
+                <a href="#" class="part-pill-btn active">Part 4 (451–600)</a>
+            </div>
+            <a href="../quiz/" class="part-pill-btn quiz-pill-btn"><i class="fa-solid fa-brain"></i> Agri Mock Quiz</a>
+        </div>
     </div>
 
     <!-- 1100px Container with 2-Column Grid -->
-    <div class="one-liner-container" style="margin-top: 20px;">
+    <div class="one-liner-container">
+        <!-- MODERN SECTION DIVIDER BEFORE ONE-LINERS -->
+        <div class="section-heading-divider">
+            <span class="divider-tag">
+                <i class="fa-solid fa-seedling"></i> Rapid Revision One-Liners (Facts 451–600)
+            </span>
+        </div>
+
         <div id="oneLinerGrid" class="one-liner-grid">
             <!-- Content will be injected here by JavaScript -->
         </div>
@@ -460,164 +332,165 @@
 
 <div id="site-footer"></div>
 
+<script src="../../../js/core.js"></script>
 <script src="../../../js/layout.js"></script>
 
 <script>
     /* ----------------------------------------------------------------------
        Authentic Data Extracted for HP Agriculture & Horticulture (Part 4)
-       Total: 150 Facts (451 to 600) covering deep Agri/Horti concepts.
+       Total: 150 100% Himachal-Specific Non-Overlapping Facts (451 to 600)
        ---------------------------------------------------------------------- */
     const oneLinerData = [
-        {id: 451, qHi: "हिमाचल प्रदेश को कितने 'कृषि-जलवायु क्षेत्रों' (Agro-Climatic Zones) में बांटा गया है?", aHi: "4 (चार)।", qEn: "Himachal Pradesh is divided into how many 'Agro-Climatic Zones'?", aEn: "4 (Four)."},
-        {id: 452, qHi: "शिवालिक हिल ज़ोन (जोन 1) की अधिकतम ऊँचाई कितनी है?", aHi: "800 मीटर तक।", qEn: "What is the maximum altitude of the Shivalik Hill Zone (Zone 1)?", aEn: "Up to 800 meters."},
-        {id: 453, qHi: "गेहूं, मक्का, धान और गन्ना मुख्य रूप से किस ज़ोन में उगाए जाते हैं?", aHi: "शिवालिक हिल ज़ोन (जोन 1)।", qEn: "Wheat, maize, paddy, and sugarcane are mainly grown in which zone?", aEn: "Shivalik Hill Zone (Zone 1)."},
-        {id: 454, qHi: "हिमाचल के कुल खेती योग्य क्षेत्र का सबसे बड़ा हिस्सा (~35%) किस ज़ोन में आता है?", aHi: "शिवालिक हिल ज़ोन में।", qEn: "Which zone accounts for the largest share (~35%) of the total cultivated area in HP?", aEn: "Shivalik Hill Zone."},
-        {id: 455, qHi: "मिड-हिल ज़ोन (जोन 2) की ऊँचाई सीमा क्या है?", aHi: "800 मीटर से 1600 मीटर।", qEn: "What is the altitude range of the Mid-Hill Zone (Zone 2)?", aEn: "800 meters to 1600 meters."},
-        {id: 456, qHi: "आड़ू, प्लम और खुबानी (Stone fruits) मुख्य रूप से किस ज़ोन में उगाए जाते हैं?", aHi: "मिड-हिल ज़ोन (जोन 2)।", qEn: "Peach, plum, and apricot (Stone fruits) are mainly grown in which zone?", aEn: "Mid-Hill Zone (Zone 2)."},
-        {id: 457, qHi: "व्यावसायिक सेब और बीज आलू का उत्पादन मुख्य रूप से किस ज़ोन में होता है?", aHi: "हाई-हिल ज़ोन (जोन 3 - 1600m से 2700m)।", qEn: "Commercial apple and seed potato production mainly occurs in which zone?", aEn: "High-Hill Zone (Zone 3 - 1600m to 2700m)."},
-        {id: 458, qHi: "कोल्ड ड्राई ज़ोन (जोन 4) की ऊँचाई सीमा क्या है?", aHi: "2700 मीटर से ऊपर।", qEn: "What is the altitude limit of the Cold Dry Zone (Zone 4)?", aEn: "Above 2700 meters."},
-        {id: 459, qHi: "लाहौल-स्पीति और किन्नौर किस कृषि-जलवायु ज़ोन में आते हैं?", aHi: "कोल्ड ड्राई ज़ोन (जोन 4)।", qEn: "Lahaul-Spiti and Kinnaur fall under which agro-climatic zone?", aEn: "Cold Dry Zone (Zone 4)."},
-        {id: 460, qHi: "हिमाचल प्रदेश का कुल भौगोलिक क्षेत्रफल कितना है?", aHi: "55,673 वर्ग किलोमीटर।", qEn: "What is the total geographical area of Himachal Pradesh?", aEn: "55,673 sq. km."},
-        {id: 461, qHi: "हिमाचल प्रदेश में लगभग कितने प्रतिशत लोग आजीविका के लिए सीधे कृषि पर निर्भर हैं?", aHi: "लगभग 57 प्रतिशत।", qEn: "Approximately what percentage of people in HP depend directly on agriculture for their livelihood?", aEn: "Approximately 57 percent."},
-        {id: 462, qHi: "राज्य के GVA (सकल मूल्य वर्धित) में कृषि और संबद्ध क्षेत्रों का योगदान लगभग कितना है?", aHi: "लगभग 13.5%।", qEn: "What is the approximate contribution of agriculture and allied sectors to the state's GVA?", aEn: "Approximately 13.5%."},
-        {id: 463, qHi: "हिमाचल प्रदेश में औसत जोत (Land Holding) का आकार क्या है?", aHi: "लगभग 0.95 हेक्टेयर (सीमांत किसान)।", qEn: "What is the average size of land holding in Himachal Pradesh?", aEn: "Approximately 0.95 hectares (Marginal farmers)."},
-        {id: 464, qHi: "हिमाचल प्रदेश के कुल कृषि क्षेत्र का कितना प्रतिशत हिस्सा ही सिंचित (Irrigated) है?", aHi: "लगभग 18 से 20 प्रतिशत।", qEn: "What percentage of the total agricultural area in HP is irrigated?", aEn: "Approximately 18 to 20 percent."},
-        {id: 465, qHi: "पहाड़ी क्षेत्रों की मिट्टी में आमतौर पर किन प्रमुख पोषक तत्वों की कमी पाई जाती है?", aHi: "नाइट्रोजन (N) और जिंक (Zn)।", qEn: "Which major nutrients are generally found deficient in the soils of hilly areas?", aEn: "Nitrogen (N) and Zinc (Zn)."},
-        {id: 466, qHi: "स्पीति और किन्नौर में पाई जाने वाली 'कोल्ड डेजर्ट' मिट्टी की प्रकृति कैसी होती है?", aHi: "रेतीली दोमट और क्षारीय (Alkaline), जिसमें जैविक कार्बन बहुत कम होता है।", qEn: "What is the nature of the 'Cold Desert' soil found in Spiti and Kinnaur?", aEn: "Sandy loam and Alkaline, with very low organic carbon."},
-        {id: 467, qHi: "सेब के बागानों के लिए शिमला/कुल्लू की मिट्टी (High Hill Soil) आदर्श क्यों मानी जाती है?", aHi: "क्योंकि इसमें पोटाश (Potassium) और जैविक कार्बन की मात्रा अधिक होती है।", qEn: "Why is the soil of Shimla/Kullu (High Hill Soil) considered ideal for apple orchards?", aEn: "Because it is rich in Potassium and Organic Carbon."},
-        {id: 468, qHi: "मृदा स्वास्थ्य कार्ड (Soil Health Card) योजना के तहत मिट्टी के कितने मापदंडों की जांच की जाती है?", aHi: "12 मापदंड (NPK, pH, EC आदि)।", qEn: "How many soil parameters are tested under the Soil Health Card scheme?", aEn: "12 parameters (NPK, pH, EC, etc.)."},
-        {id: 469, qHi: "अम्लीय (Acidic) मिट्टी को सुधारने के लिए आमतौर पर किसका उपयोग किया जाता है?", aHi: "चूना (Lime)।", qEn: "What is generally used to reclaim or amend acidic soils?", aEn: "Lime."},
-        {id: 470, qHi: "क्षारीय (Alkaline) मिट्टी को सुधारने के लिए किसका उपयोग किया जाता है?", aHi: "जिप्सम (Gypsum)।", qEn: "What is used to reclaim or amend alkaline soils?", aEn: "Gypsum."},
-        {id: 471, qHi: "हिमाचल प्रदेश में सेब का पहला बाग (Orchard) किसने लगाया था?", aHi: "कैप्टन आर.सी. ली ने (कुल्लू की बंदरौल घाटी में 1870 में)।", qEn: "Who planted the first apple orchard in Himachal Pradesh?", aEn: "Captain R.C. Lee (in Bandrol valley of Kullu in 1870)."},
-        {id: 472, qHi: "मशोबरा (शिमला) में पहला अंग्रेजी किस्म का सेब का बाग किसने लगाया था?", aHi: "अलेक्जेंडर कूट्स (1887 में)।", qEn: "Who planted the first English variety apple orchard in Mashobra (Shimla)?", aEn: "Alexander Coutts (in 1887)."},
-        {id: 473, qHi: "हिमाचल प्रदेश में 'सेब अर्थव्यवस्था का जनक' (Father of Apple Economy) किसे माना जाता है?", aHi: "सत्यानंद स्टोक्स (सैमुअल इवांस स्टोक्स)।", qEn: "Who is considered the 'Father of Apple Economy' in Himachal Pradesh?", aEn: "Satyanand Stokes (Samuel Evans Stokes)."},
-        {id: 474, qHi: "सत्यानंद स्टोक्स ने अमेरिकी 'डिलीशियस' सेब की किस्में कहाँ और कब लगाई थीं?", aHi: "कोटगढ़ (बारूबाग) में 1916 ई. में।", qEn: "Where and when did Satyanand Stokes plant the American 'Delicious' apple varieties?", aEn: "In Kotgarh (Barubagh) in 1916 AD."},
-        {id: 475, qHi: "सत्यानंद स्टोक्स द्वारा कोटगढ़ में स्थापित एस्टेट का नाम क्या था?", aHi: "हार्मनी हॉल (Harmony Hall)।", qEn: "What was the name of the estate established by Satyanand Stokes in Kotgarh?", aEn: "Harmony Hall."},
-        {id: 476, qHi: "हिमाचल प्रदेश के कुल फल उत्पादन में सेब का हिस्सा लगभग कितना प्रतिशत है?", aHi: "लगभग 85 प्रतिशत।", qEn: "What is the approximate share of apples in the total fruit production of Himachal Pradesh?", aEn: "Approximately 85 percent."},
-        {id: 477, qHi: "हिमाचल प्रदेश का कौन सा जिला सेब का सबसे बड़ा उत्पादक है?", aHi: "शिमला।", qEn: "Which district of Himachal Pradesh is the largest producer of apples?", aEn: "Shimla."},
-        {id: 478, qHi: "हिमाचल प्रदेश में सबसे अधिक उगाई जाने वाली सेब की किस्म कौन सी है?", aHi: "रॉयल डिलीशियस (Royal Delicious)।", qEn: "Which is the most widely grown apple variety in Himachal Pradesh?", aEn: "Royal Delicious."},
-        {id: 479, qHi: "'रिच-ए-रेड' और 'रेड गोल्ड' किसकी प्रसिद्ध किस्में हैं?", aHi: "सेब की।", qEn: "'Rich-a-Red' and 'Red Gold' are famous varieties of?", aEn: "Apple."},
-        {id: 480, qHi: "'टाइडमैन्स अर्ली' और 'ग्रैनी स्मिथ' किसकी किस्में हैं?", aHi: "सेब की।", qEn: "'Tydeman's Early' and 'Granny Smith' are varieties of?", aEn: "Apple."},
-        {id: 481, qHi: "सेब के पेड़ों के आकार को छोटा (Dwarf) रखने के लिए विश्व स्तर पर किस 'रूटस्टॉक' का सबसे अधिक उपयोग किया जाता है?", aHi: "M-9 रूटस्टॉक।", qEn: "Which 'Rootstock' is most widely used globally to keep apple trees dwarf?", aEn: "M-9 Rootstock."},
-        {id: 482, qHi: "उच्च घनत्व वाले सेब के बागानों (High-Density Orchards) के लिए कौन सा रूटस्टॉक सबसे उपयुक्त माना जाता है?", aHi: "M-9।", qEn: "Which rootstock is considered most suitable for High-Density Apple Orchards?", aEn: "M-9."},
-        {id: 483, qHi: "सूखे के प्रति सहनशील सेब का रूटस्टॉक कौन सा है?", aHi: "MM-111।", qEn: "Which is a drought-tolerant apple rootstock?", aEn: "MM-111."},
-        {id: 484, qHi: "सेब का 'स्कैब' (Apple Scab) रोग किस कवक (Fungus) के कारण होता है?", aHi: "वेंचुरिया इनेक्वालिस (Venturia inaequalis)।", qEn: "The 'Apple Scab' disease is caused by which fungus?", aEn: "Venturia inaequalis."},
-        {id: 485, qHi: "हिमाचल प्रदेश में किस वर्ष 'ऐप्पल स्कैब' बीमारी ने भयंकर महामारी का रूप ले लिया था?", aHi: "वर्ष 1982-83 में।", qEn: "In which year did the 'Apple Scab' disease take the form of a severe epidemic in HP?", aEn: "In the year 1982-83."},
-        {id: 486, qHi: "सेब के बागों में कवक (Fungi) को मारने के लिए इस्तेमाल होने वाला प्रसिद्ध 'बोर्डो मिश्रण' (Bordeaux Mixture) क्या है?", aHi: "कॉपर सल्फेट और चूने का मिश्रण।", qEn: "What is the famous 'Bordeaux Mixture' used in apple orchards to kill fungi?", aEn: "A mixture of Copper sulphate and Lime."},
-        {id: 487, qHi: "सेब के पेड़ों में 'वूली एफिड' (Woolly Aphid) क्या है?", aHi: "एक विनाशकारी कीट (Pest) जो पेड़ का रस चूसता है।", qEn: "What is the 'Woolly Aphid' in apple trees?", aEn: "A destructive pest that sucks the tree's sap."},
-        {id: 488, qHi: "सेब के बागों में अच्छी पैदावार के लिए मधुमक्खियों (Honey bees) का क्या महत्व है?", aHi: "वे पर-परागण (Cross-pollination) में मदद करती हैं, जिससे फलों का निर्माण (Fruit set) बढ़ता है।", qEn: "What is the importance of Honey bees in apple orchards for good yield?", aEn: "They help in cross-pollination, which increases fruit set."},
-        {id: 489, qHi: "सेब की व्यावसायिक खेती के लिए इष्टतम 'चिलिंग आवर्स' (ठंड के घंटे) कितने होने चाहिए?", aHi: "1000 से 1500 घंटे (7°C से नीचे)।", qEn: "What should be the optimal 'Chilling Hours' for commercial apple cultivation?", aEn: "1000 to 1500 hours (below 7°C)."},
-        {id: 490, qHi: "सेब उत्पादकों को उचित मूल्य दिलाने के लिए हाल ही में किस पैकेजिंग नियम को सख्ती से लागू किया गया है?", aHi: "यूनिवर्सल कार्टन (Universal Carton) नियम।", qEn: "Which packaging rule has been strictly enforced recently to get fair prices for apple growers?", aEn: "Universal Carton rule."},
-        {id: 491, qHi: "हिमाचल प्रदेश का कौन सा जिला 'एशिया का आड़ू का कटोरा' (Peach Bowl of Asia) कहलाता है?", aHi: "सिरमौर (विशेषकर राजगढ़ क्षेत्र)।", qEn: "Which district of Himachal Pradesh is called the 'Peach Bowl of Asia'?", aEn: "Sirmaur (specifically Rajgarh area)."},
-        {id: 492, qHi: "'जुलाई अल्बर्टा' (July Elberta) किस फल की एक बेहद लोकप्रिय किस्म है?", aHi: "आड़ू (Peach)।", qEn: "'July Elberta' is a highly popular variety of which fruit?", aEn: "Peach."},
-        {id: 493, qHi: "'सांता रोजा' (Santa Rosa) और 'मैरीपोसा' (Mariposa) किस फल की प्रसिद्ध किस्में हैं?", aHi: "प्लम / आलूबुखारा (Plum)।", qEn: "'Santa Rosa' and 'Mariposa' are famous varieties of which fruit?", aEn: "Plum."},
-        {id: 494, qHi: "'न्यू कैसल' (New Castle) किस फल की एक प्रसिद्ध किस्म है?", aHi: "खुबानी (Apricot)।", qEn: "'New Castle' is a famous variety of which fruit?", aEn: "Apricot."},
-        {id: 495, qHi: "चिलगोजा (Pine Nut) भारत में विशेष रूप से कहाँ पाया जाता है?", aHi: "किन्नौर जिले में।", qEn: "Where is Chilgoza (Pine Nut) exclusively found in India?", aEn: "In Kinnaur district."},
-        {id: 496, qHi: "किन्नौर में पाए जाने वाले 'चिलगोजा' वृक्ष का वैज्ञानिक नाम क्या है?", aHi: "पाइनस जेरार्डियाना (Pinus gerardiana)।", qEn: "What is the scientific name of the 'Chilgoza' tree found in Kinnaur?", aEn: "Pinus gerardiana."},
-        {id: 497, qHi: "हिमाचल प्रदेश में बादाम (Almond) की खेती मुख्य रूप से किस जिले में की जाती है?", aHi: "किन्नौर और लाहौल-स्पीति में।", qEn: "Almond cultivation in Himachal Pradesh is mainly done in which district?", aEn: "Kinnaur and Lahaul-Spiti."},
-        {id: 498, qHi: "हिमाचल प्रदेश के किस क्षेत्र में 'अंगूर' (Grapes) की खेती सफलतापूर्वक की जाती है?", aHi: "रिब्बा घाटी (किन्नौर)।", qEn: "In which region of HP is 'Grape' cultivation successfully done?", aEn: "Riba Valley (Kinnaur)."},
-        {id: 499, qHi: "किन्नौर की 'रिब्बा' घाटी को किस अन्य नाम से जाना जाता है?", aHi: "अंगूरों की घाटी (Valley of Grapes)।", qEn: "The 'Riba' valley of Kinnaur is also known by which other name?", aEn: "Valley of Grapes."},
-        {id: 500, qHi: "किन्नौर की स्थानीय शराब जो अंगूरों से बनती है, उसे क्या कहते हैं?", aHi: "अंगूरी (Angoori)।", qEn: "What is the local liquor of Kinnaur made from grapes called?", aEn: "Angoori."},
-        {id: 501, qHi: "कांगड़ा और ऊना जैसे निचले जिलों (शिवालिक ज़ोन) में मुख्य रूप से कौन से फल उगाए जाते हैं?", aHi: "उपोष्णकटिबंधीय फल (जैसे आम, लीची, किन्नू)।", qEn: "Which fruits are primarily grown in lower districts (Shivalik zone) like Kangra and Una?", aEn: "Sub-tropical fruits (like Mango, Litchi, Kinnow)."},
-        {id: 502, qHi: "हिमाचल प्रदेश में आम (Mangoes) का सबसे बड़ा उत्पादक जिला कौन सा है?", aHi: "कांगड़ा।", qEn: "Which district is the largest producer of Mangoes in HP?", aEn: "Kangra."},
-        {id: 503, qHi: "हिमाचल प्रदेश में खट्टे फलों (Citrus fruits - किन्नू, नींबू) का सबसे बड़ा उत्पादक जिला कौन सा है?", aHi: "कांगड़ा।", qEn: "Which district is the largest producer of Citrus fruits in HP?", aEn: "Kangra."},
-        {id: 504, qHi: "'कागजी नींबू' व्यावसायिक रूप से किस क्षेत्र में उगाया जाता है?", aHi: "शिवालिक / निचली पहाड़ियाँ (Zone 1)।", qEn: "'Kagzi Nimbu' is commercially grown in which zone?", aEn: "Shivalik / Lower Hills (Zone 1)."},
-        {id: 505, qHi: "ADB द्वारा वित्तपोषित 'एचपी शिवा प्रोजेक्ट' (HP SHIVA Project) का मुख्य उद्देश्य क्या है?", aHi: "7 निचले जिलों में उपोष्णकटिबंधीय फलों (संतरा, अमरूद, लीची) का बड़े पैमाने पर विस्तार करना।", qEn: "What is the main objective of the ADB-funded 'HP SHIVA Project'?", aEn: "Massive expansion of subtropical fruits (orange, guava, litchi) in 7 lower districts."},
-        {id: 506, qHi: "एचपी शिवा प्रोजेक्ट (SHIVA) का पूर्ण रूप क्या है?", aHi: "सबट्रॉपिकल हॉर्टिकल्चर, इरिगेशन एंड वैल्यू एडिशन।", qEn: "What is the full form of HP SHIVA Project?", aEn: "Subtropical Horticulture, Irrigation and Value Addition."},
-        {id: 507, qHi: "डॉ. वाई.एस. परमार औद्यानिकी एवं वानिकी विश्वविद्यालय (UHF) कहाँ स्थित है?", aHi: "नौणी (सोलन)।", qEn: "Where is Dr. Y.S. Parmar University of Horticulture and Forestry (UHF) located?", aEn: "Nauni (Solan)."},
-        {id: 508, qHi: "औद्यानिकी विश्वविद्यालय नौणी (UHF) की स्थापना किस वर्ष हुई थी?", aHi: "1985 ई. में।", qEn: "In which year was the Horticulture University Nauni (UHF) established?", aEn: "In 1985 AD."},
-        {id: 509, qHi: "HPMC (हि.प्र. बागवानी उपज विपणन एवं प्रसंस्करण निगम) की स्थापना कब हुई थी?", aHi: "1974 ई. में।", qEn: "When was HPMC (HP Horticultural Produce Marketing & Processing Corporation) established?", aEn: "In 1974 AD."},
-        {id: 510, qHi: "HPMC का प्रसिद्ध '7-इन-1' उत्पाद क्या है?", aHi: "सेब के रस का सांद्रण (Apple Juice Concentrate)।", qEn: "What is the famous '7-in-1' product of HPMC?", aEn: "Apple Juice Concentrate."},
-        {id: 511, qHi: "हिमाचल प्रदेश के किस जिले में प्रति हेक्टेयर बीज आलू (Seed Potato) की उपज विश्व में सबसे अधिक है?", aHi: "लाहौल-स्पीति।", qEn: "Which district of HP has the highest per-hectare yield of Seed Potato in the world?", aEn: "Lahaul-Spiti."},
-        {id: 512, qHi: "केंद्रीय आलू अनुसंधान संस्थान (CPRI) कहाँ स्थित है?", aHi: "कुफरी (शिमला)।", qEn: "Where is the Central Potato Research Institute (CPRI) located?", aEn: "Kufri (Shimla)."},
-        {id: 513, qHi: "CPRI को 1956 में कहाँ से कुफरी स्थानांतरित किया गया था?", aHi: "पटना (बिहार) से।", qEn: "From where was CPRI shifted to Kufri in 1956?", aEn: "From Patna (Bihar)."},
-        {id: 514, qHi: "कुफरी ज्योति, कुफरी चंद्रमुखी और कुफरी जीवन किसकी प्रमुख किस्में हैं?", aHi: "आलू की।", qEn: "Kufri Jyoti, Kufri Chandramukhi, and Kufri Jeevan are major varieties of?", aEn: "Potato."},
-        {id: 515, qHi: "लाहौल-स्पीति का बीज आलू पूरे भारत में क्यों प्रसिद्ध है?", aHi: "क्योंकि उच्च ऊँचाई और ठंड के कारण यह 100% रोग-मुक्त (Disease-free) होता है।", qEn: "Why is the seed potato of Lahaul-Spiti famous all over India?", aEn: "Because due to high altitude and cold, it is 100% disease-free."},
-        {id: 516, qHi: "हिमाचल प्रदेश में 'अदरक' (Ginger) का सबसे बड़ा उत्पादक जिला कौन सा है?", aHi: "सिरमौर।", qEn: "Which is the largest producer district of 'Ginger' in Himachal Pradesh?", aEn: "Sirmaur."},
-        {id: 517, qHi: "केरल के बाद भारत में अदरक का दूसरा सबसे बड़ा उत्पादक राज्य कौन सा है?", aHi: "हिमाचल प्रदेश।", qEn: "Which is the second largest producer state of ginger in India after Kerala?", aEn: "Himachal Pradesh."},
-        {id: 518, qHi: "'हिमगिरी' हिमाचल प्रदेश में उगाई जाने वाली किस फसल की एक प्रसिद्ध रोग-प्रतिरोधी किस्म है?", aHi: "अदरक की।", qEn: "'Himgiri' is a famous disease-resistant variety of which crop grown in HP?", aEn: "Ginger."},
-        {id: 519, qHi: "सिरमौर जिले का कौन सा विशिष्ट क्षेत्र अदरक उत्पादन के लिए सबसे प्रसिद्ध है?", aHi: "संगड़ाह और शिलाई क्षेत्र।", qEn: "Which specific area of Sirmaur district is most famous for ginger production?", aEn: "Sangrah and Shillai area."},
-        {id: 520, qHi: "राज्य का रोग-मुक्त अदरक बीज गुणन फार्म कहाँ स्थित है?", aHi: "माजरा (सिरमौर)।", qEn: "Where is the state's disease-free ginger seed multiplication farm located?", aEn: "Majra (Sirmaur)."},
-        {id: 521, qHi: "भारत का 'मशरूम शहर' (Mushroom City) किसे कहा जाता है?", aHi: "सोलन को (1997 में घोषित)।", qEn: "Which city is known as the 'Mushroom City' of India?", aEn: "Solan (declared in 1997)."},
-        {id: 522, qHi: "मशरूम अनुसंधान निदेशालय (DMR) कहाँ स्थित है?", aHi: "चंबाघाट (सोलन) में।", qEn: "Where is the Directorate of Mushroom Research (DMR) located?", aEn: "Chambaghat (Solan)."},
-        {id: 523, qHi: "हिमाचल प्रदेश में व्यावसायिक रूप से कौन सी मशरूम सबसे ज्यादा उगाई जाती है?", aHi: "व्हाइट बटन मशरूम (White Button Mushroom)।", qEn: "Which mushroom is most commercially grown in Himachal Pradesh?", aEn: "White Button Mushroom."},
-        {id: 524, qHi: "'ढींगरी' (Dhingri) किस चीज़ की एक व्यावसायिक किस्म है?", aHi: "मशरूम (ऑयस्टर मशरूम) की।", qEn: "'Dhingri' is a commercial variety of?", aEn: "Mushroom (Oyster mushroom)."},
-        {id: 525, qHi: "कांगड़ा चाय (Kangra Tea) की खेती वैज्ञानिक रूप से 1849 में किसने शुरू की थी?", aHi: "डॉ. विलियम जेमिसन (Dr. William Jameson)।", qEn: "Who started the scientific cultivation of Kangra Tea in 1849?", aEn: "Dr. William Jameson."},
-        {id: 526, qHi: "1852 में कांगड़ा में स्थापित पहला चाय बागान (Tea Estate) कौन सा था?", aHi: "होल्टा चाय बागान (Holta Tea Estate)।", qEn: "Which was the first Tea Estate established in Kangra in 1852?", aEn: "Holta Tea Estate."},
-        {id: 527, qHi: "कांगड़ा चाय उद्योग किस वर्ष आए विनाशकारी भूकंप के कारण लगभग नष्ट हो गया था?", aHi: "1905 ई. के कांगड़ा भूकंप में।", qEn: "The Kangra tea industry was almost destroyed due to the devastating earthquake in which year?", aEn: "In the 1905 Kangra earthquake."},
-        {id: 528, qHi: "हिमाचल प्रदेश में भारतीय चाय बोर्ड (Tea Board of India) का क्षेत्रीय कार्यालय कहाँ है?", aHi: "पालमपुर में।", qEn: "Where is the regional office of the Tea Board of India located in HP?", aEn: "In Palampur."},
-        {id: 529, qHi: "कांगड़ा चाय को 'भारतीय भौगोलिक संकेत' (Indian GI Tag) किस वर्ष मिला था?", aHi: "2005 ई. में।", qEn: "In which year did Kangra Tea receive the 'Indian GI Tag'?", aEn: "In 2005 AD."},
-        {id: 530, qHi: "हाल ही में कांगड़ा चाय को 'यूरोपीय GI टैग' (European GI Tag) किस वर्ष प्रदान किया गया?", aHi: "2023 ई. में।", qEn: "Recently, in which year was Kangra Tea awarded the 'European GI Tag'?", aEn: "In 2023 AD."},
-        {id: 531, qHi: "बीयर निर्माण में फ्लेवर के लिए प्रयुक्त होने वाला 'हॉप्स' (Hops) हिमाचल में विशेष रूप से कहाँ उगाया जाता है?", aHi: "लाहौल-स्पीति में।", qEn: "Where in HP are 'Hops' (used for flavor in beer manufacturing) exclusively grown?", aEn: "In Lahaul-Spiti."},
-        {id: 532, qHi: "'कुठ' (Kuth), एक औषधीय जड़ जिसकी खेती 1925 में शुरू हुई थी, मुख्य रूप से कहाँ उगाई जाती है?", aHi: "लाहौल घाटी में।", qEn: "'Kuth', a medicinal root whose cultivation started in 1925, is primarily grown where?", aEn: "In Lahaul Valley."},
-        {id: 533, qHi: "कुठ (Kuth) का अधिकांश उत्पादन भारत से किस देश को निर्यात किया जाता था?", aHi: "चीन को।", qEn: "Most of the Kuth production was exported from India to which country?", aEn: "To China."},
-        {id: 534, qHi: "हिमाचल प्रदेश में केसर (Saffron) की खेती मुख्य रूप से कहाँ की जाती है?", aHi: "सांगला घाटी (किन्नौर) में।", qEn: "Where is Saffron cultivated primarily in Himachal Pradesh?", aEn: "In Sangla Valley (Kinnaur)."},
-        {id: 535, qHi: "'काला जीरा' (Black Cumin) का उत्पादन मुख्य रूप से कहाँ होता है?", aHi: "किन्नौर और लाहौल-स्पीति में।", qEn: "Where is 'Kala Jeera' (Black Cumin) mainly produced?", aEn: "In Kinnaur and Lahaul-Spiti."},
-        {id: 536, qHi: "काला जीरा को भौगोलिक संकेत (GI Tag) किस वर्ष मिला था?", aHi: "2019 ई. में।", qEn: "In which year did Kala Jeera receive the Geographical Indication (GI Tag)?", aEn: "In 2019 AD."},
-        {id: 537, qHi: "किन्नौर से 'चुली का तेल' (Chulli Oil - Wild Apricot Oil) को GI टैग कब मिला?", aHi: "2019 ई. में।", qEn: "When did 'Chulli Oil' (Wild Apricot Oil) from Kinnaur get the GI tag?", aEn: "In 2019 AD."},
-        {id: 538, qHi: "ठंडे रेगिस्तान का वंडर प्लांट कहलाने वाला 'छरमा' (Seabuckthorn) मुख्य रूप से कहाँ पाया जाता है?", aHi: "स्पीति और लाहौल में।", qEn: "'Chharma' (Seabuckthorn), called the wonder plant of the cold desert, is mainly found where?", aEn: "In Spiti and Lahaul."},
-        {id: 539, qHi: "सीबकथॉर्न (छरमा) किस विटामिन का अत्यधिक समृद्ध प्राकृतिक स्रोत है?", aHi: "विटामिन सी (Vitamin C)।", qEn: "Seabuckthorn (Chharma) is an extremely rich natural source of which vitamin?", aEn: "Vitamin C."},
-        {id: 540, qHi: "कांगड़ा की किस घाटी को धान/चावल की खेती के लिए जाना जाता है?", aHi: "पालमपुर और बैजनाथ घाटी।", qEn: "Which valley of Kangra is known for paddy/rice cultivation?", aEn: "Palampur and Baijnath valley."},
-        {id: 541, qHi: "हिमाचल प्रदेश को 'भारत का पुष्प राज्य' (Flower State of India) बनाने के उद्देश्य से कौन सी योजना शुरू की गई है?", aHi: "हिमाचल पुष्प क्रांति योजना (HP Pushp Kranti Yojana)।", qEn: "Which scheme has been launched with the objective of making HP the 'Flower State of India'?", aEn: "HP Pushp Kranti Yojana."},
-        {id: 542, qHi: "पुष्प क्रांति योजना के तहत पॉलीहाउस/ग्रीनहाउस बनाने के लिए कितनी सब्सिडी दी जाती है?", aHi: "85% सब्सिडी।", qEn: "How much subsidy is provided for building polyhouses/greenhouses under the Pushp Kranti Yojana?", aEn: "85% subsidy."},
-        {id: 543, qHi: "ग्रीनहाउस में व्यावसायिक रूप से कौन से 'विशिष्ट' (Elite) फूल सबसे अधिक उगाए जाते हैं?", aHi: "कार्नेशन, गुलाब और लिलियम (Carnation, Rose, and Lilium)।", qEn: "Which 'Elite' flowers are most commonly grown commercially in greenhouses?", aEn: "Carnation, Rose, and Lilium."},
-        {id: 544, qHi: "मंडी जिले का कौन सा स्थान फूलों की खेती के लिए प्रसिद्ध है?", aHi: "चुराग (Churag)।", qEn: "Which place in Mandi district is famous for floriculture?", aEn: "Churag."},
-        {id: 545, qHi: "'नूतन पॉलीहाउस परियोजना' (MM Nutan Polyhouse) के तहत 5 साल बाद पॉली-शीट बदलने पर कितनी सब्सिडी दी जाती है?", aHi: "50% सब्सिडी।", qEn: "Under the 'MM Nutan Polyhouse Project', how much subsidy is given for replacing the poly-sheet after 5 years?", aEn: "50% subsidy."},
-        {id: 546, qHi: "हिमाचल प्रदेश कृषि विश्वविद्यालय (CSKHPKV) पालमपुर की स्थापना कब हुई थी?", aHi: "1978 ई. में।", qEn: "When was Chaudhary Sarwan Kumar Himachal Pradesh Krishi Vishvavidyalaya (CSKHPKV) Palampur established?", aEn: "In 1978 AD."},
-        {id: 547, qHi: "कृषि विश्वविद्यालय पालमपुर के पहले कुलपति कौन थे?", aHi: "हेत राम कालिया।", qEn: "Who was the first Vice-Chancellor of Agriculture University Palampur?", aEn: "Het Ram Kalia."},
-        {id: 548, qHi: "गेहूं प्रजनन केंद्र (Wheat Breeding Station) हिमाचल में कहाँ स्थित है?", aHi: "केलांग (लाहौल-स्पीति) में।", qEn: "Where is the Wheat Breeding Station located in Himachal?", aEn: "In Keylong (Lahaul-Spiti)."},
-        {id: 549, qHi: "हिमाचल प्रदेश में 'कल्याण सोना' और 'सोनालिका' किसकी उच्च उपज वाली किस्में हैं?", aHi: "गेहूं की (Wheat)।", qEn: "In Himachal Pradesh, 'Kalyan Sona' and 'Sonalika' are high yielding varieties of?", aEn: "Wheat."},
-        {id: 550, qHi: "'विजय' और 'अंबर' किसकी संकर किस्में हैं?", aHi: "मक्का की (Maize)।", qEn: "'Vijay' and 'Amber' are hybrid varieties of?", aEn: "Maize."},
-        {id: 551, qHi: "हिमाचल की प्रसिद्ध स्वदेशी 'गद्दी' (Gaddi) नस्ल किस जानवर की है?", aHi: "भेड़ की (Sheep)।", qEn: "The famous indigenous 'Gaddi' breed of Himachal belongs to which animal?", aEn: "Sheep."},
-        {id: 552, qHi: "'रामपुर बुशहरी' (Rampur Bushahri) किसकी स्वदेशी नस्ल है?", aHi: "भेड़ की (Sheep)।", qEn: "'Rampur Bushahri' is an indigenous breed of?", aEn: "Sheep."},
-        {id: 553, qHi: "'चेगु' (Chegu) बकरी की नस्ल किस उच्च गुणवत्ता वाले ऊन के उत्पादन के लिए प्रसिद्ध है?", aHi: "पश्मीना ऊन (Pashmina wool)।", qEn: "The 'Chegu' goat breed is famous for producing which high-quality wool?", aEn: "Pashmina wool."},
-        {id: 554, qHi: "भेड़ प्रजनन फार्म (Sheep Breeding Farm) 'ज्यूरी' (Jeori) किस जिले में स्थित है?", aHi: "शिमला जिले में।", qEn: "In which district is the Sheep Breeding Farm 'Jeori' located?", aEn: "In Shimla district."},
-        {id: 555, qHi: "भेड़ प्रजनन फार्म 'ताल' (Tal) किस जिले में स्थित है?", aHi: "हमीरपुर जिले में।", qEn: "In which district is the Sheep Breeding Farm 'Tal' located?", aEn: "In Hamirpur district."},
-        {id: 556, qHi: "भेड़ प्रजनन फार्म 'सरोल' (Sarol) किस जिले में स्थित है?", aHi: "चंबा जिले में।", qEn: "In which district is the Sheep Breeding Farm 'Sarol' located?", aEn: "In Chamba district."},
-        {id: 557, qHi: "भेड़ प्रजनन फार्म 'करछम' (Karcham) किस जिले में स्थित है?", aHi: "किन्नौर जिले में।", qEn: "In which district is the Sheep Breeding Farm 'Karcham' located?", aEn: "In Kinnaur district."},
-        {id: 558, qHi: "चम्बा का कौन सा ऊनी उत्पाद विश्व प्रसिद्ध है?", aHi: "चम्बा चप्पल और चम्बा रुमाल।", qEn: "Which woolen product of Chamba is world famous?", aEn: "Chamba Chappal and Chamba Rumal."},
-        {id: 559, qHi: "कुल्लू शॉल (Kullu Shawl) को जीआई टैग (GI Tag) किस वर्ष मिला?", aHi: "2004 ई. में।", qEn: "In which year did 'Kullu Shawl' get the GI Tag?", aEn: "In 2004 AD."},
-        {id: 560, qHi: "किन्नौरी शॉल (Kinnauri Shawl) को जीआई टैग (GI Tag) किस वर्ष मिला?", aHi: "2010 ई. में।", qEn: "In which year did 'Kinnauri Shawl' get the GI Tag?", aEn: "In 2010 AD."},
-        {id: 561, qHi: "दूध उत्पादन बढ़ाने के लिए हिमाचल में मुख्य रूप से गाय की किन विदेशी नस्लों को बढ़ावा दिया जाता है?", aHi: "जर्सी (Jersey) और होल्स्टीन फ्राइज़ियन (Holstein Friesian)।", qEn: "Which exotic cow breeds are mainly promoted in Himachal to increase milk production?", aEn: "Jersey and Holstein Friesian."},
-        {id: 562, qHi: "हिमाचल प्रदेश में याक (Yak) प्रजनन फार्म कहाँ स्थित है?", aHi: "लारी (लाहौल-स्पीति) में।", qEn: "Where is the Yak breeding farm located in Himachal Pradesh?", aEn: "In Lari (Lahaul-Spiti)."},
-        {id: 563, qHi: "ऊंचे पहाड़ों पर सुरक्षित चलने (Sure-footedness) के लिए प्रसिद्ध घोड़ों की 'स्पीति' (Spiti) नस्ल का प्रजनन फार्म कहाँ है?", aHi: "लारी (लाहौल-स्पीति) में।", qEn: "Where is the breeding farm for the 'Spiti' breed of horses, famous for sure-footedness in high mountains?", aEn: "In Lari (Lahaul-Spiti)."},
-        {id: 564, qHi: "अंगोरा खरगोश (Angora Rabbit) प्रजनन फार्म हिमाचल प्रदेश में कहाँ हैं?", aHi: "कंदबाड़ी (कांगड़ा) और नगवाईं (मंडी) में।", qEn: "Where are the Angora Rabbit breeding farms in Himachal Pradesh?", aEn: "In Kandbari (Kangra) and Nagwain (Mandi)."},
-        {id: 565, qHi: "डॉ. जी.सी. नेगी पशु चिकित्सा एवं पशु विज्ञान महाविद्यालय कहाँ स्थित है?", aHi: "पालमपुर (कांगड़ा) में।", qEn: "Where is Dr. G.C. Negi College of Veterinary & Animal Sciences located?", aEn: "In Palampur (Kangra)."},
-        {id: 566, qHi: "राज्य द्वारा संचालित प्रमुख कुक्कुट (Poultry) फार्म कहाँ स्थित हैं?", aHi: "कमांद (मंडी), नाहन (सिरमौर) और सुंदरनगर में।", qEn: "Where are the major state-run Poultry farms located?", aEn: "At Kamand (Mandi), Nahan (Sirmaur), and Sundernagar."},
-        {id: 567, qHi: "'स्नोई' (Snowy) और 'कुरोइलर' (Kuroiler) हि.प्र. में प्रचारित किसकी नस्लें हैं?", aHi: "कुक्कुट (मुर्गी / Poultry) की।", qEn: "'Snowy' and 'Kuroiler' are promoted breeds of?", aEn: "Poultry (Chicken)."},
-        {id: 568, qHi: "हिमाचल प्रदेश मिल्कफेड (Milkfed) की स्थापना किस वर्ष हुई थी?", aHi: "1980 ई. में ('ऑपरेशन फ्लड' को लागू करने के लिए)।", qEn: "In which year was Himachal Pradesh Milkfed established?", aEn: "In 1980 AD (to implement 'Operation Flood')."},
-        {id: 569, qHi: "हाल ही में कांगड़ा के किस स्थान पर 'पूरी तरह से स्वचालित' (fully automated) मिल्क प्रोसेसिंग प्लांट (ढगवार मिल्क प्लांट) स्थापित किया जा रहा है?", aHi: "ढगवार (कांगड़ा) में।", qEn: "Where is the 'fully automated' milk processing plant (Dhagwar Milk Plant) being set up recently in Kangra?", aEn: "In Dhagwar (Kangra)."},
-        {id: 570, qHi: "पशुओं के द्वार पर उपचार के लिए मोबाइल पशु चिकित्सा क्लीनिक शुरू करने वाली योजना कौन सी है?", aHi: "संजीवनी परियोजना (Project Sanjeevani)।", qEn: "Which scheme has introduced mobile veterinary clinics for doorstep treatment of animals?", aEn: "Project Sanjeevani."},
-        {id: 571, qHi: "हिमाचल प्रदेश में ट्राउट मछली (Trout Fish) फार्मिंग के लिए सबसे प्रसिद्ध दो स्थान कौन से हैं?", aHi: "बरोट (मंडी) और पतलीकूहल (कुल्लू)।", qEn: "Which are the two most famous places for Trout Fish farming in Himachal Pradesh?", aEn: "Barot (Mandi) and Patlikuhl (Kullu)."},
-        {id: 572, qHi: "मंडी के बरोट में ट्राउट मछली पालन किस नदी/खड्ड के पानी का उपयोग करके किया जाता है?", aHi: "उहल नदी (Uhl river)।", qEn: "Trout fish farming in Barot of Mandi is done using the water of which river/khad?", aEn: "Uhl river."},
-        {id: 573, qHi: "विशाल 'मिरर कार्प' (Mirror Carp) मछली प्रजनन फार्म कहाँ स्थित है?", aHi: "देवली (बिलासपुर) में।", qEn: "Where is the massive 'Mirror Carp' fish breeding farm located?", aEn: "In Deoli (Bilaspur)."},
-        {id: 574, qHi: "बिलासपुर का देवली मछली फार्म किस जलाशय के किनारे स्थित है?", aHi: "गोबिंद सागर जलाशय (अली खड्ड के पास)।", qEn: "The Deoli fish farm in Bilaspur is situated on the banks of which reservoir?", aEn: "Gobind Sagar reservoir (near Ali Khad)."},
-        {id: 575, qHi: "'महसीर' (Mahseer) मछली हि.प्र. के किन जलाशयों में बड़े पैमाने पर पाई जाती है?", aHi: "पोंग बांध (कांगड़ा) और गोबिंद सागर (बिलासपुर) में।", qEn: "The 'Mahseer' fish is extensively found in which reservoirs of HP?", aEn: "In Pong Dam (Kangra) and Gobind Sagar (Bilaspur)."},
-        {id: 576, qHi: "हिमाचल प्रदेश में सिंचाई का पारंपरिक और सबसे बड़ा (लगभग 70%) स्रोत क्या है?", aHi: "कूहल (Kuhls - गुरुत्वाकर्षण-प्रवाह जल चैनल)।", qEn: "What is the traditional and largest (approx 70%) source of irrigation in Himachal Pradesh?", aEn: "Kuhls (gravity-flow water channels)."},
-        {id: 577, qHi: "हिमाचल प्रदेश के किस जिले में कूहल सिंचाई (Kuhl irrigation) के तहत सबसे अधिक क्षेत्र है?", aHi: "कांगड़ा जिले में।", qEn: "Which district of HP has the highest area under Kuhl irrigation?", aEn: "In Kangra district."},
-        {id: 578, qHi: "हिमाचल प्रदेश की सबसे बड़ी सिंचाई परियोजना 'शाहनहर परियोजना' किस जिले में है?", aHi: "कांगड़ा जिले में।", qEn: "In which district is the 'Shahnehar Project', HP's largest irrigation project, located?", aEn: "In Kangra district."},
-        {id: 579, qHi: "शाहनहर सिंचाई परियोजना किस नदी के पानी का उपयोग करती है?", aHi: "ब्यास नदी।", qEn: "The Shahnehar irrigation project utilizes the water of which river?", aEn: "Beas river."},
-        {id: 580, qHi: "'फिना सिंह नहर' (Phina Singh Canal) सिंचाई परियोजना किस जिले से संबंधित है?", aHi: "कांगड़ा (नूरपुर) से।", qEn: "The 'Phina Singh Canal' irrigation project is related to which district?", aEn: "Kangra (Nurpur)."},
-        {id: 581, qHi: "'बल्ह वैली' (Balh Valley) लिफ्ट सिंचाई परियोजना किस जिले में है?", aHi: "मंडी जिले में।", qEn: "In which district is the 'Balh Valley' lift irrigation project located?", aEn: "In Mandi district."},
-        {id: 582, qHi: "'नादौन' (Nadaun) क्षेत्र की मध्यम सिंचाई योजना किस जिले में है?", aHi: "हमीरपुर जिले में।", qEn: "The 'Nadaun' medium irrigation scheme is in which district?", aEn: "In Hamirpur district."},
-        {id: 583, qHi: "बंजर ज़मीन को सिंचाई योग्य बनाने और सूक्ष्म सिंचाई (ड्रिप/स्प्रिंकलर) को बढ़ावा देने के लिए कौन सी योजना है?", aHi: "जल से कृषि बल योजना (Jal Se Krishi Bal Yojana)।", qEn: "Which scheme aims to make barren land irrigable and promote micro-irrigation (drip/sprinkler)?", aEn: "Jal Se Krishi Bal Yojana."},
-        {id: 584, qHi: "हिमाचल प्रदेश में 'सौर सिंचाई योजना' के तहत छोटे किसानों को सोलर पंप लगाने के लिए कितने प्रतिशत सब्सिडी दी जाती है?", aHi: "90% तक।", qEn: "What percentage of subsidy is given to small farmers for installing solar pumps under the 'Saur Sinchayee Yojana' in HP?", aEn: "Up to 90%."},
-        {id: 585, qHi: "जंगली जानवरों और बंदरों से फसलों की रक्षा के लिए सौर/इलेक्ट्रिक बाड़ लगाने के लिए कौन सी योजना है?", aHi: "मुख्यमंत्री खेत संरक्षण योजना।", qEn: "Which scheme provides solar/electric fencing to protect crops from wild animals and monkeys?", aEn: "Mukhya Mantri Khet Sanrakshan Yojana."},
-        {id: 586, qHi: "खेत संरक्षण योजना के तहत व्यक्तिगत किसान को कितनी सब्सिडी मिलती है?", aHi: "80% सब्सिडी (किसानों के समूह के लिए 85%)।", qEn: "How much subsidy does an individual farmer get under the Khet Sanrakshan Yojana?", aEn: "80% subsidy (85% for a group of farmers)."},
-        {id: 587, qHi: "सेब की फसलों को ओलावृष्टि से बचाने के लिए 'एंटी-हेल नेट योजना' के तहत कितनी सब्सिडी दी जाती है?", aHi: "80% सब्सिडी।", qEn: "How much subsidy is provided under the 'Anti-Hail Net Scheme' to protect apple crops from hailstorms?", aEn: "80% subsidy."},
-        {id: 588, qHi: "'प्राकृतिक खेती खुशहाल किसान योजना' (PK3Y) किस खेती पद्धति को बढ़ावा देती है?", aHi: "सुभाष पालेकर प्राकृतिक खेती (SPNF - शून्य बजट)।", qEn: "'Prakritik Kheti Khushhal Kisan Yojana' (PK3Y) promotes which farming method?", aEn: "Subhash Palekar Natural Farming (SPNF - Zero budget)."},
-        {id: 589, qHi: "PK3Y के तहत 'देसी गाय' खरीदने के लिए किसानों को कितनी सब्सिडी मिलती है?", aHi: "50% (अधिकतम ₹25,000 तक)।", qEn: "How much subsidy do farmers get for buying 'Desi Cow' under PK3Y?", aEn: "50% (up to max ₹25,000)."},
-        {id: 590, qHi: "बागवानी विकास के लिए 'जापान अंतर्राष्ट्रीय सहयोग एजेंसी' (JICA) द्वारा वित्तपोषित परियोजना का क्या नाम है?", aHi: "हिमाचल प्रदेश फसल विविधीकरण प्रोत्साहन परियोजना (HPCDP)।", qEn: "What is the name of the project funded by 'Japan International Cooperation Agency' (JICA) for horticulture development?", aEn: "Himachal Pradesh Crop Diversification Promotion Project (HPCDP)."},
-        {id: 591, qHi: "विश्व बैंक (World Bank) द्वारा वित्तपोषित बागवानी परियोजना कौन सी है?", aHi: "हिमाचल प्रदेश बागवानी विकास परियोजना (HPHDP)।", qEn: "Which horticulture project is funded by the World Bank?", aEn: "Himachal Pradesh Horticulture Development Project (HPHDP)."},
-        {id: 592, qHi: "शहद उत्पादन को बढ़ावा देने के लिए 'मुख्यमंत्री मधु विकास योजना' के तहत कितनी कॉलोनियों तक 80% सब्सिडी दी जाती है?", aHi: "50 कॉलोनियों तक।", qEn: "Under the 'Mukhya Mantri Madhu Vikas Yojana', 80% subsidy is given for up to how many bee colonies to promote honey production?", aEn: "Up to 50 colonies."},
-        {id: 593, qHi: "युवाओं को स्वयं का कृषि-आधारित या विनिर्माण उद्योग लगाने के लिए कौन सी योजना शुरू की गई है?", aHi: "मुख्यमंत्री स्वावलंबन योजना (MMSY)।", qEn: "Which scheme has been launched for youths to set up their own agro-based or manufacturing industry?", aEn: "Mukhya Mantri Swavalamban Yojana (MMSY)."},
-        {id: 594, qHi: "मुख्यमंत्री स्वावलंबन योजना के तहत महिलाओं और विधवाओं को मशीनरी पर कितनी सब्सिडी दी जाती है?", aHi: "महिलाओं को 30% और विधवाओं को 35%।", qEn: "Under the Mukhya Mantri Swavalamban Yojana, how much subsidy is given on machinery to women and widows?", aEn: "30% to women and 35% to widows."},
-        {id: 595, qHi: "किसानों को रियायती दरों पर गुणवत्तापूर्ण बीज और उर्वरक उपलब्ध कराने के लिए राज्य एजेंसी कौन सी है?", aHi: "हि.प्र. राज्य बीज और जैविक प्रमाणन एजेंसी (HPSBOCA)।", qEn: "Which is the state agency to provide quality seeds and fertilizers at subsidized rates to farmers?", aEn: "HP State Seed and Organic Certification Agency (HPSBOCA)."},
-        {id: 596, qHi: "हिमाचल प्रदेश के किस जिले को राज्य की 'पर्यटन राजधानी' (Tourism Capital) के रूप में विकसित किया जा रहा है?", aHi: "कांगड़ा।", qEn: "Which district of Himachal Pradesh is being developed as the 'Tourism Capital' of the state?", aEn: "Kangra."},
-        {id: 597, qHi: "हिमाचल सरकार ने किस वर्ष तक राज्य को भारत का पहला 'हरित ऊर्जा राज्य' (Green Energy State) बनाने का लक्ष्य रखा है?", aHi: "मार्च 2026 तक।", qEn: "By which year has the Himachal Govt set a target to make the state India's first 'Green Energy State'?", aEn: "By March 2026."},
-        {id: 598, qHi: "'राजीव गांधी डे बोर्डिंग स्कूल' योजना के तहत प्रत्येक स्कूल के लिए न्यूनतम कितनी भूमि आवंटित की जा रही है?", aHi: "50-100 बीघा।", qEn: "Under the 'Rajiv Gandhi Day Boarding School' scheme, what is the minimum land being allocated for each school?", aEn: "50-100 bighas."},
-        {id: 599, qHi: "हालिया बजट 2026-27 के अनुसार, राज्य का राजकोषीय घाटा (Fiscal Deficit) GSDP के कितने प्रतिशत से नीचे रखने का लक्ष्य है?", aHi: "4.5% से नीचे।", qEn: "According to the recent Budget 2026-27, the state's fiscal deficit is targeted to be kept below what percentage of GSDP?", aEn: "Below 4.5%."},
-        {id: 600, qHi: "हालिया बजट 2026-27 के अनुसार, हि.प्र. की प्रति व्यक्ति आय (Per Capita Income) कितनी अनुमानित है?", aHi: "₹2,35,000+ (राष्ट्रीय औसत से काफी अधिक)।", qEn: "According to the recent Budget 2026-27, what is the estimated Per Capita Income of HP?", aEn: "₹2,35,000+ (significantly higher than national average)."}
+        {id: 451, qHi: "हिमाचल प्रदेश के 'अर्ध-शुष्क शीतोष्ण क्षेत्र' (Cold Dry Zone - Zone 4) में वार्षिक वर्षा औसतन कितने मिलीमीटर से कम होती है?", aHi: "200 मिलीमीटर से कम (स्पीति और ऊपरी किन्नौर में)।", qEn: "What is the average annual rainfall in Himachal Pradesh's 'Cold Dry Zone' (Zone 4)?", aEn: "Less than 200 millimeters (in Spiti and upper Kinnaur)."},
+        {id: 452, qHi: "हिमाचल प्रदेश के किस कृषि-जलवायु क्षेत्र में सबसे अधिक वार्षिक वर्षा (1500 मिमी से 3000 मिमी तक) दर्ज की जाती है?", aHi: "मिड-हिल ज़ोन (Zone 2 - विशेषकर पालमपुर और धर्मशाला बेल्ट)।", qEn: "Which agro-climatic zone of Himachal Pradesh records the highest annual rainfall (1500 mm to 3000 mm)?", aEn: "Mid-Hill Zone (Zone 2 - especially Palampur and Dharamshala belt)."},
+        {id: 453, qHi: "हिमाचल प्रदेश के कुल खेती योग्य क्षेत्र में 'मिड-हिल ज़ोन' (800m से 1600m) का हिस्सा लगभग कितना प्रतिशत है?", aHi: "लगभग 32 प्रतिशत।", qEn: "What is the approximate share of the 'Mid-Hill Zone' (800m to 1600m) in HP's total cultivated area?", aEn: "Approximately 32 percent."},
+        {id: 454, qHi: "हिमाचल प्रदेश के कुल खेती योग्य क्षेत्र में 'हाई-हिल ज़ोन' (1600m से 2700m) का हिस्सा लगभग कितना प्रतिशत है?", aHi: "लगभग 25 प्रतिशत।", qEn: "What is the approximate share of the 'High-Hill Zone' (1600m to 2700m) in HP's total cultivated area?", aEn: "Approximately 25 percent."},
+        {id: 455, qHi: "हिमाचल प्रदेश के कुल खेती योग्य क्षेत्र में 'कोल्ड ड्राई ज़ोन' (2700m से ऊपर) का हिस्सा लगभग कितना प्रतिशत है?", aHi: "लगभग 8 प्रतिशत।", qEn: "What is the approximate share of the 'Cold Dry Zone' (above 2700m) in HP's total cultivated area?", aEn: "Approximately 8 percent."},
+        {id: 456, qHi: "हिमाचल के किस जिले में 'मृदा स्वास्थ्य कार्ड' (Soil Health Card) के तहत सर्वाधिक मिट्टी के नमूनों का परीक्षण किया जाता है?", aHi: "कांगड़ा और मंडी जिलों में (सर्वाधिक जोत संख्या के कारण)।", qEn: "In which districts of HP are the highest number of soil samples tested under the Soil Health Card scheme?", aEn: "Kangra and Mandi districts (due to highest number of landholdings)."},
+        {id: 457, qHi: "शिमला और कुल्लू के सेब बागानों में 'अम्लीय मिट्टी' (Acidic soil) को सुधारने के लिए बागवानी विभाग किसके उपयोग की सिफारिश करता है?", aHi: "कृषि चूना (Agricultural Lime / Dolomite)।", qEn: "What does the HP Horticulture Department recommend to reclaim acidic soils in Shimla and Kullu apple orchards?", aEn: "Agricultural Lime (Dolomite)."},
+        {id: 458, qHi: "ऊना और नालागढ़ की कुछ क्षारीय (Alkaline) घाटियों की मिट्टी सुधारने के लिए राज्य कृषि विभाग किस पर सब्सिडी देता है?", aHi: "जिप्सम (Gypsum) पर।", qEn: "On what does the HP Agriculture Department provide subsidy to reclaim alkaline soils in parts of Una and Nalagarh?", aEn: "Gypsum."},
+        {id: 459, qHi: "हिमाचल के सेब के बागानों में फल फटने (Fruit cracking) और 'बिटर पिट' (Bitter Pit) रोग किन पोषक तत्वों की कमी से होता है?", aHi: "कैल्शियम (Calcium) और बोरॉन (Boron) की कमी से।", qEn: "Fruit cracking and 'Bitter Pit' disorder in HP apple orchards occur due to the deficiency of which nutrients?", aEn: "Calcium and Boron deficiency."},
+        {id: 460, qHi: "हिमाचल प्रदेश के निचले जिलों (ऊना, कांगड़ा, हमीरपुर) की दोमट मिट्टी में मुख्य रूप से किन सूक्ष्म पोषक तत्वों की कमी पाई जाती है?", aHi: "नाइट्रोजन (N) और जिंक (Zn) की।", qEn: "Which nutrients are primarily deficient in the loamy soils of HP's lower districts (Una, Kangra, Hamirpur)?", aEn: "Nitrogen (N) and Zinc (Zn)."},
+        {id: 461, qHi: "हिमाचल में सुभाष पालेकर प्राकृतिक खेती (SPNF) को किस राज्य योजना के तहत मिशन मोड में लागू किया जा रहा है?", aHi: "प्राकृतिक खेती खुशहाल किसान योजना (PK3Y - 2018 में शुरू)।", qEn: "Under which state scheme is Subhash Palekar Natural Farming (SPNF) implemented in mission mode in HP?", aEn: "Prakritik Kheti Khushhal Kisan Yojana (PK3Y - launched in 2018)."},
+        {id: 462, qHi: "हिमाचल के प्राकृतिक खेती किसानों द्वारा 'वाफसा' (Waaphasa) तकनीक का उपयोग किस उद्देश्य के लिए किया जाता है?", aHi: "पहाड़ी मिट्टी के कणों के बीच हवा और जल वाष्प का 50:50 संतुलन बनाए रखकर सिंचाई जल बचाने के लिए।", qEn: "For what purpose do HP's natural farming practitioners use the 'Waaphasa' technique?", aEn: "To save irrigation water by maintaining a 50:50 balance of air and water vapor between hill soil particles."},
+        {id: 463, qHi: "हिमाचल में देसी गाय के गोमूत्र, गोबर, चूना और जंगल की मिट्टी से तैयार बीज उपचार घोल क्या कहलाता है?", aHi: "बीजामृत (Bijamrit)।", qEn: "What is the seed treatment solution prepared in HP using desi cow urine, dung, lime, and forest soil called?", aEn: "Bijamrit."},
+        {id: 464, qHi: "हिमाचल के सेब और सब्जी उत्पादकों द्वारा कीट नियंत्रण के लिए देसी गाय के छाछ और स्थानीय जड़ी-बूटियों से बने जैव-कीटनाशक कौन से हैं?", aHi: "ब्रह्मास्त्र, नीमास्त्र और अग्नियास्त्र।", qEn: "Which natural biopesticides made from desi cow buttermilk and local herbs are used by HP orchardists?", aEn: "Brahmastra, Neemastra, and Agniastra."},
+        {id: 465, qHi: "हिमाचल प्रदेश में 'प्राकृतिक खेती' करने वाले किसानों को देसी गाय के परिवहन (Transport) पर कितनी सहायता दी जाती है?", aHi: "₹5,000 (गाय की खरीद पर 50% या अधिकतम ₹25,000 सब्सिडी के अतिरिक्त)।", qEn: "How much transport assistance is given to natural farming practitioners in HP for bringing a Desi Cow?", aEn: "₹5,000 (in addition to 50% or max ₹25,000 subsidy on cow purchase)."},
+        {id: 466, qHi: "हिमाचल प्रदेश में 'मक्का' (Maize) की खेती कुल खाद्यान्न क्षेत्र के कितने हिस्से पर की जाती है?", aHi: "लगभग 35 से 38 प्रतिशत (खरीफ की सबसे प्रमुख फसल)।", qEn: "On what share of the total foodgrain area is 'Maize' cultivated in Himachal Pradesh?", aEn: "Approximately 35 to 38 percent (the primary Kharif crop)."},
+        {id: 467, qHi: "हिमाचल प्रदेश में 'गेहूं' (Wheat) की बुवाई के लिए सबसे महत्वपूर्ण सिंचाई अवस्था 'क्राउन रूट इनिशिएशन' (CRI) कितने दिन बाद आती है?", aHi: "बुवाई के 21 दिन बाद (खासकर ऊना और बल्ह घाटी के सिंचित क्षेत्रों में)।", qEn: "In HP's irrigated belts (like Una & Balh valley), after how many days of sowing does the critical 'CRI' stage in wheat occur?", aEn: "21 days after sowing."},
+        {id: 468, qHi: "CSKHPKV पालमपुर द्वारा विकसित मक्का की कौन सी संकर (Hybrid) किस्में हिमाचल के किसानों में लोकप्रिय हैं?", aHi: "हिम-129, गिरिजा और पार्वती (तथा विजय व अंबर)।", qEn: "Which maize varieties developed/recommended by CSKHPKV Palampur are popular among HP farmers?", aEn: "Him-129, Girija, and Parvati (along with Vijay and Amber)."},
+        {id: 469, qHi: "CSKHPKV पालमपुर द्वारा विकसित धान (Rice) की कौन सी प्रमुख किस्में कांगड़ा और मंडी में उगाई जाती हैं?", aHi: "हिम पालम लाल धान-1, हिम पालम बासमती-1, और कस्तूरी।", qEn: "Which major rice varieties developed by CSKHPKV Palampur are grown in Kangra and Mandi?", aEn: "Him Palam Lal Dhan-1, Him Palam Basmati-1, and Kasturi."},
+        {id: 470, qHi: "हिमाचल प्रदेश के लाहौल-स्पीति और किन्नौर में उगाए जाने वाले किस पारंपरिक मोटे अनाज (Millet) को 'कठू' (Kathu) कहा जाता है?", aHi: "कुट्टू / बकव्हीट (Buckwheat - Fagopyrum)।", qEn: "Which traditional pseudocereal/millet grown in Lahaul-Spiti and Kinnaur is locally called 'Kathu'?", aEn: "Buckwheat (Fagopyrum)."},
+        {id: 471, qHi: "हिमाचल प्रदेश में 'कोदरा' (Kodra / Finger Millet) और 'चौलाई' (Amaranthus) की खेती मुख्य रूप से किन जिलों में होती है?", aHi: "शिमला, सिरमौर, चंबा और किन्नौर के ऊंचे क्षेत्रों में।", qEn: "In which districts of HP are 'Kodra' (Finger Millet) and 'Chaulai' (Amaranthus) primarily cultivated?", aEn: "Highland areas of Shimla, Sirmaur, Chamba, and Kinnaur."},
+        {id: 472, qHi: "हिमाचल प्रदेश के किस जिले के 'लाल चावल' (Red Rice - छोहारा बेल्ट) अपनी उच्च लौह और एंटीऑक्सीडेंट सामग्री के लिए प्रसिद्ध हैं?", aHi: "शिमला जिले की रोहड़ू / पब्बर घाटी (छोहारा क्षेत्र)।", qEn: "The 'Red Rice' (Chhohara belt) of which district in HP is famous for high iron and antioxidant content?", aEn: "Rohru / Pabbar Valley (Chhohara area) of Shimla district."},
+        {id: 473, qHi: "हिमाचल प्रदेश में 'राजमा' (Kidney Beans) की कौन सी स्थानीय किस्म अपने अनूठे स्वाद के लिए प्रसिद्ध है?", aHi: "भरमौरी / पांगी राजमा (चंबा) और किन्नौरी तथा करसोग राजमा।", qEn: "Which local varieties of 'Rajmah' (Kidney Beans) in HP are famous for their distinct taste?", aEn: "Bharmouri / Pangi Rajmah (Chamba) and Kinnauri & Karsog Rajmah."},
+        {id: 474, qHi: "हिमाचल प्रदेश में 'कुलथ' (Horse Gram) और 'माह' (Black Gram) मुख्य रूप से किस ऋतु में उगाए जाते हैं?", aHi: "खरीफ ऋतु (वर्षा आधारित बारानी भूमि में)।", qEn: "In which season are 'Kulth' (Horse Gram) and 'Mash' (Black Gram) primarily grown in HP?", aEn: "Kharif season (in rain-fed Barani lands)."},
+        {id: 475, qHi: "हिमाचल प्रदेश के निचले क्षेत्रों में 'ड्रिप सिंचाई' (Drip Irrigation) अपनाने वाले छोटे और सीमांत किसानों को कितनी सब्सिडी मिलती है?", aHi: "80 से 85 प्रतिशत तक (प्रधानमंत्री कृषि सिंचाई योजना के तहत)।", qEn: "How much subsidy do small & marginal farmers in HP get for adopting 'Drip Irrigation'?", aEn: "80 to 85 percent (under Pradhan Mantri Krishi Sinchayee Yojana)."},
+        {id: 476, qHi: "हिमाचल प्रदेश की असमान और सीढ़ीदार पहाड़ी ढलानों पर सब्जियों और चाय बागानों के लिए कौन सी सिंचाई प्रणाली सर्वाधिक उपयुक्त है?", aHi: "फव्वारा सिंचाई (Sprinkler Irrigation)।", qEn: "Which irrigation system is most suitable for vegetables and tea estates on uneven terraced slopes of HP?", aEn: "Sprinkler Irrigation."},
+        {id: 477, qHi: "मशोबरा (शिमला) में 1887 में अंग्रेजी सेब का बाग लगाने वाले अलेक्जेंडर कूट्स के एस्टेट का नाम क्या था?", aHi: "हिलॉक हेड (Hillock's Head - जो आज क्षेत्रीय बागवानी अनुसंधान केंद्र है)।", qEn: "What was the name of Alexander Coutts' estate in Mashobra where he planted an English apple orchard in 1887?", aEn: "Hillock's Head (now the Regional Horticultural Research Station)."},
+        {id: 478, qHi: "शिमला जिले के कोटगढ़ के किस स्थानीय बागवान ने 19वीं सदी के अंत में सेब की खेती को अपनाने में अग्रणी भूमिका निभाई थी?", aHi: "पाधा बंसी लाल (गाँव बाघ, कोटगढ़)।", qEn: "Which local orchardist from Kotgarh (Shimla) played a pioneering role in adopting apple cultivation in the late 19th century?", aEn: "Padha Bansi Lal (of village Bagh, Kotgarh)."},
+        {id: 479, qHi: "मनाली (कुल्लू) में 1884 में सेब का बाग लगाने वाले प्रसिद्ध ब्रिटिश अधिकारी कौन थे?", aHi: "कैप्टन बैनन (Captain Banon)।", qEn: "Who was the famous British officer who established an apple orchard in Manali (Kullu) in 1884?", aEn: "Captain Banon."},
+        {id: 480, qHi: "हिमाचल में 'गोल्डन डिलीशियस' और 'रेड गोल्ड' सेब की किस्मों को मुख्य रूप से किस उद्देश्य से लगाया जाता है?", aHi: "परागणकारी (Pollinizer) किस्मों के रूप में, ताकि रॉयल डिलीशियस में फल लग सकें।", qEn: "For what primary purpose are 'Golden Delicious' and 'Red Gold' apple varieties planted in HP orchards?", aEn: "As 'Pollinizer' varieties to ensure proper fruit set in Royal Delicious."},
+        {id: 481, qHi: "हिमाचल प्रदेश में उच्च घनत्व वाले सेब के बागानों (High-Density Apple Orchards) के लिए किस बौने रूटस्टॉक का सर्वाधिक उपयोग होता है?", aHi: "M-9 रूटस्टॉक (जबकि अर्ध-बौने के लिए MM-106 और सूखा-सहनशील के लिए MM-111)।", qEn: "Which dwarf rootstock is most widely used for High-Density Apple Orchards in Himachal Pradesh?", aEn: "M-9 Rootstock (while MM-106 for semi-dwarf and MM-111 for drought tolerance)."},
+        {id: 482, qHi: "हिमाचल के निचले ऊँचाई वाले क्षेत्रों (1200–1600m) में उगाई जाने वाली सेब की 'लो-चिलिंग' (Low-chilling) किस्में कौन सी हैं?", aHi: "अन्ना (Anna), डोरसेट गोल्डन (Dorset Golden) और हरमन-99 (HRMN-99)।", qEn: "Which 'low-chilling' apple varieties are grown in lower-altitude areas (1200–1600m) of HP?", aEn: "Anna, Dorset Golden, and Hariman-99 (HRMN-99)."},
+        {id: 483, qHi: "बिलासपुर जिले के प्रगतिशील किसान हरिमन शर्मा द्वारा विकसित लो-चिलिंग सेब की प्रसिद्ध किस्म कौन सी है?", aHi: "हरिमन-99 (HRMN-99 - जो गर्म क्षेत्रों में भी सेब उगाने में सक्षम है)।", qEn: "Which famous low-chilling apple variety was developed by progressive farmer Hariman Sharma of Bilaspur (HP)?", aEn: "Hariman-99 (HRMN-99 - capable of fruiting even in warmer lower hills)."},
+        {id: 484, qHi: "हिमाचल प्रदेश में सेब के पेड़ों की जड़ों और तने को नुकसान पहुंचाने वाले 'वूली एफिड' (Woolly Aphid) कीट के जैविक नियंत्रण के लिए किस परजीवी कीट का उपयोग होता है?", aHi: "एफेलिनस माली (Aphelinus mali)।", qEn: "Which parasitoid wasp is used in HP for biological control of 'Woolly Aphid' in apple orchards?", aEn: "Aphelinus mali."},
+        {id: 485, qHi: "हिमाचल के सेब बागानों में 'सैन जोस स्केल' (San Jose Scale) कीट के जैविक नियंत्रण के लिए किस परजीवी का उपयोग किया जाता है?", aHi: "एनकार्सिया पर्नीसिओसी (Encarsia perniciosi)।", qEn: "Which parasitoid is used in HP apple orchards for biological control of 'San Jose Scale'?", aEn: "Encarsia perniciosi."},
+        {id: 486, qHi: "हिमाचल के सेब के बागों में अच्छे परागण (Pollination) के लिए प्रति हेक्टेयर कितनी मधुमक्खी कॉलोनियां रखने की सलाह दी जाती है?", aHi: "3 से 5 मधुमक्खी कॉलोनियां (बक्से) प्रति हेक्टेयर।", qEn: "How many honeybee colonies per hectare are recommended in HP apple orchards for optimal pollination?", aEn: "3 to 5 honeybee colonies (boxes) per hectare."},
+        {id: 487, qHi: "सत्यानंद स्टोक्स द्वारा कोटगढ़ (बारूबाग) में स्थापित ऐतिहासिक सेब एस्टेट का नाम क्या था?", aHi: "हार्मनी हॉल (Harmony Hall)।", qEn: "What was the name of the historic apple estate established by Satyanand Stokes in Kotgarh (Barubagh)?", aEn: "Harmony Hall."},
+        {id: 488, qHi: "किन्नौर जिले में पाए जाने वाले 'चिलगोजा' (Pine Nut) वृक्ष का वैज्ञानिक नाम क्या है?", aHi: "पाइनस जेरार्डियाना (Pinus gerardiana)।", qEn: "What is the scientific name of the 'Chilgoza' (Pine Nut) tree found in Kinnaur?", aEn: "Pinus gerardiana."},
+        {id: 489, qHi: "किन्नौर की किस घाटी को 'अंगूरों की घाटी' (Valley of Grapes) कहा जाता है?", aHi: "रिब्बा घाटी (Riba Valley)।", qEn: "Which valley of Kinnaur is known as the 'Valley of Grapes'?", aEn: "Riba Valley."},
+        {id: 490, qHi: "किन्नौर की पारंपरिक स्थानीय शराब जो अंगूरों से तैयार की जाती है, उसे क्या कहते हैं?", aHi: "अंगूरी (Angoori)।", qEn: "What is the traditional local liquor of Kinnaur prepared from grapes called?", aEn: "Angoori."},
+        {id: 491, qHi: "किन्नौर के किस उत्पाद को 2019 में जंगली खुबानी से बने औषधीय तेल के रूप में GI टैग मिला?", aHi: "चुली का तेल (Chulli Oil)।", qEn: "Which product from Kinnaur received a GI Tag in 2019 as a medicinal oil made from wild apricot?", aEn: "Chulli Oil."},
+        {id: 492, qHi: "हिमाचल प्रदेश के 'काला जीरा' (Black Cumin) को भौगोलिक संकेत (GI Tag) किस वर्ष प्रदान किया गया?", aHi: "2019 ई. में।", qEn: "In which year was Himachal Pradesh's 'Kala Jeera' (Black Cumin) awarded the GI Tag?", aEn: "In 2019 AD."},
+        {id: 493, qHi: "एचपी शिवा प्रोजेक्ट (HP SHIVA Project) का पूर्ण रूप क्या है?", aHi: "सबट्रॉपिकल हॉर्टिकल्चर, इरिगेशन एंड वैल्यू एडिशन (Subtropical Horticulture, Irrigation and Value Addition)।", qEn: "What is the full form of the HP SHIVA Project?", aEn: "Subtropical Horticulture, Irrigation and Value Addition."},
+        {id: 494, qHi: "HPMC का प्रसिद्ध '7-इन-1' (7-in-1) प्रसंस्कृत उत्पाद क्या है?", aHi: "सेब के रस का सांद्रण (Apple Juice Concentrate)।", qEn: "What is the famous '7-in-1' processed product of HPMC?", aEn: "Apple Juice Concentrate."},
+        {id: 495, qHi: "डॉ. वाई.एस. परमार औद्यानिकी एवं वानिकी विश्वविद्यालय (UHF), नौणी के दो प्रमुख क्षेत्रीय अनुसंधान केंद्र कहाँ हैं?", aHi: "मशोबरा (शिमला) और बजौरा (कुल्लू)।", qEn: "Where are the two major regional research stations of Dr. Y.S. Parmar UHF Nauni located?", aEn: "Mashobra (Shimla) and Bajaura (Kullu)."},
+        {id: 496, qHi: "हिमाचल प्रदेश भारत में अदरक (Ginger) उत्पादन में किस स्थान पर है?", aHi: "केरल के बाद दूसरे स्थान पर।", qEn: "What is Himachal Pradesh's rank in Ginger production in India?", aEn: "Second position after Kerala."},
+        {id: 497, qHi: "सिरमौर जिले का कौन सा क्षेत्र अदरक उत्पादन के लिए सबसे प्रसिद्ध है?", aHi: "संगड़ाह और शिलाई क्षेत्र।", qEn: "Which area of Sirmaur district is most famous for ginger production?", aEn: "Sangrah and Shillai area."},
+        {id: 498, qHi: "राज्य का रोग-मुक्त अदरक बीज गुणन फार्म (Seed Multiplication Farm) कहाँ स्थित है?", aHi: "माजरा (सिरमौर)।", qEn: "Where is the state's disease-free ginger seed multiplication farm located?", aEn: "Majra (Sirmaur)."},
+        {id: 499, qHi: "कांगड़ा चाय की प्रोसेसिंग के लिए पालमपुर में पहला सहकारी चाय कारखाना कब स्थापित किया गया था?", aHi: "1964 ई. में।", qEn: "When was the first cooperative tea factory established at Palampur to process Kangra tea?", aEn: "In 1964 AD."},
+        {id: 500, qHi: "कांगड़ा चाय के दो सबसे प्रसिद्ध ऐतिहासिक चाय बागान (Tea Estates) कौन से हैं?", aHi: "वाह (Wah) और होल्टा (Holta) चाय बागान।", qEn: "Which are the two most famous historic Tea Estates of Kangra Tea?", aEn: "Wah and Holta Tea Estates."},
+        {id: 501, qHi: "शिमला के कुफरी स्थित CPRI में आलू की 'लेट ब्लाइट' (Late Blight) बीमारी के प्रति प्रतिरोधी कौन सी किस्में विकसित की गई हैं?", aHi: "कुफरी ज्योति, कुफरी गिरिराज और कुफरी हिमालिनी।", qEn: "Which 'Late Blight' resistant potato varieties were developed at CPRI Kufri (Shimla)?", aEn: "Kufri Jyoti, Kufri Giriraj, and Kufri Himalini."},
+        {id: 502, qHi: "लाहौल-स्पीति का बीज आलू पूरे भारत में इतना मांग में क्यों रहता है?", aHi: "क्योंकि अत्यधिक ठंड और ऊँचाई के कारण यह वायरस और एफिड-मुक्त (Disease-free) होता है।", qEn: "Why is Lahaul-Spiti's seed potato in such high demand across India?", aEn: "Because extreme cold and high altitude keep it virus- and aphid-free (disease-free)."},
+        {id: 503, qHi: "हिमाचल प्रदेश में 'कुठ' (Kuth) औषधीय पौधे की जड़ का उपयोग मुख्य रूप से किस उद्योग में होता है?", aHi: "इत्र (Perfumery), सौंदर्य प्रसाधन और आयुर्वेदिक दवाओं में।", qEn: "The medicinal root of 'Kuth' grown in HP is primarily used in which industry?", aEn: "Perfumery, cosmetics, and Ayurvedic medicines."},
+        {id: 504, qHi: "स्पीति और लाहौल में पाए जाने वाले सीबकथॉर्न (छरमा) बेरी किस पोषक तत्व का अत्यंत समृद्ध प्राकृतिक स्रोत है?", aHi: "विटामिन सी (Vitamin C) और ओमेगा-3, 6, 7, 9 फैटी एसिड।", qEn: "Seabuckthorn (Chharma) berry found in Spiti and Lahaul is an extremely rich natural source of which nutrients?", aEn: "Vitamin C and Omega-3, 6, 7, 9 fatty acids."},
+        {id: 505, qHi: "कांगड़ा जिले की कौन सी घाटी बासमती और उत्तम धान (Paddy) की खेती के लिए प्रसिद्ध है?", aHi: "पालमपुर और बैजनाथ घाटी।", qEn: "Which valley of Kangra district is famous for fine paddy/rice cultivation?", aEn: "Palampur and Baijnath valley."},
+        {id: 506, qHi: "मंडी जिले का कौन सा क्षेत्र व्यावसायिक फूलों की खेती (Floriculture) के लिए प्रसिद्ध है?", aHi: "चुराग (Churag - करसोग क्षेत्र)।", qEn: "Which area of Mandi district is famous for commercial floriculture?", aEn: "Churag (Karsog region)."},
+        {id: 507, qHi: "नूतन पॉलीहाउस परियोजना के तहत 5 साल बाद पॉली-शीट बदलने के लिए हिमाचल के किसानों को कितनी सब्सिडी दी जाती है?", aHi: "50 प्रतिशत सब्सिडी।", qEn: "Under HP's Nutan Polyhouse Project, how much subsidy is given to farmers to replace poly-sheets after 5 years?", aEn: "50 percent subsidy."},
+        {id: 508, qHi: "CSKHPKV पालमपुर के किस वैज्ञानिक ने हिमाचल में प्राकृतिक खेती और पर्वतीय कृषि अनुसंधान को नई दिशा दी?", aHi: "डॉ. हेत राम कालिया (पहले कुलपति, 1978)।", qEn: "Who served as the founding Vice-Chancellor of CSKHPKV Palampur in 1978, shaping hill agricultural research?", aEn: "Dr. Het Ram Kalia."},
+        {id: 509, qHi: "हिमाचल प्रदेश में 'कृषि वानिकी' (Agroforestry) के तहत किसानों की मेड़ों पर चारे के लिए कौन से वृक्ष सर्वाधिक उगाए जाते हैं?", aHi: "ब्यूल (Grewia optiva), कचनार (Bauhinia) और खिरक (Celtis)।", qEn: "Which fodder trees are most commonly grown on farm bunds under Agroforestry in Himachal Pradesh?", aEn: "Biul (Grewia optiva), Kachnar (Bauhinia), and Khirak (Celtis)."},
+        {id: 510, qHi: "हिमाचल में 'चीड़' (Chir Pine) के जंगलों में लगने वाली आग (Forest Fires) को रोकने के लिए वन विभाग क्या उपाय करता है?", aHi: "चीड़ की पत्तियों (Pine needles / पिरुल) से ब्रिकेट्स और बायो-फ्यूल बनाना तथा कंट्रोल बर्निंग।", qEn: "What measure does the HP Forest Dept take using fallen Chir Pine needles (Pirul) to prevent forest fires?", aEn: "Making bio-briquettes/fuel pellets from pine needles and controlled burning."},
+        {id: 511, qHi: "हिमाचल प्रदेश में 'दूध के पाश्चुरीकरण' और प्रसंस्करण के लिए मिल्कफेड के प्रमुख संयंत्र कहाँ स्थित हैं?", aHi: "टुटू (शिमला), चक्कर (मंडी), दत्तनगर (रामपुर) और ढगवार (कांगड़ा)।", qEn: "Where are HP MILKFED's major milk processing and pasteurization plants located?", aEn: "Totu (Shimla), Chakkar (Mandi), Duttnagar (Rampur), and Dhagwar (Kangra)."},
+        {id: 512, qHi: "हिमाचल प्रदेश में गाय की किस स्वदेशी पहाड़ी नस्ल को राष्ट्रीय पशु आनुवंशिक संसाधन ब्यूरो (NBAGR) द्वारा मान्यता दी गई है?", aHi: "हिमाचली पहाड़ी गाय (Himachali Pahari Cattle - कम चारे में उच्च रोग प्रतिरोधक क्षमता वाली)।", qEn: "Which indigenous hill cattle breed of HP is officially recognized by NBAGR?", aEn: "Himachali Pahari Cattle (known for high disease resistance on low fodder)."},
+        {id: 513, qHi: "हिमाचल प्रदेश के किस जिले में 'गद्दी कुत्ते' (Gaddi Kutta / Indian Panther Hound) की स्वदेशी नस्ल पाई जाती है?", aHi: "चंबा और कांगड़ा के गद्दी चरवाहा क्षेत्रों में।", qEn: "In which districts of HP is the indigenous 'Gaddi Dog' (Himalayan Sheepdog) found?", aEn: "Chamba and Kangra (reared by Gaddi shepherds to guard flocks)."},
+        {id: 514, qHi: "हिमाचल में दुग्ध उत्पादन बढ़ाने के लिए 'राष्ट्रीय गोकुल मिशन' के तहत किस तकनीक का उपयोग किया जा रहा है?", aHi: "सेक्स्ड सॉर्टेड सीमन (Sexed Sorted Semen - जिससे 90% बछिया पैदा होती हैं)।", qEn: "Which technology is being used in HP under Rashtriya Gokul Mission to boost milk output?", aEn: "Sexed Sorted Semen (ensuring 90% female calf births)."},
+        {id: 515, qHi: "हिमाचल में दूध उत्पादन बढ़ाने के लिए किन दो विदेशी गाय नस्लों के संकरण को बढ़ावा दिया जाता है?", aHi: "जर्सी (Jersey) और होल्स्टीन फ्राइज़ियन (Holstein Friesian)।", qEn: "Crossbreeding of which two exotic cow breeds is promoted in HP to boost milk production?", aEn: "Jersey and Holstein Friesian."},
+        {id: 516, qHi: "कांगड़ा के ढगवार (Dhagwar) में स्थापित किए जा रहे अत्याधुनिक स्वचालित मिल्क प्लांट की दैनिक क्षमता कितनी है?", aHi: "1.5 से 3 लाख लीटर प्रति दिन (LLPD)।", qEn: "What is the daily processing capacity of the automated milk plant being set up at Dhagwar (Kangra)?", aEn: "1.5 to 3 Lakh Liters Per Day (LLPD)."},
+        {id: 517, qHi: "हिमाचल प्रदेश में ऊन उत्पादन और भेड़ पालन के विकास के लिए कौन सा निगम कार्यरत है?", aHi: "हिमाचल प्रदेश राज्य ऊन संघ (HP State Wool Federation)।", qEn: "Which federation works for the development of wool production and sheep rearing in HP?", aEn: "HP State Wool Federation."},
+        {id: 518, qHi: "कुल्लू शॉल (Kullu Shawl) को भौगोलिक संकेत (GI Tag) किस वर्ष प्रदान किया गया था?", aHi: "2004 ई. में।", qEn: "In which year was the 'Kullu Shawl' granted the Geographical Indication (GI Tag)?", aEn: "In 2004 AD."},
+        {id: 519, qHi: "किन्नौरी शॉल (Kinnauri Shawl) को भौगोलिक संकेत (GI Tag) किस वर्ष प्रदान किया गया था?", aHi: "2010 ई. में।", qEn: "In which year was the 'Kinnauri Shawl' granted the Geographical Indication (GI Tag)?", aEn: "In 2010 AD."},
+        {id: 520, qHi: "मंडी जिले में ट्राउट मछली पालन (Trout Farming) का प्रमुख केंद्र 'बरोट' किस नदी पर स्थित है?", aHi: "उहल नदी (Uhl River) पर।", qEn: "On which river is 'Barot', the major Trout fish farming center in Mandi district, located?", aEn: "On Uhl River."},
+        {id: 521, qHi: "शीत-जल मत्स्य पालन (Cold-water fisheries) में ट्राउट की किन दो मुख्य प्रजातियों का पालन हिमाचल में होता है?", aHi: "ब्राउन ट्राउट (Brown Trout) और रेनबो ट्राउट (Rainbow Trout)।", qEn: "Which two primary species of Trout are farmed in cold-water fisheries of HP?", aEn: "Brown Trout and Rainbow Trout."},
+        {id: 522, qHi: "1938 में शिमला की पब्बर नदी (रोहड़ू) में ट्राउट मछली किसने पेश की थी?", aHi: "मिस्टर ग्लोवर (Mr. Glover) ने।", qEn: "Who introduced Trout fish into the Pabbar river (Rohru) of Shimla in 1938?", aEn: "Mr. Glover."},
+        {id: 523, qHi: "हिमाचल प्रदेश की राज्य वन नीति के अनुसार, राज्य के कुल भौगोलिक क्षेत्र का कितना प्रतिशत वनाच्छादित रखने का लक्ष्य है?", aHi: "66 प्रतिशत (दो-तिहाई हिस्सा, वर्तमान में 68.16% दर्ज वन क्षेत्र है)।", qEn: "As per HP's Forest Policy, what percentage of total geographical area is targeted to be kept under forest cover?", aEn: "66 percent (Two-thirds; currently 68.16% is recorded forest area)."},
+        {id: 524, qHi: "हिमाचल में वन भूमि पर वृक्षारोपण के साथ अस्थायी रूप से कृषि फसलें उगाने की पारंपरिक पहाड़ी प्रणाली क्या कहलाती है?", aHi: "तौंग्या प्रणाली (Taungya System)।", qEn: "What is the traditional hill agroforestry practice in HP of growing crops alongside young forest plantations called?", aEn: "Taungya System."},
+        {id: 525, qHi: "हिमाचल के ग्रामीण परिवारों द्वारा एक ही भूमि इकाई पर चारागाह वृक्षों, फसलों और पशुपालन को जोड़ने वाली प्रणाली क्या कहलाती है?", aHi: "सिल्वीपास्टोरल / एग्रीसिल्वीपास्टोरल प्रणाली (Agrisilvopastoral System)।", qEn: "What is the sustainable hill farming system in HP combining fodder trees, crops, and livestock called?", aEn: "Agrisilvopastoral System."},
+        {id: 526, qHi: "हिमाचल प्रदेश में 'वन मित्र योजना' (Van Mitra Yojana) का मुख्य उद्देश्य क्या है?", aHi: "स्थानीय युवाओं को जोड़कर वृक्षारोपण, वन संरक्षण और वनाग्नि (Forest fire) की रोकथाम करना।", qEn: "What is the main objective of the 'Van Mitra Yojana' in Himachal Pradesh?", aEn: "Engaging local youth for afforestation, forest protection, and forest fire prevention."},
+        {id: 527, qHi: "नाहन और बिलासपुर में स्थित सरकारी राल और तारपीन कारखानों (Rosin & Turpentine Factories) का कच्चा माल क्या है?", aHi: "चीड़ (Chir Pine - Pinus roxburghii) से निकाला गया लीसा (Resin)।", qEn: "What is the raw material for the government Rosin & Turpentine Factories at Nahan and Bilaspur?", aEn: "Resin (Leesa) tapped from Chir Pine (Pinus roxburghii)."},
+        {id: 528, qHi: "हमीरपुर जिले की नादौन क्षेत्र मध्यम सिंचाई परियोजना किस नदी से पानी लेती है?", aHi: "ब्यास नदी (Beas River) से।", qEn: "From which river does the Nadaun area medium irrigation project in Hamirpur draw water?", aEn: "Beas River."},
+        {id: 529, qHi: "कांगड़ा जिले की सबसे बड़ी नहर सिंचाई परियोजना 'शाहनहर' (Shahnehar) किस नदी पर निर्मित है?", aHi: "ब्यास नदी पर।", qEn: "On which river is Kangra district's largest canal irrigation project 'Shahnehar' built?", aEn: "On Beas River."},
+        {id: 530, qHi: "कांगड़ा जिले की 'फिना सिंह मध्यम सिंचाई परियोजना' (Phina Singh Canal) किस खड्ड पर बनाई गई है?", aHi: "चक्की खड्ड (नूरपुर क्षेत्र)।", qEn: "On which stream/khad is Kangra district's 'Phina Singh Medium Irrigation Project' built?", aEn: "Chakki Khad (Nurpur area)."},
+        {id: 531, qHi: "मंडी जिले की 'बल्ह वैली लेफ्ट बैंक सिंचाई परियोजना' किस नदी के पानी का उपयोग करती है?", aHi: "ब्यास नदी (पंडोह बांध से डायवर्ट किए गए पानी से)।", qEn: "The 'Balh Valley Left Bank Irrigation Project' in Mandi utilizes water from which river?", aEn: "Beas River (via water diverted from Pandoh Dam)."},
+        {id: 532, qHi: "हिमाचल प्रदेश में 'फलों और सब्जियों में कीट निगरानी' के लिए बागवानी विभाग किस पर्यावरण-अनुकूल जाल का उपयोग बढ़ावा देता है?", aHi: "फेरोमोन ट्रैप (Pheromone Traps) और येलो स्टिकी ट्रैप।", qEn: "Which eco-friendly traps does the HP Horticulture Dept promote for monitoring fruit and vegetable pests?", aEn: "Pheromone Traps and Yellow Sticky Traps."},
+        {id: 533, qHi: "हिमाचल प्रदेश में जैविक और प्राकृतिक खेती उत्पादों के प्रमाणीकरण के लिए कौन सी राज्य एजेंसी कार्यरत है?", aHi: "हिमाचल प्रदेश राज्य बीज एवं जैविक प्रमाणन एजेंसी (HPSBOCA)।", qEn: "Which state agency certifies organic and natural farming produce in Himachal Pradesh?", aEn: "HP State Seed and Organic Certification Agency (HPSBOCA)."},
+        {id: 534, qHi: "हिमाचल प्रदेश की कितनी कृषि उपज मंडियों (APMCs) को राष्ट्रीय कृषि बाजार 'ई-नाम' (e-NAM) पोर्टल से जोड़ा गया है?", aHi: "राज्य की प्रमुख 38+ मंडियों को (जैसे सोलन, शिमला, परवाणू, कुल्लू, कांगड़ा)।", qEn: "How many agricultural markets (APMCs) in Himachal Pradesh are integrated with the national 'e-NAM' portal?", aEn: "Over 38 major markets (including Solan, Shimla, Parwanoo, Kullu, Kangra)."},
+        {id: 535, qHi: "हिमाचल प्रदेश में कृषि विपणन को विनियमित करने वाला शीर्ष राज्य बोर्ड कौन सा है?", aHi: "हिमाचल प्रदेश राज्य कृषि विपणन बोर्ड (HPSAMB - 1970 में स्थापित)।", qEn: "Which is the apex state board regulating agricultural marketing in Himachal Pradesh?", aEn: "HP State Agricultural Marketing Board (HPSAMB - established in 1970)."},
+        {id: 536, qHi: "1962 में मंडी जिले की बल्ह घाटी में किस देश के सहयोग से पहली बड़ी कृषि विकास परियोजना शुरू की गई थी?", aHi: "पश्चिम जर्मनी (Indo-German Agricultural Project)।", qEn: "With which country's collaboration was the first major agricultural project launched in Balh Valley (Mandi) in 1962?", aEn: "West Germany (Indo-German Agricultural Project)."},
+        {id: 537, qHi: "सेब और समशीतोष्ण फलों के लिए नियंत्रित वातावरण भंडारण (CA Stores) बनाने का मुख्य लाभ क्या है?", aHi: "ऑक्सीजन और तापमान नियंत्रित कर फलों को 6 से 8 महीने तक ताजा रखना।", qEn: "What is the primary benefit of building Controlled Atmosphere (CA) Stores for apples and temperate fruits?", aEn: "Keeping fruits fresh for 6 to 8 months by regulating oxygen and temperature."},
+        {id: 538, qHi: "पहाड़ी ढलानों पर मृदा अपरदन (Soil Erosion) रोकने के लिए हिमाचल में कौन सी पारंपरिक कृषि पद्धति अपनाई जाती है?", aHi: "समोच्च जुताई (Contour Ploughing) और सीढ़ीदार खेती (Terrace Farming)।", qEn: "Which traditional agricultural practice is used in Himachal to prevent soil erosion on steep hill slopes?", aEn: "Contour Ploughing and Terrace Farming."},
+        {id: 539, qHi: "ऊना और बिलासपुर जिलों में 'स्वान नदी' (Swan River) के तटीकरण (Channelization) से किस क्षेत्र को सबसे बड़ा लाभ हुआ है?", aHi: "कृषि भूमि संरक्षण और बाढ़ नियंत्रण (हजारों हेक्टेयर भूमि खेती योग्य बनी)।", qEn: "Which sector benefited the most from the channelization of the 'Swan River' in Una and Bilaspur?", aEn: "Agricultural land reclamation and flood control (reclaiming thousands of hectares for farming)."},
+        {id: 540, qHi: "हिमाचल प्रदेश के लाहौल-स्पीति और किन्नौर में हिमनद के पिघले पानी को खेतों तक लाने वाली पारंपरिक नहरों को क्या कहते हैं?", aHi: "कूहल (Kuhls)।", qEn: "What are the traditional gravity-flow channels carrying glacial snowmelt to fields in Lahaul-Spiti and Kinnaur called?", aEn: "Kuhls."},
+        {id: 541, qHi: "हिमाचल प्रदेश में 'कूहल' सिंचाई प्रणाली के तहत सर्वाधिक सिंचित क्षेत्र किस जिले में है?", aHi: "कांगड़ा जिले में।", qEn: "Which district in Himachal Pradesh has the largest irrigated area under the 'Kuhl' irrigation system?", aEn: "Kangra district."},
+        {id: 542, qHi: "ऊना जिले में सिंचाई के लिए भूजल (Groundwater / Tube wells) का उपयोग राज्य में सर्वाधिक क्यों है?", aHi: "क्योंकि ऊना की समतल जलोढ़ घाटी (जस्वां दून) में जल स्तर ऊँचा है।", qEn: "Why is groundwater (tube well) irrigation highest in Una district of HP?", aEn: "Because Una's flat alluvial valley (Jaswan Dun) has a high water table."},
+        {id: 543, qHi: "हिमाचल प्रदेश में मत्स्य पालन (Fisheries) को बढ़ावा देने के लिए 'नीली क्रांति' के तहत किन जलाशयों का उपयोग हो रहा है?", aHi: "गोबिंद सागर, पोंग बांध, चमेरा और रणजीत सागर जलाशय।", qEn: "Which reservoirs in HP are utilized under the Blue Revolution to boost fisheries output?", aEn: "Gobind Sagar, Pong Dam, Chamera, and Ranjit Sagar reservoirs."},
+        {id: 544, qHi: "हिमाचल प्रदेश के निचले जिलों (ऊना, कांगड़ा, हमीरपुर) में किस तिलहन फसल (Oilseed) की सर्वाधिक खेती होती है?", aHi: "सरसों और तोरिया (Mustard and Toria)।", qEn: "Which oilseed crop is most widely cultivated in the lower districts (Una, Kangra, Hamirpur) of HP?", aEn: "Mustard and Toria."},
+        {id: 545, qHi: "हिमाचल प्रदेश में राज्य द्वारा संचालित प्रमुख कुक्कुट (Poultry) प्रजनन फार्म कहाँ स्थित हैं?", aHi: "कमांद (मंडी), नाहन (सिरमौर) और सुंदरनगर में।", qEn: "Where are the major state-run Poultry breeding farms located in Himachal Pradesh?", aEn: "At Kamand (Mandi), Nahan (Sirmaur), and Sundernagar."},
+        {id: 546, qHi: "हिमाचल प्रदेश में बागवानी और शहद उत्पादन बढ़ाने के लिए कौन सी प्रमुख राज्य योजना चल रही है?", aHi: "मुख्यमंत्री मधु विकास योजना (80% सब्सिडी)।", qEn: "Which flagship state scheme is running in HP to boost honey production alongside horticulture?", aEn: "Mukhya Mantri Madhu Vikas Yojana (80% subsidy)."},
+        {id: 547, qHi: "बिलासपुर जिले के देवली मत्स्य फार्म में 'मिरर कार्प' मछली का प्रजनन किस खड्ड के पानी से होता है?", aHi: "अली खड्ड (Ali Khad)।", qEn: "Mirror Carp breeding at Deoli fish farm in Bilaspur uses water from which stream?", aEn: "Ali Khad."},
+        {id: 548, qHi: "कांगड़ा जिले में स्थित 'कंदबाड़ी' (Kandbari) प्रजनन केंद्र किसके लिए प्रसिद्ध है?", aHi: "अंगोरा खरगोश (Angora Rabbit) प्रजनन और ऊन उत्पादन के लिए।", qEn: "The 'Kandbari' breeding center in Kangra district is famous for?", aEn: "Angora Rabbit breeding and wool production."},
+        {id: 549, qHi: "हिमाचल प्रदेश में 'मंडी शिवरात्रि' के दौरान किस पारंपरिक पशु एवं कृषि मेले का आयोजन होता है?", aHi: "राज्य स्तरीय कृषि एवं पशुधन प्रदर्शनी (मंडी)।", qEn: "Which traditional livestock and agricultural fair is organized during Mandi Shivratri?", aEn: "State-level Agriculture & Livestock Exhibition (Mandi)."},
+        {id: 550, qHi: "बिलासपुर का प्रसिद्ध 'नलवाड़ी मेला' (Nalwari Fair) 1889 में किस अंग्रेज अधिकारी द्वारा शुरू किया गया था?", aHi: "डब्ल्यू. गोल्डस्टीन (W. Goldstein - मुख्यतः बैलों के व्यापार के लिए)।", qEn: "Who started the famous 'Nalwari Fair' of Bilaspur in 1889?", aEn: "W. Goldstein (primarily for cattle/bullock trade)."},
+        {id: 551, qHi: "रामपुर बुशहर का अंतरराष्ट्रीय 'लवी मेला' (Lavi Fair) मुख्य रूप से किस व्यापार के लिए प्रसिद्ध है?", aHi: "ऊनी वस्त्र, सूखे मेवे (चिलगोजा) और चामुर्थी घोड़ों के व्यापार के लिए।", qEn: "The international 'Lavi Fair' of Rampur Bushahr is primarily famous for the trade of?", aEn: "Woolens, dry fruits (Chilgoza), and Chamurthi horses."},
+        {id: 552, qHi: "'चामुर्थी' (Chamurthi) घोड़े की नस्ल, जिसे 'हिमालय का जहाज' कहा जाता है, किस क्षेत्र की मूल निवासी है?", aHi: "स्पीति घाटी (लाहौल-स्पीति)।", qEn: "The 'Chamurthi' horse breed, called the 'Ship of the Himalayas', is native to which region?", aEn: "Spiti Valley (Lahaul-Spiti)."},
+        {id: 553, qHi: "भारत में पहली बार 'हींग' (Asafoetida) की व्यावसायिक खेती किस राज्य में शुरू की गई?", aHi: "हिमाचल प्रदेश (लाहौल-स्पीति के क्वारिंग गाँव में, 2020 में)।", qEn: "In which state of India was commercial cultivation of 'Heeng' (Asafoetida) first introduced?", aEn: "Himachal Pradesh (at Kwaring village in Lahaul-Spiti, in 2020)."},
+        {id: 554, qHi: "CSIR-हिमालय जैवसंपदा प्रौद्योगिकी संस्थान (IHBT) हिमाचल प्रदेश में कहाँ स्थित है?", aHi: "पालमपुर (कांगड़ा) में।", qEn: "Where is the CSIR-Institute of Himalayan Bioresource Technology (IHBT) located in HP?", aEn: "In Palampur (Kangra)."},
+        {id: 555, qHi: "पालमपुर स्थित CSIR-IHBT ने हिमाचल में किन नई उच्च-मूल्य फसलों की खेती को सफल बनाया है?", aHi: "हींग (Asafoetida), केसर (Saffron), मॉन्क फ्रूट (Monk Fruit) और ट्यूलिप गार्डन।", qEn: "Which new high-value crops have been successfully introduced in HP by CSIR-IHBT Palampur?", aEn: "Asafoetida (Heeng), Saffron, Monk Fruit, and Tulip cultivation."},
+        {id: 556, qHi: "'मॉन्क फ्रूट' (Monk Fruit), जो चीनी से 300 गुना मीठा प्राकृतिक स्वीटनर है, का पहला फील्ड ट्रायल भारत में कहाँ हुआ?", aHi: "कुल्लू (हिमाचल प्रदेश) में।", qEn: "Where in India was the first field trial of 'Monk Fruit' (a natural sweetener 300x sweeter than sugar) conducted?", aEn: "In Kullu (Himachal Pradesh)."},
+        {id: 557, qHi: "हिमाचल प्रदेश में 'बाजार हस्तक्षेप योजना' (MIS - Market Intervention Scheme) किसके लिए लागू की जाती है?", aHi: "खराब मौसम या बाजार में दाम गिरने पर बागवानों से सेब, आम और किन्नू न्यूनतम समर्थन मूल्य पर खरीदने के लिए।", qEn: "For whom is the 'Market Intervention Scheme' (MIS) implemented in Himachal Pradesh?", aEn: "To procure apples, mangoes, and kinnow from orchardists at support prices during market gluts."},
+        {id: 558, qHi: "हिमाचल प्रदेश में 'यूनिवर्सल कार्टन' (Universal Carton) प्रणाली में एक पेटी सेब का अधिकतम वजन कितना निर्धारित है?", aHi: "20 किलोग्राम (नेट वजन)।", qEn: "What is the maximum net weight of apples fixed per box under the 'Universal Carton' system in HP?", aEn: "20 Kilograms (Net weight)."},
+        {id: 559, qHi: "हिमाचल प्रदेश में अदरक और हल्दी के प्रसंस्करण (Processing) और विपणन के लिए किस जिले में स्पाइस पार्क / क्लस्टर विकसित किया गया है?", aHi: "सिरमौर और हमीरपुर जिलों में।", qEn: "In which districts of HP have spice processing clusters for ginger and turmeric been developed?", aEn: "Sirmaur and Hamirpur districts."},
+        {id: 560, qHi: "हिमाचल प्रदेश में 'केसर और हींग मिशन' (Saffron & Heeng Mission) के तहत किन जिलों पर विशेष ध्यान केंद्रित किया गया है?", aHi: "लाहौल-स्पीति, किन्नौर और चंबा के उच्च पर्वतीय क्षेत्रों पर।", qEn: "Which districts of HP are prioritized under the 'Saffron & Heeng Mission'?", aEn: "High-altitude regions of Lahaul-Spiti, Kinnaur, and Chamba."},
+        {id: 561, qHi: "हिमाचल प्रदेश के किस जिले को 'टमाटर उत्पादन' (Off-season Tomato) में अग्रणी माना जाता है?", aHi: "सोलन जिला (विशेषकर सोलन की 'हिमसोना' और 'रॉकी' किस्में)।", qEn: "Which district of Himachal Pradesh is the leading producer of off-season Tomatoes?", aEn: "Solan district (famous for 'Himsona' variety)."},
+        {id: 562, qHi: "हिमाचल प्रदेश में 'काला जीरा' (Kala Jeera) और 'चिलगोजा' की कटाई किस मौसम में की जाती है?", aHi: "सितंबर-अक्टूबर (शरद ऋतु की शुरुआत में)।", qEn: "In which season are 'Kala Jeera' and 'Chilgoza' harvested in Kinnaur and Lahaul-Spiti?", aEn: "September–October (early autumn)."},
+        {id: 563, qHi: "कांगड़ा जिले में 'चाय बागानों' को बचाने के लिए राज्य सरकार ने किस भूमि सुधार अधिनियम के तहत विशेष छूट दी है?", aHi: "हिमाचल प्रदेश जोत सीमा अधिनियम 1972 (HP Ceiling on Land Holdings Act) के तहत।", qEn: "Under which land reform act are Kangra Tea Estates granted special exemption from land ceiling limits in HP?", aEn: "HP Ceiling on Land Holdings Act 1972."},
+        {id: 564, qHi: "हिमाचल प्रदेश में 'मशरूम कम्पोस्ट' (Mushroom Compost) तैयार करने के लिए आधुनिक इकाइयाँ कहाँ स्थापित हैं?", aHi: "सोलन (चंबाघाट) और पालमपुर (कांगड़ा) में।", qEn: "Where are modern units for preparing pasteurized 'Mushroom Compost' located in HP?", aEn: "Solan (Chambaghat) and Palampur (Kangra)."},
+        {id: 565, qHi: "हिमाचल प्रदेश में 'राष्ट्रीय कृषि विकास योजना' (RKVY) का क्रियान्वयन किस विभाग द्वारा किया जाता है?", aHi: "हिमाचल प्रदेश कृषि एवं बागवानी विभाग द्वारा (90:10 केंद्र-राज्य अनुपात में)।", qEn: "Which department implements the Rashtriya Krishi Vikas Yojana (RKVY) in HP (on 90:10 funding ratio)?", aEn: "HP Department of Agriculture and Horticulture."},
+        {id: 566, qHi: "हिमाचल प्रदेश में 'प्रधानमंत्री किसान सम्मान निधि' (PM-KISAN) के तहत लगभग कितने लाख किसान परिवार लाभान्वित हो रहे हैं?", aHi: "लगभग 9 से 9.5 लाख किसान परिवार।", qEn: "Approximately how many lakh farmer families in HP benefit from the PM-KISAN scheme?", aEn: "Approximately 9 to 9.5 lakh farmer families."},
+        {id: 567, qHi: "हिमाचल प्रदेश के किस जिले में 'काला जीरा' अनुसंधान एवं विकास केंद्र कार्यरत है?", aHi: "सांगला (किन्नौर)।", qEn: "In which district/place of HP is the Kala Jeera research and development station located?", aEn: "Sangla (Kinnaur)."},
+        {id: 568, qHi: "हिमाचल में खरीफ फसलों (मक्का, धान, अदरक) की बुवाई किस महीने में की जाती है?", aHi: "मई-जून (प्री-मानसून वर्षा के साथ)।", qEn: "In which months are Kharif crops (Maize, Paddy, Ginger) sown in Himachal Pradesh?", aEn: "May–June (with pre-monsoon showers)."},
+        {id: 569, qHi: "हिमाचल में रबी फसलों (गेहूं, जौ, मटर, सरसों) की बुवाई किस महीने में की जाती है?", aHi: "अक्टूबर-नवंबर में।", qEn: "In which months are Rabi crops (Wheat, Barley, Peas, Mustard) sown in Himachal Pradesh?", aEn: "October–November."},
+        {id: 570, qHi: "ऊना, कांगड़ा और सिरमौर की निचली घाटियों में जायद (Zaid) मौसम में कौन सी नकदी फसलें उगाई जाती हैं?", aHi: "तरबूज, खरबूजा, खीरा और बेमौसमी सब्जियाँ (मार्च से जून तक)।", qEn: "Which cash crops are grown during the Zaid season (March–June) in the lower valleys of Una, Kangra, and Sirmaur?", aEn: "Watermelon, muskmelon, cucumber, and off-season vegetables."},
+        {id: 571, qHi: "हिमाचल प्रदेश में जैविक खाद उत्पादन को बढ़ावा देने के लिए 'वर्मीकम्पोस्ट इकाई' (Vermicompost Unit) लगाने पर कितनी सब्सिडी दी जाती है?", aHi: "50 प्रतिशत तक सब्सिडी।", qEn: "How much subsidy is provided in HP for setting up a 'Vermicompost Unit' to promote organic manure?", aEn: "Up to 50 percent subsidy."},
+        {id: 572, qHi: "हिमाचल प्रदेश के किस जिले में 'कुल्लू नाशपाती' (Pear) और 'अनार' (Pomegranate) का सर्वाधिक उत्पादन होता है?", aHi: "कुल्लू और मंडी जिलों में।", qEn: "Which districts of HP lead in the production of Pear and Pomegranate?", aEn: "Kullu and Mandi districts."},
+        {id: 573, qHi: "हिमाचल प्रदेश में 'कीवी' (Kiwi) फल की व्यावसायिक खेती मुख्य रूप से किन जिलों में की जा रही है?", aHi: "सोलन, सिरमौर, कुल्लू और शिमला में।", qEn: "In which districts of HP is commercial cultivation of 'Kiwi' fruit primarily promoted?", aEn: "Solan, Sirmaur, Kullu, and Shimla."},
+        {id: 574, qHi: "हिमाचल प्रदेश में 'कृषक बकरी पालन योजना' का उद्देश्य क्या है?", aHi: "ग्रामीण युवाओं और किसानों को बकरी पालन के लिए 60% तक सब्सिडी देकर आय बढ़ाना।", qEn: "What is the objective of the 'Krishak Bakri Palan Yojana' in Himachal Pradesh?", aEn: "To boost rural income by providing up to 60% subsidy for goat rearing units."},
+        {id: 575, qHi: "भेड़ और बकरी पालकों के कल्याण के लिए हिमाचल प्रदेश में किस नाम से विशेष योजना शुरू की गई है?", aHi: "भेड़ पालक समृद्धि योजना।", qEn: "Which special scheme has been launched in HP for the welfare of sheep and goat rearers?", aEn: "Bhed Palak Samridhi Yojana."},
+        {id: 576, qHi: "गद्दी चरवाहों के मौसमी प्रवास (Seasonal migration) में ऊंचे अल्पाइन चरागाहों को स्थानीय भाषा में क्या कहा जाता है?", aHi: "धार या कंडा (Dhar / Kanda)।", qEn: "What are the high-altitude alpine pastures used by Gaddi shepherds during seasonal migration locally called?", aEn: "Dhar or Kanda."},
+        {id: 577, qHi: "हिमाचल प्रदेश में 'पशुधन बीमा योजना' के तहत प्रीमियम पर कितने प्रतिशत सब्सिडी दी जाती है?", aHi: "BPL/SC/ST पशुपालकों को 70% तक सब्सिडी।", qEn: "What percentage of subsidy is given on insurance premiums under the Livestock Insurance Scheme in HP?", aEn: "Up to 70% subsidy for BPL/SC/ST livestock owners."},
+        {id: 578, qHi: "मंडी जिले के सुंदरनगर में स्थित राज्य का प्रमुख पशु प्रजनन केंद्र किसके लिए प्रसिद्ध है?", aHi: "जर्सी और रेड सिंधी गायों के कृत्रिम गर्भाधान और सीमन बैंक के लिए।", qEn: "The state livestock breeding center at Sundernagar (Mandi) is famous for?", aEn: "Artificial insemination and Semen Bank for Jersey and Red Sindhi cattle."},
+        {id: 579, qHi: "हिमाचल प्रदेश में 'किसान कॉल सेंटर' (Kisan Call Centre) का टोल-फ्री नंबर क्या है?", aHi: "1800-180-1551।", qEn: "What is the toll-free number of the 'Kisan Call Centre' in Himachal Pradesh?", aEn: "1800-180-1551."},
+        {id: 580, qHi: "सोलन जिले के किस स्थान पर 'राष्ट्रीय खुम्ब (मशरूम) अनुसंधान केंद्र' स्थित है?", aHi: "चंबाघाट (Chambaghat), सोलन।", qEn: "At which place in Solan district is the 'National Mushroom Research Centre' (DMR) located?", aEn: "Chambaghat, Solan."},
+        {id: 581, qHi: "हिमाचल प्रदेश के किन जिलों को 'फलों की टोकरी' (Fruit Bowl of HP) कहा जाता है?", aHi: "शिमला और कुल्लू।", qEn: "Which districts of Himachal Pradesh are referred to as the 'Fruit Bowl of HP'?", aEn: "Shimla and Kullu."},
+        {id: 582, qHi: "सिरमौर जिले में स्थित 'धौलाकुआं' (Dhaulakuan) किस अनुसंधान केंद्र के लिए प्रसिद्ध है?", aHi: "क्षेत्रीय बागवानी एवं वानिकी अनुसंधान केंद्र (उपोष्णकटिबंधीय फल और अदरक अनुसंधान)।", qEn: "'Dhaulakuan' in Sirmaur district is famous for which research center?", aEn: "Regional Horticultural & Forestry Research Station (Subtropical fruits & ginger)."},
+        {id: 583, qHi: "किन्नौर जिले में स्थित 'शारबो' (Sharbo) अनुसंधान केंद्र किस फसल पर शोध करता है?", aHi: "शुष्क समशीतोष्ण फल (बादाम, अखरोट, चिलगोजा और सेब)।", qEn: "The 'Sharbo' research station in Kinnaur district conducts research on which crops?", aEn: "Dry temperate fruits (Almond, Walnut, Chilgoza, and Apple)."},
+        {id: 584, qHi: "लाहौल-स्पीति के 'कुकुमसेरी' (Kukumseri) में किस विश्वविद्यालय का क्षेत्रीय अनुसंधान केंद्र स्थित है?", aHi: "कृषि विश्वविद्यालय पालमपुर (CSKHPKV) का उच्च पर्वतीय कृषि अनुसंधान केंद्र।", qEn: "Which university's regional research station is located at 'Kukumseri' in Lahaul-Spiti?", aEn: "Highland Agricultural Research & Extension Centre of CSKHPKV Palampur."},
+        {id: 585, qHi: "कुल्लू के 'बजौरा' (Bajaura) में स्थित क्षेत्रीय बागवानी अनुसंधान केंद्र मुख्य रूप से किन फसलों पर कार्य करता है?", aHi: "सेब, नाशपाती, प्लम, अनार और समशीतोष्ण सब्जियों पर।", qEn: "The Regional Horticultural Research Station at 'Bajaura' (Kullu) primarily works on which crops?", aEn: "Apple, Pear, Plum, Pomegranate, and temperate vegetables."},
+        {id: 586, qHi: "उपोष्णकटिबंधीय फलों (आम, लीची, संतरा) पर शोध के लिए 'जाछ' (Jachh - नूरपुर) केंद्र किस जिले में है?", aHi: "कांगड़ा जिले में।", qEn: "In which district is the 'Jachh' (Nurpur) research station for subtropical fruits located?", aEn: "In Kangra district."},
+        {id: 587, qHi: "हिमाचल प्रदेश में 'मधुमक्खी पालन' (Beekeeping) के लिए कौन सी दो प्रमुख प्रजातियां पाली जाती हैं?", aHi: "एपिस सेराना इंडिका (भारतीय मधुमक्खी) और एपिस मेलिफेरा (यूरोपीय मधुमक्खी)।", qEn: "Which two main bee species are reared for Beekeeping in Himachal Pradesh?", aEn: "Apis cerana indica (Indian bee) and Apis mellifera (European bee)."},
+        {id: 588, qHi: "सेब के बागों में परागण (Pollination) बढ़ाने के लिए किस स्थान पर मधुमक्खी बक्से किराए पर देने की परंपरा विकसित हुई है?", aHi: "शिमला, कुल्लू और किन्नौर के सेब उत्पादक क्षेत्रों में।", qEn: "In which areas of HP has the practice of renting honeybee colonies for apple pollination developed?", aEn: "Apple-growing belts of Shimla, Kullu, and Kinnaur."},
+        {id: 589, qHi: "पहाड़ी क्षेत्रों में सिंचाई के लिए वर्षा जल संग्रहण (Rainwater Harvesting) तालाब बनाने की राज्य योजना कौन सी है?", aHi: "जल से कृषि को बल योजना (Jal Se Krishi Ko Bal Yojana)।", qEn: "Which state scheme supports building rainwater harvesting farm ponds in hilly areas?", aEn: "Jal Se Krishi Ko Bal Yojana."},
+        {id: 590, qHi: "राष्ट्रीय खाद्य सुरक्षा मिशन (NFSM) के तहत हिमाचल प्रदेश में किन प्रमुख फसलों की उत्पादकता बढ़ाने पर जोर है?", aHi: "गेहूं, धान, मक्का और दालें (Pulses)।", qEn: "Under the National Food Security Mission (NFSM), productivity of which crops is prioritized in HP?", aEn: "Wheat, Rice, Maize, and Pulses."},
+        {id: 591, qHi: "हिमाचल प्रदेश में कृषि और बागवानी उत्पादों के निर्यात को बढ़ावा देने के लिए किस संस्था का सहयोग लिया जाता है?", aHi: "एपीडा (APEDA - Agricultural and Processed Food Products Export Development Authority)।", qEn: "Which central authority's support is taken to boost agricultural and horticultural exports from HP?", aEn: "APEDA (Agricultural and Processed Food Products Export Development Authority)."},
+        {id: 592, qHi: "कांगड़ा चाय को 2023 में 'यूरोपीय संघ GI टैग' (EU GI Tag) मिलने से क्या सीधा लाभ हुआ है?", aHi: "यूरोपीय बाजारों में कांगड़ा चाय को बौद्धिक संपदा सुरक्षा और प्रीमियम निर्यात मूल्य प्राप्त हुआ है।", qEn: "What is the direct benefit of Kangra Tea receiving the 'European Union GI Tag' in 2023?", aEn: "Intellectual property protection and premium export pricing in European markets."},
+        {id: 593, qHi: "हिमाचल प्रदेश के प्रमुख GI टैग कृषि एवं खाद्य उत्पाद कौन से हैं?", aHi: "कांगड़ा चाय, काला जीरा, और चुली का तेल (बाकी प्रमुख GI हस्तशिल्प: कुल्लू शॉल, किन्नौरी शॉल, चंबा रुमाल, कांगड़ा पेंटिंग)।", qEn: "Which are the major agricultural/food GI-tagged products of Himachal Pradesh?", aEn: "Kangra Tea, Kala Jeera, and Chulli Oil (alongside crafts like Kullu/Kinnauri Shawl, Chamba Rumal, Kangra Painting)."},
+        {id: 594, qHi: "हिमाचल प्रदेश में 'कृषि जनगणना' (Agriculture Census) कितने वर्षों के अंतराल पर आयोजित की जाती है?", aHi: "हर 5 वर्ष में (Quinquennial)।", qEn: "At what interval is the Agriculture Census conducted in Himachal Pradesh?", aEn: "Every 5 years (Quinquennial)."},
+        {id: 595, qHi: "हिमाचल प्रदेश में 'पशुधन जनगणना' (Livestock Census) कितने वर्षों के अंतराल पर आयोजित की जाती है?", aHi: "हर 5 वर्ष में।", qEn: "At what interval is the Livestock Census conducted in Himachal Pradesh?", aEn: "Every 5 years."},
+        {id: 596, qHi: "HPMC के शीतगृहों (Cold Storages) और ग्रेडिंग-पैकिंग हाउस नेटवर्क का मुख्य केंद्र कहाँ है?", aHi: "परवाणू, गुम्मा, जरोल, पतलीकूहल और रोहड़ू में।", qEn: "Where are HPMC's major Cold Storages and Grading-Packing Houses located in HP?", aEn: "At Parwanoo, Gumma, Jarol, Patlikuhl, and Rohru."},
+        {id: 597, qHi: "सोलन जिले के किस स्थान पर 'खुम्ब (मशरूम) विकास परियोजना' के तहत स्पॉन (Spawn - मशरूम बीज) प्रयोगशाला स्थित है?", aHi: "सोलन और पालमपुर में।", qEn: "Where are the state's mushroom 'Spawn' (seed) laboratories located in Himachal Pradesh?", aEn: "In Solan and Palampur."},
+        {id: 598, qHi: "लाहौल-स्पीति के आलू उत्पादक किसानों की कौन सी सहकारी समिति बीज आलू के विपणन के लिए प्रसिद्ध है?", aHi: "लाहौल पोटैटो ग्रोअर्स कोऑपरेटिव मार्केटिंग सोसाइटी (LPS - 1966 में स्थापित)।", qEn: "Which cooperative society of Lahaul-Spiti potato farmers is famous for marketing seed potatoes?", aEn: "Lahaul Potato Growers Cooperative Marketing Society (LPS - established in 1966)."},
+        {id: 599, qHi: "हिमाचल प्रदेश के निचले जिलों में 'सब्जी नर्सरी' (Vegetable Nursery) और पॉलीहाउस में तापमान नियंत्रण क्यों महत्वपूर्ण है?", aHi: "ताकि सर्दियों में पाले (Frost) से बचाकर बेमौसमी सब्जियाँ (टमाटर, शिमला मिर्च) तैयार की जा सकें।", qEn: "Why is temperature control inside polyhouses critical in HP's hills?", aEn: "To protect crops from winter frost and produce high-value off-season vegetables (tomato, capsicum)."},
+        {id: 600, qHi: "हिमाचल प्रदेश की कृषि और बागवानी अर्थव्यवस्था के सतत विकास का मुख्य मंत्र क्या है?", aHi: "फसल विविधीकरण (Crop Diversification), प्राकृतिक खेती, उच्च घनत्व बागवानी और आधुनिक कोल्ड-चेन इंफ्रास्ट्रक्चर।", qEn: "What is the core mantra for the sustainable growth of HP's agriculture and horticulture economy?", aEn: "Crop Diversification, Natural Farming, High-Density Orchards, and modern Cold-Chain Infrastructure."}
     ];
 
     function renderOneLiners() {
@@ -646,20 +519,6 @@
     
     // Render everything directly on load
     document.addEventListener('DOMContentLoaded', () => {
-        if (typeof renderHeader === 'function') {
-            renderHeader({
-                title: 'Agri One Liners',
-                subtitle: 'Part 4 (451-600)',
-                iconClass: 'fa-solid fa-bolt',
-                link: '../', 
-                isQuizPage: false,
-                rootPath: '../../..' 
-            });
-        }
-        if (typeof renderFooter === 'function') {
-            renderFooter('../../..');
-        }
-        
         renderOneLiners();
     });
 
