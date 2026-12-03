@@ -1,0 +1,948 @@
+/**
+ * --------------------------------------------------------------------------
+ * HPGK CENTRAL MOCK SERIES ENGINE & REGISTRY
+ * Manages all exam mock series (Patwari, Police, HRTC, and future exams)
+ * from one single place!
+ * --------------------------------------------------------------------------
+ */
+
+(function() {
+    // =========================================================================
+    // 1. CENTRAL EXAM SERIES REGISTRY (Add/Edit Mocks & PYPs Here!)
+    // =========================================================================
+    const SERIES_REGISTRY = {
+        'hp-patwari-mock': {
+            headerTitle: 'Patwari Mock',
+            breadcrumbName: 'Patwari Series',
+            badgeText: 'HP Patwari Series',
+            heroTitle: 'HP Patwari Full Mock Test Series',
+            heroDesc: 'Elevate your exam readiness with strictly syllabus-aligned 120-question full-length mock tests and authentic official Previous Year Papers (PYPs).',
+            iconClass: 'fa-solid fa-file-signature',
+            thirdPill: { icon: 'fa-solid fa-calculator', text: '0.25 Penalty Mode' },
+            simulatorDesc: 'Real exam timer with 0.25 negative marking.',
+            faqSeriesName: 'HP Patwari Mock Series',
+            faqQ1Answer: '<strong>Yes.</strong> All mocks feature exactly 120 questions divided across Arithmetic, Hindi, English, and General Knowledge.',
+            faqQ2Answer: 'Our engine strictly simulates a <strong>0.25 negative marking</strong> penalty for every incorrect answer to help you practice time management.',
+            mocks: Array.from({ length: 12 }, (_, idx) => {
+                const num = idx + 1;
+                return {
+                    testId: `hpgkdata.patwari-mock-test-${num}`,
+                    title: `HP Patwari Full Mock Test ${num}`,
+                    qs: 120,
+                    mins: 120,
+                    pos: '+1',
+                    neg: '-0.25',
+                    isFree: num === 1
+                };
+            }),
+            pyps: [
+                { testId: 'hpgkdata.patwari-pyp-2019', title: 'HP Patwari 2019 Official Paper', qs: 100, mins: 120, pos: '+1', neg: '0', isFree: false },
+                { testId: 'hpgkdata.patwari-pyp-2016', title: 'HP Patwari 2016 Official Paper', qs: 100, mins: 120, pos: '+1', neg: '0', isFree: false },
+                { testId: 'hpgkdata.patwari-pyp-2015', title: 'HP Patwari 2015 Official Paper', qs: 100, mins: 120, pos: '+1', neg: '0', isFree: false },
+                { testId: 'hpgkdata.patwari-pyp-2013', title: 'HP Patwari 2013 Official Paper', qs: 100, mins: 120, pos: '+1', neg: '0', isFree: false },
+                { testId: 'hpgkdata.patwari-pyp-2011', title: 'HP Patwari 2011 Official Paper', qs: 100, mins: 120, pos: '+1', neg: '0', isFree: false }
+            ],
+            relatedSeries: [
+                { slug: 'hp-police-constable-mock', title: 'HP Police Constable', meta: '10 Mocks • 9 PYPs', icon: 'fa-solid fa-shield-halved', bg: 'rgba(37, 99, 235, 0.1)', color: 'var(--primary)' },
+                { slug: 'hp-hrtc-conductor-mock', title: 'HP HRTC Conductor', meta: '12 Mocks • 4 PYPs', icon: 'fa-solid fa-bus', bg: 'rgba(139, 92, 246, 0.1)', color: 'var(--accent)' }
+            ]
+        },
+
+        'hp-police-constable-mock': {
+            headerTitle: 'Police Mock',
+            breadcrumbName: 'Police Series',
+            badgeText: 'HP Police Series',
+            heroTitle: 'HP Police Constable Mock Test Series',
+            heroDesc: 'Elevate your exam readiness with strictly syllabus-aligned full-length mock tests and authentic official Previous Year Papers (PYPs).',
+            iconClass: 'fa-solid fa-shield-halved',
+            thirdPill: { icon: 'fa-solid fa-calculator', text: '0.25 Penalty Mode' },
+            simulatorDesc: 'Real exam timer with 0.25 negative marking.',
+            faqSeriesName: 'Police Constable Mock Series',
+            faqQ1Answer: '<strong>Yes.</strong> All mocks feature questions perfectly divided across General Knowledge, Hindi, English, Math & Science, and Reasoning.',
+            faqQ2Answer: 'Our engine strictly simulates a <strong>0.25 negative marking</strong> penalty for every incorrect answer to help you practice time management.',
+            mocks: Array.from({ length: 10 }, (_, idx) => {
+                const num = idx + 1;
+                return {
+                    testId: `hpgkdata.hp-police-constable-mock-test-${num}`,
+                    title: `HP Police Full Mock Test ${num}`,
+                    qs: 90,
+                    mins: 120,
+                    pos: '+1',
+                    neg: '-0.25',
+                    isFree: num === 1
+                };
+            }),
+            pyps: [
+                { testId: 'hpgkdata.hp-police-constable-previous-year-paper-15-june-2025', title: 'HP Police Official Paper (15 June 2025)', qs: 90, mins: 120, pos: '+1', neg: '-0.25', tag: 'NEW PATTERN', isFree: false },
+                { testId: 'hpgkdata.hp-police-constable-previous-year-paper-27-march-2022', title: 'HP Police Official Paper (27 March 2022)', qs: 80, mins: 60, pos: '+1', isFree: false },
+                { testId: 'hpgkdata.hp-police-constable-previous-year-paper-3-july-2022', title: 'HP Police Official Paper (3 July 2022)', qs: 80, mins: 60, pos: '+1', isFree: false },
+                { testId: 'hpgkdata.hp-police-constable-previous-year-paper-2021', title: 'HP Police Official Paper (2021)', qs: 80, mins: 60, pos: '+1', isFree: false },
+                { testId: 'hpgkdata.hp-police-constable-previous-year-paper-2019', title: 'HP Police Official Paper (2019)', qs: 80, mins: 60, pos: '+1', isFree: false },
+                { testId: 'hpgkdata.hp-police-constable-previous-year-paper-2018', title: 'HP Police Official Paper (2018)', qs: 80, mins: 60, pos: '+1', isFree: false },
+                { testId: 'hpgkdata.hp-police-constable-previous-year-paper-2017', title: 'HP Police Official Paper (2017)', qs: 80, mins: 60, pos: '+1', isFree: false },
+                { testId: 'hpgkdata.hp-police-constable-previous-year-paper-2016', title: 'HP Police Official Paper (2016)', qs: 80, mins: 60, pos: '+1', isFree: false },
+                { testId: 'hpgkdata.hp-police-constable-previous-year-paper-2015', title: 'HP Police Official Paper (2015)', qs: 80, mins: 60, pos: '+1', isFree: false }
+            ],
+            relatedSeries: [
+                { slug: 'hp-patwari-mock', title: 'HP Patwari', meta: '12 Mocks • 5 PYPs', icon: 'fa-solid fa-file-signature', bg: 'rgba(37, 99, 235, 0.1)', color: 'var(--primary)' },
+                { slug: 'hp-hrtc-conductor-mock', title: 'HP HRTC Conductor', meta: '12 Mocks • 4 PYPs', icon: 'fa-solid fa-bus', bg: 'rgba(139, 92, 246, 0.1)', color: 'var(--accent)' }
+            ]
+        },
+
+        'hp-hrtc-conductor-mock': {
+            headerTitle: 'HRTC Conductor Mock',
+            breadcrumbName: 'HRTC Conductor',
+            badgeText: 'HRTC Conductor Series',
+            heroTitle: 'HP HRTC Conductor Mock Test Series',
+            heroDesc: 'Elevate your exam readiness with strictly syllabus-aligned full-length mock tests and authentic official Previous Year Papers (PYPs).',
+            iconClass: 'fa-solid fa-bus',
+            thirdPill: { icon: 'fa-solid fa-bus', text: 'Latest Syllabus' },
+            simulatorDesc: 'Real exam timer with 100 Qs & zero negative marking.',
+            faqSeriesName: 'HRTC Conductor Mock Series',
+            faqQ1Answer: '<strong>Yes.</strong> All mocks feature questions covering General Knowledge, IT Tools, First Aid, Motor Vehicle Act, and English/Hindi grammar perfectly aligned with the latest pattern.',
+            faqQ2Answer: '<strong>No.</strong> There is no negative marking in the HRTC Conductor exam. You will be awarded 1 mark for each correct answer out of the 100 questions.',
+            mocks: Array.from({ length: 12 }, (_, idx) => {
+                const num = idx + 1;
+                return {
+                    testId: `hpgkdata.hp-hrtc-conductor-mock-test-${num}`,
+                    title: `HP HRTC Conductor Mock Test ${num}`,
+                    qs: 100,
+                    mins: 120,
+                    pos: '+1',
+                    isFree: num === 1
+                };
+            }),
+            pyps: [
+                { testId: 'hpgkdata.hp-hrtc-conductor-previous-year-paper-2023', title: 'HRTC Conductor 2023 Official Paper', qs: 100, mins: 120, pos: '+1', isFree: false },
+                { testId: 'hpgkdata.hp-hrtc-conductor-previous-year-paper-2020', title: 'HRTC Conductor 2020 Official Paper', qs: 170, mins: 120, pos: '+0.5', isFree: false },
+                { testId: 'hpgkdata.hp-hrtc-conductor-previous-year-paper-2017', title: 'HRTC Conductor 2017 Official Paper', qs: 85, mins: 90, pos: '+1', isFree: false },
+                { testId: 'hpgkdata.hp-hrtc-conductor-previous-year-paper-2014', title: 'HRTC Conductor 2014 Official Paper', qs: 80, mins: 90, pos: '+1', isFree: false }
+            ],
+            relatedSeries: [
+                { slug: 'hp-patwari-mock', title: 'HP Patwari', meta: '12 Mocks • 5 PYPs', icon: 'fa-solid fa-file-signature', bg: 'rgba(37, 99, 235, 0.1)', color: 'var(--primary)' },
+                { slug: 'hp-police-constable-mock', title: 'HP Police Constable', meta: '10 Mocks • 9 PYPs', icon: 'fa-solid fa-shield-halved', bg: 'rgba(16, 185, 129, 0.1)', color: 'var(--success)' }
+            ]
+        }
+    };
+
+    window.HPGK_SERIES_REGISTRY = SERIES_REGISTRY;
+
+    // =========================================================================
+    // 1.5 AUTO-INJECT SHARED STYLES (Fallback if mock-series.css is missing)
+    // =========================================================================
+    function ensureSeriesStyles() {
+        if (document.getElementById('hpgk-mock-series-inline-css')) return;
+        const styleEl = document.createElement('style');
+        styleEl.id = 'hpgk-mock-series-inline-css';
+        styleEl.textContent = `
+            :root {
+                --site-width: 1100px;
+                --bg-gradient:
+                    radial-gradient(ellipse 80% 45% at 50% -10%, rgba(37, 99, 235, 0.14), transparent 70%),
+                    linear-gradient(135deg, #f8fafc 0%, #eff6ff 50%, #f5f3ff 100%);
+                --card-bg: rgba(255, 255, 255, 0.94);
+                --card-bg-soft: rgba(255, 255, 255, 0.78);
+                --card-border: rgba(15, 23, 42, 0.08);
+                --card-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.9);
+                --input-bg: rgba(241, 245, 249, 0.85);
+                --glass-shadow: 0 1px 3px rgba(15, 23, 42, 0.04), 0 8px 24px -6px rgba(15, 23, 42, 0.06);
+                --primary: #2563eb;
+                --primary-light: rgba(37, 99, 235, 0.09);
+                --primary-dark: #1e40af;
+                --accent: #7c3aed;
+                --accent-light: rgba(124, 58, 237, 0.1);
+                --warning: #b45309;
+                --success: #059669;
+                --danger: #dc2626;
+                --text-main: #0f172a;
+                --text-body: #334155;
+                --text-sec: #475569;
+                --radius-md: 10px;
+                --radius-lg: 14px;
+                --radius-xl: 18px;
+            }
+            [data-theme="dark"] {
+                --bg-gradient:
+                    radial-gradient(ellipse 80% 45% at 50% -10%, rgba(59, 130, 246, 0.2), transparent 70%),
+                    linear-gradient(135deg, #090d1a 0%, #0f172a 50%, #111827 100%);
+                --card-bg: rgba(30, 41, 59, 0.88);
+                --card-bg-soft: rgba(30, 41, 59, 0.62);
+                --card-border: rgba(255, 255, 255, 0.09);
+                --card-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+                --input-bg: rgba(15, 23, 42, 0.55);
+                --glass-shadow: 0 2px 6px rgba(0, 0, 0, 0.25), 0 10px 24px -8px rgba(0, 0, 0, 0.4);
+                --primary: #60a5fa;
+                --primary-light: rgba(96, 165, 250, 0.15);
+                --primary-dark: #bfdbfe;
+                --accent: #a78bfa;
+                --accent-light: rgba(167, 139, 250, 0.15);
+                --warning: #fbbf24;
+                --success: #34d399;
+                --danger: #f87171;
+                --text-main: #f8fafc;
+                --text-body: #cbd5e1;
+                --text-sec: #94a3b8;
+            }
+            body { background: var(--bg-gradient); font-family: 'Inter', sans-serif; margin: 0; min-height: 100vh; display: flex; flex-direction: column; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+            main { flex: 1; width: 100%; padding: 8px 15px 32px 15px; box-sizing: border-box; max-width: var(--site-width); margin: 0 auto; display: flex; flex-direction: column; gap: 12px; }
+            .soft-glass { background: var(--card-bg); border: 1px solid var(--card-border); box-shadow: var(--card-highlight), var(--glass-shadow); }
+            .top-meta-bar { display: flex; justify-content: space-between; align-items: center; width: 100%; margin: 0 auto; padding: 0; flex-wrap: nowrap; gap: 8px; box-sizing: border-box; }
+            .breadcrumb-nav { margin: 0; flex-shrink: 1; display: flex; align-items: center; height: 22px; overflow-x: auto; scrollbar-width: none; }
+            .breadcrumb-nav::-webkit-scrollbar { display: none; }
+            .breadcrumb-list { list-style: none; padding: 0 10px; margin: 0; display: flex; flex-wrap: nowrap; align-items: center; gap: 4px; background: var(--card-bg-soft); border-radius: 999px; border: 1px solid var(--card-border); box-shadow: 0 1px 2px rgba(0,0,0,0.04); height: 100%; box-sizing: border-box; }
+            .breadcrumb-item { font-size: 0.62rem; font-weight: 600; color: var(--text-sec); display: flex; align-items: center; white-space: nowrap; height: 100%; }
+            .breadcrumb-item a { color: var(--text-sec); text-decoration: none; transition: color 0.2s; display: flex; align-items: center; gap: 4px; }
+            .breadcrumb-item a:hover { color: var(--primary); }
+            .breadcrumb-item.active { color: var(--primary); pointer-events: none; font-weight: 700; }
+            .breadcrumb-separator { font-size: 0.52rem; color: var(--text-sec); opacity: 0.6; margin: 0 2px; }
+            .hero-badge { display: inline-flex; align-items: center; justify-content: center; height: 22px; background: var(--primary-light); color: var(--primary); padding: 0 10px; border-radius: 999px; font-size: 0.62rem; font-weight: 800; text-transform: uppercase; margin: 0; border: 1px solid rgba(37, 99, 235, 0.22); letter-spacing: 0.4px; white-space: nowrap; flex-shrink: 0; box-sizing: border-box; }
+            .hero-glass-card { background: var(--card-bg-soft) !important; border-radius: var(--radius-xl); padding: 16px 16px; text-align: center; position: relative; overflow: hidden; display: flex; flex-direction: column; align-items: center; gap: 10px; border: 1px solid var(--card-border); box-shadow: var(--card-highlight), var(--glass-shadow); }
+            .hero-title-wrap { max-width: 800px; }
+            .hero-title { font-size: 26px !important; font-weight: 800; margin: 0 0 5px 0; line-height: 1.25; letter-spacing: -0.5px; background: linear-gradient(135deg, var(--text-main) 15%, var(--primary) 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; color: var(--primary); }
+            .hero-desc { font-size: 13.5px; color: var(--text-sec); margin: 0 auto; line-height: 1.45; font-weight: 500; max-width: 700px; }
+            .hero-stats-row { display: flex; align-items: center; justify-content: center; gap: 6px; flex-wrap: wrap; width: 100%; max-width: 780px; }
+            .stat-pill { background: var(--input-bg); border: 1px solid var(--card-border); padding: 4px 10px; border-radius: 20px; font-size: 0.68rem; font-weight: 700; color: var(--text-main); display: flex; align-items: center; gap: 5px; }
+            .stat-pill i { color: var(--primary); font-size: 0.75rem; }
+            .trust-pillars { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 6px; width: 100%; max-width: 900px; }
+            .trust-pillar-card { border-radius: var(--radius-md); padding: 6px 10px; display: flex; align-items: center; gap: 8px; text-align: left; border: 1px solid var(--card-border); }
+            .trust-pillar-icon { background: var(--input-bg); color: var(--primary); width: 28px; height: 28px; border-radius: 6px; display: flex; align-items: center; justify-content: center; font-size: 0.8rem; flex-shrink: 0; border: 1px solid var(--card-border); }
+            .trust-pillar-text { display: flex; flex-direction: column; gap: 1px; }
+            .trust-pillar-title { margin: 0; font-size: 0.74rem; font-weight: 800; color: var(--text-main); }
+            .trust-pillar-text p { margin: 0; font-size: 0.65rem; color: var(--text-sec); line-height: 1.25; font-weight: 500; }
+            .section-glass-panel { border-radius: var(--radius-xl); padding: 14px 16px; display: flex; flex-direction: column; gap: 10px; border: 1px solid var(--card-border); }
+            .section-header-box { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; border-bottom: 1px solid var(--card-border); padding-bottom: 8px; }
+            .section-title-group h2 { margin: 0 0 2px 0; font-size: 1.02rem; font-weight: 800; color: var(--text-main); display: flex; align-items: center; gap: 8px; }
+            .section-title-group p { margin: 0; font-size: 0.72rem; color: var(--text-sec); font-weight: 500; }
+            .toggle-container { display: flex; gap: 4px; background: var(--input-bg); padding: 3px; border-radius: 30px; border: 1px solid var(--card-border); }
+            .toggle-btn { background: transparent; border: none; padding: 5px 12px; font-size: 0.75rem; font-weight: 800; color: #1e293b; cursor: pointer; transition: all 0.2s ease; display: flex; align-items: center; gap: 6px; border-radius: 20px; font-family: 'Inter', sans-serif; }
+            [data-theme="dark"] .toggle-btn { color: #f8fafc; }
+            .t-count { font-size: 0.62rem; background: #cbd5e1; color: #0f172a; padding: 2px 6px; border-radius: 12px; font-weight: 800; }
+            [data-theme="dark"] .t-count { background: #475569; color: #f8fafc; }
+            .toggle-btn.active { background: #1d4ed8; color: #ffffff; box-shadow: 0 4px 10px rgba(29, 78, 216, 0.25); }
+            .toggle-btn.active .t-count { background: #ffffff; color: #1e40af; }
+            .tab-content { display: none; }
+            .tab-content.active { display: block; animation: fadeIn 0.3s ease; }
+            @keyframes fadeIn { from { opacity: 0; transform: translateY(3px); } to { opacity: 1; transform: translateY(0); } }
+            .test-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-top: 2px; }
+            .test-card { display: flex; align-items: center; justify-content: space-between; padding: 8px 12px; border-radius: var(--radius-lg); transition: border-color 0.2s ease, box-shadow 0.2s ease; border: 1px solid var(--card-border); }
+            .test-card:hover { border-color: rgba(37, 99, 235, 0.5); box-shadow: 0 6px 16px rgba(37, 99, 235, 0.08); }
+            [data-theme="dark"] .test-card:hover { border-color: rgba(96, 165, 250, 0.5); box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4); }
+            .tc-left { display: flex; align-items: center; gap: 8px; flex: 1; }
+            .tc-icon { width: 34px; height: 38px; background: var(--input-bg); color: var(--text-main); border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; font-size: 0.95rem; flex-shrink: 0; border: 1px solid var(--card-border); }
+            .tc-info { display: flex; flex-direction: column; gap: 1px; }
+            .tc-info h3 { margin: 0; font-size: 0.94rem; color: var(--text-main); font-weight: 800; line-height: 1.2; }
+            .tc-meta { font-size: 0.64rem; color: var(--text-sec); font-weight: 600; display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
+            .tc-badges { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; margin-top: 1px; }
+            .tc-badge-common { display: inline-flex; align-items: center; justify-content: center; gap: 3px; font-size: 0.54rem; font-weight: 800; padding: 2px 5px; border-radius: 4px; border: 1px solid var(--card-border); letter-spacing: 0.2px; text-transform: uppercase; background: var(--input-bg); color: var(--text-sec); }
+            .pro-badge { background: rgba(109, 40, 217, 0.12); color: #6d28d9; border-color: transparent; }
+            [data-theme="dark"] .pro-badge { background: rgba(167, 139, 250, 0.15); color: #c4b5fd; }
+            .free-badge { background: rgba(21, 128, 61, 0.12); color: #15803d; border-color: transparent; }
+            [data-theme="dark"] .free-badge { background: rgba(34, 197, 94, 0.15); color: #4ade80; }
+            .free-badge.unlocked { background: var(--primary-light); color: var(--primary); }
+            .mark-positive { color: #15803d; font-weight: 700; }
+            .mark-negative { color: #b91c1c; font-weight: 700; }
+            [data-theme="dark"] .mark-positive { color: #4ade80; }
+            [data-theme="dark"] .mark-negative { color: #f87171; }
+            .tc-action-box { display: flex; align-items: center; gap: 5px; flex-shrink: 0; }
+            .btn-action { padding: 6px 12px; border-radius: 8px; font-size: 0.7rem; font-weight: 800; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; gap: 5px; border: 1px solid transparent; cursor: pointer; font-family: 'Inter', sans-serif; white-space: nowrap; flex-shrink: 0; transition: border-color 0.2s ease, background-color 0.2s ease; }
+            .btn-free { background: #15803d; color: #ffffff; }
+            .btn-free:hover { background: #166534; box-shadow: 0 4px 10px rgba(21, 128, 61, 0.3); }
+            [data-theme="dark"] .btn-free { background: #16a34a; color: #ffffff; }
+            .btn-pro { background: var(--text-main); color: #ffffff; border: none; }
+            .btn-pro:hover { opacity: 0.88; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15); }
+            [data-theme="dark"] .btn-pro { background: #ffffff; color: #0f172a; }
+            [data-theme="dark"] .btn-pro:hover { background: #f8fafc; box-shadow: 0 4px 10px rgba(255, 255, 255, 0.15); }
+            .btn-summary { background: var(--input-bg); color: var(--primary); border: 1px solid var(--primary); font-weight: 800; }
+            .btn-summary:hover { background: var(--primary); color: #ffffff; }
+            .btn-reattempt { background: rgba(239, 68, 68, 0.1); color: #dc2626; border: 1px solid rgba(239, 68, 68, 0.3); padding: 5px 8px; }
+            .btn-reattempt:hover { background: #dc2626; color: #ffffff; border-color: #dc2626; }
+            .btn-upgrade { background: var(--primary); color: #ffffff; border: none; box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25); }
+            .btn-upgrade:hover { opacity: 0.9; }
+            @keyframes cardPassShimmer { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }
+            .test-card.is-syncing .btn-pro, .test-card.is-syncing .pro-badge { color: transparent !important; border-color: transparent !important; background: linear-gradient(90deg, rgba(148, 163, 184, 0.22) 25%, rgba(148, 163, 184, 0.42) 50%, rgba(148, 163, 184, 0.22) 75%) !important; background-size: 200% 100% !important; animation: cardPassShimmer 1.3s infinite linear !important; pointer-events: none; box-shadow: none !important; user-select: none; }
+            [data-theme="dark"] .test-card.is-syncing .btn-pro, [data-theme="dark"] .test-card.is-syncing .pro-badge { background: linear-gradient(90deg, rgba(71, 85, 105, 0.38) 25%, rgba(100, 116, 139, 0.65) 50%, rgba(71, 85, 105, 0.38) 75%) !important; background-size: 200% 100% !important; }
+            .test-card.is-syncing .tc-icon i { opacity: 0.45; }
+            .cross-link-card { text-decoration: none; display: flex; align-items: center; gap: 10px; padding: 8px 10px; border-radius: var(--radius-md); transition: border-color 0.2s ease, box-shadow 0.2s ease; border: 1px solid var(--card-border); }
+            .cross-link-card:hover { border-color: rgba(37, 99, 235, 0.5); box-shadow: 0 4px 12px rgba(37, 99, 235, 0.1); }
+            .cross-link-card .fa-arrow-right { transition: transform 0.2s ease; }
+            .cross-link-card:hover .fa-arrow-right { transform: translateX(3px); }
+            .faq-grid { display: grid; grid-template-columns: 1fr; gap: 8px; }
+            @media (min-width: 680px) { .faq-grid { grid-template-columns: repeat(2, 1fr); } }
+            .faq-item { border-radius: var(--radius-lg); padding: 10px 12px; border: 1px solid var(--card-border); }
+            .faq-q { font-size: 0.8rem; font-weight: 800; color: var(--text-main); margin-bottom: 3px; display: flex; align-items: flex-start; gap: 6px; line-height: 1.3; }
+            .faq-a { font-size: 0.74rem; color: var(--text-sec); line-height: 1.4; margin: 0 0 0 2px; font-weight: 500; }
+            .faq-a strong { color: var(--text-main); font-weight: 700; }
+            .modal-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(15, 23, 42, 0.7); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); z-index: 9999; display: none; align-items: center; justify-content: center; padding: 15px; box-sizing: border-box; }
+            .modal-box { width: 100%; max-width: 380px; padding: 22px 18px; text-align: center; border-radius: var(--radius-xl); position: relative; border: 1px solid var(--card-border); box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3); }
+            .modal-close { position: absolute; top: 12px; right: 15px; background: transparent; border: none; font-size: 1.2rem; cursor: pointer; color: var(--text-sec); transition: color 0.2s; }
+            .modal-close:hover { color: var(--text-main); }
+            .modal-icon { font-size: 2.2rem; margin-bottom: 8px; }
+            .modal-title { margin: 0 0 5px 0; font-size: 1.1rem; font-weight: 800; color: var(--text-main); }
+            .modal-desc { font-size: 0.78rem; color: var(--text-sec); margin-bottom: 16px; line-height: 1.4; font-weight: 500; }
+            .modern-google-btn { background: var(--input-bg); color: var(--text-main); border: 1px solid var(--card-border); padding: 9px 14px; border-radius: 30px; font-size: 0.82rem; font-weight: 700; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 8px; font-family: 'Inter', sans-serif; width: 100%; transition: background 0.2s; }
+            .modern-google-btn:hover { background: var(--card-border); }
+            @media (max-width: 820px) { .test-list { grid-template-columns: 1fr; } }
+            @media (max-width: 600px) {
+                main { padding: 8px 12px 24px 12px; gap: 10px; }
+                .hero-glass-card { padding: 14px 12px; gap: 8px; }
+                .hero-title { font-size: 22px !important; line-height: 1.2 !important; }
+                .hero-desc { font-size: 12px !important; line-height: 1.4 !important; }
+                .stat-pill { font-size: 0.64rem; padding: 3px 8px; }
+                .trust-pillars { grid-template-columns: 1fr; gap: 5px; }
+                .section-glass-panel { padding: 12px 10px; gap: 8px; }
+                .section-header-box { flex-direction: column; align-items: flex-start; gap: 6px; }
+                .toggle-container { width: 100%; justify-content: space-between; }
+                .toggle-btn { flex: 1; justify-content: center; font-size: 0.74rem; padding: 5px 6px; }
+                .test-card { flex-direction: column; align-items: flex-start; gap: 6px; padding: 10px 10px; }
+                .tc-left { width: 100%; align-items: flex-start; }
+                .tc-action-box { width: 100%; }
+                .btn-action { width: 100%; padding: 7px; font-size: 0.74rem; justify-content: center; }
+                .tc-icon { display: none; }
+            }
+        `;
+        document.head.appendChild(styleEl);
+    }
+
+    // =========================================================================
+    // 2. HTML TEMPLATE BUILDERS
+    // =========================================================================
+    function buildTestCardHTML(examSlug, item, isPyp) {
+        const isFree = Boolean(item.isFree);
+        const testUrl = `../../mock-engine/index.html?exam=${encodeURIComponent(examSlug)}&testId=${encodeURIComponent(item.testId)}`;
+        const negHtml = item.neg !== undefined ? ` <span class="mark-negative">${item.neg}</span>` : '';
+        const extraTag = item.tag
+            ? `<span class="tc-badge-common" style="background:#ef4444; color:#fff; border-color:transparent;">${item.tag}</span>`
+            : '';
+
+        const iconStyle = isFree
+            ? 'style="color:var(--success);"'
+            : (isPyp ? 'style="color:var(--accent);"' : '');
+        const iconClass = isFree
+            ? 'fa-solid fa-file-signature'
+            : (isPyp ? 'fa-solid fa-clock-rotate-left' : 'fa-solid fa-lock');
+
+        const accessBadge = isFree
+            ? '<span class="tc-badge-common free-badge">FREE DEMO</span>'
+            : '<span class="tc-badge-common pro-badge"><i class="fa-solid fa-crown"></i> PRO</span>';
+
+        const actionBtn = isFree
+            ? `<button onclick="handleTestClick('${testUrl}', false)" class="btn-action btn-free">Attempt Free <i class="fa-solid fa-arrow-right"></i></button>`
+            : `<button onclick="handleTestClick('${testUrl}', true)" class="btn-action btn-pro">Unlock <i class="fa-solid fa-lock"></i></button>`;
+
+        return `
+            <div class="test-card soft-glass" data-testid="${item.testId}" data-isfree="${isFree}">
+                <div class="tc-left">
+                    <div class="tc-icon" ${iconStyle}><i class="${iconClass}"></i></div>
+                    <div class="tc-info">
+                        <h3>${item.title}</h3>
+                        <div class="tc-meta">${item.qs} Qs • ${item.mins} Mins • <span class="mark-positive">${item.pos}</span>${negHtml}</div>
+                        <div class="tc-badges">
+                            <span class="tc-badge-common">EN / HI</span>
+                            ${extraTag}
+                            ${accessBadge}
+                        </div>
+                    </div>
+                </div>
+                <div class="tc-action-box">
+                    ${actionBtn}
+                </div>
+            </div>
+        `;
+    }
+
+    function renderSeriesPage(examSlug, config) {
+        const appContainer = document.getElementById('series-app');
+        if (!appContainer || !config) return;
+
+        const mocksHtml = config.mocks.map(m => buildTestCardHTML(examSlug, m, false)).join('');
+        const pypsHtml = config.pyps.map(p => buildTestCardHTML(examSlug, p, true)).join('');
+        const relatedHtml = (config.relatedSeries || []).map(rel => `
+            <a href="../${rel.slug}/" class="cross-link-card soft-glass">
+                <div style="width: 32px; height: 32px; background: ${rel.bg}; color: ${rel.color}; border-radius: 6px; display: flex; align-items: center; justify-content: center; font-size: 0.9rem; flex-shrink: 0;">
+                    <i class="${rel.icon}"></i>
+                </div>
+                <div style="flex: 1; min-width: 0;">
+                    <h3 style="margin: 0; font-size: 0.8rem; color: var(--text-main); font-weight: 800; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">${rel.title}</h3>
+                    <p style="margin: 1px 0 0 0; font-size: 0.66rem; color: var(--text-sec); font-weight: 600;">${rel.meta}</p>
+                </div>
+                <div style="color: var(--primary); font-size: 0.8rem;">
+                    <i class="fa-solid fa-arrow-right"></i>
+                </div>
+            </a>
+        `).join('');
+
+        appContainer.innerHTML = `
+            <main>
+                <!-- Top Breadcrumbs Navigation -->
+                <div class="top-meta-bar">
+                    <nav aria-label="breadcrumb" class="breadcrumb-nav">
+                        <ol class="breadcrumb-list soft-glass">
+                            <li class="breadcrumb-item"><a href="../../"><i class="fa-solid fa-house"></i> Home</a></li>
+                            <li class="breadcrumb-separator"><i class="fa-solid fa-chevron-right"></i></li>
+                            <li class="breadcrumb-item"><a href="../">Mock Tests</a></li>
+                            <li class="breadcrumb-separator"><i class="fa-solid fa-chevron-right"></i></li>
+                            <li class="breadcrumb-item active" aria-current="page">${config.breadcrumbName}</li>
+                        </ol>
+                    </nav>
+                    <span class="hero-badge soft-glass">${config.badgeText}</span>
+                </div>
+
+                <!-- HERO GLASS BANNER SECTION -->
+                <section class="hero-glass-card soft-glass">
+                    <div class="hero-title-wrap">
+                        <h1 class="hero-title">${config.heroTitle}</h1>
+                        <p class="hero-desc">${config.heroDesc}</p>
+                    </div>
+
+                    <div class="hero-stats-row">
+                        <div class="stat-pill"><i class="fa-solid fa-list-check"></i> ${config.mocks.length} Full Mock Tests</div>
+                        <div class="stat-pill"><i class="fa-solid fa-clock-rotate-left"></i> ${config.pyps.length} Official PYPs</div>
+                        <div class="stat-pill"><i class="fa-solid fa-language"></i> English &amp; Hindi</div>
+                        <div class="stat-pill"><i class="${config.thirdPill.icon}"></i> ${config.thirdPill.text}</div>
+                    </div>
+
+                    <div class="trust-pillars">
+                        <div class="trust-pillar-card soft-glass">
+                            <div class="trust-pillar-icon"><i class="fa-solid fa-language"></i></div>
+                            <div class="trust-pillar-text">
+                                <div class="trust-pillar-title">Bilingual Question Engine</div>
+                                <p>Read questions simultaneously in English &amp; Hindi.</p>
+                            </div>
+                        </div>
+                        <div class="trust-pillar-card soft-glass">
+                            <div class="trust-pillar-icon"><i class="fa-solid fa-stopwatch"></i></div>
+                            <div class="trust-pillar-text">
+                                <div class="trust-pillar-title">Modern Simulator</div>
+                                <p>${config.simulatorDesc}</p>
+                            </div>
+                        </div>
+                        <div class="trust-pillar-card soft-glass">
+                            <div class="trust-pillar-icon"><i class="fa-solid fa-chart-pie"></i></div>
+                            <div class="trust-pillar-text">
+                                <div class="trust-pillar-title">In-Depth Analytics</div>
+                                <p>Get subject-wise breakdown &amp; detailed solutions.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- MAIN TEST COLLECTION SECTION PANEL -->
+                <section class="section-glass-panel soft-glass">
+                    <div class="section-header-box">
+                        <div class="section-title-group">
+                            <h2><i class="fa-solid fa-file-signature" style="color:var(--primary);"></i> Practice Tests &amp; Official Papers</h2>
+                            <p>Select a mock test or official paper to begin your timed attempt.</p>
+                        </div>
+
+                        <div class="toggle-container">
+                            <button id="btn-mocks" class="toggle-btn active" onclick="switchTab('mocks')">
+                                Mock Tests <span class="t-count">${config.mocks.length}</span>
+                            </button>
+                            <button id="btn-pyps" class="toggle-btn" onclick="switchTab('pyps')">
+                                Previous Papers <span class="t-count">${config.pyps.length}</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div id="tab-mocks" class="tab-content active">
+                        <div class="test-list">${mocksHtml}</div>
+                    </div>
+
+                    <div id="tab-pyps" class="tab-content">
+                        <div class="test-list">${pypsHtml}</div>
+                    </div>
+                </section>
+
+                <!-- EXPLORE OTHER SERIES -->
+                <section class="section-glass-panel soft-glass" style="padding: 12px 14px; gap: 8px;">
+                    <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap;">
+                        <h2 style="margin: 0; font-size: 0.95rem; font-weight: 800; color: var(--text-main); display: flex; align-items: center; gap: 6px;">
+                            <i class="fa-solid fa-layer-group" style="color:var(--accent);"></i> Explore Other HP Exam Series
+                        </h2>
+                        <span style="font-size: 0.68rem; color: var(--text-sec); font-weight: 500;">Practice for state competitive tests</span>
+                    </div>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px;">
+                        ${relatedHtml}
+                    </div>
+                </section>
+
+                <!-- FAQ SECTION PANEL -->
+                <section class="section-glass-panel soft-glass" style="padding: 12px 14px; gap: 10px;">
+                    <div class="section-header-box" style="border-bottom: none; padding-bottom: 0;">
+                        <div class="section-title-group">
+                            <h2><i class="fa-solid fa-circle-question" style="color:var(--warning);"></i> Frequently Asked Questions</h2>
+                            <p>Everything you need to know before attempting the ${config.faqSeriesName}.</p>
+                        </div>
+                    </div>
+                    <div class="faq-grid">
+                        <div class="faq-item soft-glass">
+                            <div class="faq-q"><strong>Q1.</strong> Are these tests based on the latest syllabus?</div>
+                            <div class="faq-a">${config.faqQ1Answer}</div>
+                        </div>
+                        <div class="faq-item soft-glass">
+                            <div class="faq-q"><strong>Q2.</strong> Is there negative marking?</div>
+                            <div class="faq-a">${config.faqQ2Answer}</div>
+                        </div>
+                        <div class="faq-item soft-glass">
+                            <div class="faq-q"><strong>Q3.</strong> Can I attempt the free test multiple times?</div>
+                            <div class="faq-a"><strong>Absolutely.</strong> You can attempt the free mock test as many times as you like. All scores are saved in your personal dashboard.</div>
+                        </div>
+                        <div class="faq-item soft-glass">
+                            <div class="faq-q"><strong>Q4.</strong> How can I access the PRO mock tests?</div>
+                            <div class="faq-a">You can unlock all locked mock tests and official previous year papers by purchasing the <strong>Mock Master Pass</strong> for ₹89/month.</div>
+                        </div>
+                        <div class="faq-item soft-glass">
+                            <div class="faq-q"><strong>Q5.</strong> Will I get detailed solutions after the test?</div>
+                            <div class="faq-a"><strong>Yes.</strong> Once you submit a test, our analytics engine provides your complete scorecard and detailed bilingual explanations for every single question.</div>
+                        </div>
+                        <div class="faq-item soft-glass">
+                            <div class="faq-q"><strong>Q6.</strong> Does this work on Mobile and Tablet?</div>
+                            <div class="faq-a"><strong>Yes.</strong> Our platform is a highly optimized Web App that provides a seamless, app-like testing experience on any device browser.</div>
+                        </div>
+                    </div>
+                </section>
+            </main>
+
+            <!-- LOGIN AUTH MODAL -->
+            <div id="authModal" class="modal-overlay">
+                <div class="modal-box soft-glass">
+                    <button onclick="hideAuthModal()" class="modal-close"><i class="fa-solid fa-xmark"></i></button>
+                    <div class="modal-icon" style="color: var(--primary);"><i class="fa-solid fa-user-shield"></i></div>
+                    <h2 class="modal-title">Login Required</h2>
+                    <p class="modal-desc">Please log in securely with Google to attempt tests, save your score history, and unlock all 6,500+ topic MCQs free.</p>
+                    <div style="display: flex; flex-direction: column; gap: 10px;">
+                        <button onclick="handleLocalLogin()" class="modern-google-btn">
+                            <svg width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+                                <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+                                <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/>
+                                <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
+                            </svg>
+                            Continue with Google
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PASS UPGRADE MODAL -->
+            <div id="upgradeModal" class="modal-overlay">
+                <div class="modal-box soft-glass">
+                    <button onclick="hideUpgradeModal()" class="modal-close"><i class="fa-solid fa-xmark"></i></button>
+                    <div class="modal-icon" style="color: var(--warning);"><i class="fa-solid fa-crown"></i></div>
+                    <h2 class="modal-title">Unlock Mock Master Pass</h2>
+                    <p class="modal-desc">Get unlimited access to all premium full-length mock tests and Official PYPs for HP Patwari, Police, HRTC, and Allied exams.</p>
+                    <div style="display: flex; flex-direction: column; gap: 10px;">
+                        <a href="../../user/upgrade.html" class="modern-google-btn btn-upgrade" style="text-decoration:none;">
+                            Unlock Now (₹89/mo) <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <button onclick="window.location.href='../../user/dashboard.html'" style="background: transparent; border: none; color: var(--text-sec); font-size: 0.8rem; text-decoration: underline; cursor: pointer;">
+                            Go to Dashboard
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CUSTOM RE-ATTEMPT CONFIRMATION MODAL -->
+            <div id="reattemptModal" class="modal-overlay">
+                <div class="modal-box soft-glass">
+                    <button onclick="hideReattemptModal()" class="modal-close"><i class="fa-solid fa-xmark"></i></button>
+                    <div class="modal-icon" style="color: var(--danger);"><i class="fa-solid fa-rotate-right"></i></div>
+                    <h2 class="modal-title">Re-attempt Mock Test?</h2>
+                    <p class="modal-desc">Your previous score for this test will be cleared and a fresh timed attempt will begin.</p>
+                    <div style="display: flex; gap: 10px; justify-content: center;">
+                        <button onclick="hideReattemptModal()" class="btn-action" style="background: var(--input-bg); color: var(--text-main); border-color: var(--card-border); flex: 1;">
+                            Cancel
+                        </button>
+                        <button id="confirmReattemptBtn" class="btn-action" style="background: var(--danger); color: #ffffff; flex: 1;">
+                            Start Fresh
+                        </button>
+                    </div>
+                </div>
+            </div>
+        `;
+    }
+
+    // =========================================================================
+    // 3. PASS SYNC SHIMMER, MODALS & AUTH LOGIC
+    // =========================================================================
+    let passSyncCompleted = false;
+    let pendingTestUrl = '';
+    let pendingIsPremium = false;
+
+    function setCardsSyncingState(isSyncing) {
+        document.querySelectorAll('.test-card').forEach(card => {
+            if (isSyncing && card.querySelector('.btn-pro') && !card.hasAttribute('data-attempted')) {
+                card.classList.add('is-syncing');
+            } else {
+                card.classList.remove('is-syncing');
+                const spinIcon = card.querySelector('.tc-icon i.fa-circle-notch');
+                if (spinIcon) spinIcon.className = 'fa-solid fa-lock';
+            }
+        });
+    }
+
+    function isPassActive(passes) {
+        if (!passes || typeof passes !== 'object') return false;
+        const checkPass = window.HPGK_IsPassValid || (p => {
+            if (!p) return false;
+            if (p.expiryDate === 'Lifetime' || p.expiryTimestamp === 9999) return true;
+            if (p.expiryTimestamp && p.expiryTimestamp !== 9999) return Date.now() < Number(p.expiryTimestamp);
+            if (p.expiryDate) {
+                const parsed = Date.parse(p.expiryDate);
+                if (!isNaN(parsed)) return Date.now() < parsed;
+            }
+            if (p.timestamp) return Date.now() < (Number(p.timestamp) + 30 * 24 * 60 * 60 * 1000);
+            return false;
+        });
+        return checkPass(passes['mock_master_pass']) ||
+               checkPass(passes['vip_lifetime_pass']) ||
+               checkPass(passes['mega_combo_pass']);
+    }
+
+    window.HPGK_AutoUnlockPremiumUI = function() {
+        const user = window.HPGK_User;
+        const hasPass = Boolean(user && user.isLoggedIn && isPassActive(user.passes));
+
+        if (!hasPass) {
+            setCardsSyncingState(false);
+            return;
+        }
+
+        document.querySelectorAll('.test-card:not([data-attempted="true"])').forEach(card => {
+            card.classList.remove('is-syncing');
+            const btnPro = card.querySelector('.btn-pro');
+            if (btnPro) {
+                btnPro.classList.remove('btn-pro');
+                btnPro.classList.add('btn-free');
+                btnPro.innerHTML = 'Attempt Free <i class="fa-solid fa-arrow-right"></i>';
+            }
+            const iconEl = card.querySelector('.tc-icon i');
+            if (iconEl && !iconEl.classList.contains('fa-circle-check')) {
+                const isPypCard = (card.getAttribute('data-testid') || '').includes('-pyp-') || (card.getAttribute('data-testid') || '').includes('previous-year');
+                iconEl.className = isPypCard ? 'fa-solid fa-clock-rotate-left' : 'fa-solid fa-file-signature';
+                const tcIcon = card.querySelector('.tc-icon');
+                if (tcIcon) tcIcon.style.color = isPypCard ? 'var(--accent)' : 'var(--primary)';
+            }
+            const proBadge = card.querySelector('.pro-badge');
+            if (proBadge) {
+                proBadge.classList.remove('pro-badge');
+                proBadge.classList.add('free-badge', 'unlocked');
+                proBadge.innerHTML = '<i class="fa-solid fa-unlock"></i> UNLOCKED';
+            }
+        });
+    };
+
+    window.switchTab = function(tabId) {
+        const btnMocks = document.getElementById('btn-mocks');
+        const btnPyps = document.getElementById('btn-pyps');
+        const tabMocks = document.getElementById('tab-mocks');
+        const tabPyps = document.getElementById('tab-pyps');
+
+        if (btnMocks) btnMocks.classList.remove('active');
+        if (btnPyps) btnPyps.classList.remove('active');
+        if (tabMocks) tabMocks.classList.remove('active');
+        if (tabPyps) tabPyps.classList.remove('active');
+
+        const activeBtn = document.getElementById('btn-' + tabId);
+        const activeTab = document.getElementById('tab-' + tabId);
+
+        if (activeBtn) activeBtn.classList.add('active');
+        if (activeTab) activeTab.classList.add('active');
+    };
+
+    window.handleTestClick = function(url, isPremium) {
+        if (window.HPGK_User && window.HPGK_User.isLoggedIn) {
+            window.checkAccessAndRedirect(url, isPremium);
+        } else {
+            pendingTestUrl = url;
+            pendingIsPremium = isPremium;
+            document.getElementById('authModal').style.display = 'flex';
+        }
+    };
+
+    window.checkAccessAndRedirect = function(url, isPremium) {
+        if (!isPremium) {
+            window.location.href = url;
+            return;
+        }
+        const user = window.HPGK_User;
+        const hasPass = Boolean(user && user.isLoggedIn && isPassActive(user.passes));
+
+        if (hasPass) {
+            window.location.href = url;
+        } else if (!user || !user.isLoggedIn) {
+            pendingTestUrl = url;
+            pendingIsPremium = isPremium;
+            document.getElementById('authModal').style.display = 'flex';
+        } else {
+            document.getElementById('upgradeModal').style.display = 'flex';
+        }
+    };
+
+    window.handleLocalLogin = async function() {
+        try {
+            if (typeof window.loginWithGoogle === 'function') {
+                await window.loginWithGoogle();
+                setTimeout(() => {
+                    const user = window.HPGK_User;
+                    if (user && user.isLoggedIn) {
+                        window.hideAuthModal();
+                        if (window.HPGK_AutoUnlockPremiumUI) window.HPGK_AutoUnlockPremiumUI();
+
+                        const hasPass = isPassActive(user.passes);
+                        if (!pendingIsPremium && pendingTestUrl) {
+                            window.location.href = pendingTestUrl;
+                        } else if (hasPass && pendingTestUrl) {
+                            window.location.href = pendingTestUrl;
+                        } else if (!hasPass && pendingIsPremium) {
+                            document.getElementById('upgradeModal').style.display = 'flex';
+                        }
+                    }
+                }, 800);
+            }
+        } catch (error) {
+            console.error('Login Error:', error);
+        }
+    };
+
+    window.hideAuthModal = function() {
+        const el = document.getElementById('authModal');
+        if (el) el.style.display = 'none';
+    };
+    window.hideUpgradeModal = function() {
+        const el = document.getElementById('upgradeModal');
+        if (el) el.style.display = 'none';
+    };
+    window.hideReattemptModal = function() {
+        const el = document.getElementById('reattemptModal');
+        if (el) el.style.display = 'none';
+    };
+
+    window.addEventListener('click', (event) => {
+        if (event.target === document.getElementById('upgradeModal')) window.hideUpgradeModal();
+        if (event.target === document.getElementById('authModal')) window.hideAuthModal();
+        if (event.target === document.getElementById('reattemptModal')) window.hideReattemptModal();
+    });
+
+    // =========================================================================
+    // 4. FIREBASE REAL-TIME PASS & SCORE STATE SYNC
+    // =========================================================================
+    async function initFirebaseSync(examSlug) {
+        try {
+            const { initializeApp, getApps, getApp } = await import("https://www.gstatic.com/firebasejs/10.10.0/firebase-app.js");
+            const { getFirestore, collection, query, where, onSnapshot, getDocs, deleteDoc, doc } = await import("https://www.gstatic.com/firebasejs/10.10.0/firebase-firestore.js");
+            const { getAuth, onAuthStateChanged } = await import("https://www.gstatic.com/firebasejs/10.10.0/firebase-auth.js");
+
+            const firebaseConfig = {
+                apiKey: "AIzaSyDfz5Y4oVQHl-crnATIv5dMWsw7edSKddQ",
+                authDomain: "hpgk-quiz.firebaseapp.com",
+                projectId: "hpgk-quiz",
+                storageBucket: "hpgk-quiz.firebasestorage.app",
+                messagingSenderId: "273909571419",
+                appId: "1:273909571419:web:20d5e06d8b582f4d2dc47e"
+            };
+
+            const app = getApps().length === 0 ? initializeApp(firebaseConfig) : getApp();
+            const auth = getAuth(app);
+            const db = getFirestore(app);
+
+            window.userMockDocs = {};
+            let attemptUnsubscribe = null;
+            let userPassesUnsubscribe = null;
+
+            function watchUserPasses(uid) {
+                if (userPassesUnsubscribe) {
+                    userPassesUnsubscribe();
+                    userPassesUnsubscribe = null;
+                }
+                const userDocRef = doc(db, 'artifacts', 'hpgk-quiz', 'users', uid);
+                userPassesUnsubscribe = onSnapshot(userDocRef, (snap) => {
+                    passSyncCompleted = true;
+                    window.HPGK_User = window.HPGK_User || {};
+                    window.HPGK_User.isLoggedIn = true;
+                    window.HPGK_User.uid = uid;
+                    window.HPGK_User.passes = (snap.exists() && snap.data().passes) ? snap.data().passes : {};
+                    if (typeof window.HPGK_AutoUnlockPremiumUI === 'function') {
+                        window.HPGK_AutoUnlockPremiumUI();
+                    }
+                }, () => {
+                    passSyncCompleted = true;
+                    setCardsSyncingState(false);
+                });
+            }
+
+            function fetchAndApplyTestStates(uid) {
+                const scoresRef = collection(db, 'artifacts', 'hpgk-quiz', 'users', uid, 'scores');
+                const q = query(scoresRef, where("category", "==", examSlug));
+
+                attemptUnsubscribe = onSnapshot(q, (snap) => {
+                    const scoresData = {};
+                    window.userMockDocs = {};
+
+                    snap.forEach(docSnap => {
+                        const data = docSnap.data();
+                        if (!scoresData[data.testId] || scoresData[data.testId].timestamp < data.timestamp) {
+                            scoresData[data.testId] = data;
+                            window.userMockDocs[data.testId] = docSnap.id;
+                        }
+                    });
+
+                    document.querySelectorAll('.test-card').forEach(card => {
+                        const testId = card.getAttribute('data-testid');
+                        const actionBox = card.querySelector('.tc-action-box');
+                        const isFreeCard = card.getAttribute('data-isfree') === 'true';
+
+                        if (testId && scoresData[testId] && actionBox) {
+                            const data = scoresData[testId];
+                            card.setAttribute('data-attempted', 'true');
+                            card.classList.remove('is-syncing');
+
+                            const tcIcon = card.querySelector('.tc-icon');
+                            if (tcIcon) {
+                                tcIcon.style.color = 'var(--success)';
+                                tcIcon.innerHTML = '<i class="fa-solid fa-circle-check"></i>';
+                            }
+
+                            const badgeContainer = card.querySelector('.tc-badges');
+                            if (badgeContainer) {
+                                const existingBadge = badgeContainer.querySelector('.score-badge-added');
+                                if (existingBadge) {
+                                    existingBadge.innerHTML = `Score: ${data.score}/${data.total}`;
+                                } else {
+                                    badgeContainer.innerHTML += `<span class="tc-badge-common score-badge-added" style="background:var(--success); color:white; border:none; box-shadow:0 2px 5px rgba(16,185,129,0.3);">Score: ${data.score}/${data.total}</span>`;
+                                }
+                            }
+
+                            const testUrl = `../../mock-engine/index.html?exam=${encodeURIComponent(examSlug)}&testId=${encodeURIComponent(testId)}`;
+                            const isPremium = !isFreeCard;
+
+                            actionBox.innerHTML = `
+                                <button onclick="checkAccessAndRedirect('${testUrl}&mode=summary', ${isPremium})" class="btn-action btn-summary" title="View Score Summary">
+                                    Summary <i class="fa-solid fa-chart-pie"></i>
+                                </button>
+                                <button onclick="reAttemptTest('${testId}', '${testUrl}', ${isPremium})" class="btn-action btn-reattempt" title="Re-attempt Test">
+                                    <i class="fa-solid fa-rotate-right"></i>
+                                </button>
+                            `;
+                        }
+                    });
+
+                    if (window.HPGK_AutoUnlockPremiumUI) window.HPGK_AutoUnlockPremiumUI();
+                });
+            }
+
+            onAuthStateChanged(auth, (user) => {
+                if (attemptUnsubscribe) { attemptUnsubscribe(); attemptUnsubscribe = null; }
+                if (userPassesUnsubscribe) { userPassesUnsubscribe(); userPassesUnsubscribe = null; }
+
+                if (user && !user.isAnonymous) {
+                    window.HPGK_User = window.HPGK_User || {};
+                    window.HPGK_User.isLoggedIn = true;
+                    window.HPGK_User.uid = user.uid;
+                    watchUserPasses(user.uid);
+                    fetchAndApplyTestStates(user.uid);
+                } else {
+                    passSyncCompleted = true;
+                    if (window.HPGK_User) window.HPGK_User.passes = {};
+                    setCardsSyncingState(false);
+                }
+            });
+
+            window.reAttemptTest = function(testId, url, isPremium) {
+                const user = window.HPGK_User;
+                if (!user || !user.isLoggedIn) {
+                    pendingTestUrl = url;
+                    pendingIsPremium = isPremium;
+                    document.getElementById('authModal').style.display = 'flex';
+                    return;
+                }
+
+                const modal = document.getElementById('reattemptModal');
+                const confirmBtn = document.getElementById('confirmReattemptBtn');
+                if (!modal || !confirmBtn) return;
+
+                modal.style.display = 'flex';
+                confirmBtn.onclick = async () => {
+                    confirmBtn.disabled = true;
+                    confirmBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Resetting...';
+                    try {
+                        const scoresRef = collection(db, 'artifacts', 'hpgk-quiz', 'users', user.uid, 'scores');
+                        const q = query(scoresRef, where("testId", "==", testId));
+                        const snap = await getDocs(q);
+
+                        const deletePromises = [];
+                        snap.forEach(d => {
+                            deletePromises.push(deleteDoc(doc(db, 'artifacts', 'hpgk-quiz', 'users', user.uid, 'scores', d.id)));
+                        });
+                        await Promise.all(deletePromises);
+
+                        localStorage.removeItem(`mock_history_${testId}`);
+                        window.hideReattemptModal();
+                        window.checkAccessAndRedirect(url, isPremium);
+                    } catch (error) {
+                        console.error(error);
+                        if (window.HPGK_Layout && typeof window.HPGK_Layout.showToast === 'function') {
+                            window.HPGK_Layout.showToast("Error resetting test. Please try again.");
+                        }
+                    } finally {
+                        confirmBtn.disabled = false;
+                        confirmBtn.innerHTML = 'Start Fresh';
+                    }
+                };
+            };
+        } catch (err) {
+            passSyncCompleted = true;
+            setCardsSyncingState(false);
+            console.error("Mock Series Engine Firebase init failed:", err);
+        }
+    }
+
+    // =========================================================================
+    // 5. BOOTSTRAP ON PAGE LOAD
+    // =========================================================================
+    // 5. BOOTSTRAP ON PAGE LOAD (Inject CSS immediately in <head> to prevent FOUC)
+    // =========================================================================
+    ensureSeriesStyles();
+
+    function initMockSeriesPage() {
+        const appContainer = document.getElementById('series-app');
+        if (!appContainer) return;
+
+        const examSlug = appContainer.getAttribute('data-series');
+        const config = SERIES_REGISTRY[examSlug];
+        if (!config) return;
+
+        if (typeof renderHeader === 'function') {
+            renderHeader({
+                title: config.headerTitle,
+                subtitle: 'Mock Series',
+                iconClass: config.iconClass,
+                link: '../../',
+                rootPath: '../..'
+            });
+        }
+        if (typeof renderFooter === 'function') {
+            renderFooter('../..');
+        }
+
+        renderSeriesPage(examSlug, config);
+
+        if (!passSyncCompleted) {
+            setCardsSyncingState(true);
+            setTimeout(() => {
+                if (!passSyncCompleted) {
+                    passSyncCompleted = true;
+                    setCardsSyncingState(false);
+                }
+            }, 2500);
+        }
+
+        initFirebaseSync(examSlug);
+    }
+
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initMockSeriesPage);
+    } else {
+        initMockSeriesPage();
+    }
+})();
