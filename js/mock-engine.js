@@ -4,6 +4,7 @@
  * Includes Score Calculation, Detailed Analytics & Firebase DB Sync
  * Compact UI Updates, Production Paywall Fixes, Custom Watermark & Summary Mode
  * UPDATED: Strict Timestamp Pass Expiration Validation via HPGK_IsPassValid
+ * UPDATED: Custom Non-Blocking Re-Attempt Modal & Question Explanations
  * --------------------------------------------------------------------------
  */
 
@@ -62,6 +63,16 @@ const engine = (function() {
                 grid-template-columns: repeat(2, 1fr);
                 gap: 15px;
             }
+            .res-explanation-box {
+                margin-top: 8px;
+                padding: 8px 10px;
+                border-radius: 6px;
+                background: rgba(37, 99, 235, 0.06);
+                border-left: 3px solid var(--primary);
+                font-size: 0.78rem;
+                color: var(--text-body);
+                line-height: 1.45;
+            }
             @media (max-width: 1024px) {
                 .advanced-results-container {
                     flex-direction: column;
@@ -79,6 +90,38 @@ const engine = (function() {
             }
         `;
         document.head.appendChild(style);
+    }
+
+    function showReattemptConfirmModal(onConfirm) {
+        let modal = document.getElementById('engine-reattempt-modal');
+        if (!modal) {
+            modal = document.createElement('div');
+            modal.id = 'engine-reattempt-modal';
+            modal.style.cssText = 'position:fixed; inset:0; background:rgba(15,23,42,0.72); backdrop-filter:blur(4px); z-index:99999; display:flex; align-items:center; justify-content:center; padding:16px;';
+            modal.innerHTML = `
+                <div style="background:var(--card-bg, #ffffff); border:1px solid var(--border-color, #e2e8f0); border-radius:14px; max-width:360px; width:100%; padding:22px 18px; text-align:center; box-shadow:0 20px 40px rgba(0,0,0,0.3);">
+                    <div style="font-size:2rem; color:#ef4444; margin-bottom:8px;"><i class="fa-solid fa-rotate-right"></i></div>
+                    <h3 style="margin:0 0 6px 0; font-size:1.05rem; font-weight:800; color:var(--text-main, #0f172a);">Re-attempt Mock Test?</h3>
+                    <p style="margin:0 0 16px 0; font-size:0.78rem; color:var(--text-sec, #475569); line-height:1.45;">Your current session responses will be cleared and a fresh timed test will start.</p>
+                    <div style="display:flex; gap:10px;">
+                        <button id="eng-reattempt-cancel" class="exam-btn" style="flex:1; padding:9px;">Cancel</button>
+                        <button id="eng-reattempt-proceed" class="exam-btn" style="flex:1; padding:9px; background:#dc2626; color:#ffffff; border-color:#dc2626;">Start Fresh</button>
+                    </div>
+                </div>
+            `;
+            document.body.appendChild(modal);
+            modal.addEventListener('click', (e) => {
+                if (e.target === modal) modal.style.display = 'none';
+            });
+            document.getElementById('eng-reattempt-cancel').onclick = () => {
+                modal.style.display = 'none';
+            };
+        }
+        document.getElementById('eng-reattempt-proceed').onclick = () => {
+            modal.style.display = 'none';
+            onConfirm();
+        };
+        modal.style.display = 'flex';
     }
 
     function init() {
@@ -182,14 +225,14 @@ const engine = (function() {
 
             const isFree = testParam.endsWith('-1'); 
             
-            // Helper to strictly validate timestamp expiration
+            // Strictly validate Mock Master Pass expiration
             const checkPass = window.HPGK_IsPassValid || (p => !!p);
-
-            const hasPass = user.passes && (
-                checkPass(user.passes['mock_master_pass']) || 
-                checkPass(user.passes['vip_lifetime_pass']) || 
-                checkPass(user.passes['mega_combo_pass'])
-            );
+            const hasPass = (typeof window.HPGK_HasMockMaster === 'function' && window.HPGK_HasMockMaster()) ||
+                Boolean(user.passes && (
+                    checkPass(user.passes['mock_master_pass']) || 
+                    checkPass(user.passes['vip_lifetime_pass']) || 
+                    checkPass(user.passes['mega_combo_pass'])
+                ));
             
             if (!isFree && !hasPass) {
                 DOM.blocker.style.backgroundColor = "rgba(15, 23, 42, 0.9)"; 
@@ -239,7 +282,7 @@ const engine = (function() {
                         const { getAuth, onAuthStateChanged } = await import("https://www.gstatic.com/firebasejs/10.10.0/firebase-auth.js");
                         const auth = getAuth(app);
                         
-                        if (auth.currentUser) {
+                        if (auth.currentUser && !auth.currentUser.isAnonymous) {
                             clearInterval(check);
                             window.HPGK_User = window.HPGK_User || {};
                             window.HPGK_User.isLoggedIn = true;
@@ -251,7 +294,7 @@ const engine = (function() {
                         }
                         
                         onAuthStateChanged(auth, (user) => {
-                            if (user) {
+                            if (user && !user.isAnonymous) {
                                 clearInterval(check);
                                 window.HPGK_User = window.HPGK_User || {};
                                 window.HPGK_User.isLoggedIn = true;
@@ -334,7 +377,7 @@ const engine = (function() {
             
             const data = await response.json();
             
-            if (data.negativeMarking && DOM.penaltyText) {
+            if (data.negativeMarking !== undefined && DOM.penaltyText) {
                 DOM.penaltyText.innerText = data.negativeMarking;
             }
             
@@ -857,6 +900,10 @@ const engine = (function() {
                 `;
             }).join('');
 
+            const explHtml = q.explanation
+                ? `<div class="res-explanation-box"><strong><i class="fa-solid fa-lightbulb" style="color:var(--primary);"></i> Explanation:</strong> ${q.explanation.replace(/\n/g, '<br>')}</div>`
+                : '';
+
             html += `
                 <div class="res-q-card ${statusClass}" style="position:relative; z-index:2; height:100%;">
                     <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;">
@@ -868,6 +915,7 @@ const engine = (function() {
                     <div style="display:flex; flex-direction:column; gap:6px;">
                         ${optsHtml}
                     </div>
+                    ${explHtml}
                 </div>
             `;
         });
@@ -881,13 +929,12 @@ const engine = (function() {
             if (btnText.includes('re-attempt') || btnText.includes('reattempt')) {
                 btn.onclick = null; 
                 btn.onclick = function() {
-                    const confirmation = confirm("Are you sure you want to re-attempt this test?\n\nThis will clear your current progress and start a fresh test.");
-                    if (confirmation) {
+                    showReattemptConfirmModal(() => {
                         localStorage.removeItem(`mock_history_${state.testId}`);
                         const currentUrl = new URL(window.location.href);
                         currentUrl.searchParams.delete('mode');
                         window.location.href = currentUrl.toString();
-                    }
+                    });
                 };
             }
         });
