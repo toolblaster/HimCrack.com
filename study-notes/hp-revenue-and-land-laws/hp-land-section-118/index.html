@@ -12,6 +12,18 @@
     <!-- Clean Canonical Link -->
     <link rel="canonical" href="https://hpgk.toolblaster.com/study-notes/hp-revenue-and-land-laws/hp-land-section-118/">
 
+    <!-- Open Graph / Twitter -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://hpgk.toolblaster.com/study-notes/hp-revenue-and-land-laws/hp-land-section-118/">
+    <meta property="og:title" content="Section 118 HP Land Law Deep Dive | HPPSC Notes">
+    <meta property="og:description" content="Ultimate deep dive into Section 118 of HP Tenancy & Land Reforms Act. Master sub-sections, Rule 38-A, Court Rulings, Online Portals, and Exemptions for HPPSC.">
+    <meta property="og:image" content="https://hpgk.toolblaster.com/js/favicon/web-app-manifest-512x512.png">
+    <meta property="twitter:card" content="summary">
+    <meta property="twitter:url" content="https://hpgk.toolblaster.com/study-notes/hp-revenue-and-land-laws/hp-land-section-118/">
+    <meta property="twitter:title" content="Section 118 HP Land Law Deep Dive | HPPSC Notes">
+    <meta property="twitter:description" content="Ultimate deep dive into Section 118 of HP Tenancy & Land Reforms Act. Master sub-sections, Rule 38-A, Court Rulings, Online Portals, and Exemptions for HPPSC.">
+    <meta property="twitter:image" content="https://hpgk.toolblaster.com/js/favicon/web-app-manifest-512x512.png">
+
     <!-- JSON-LD Schemas -->
     <script type="application/ld+json">
     {
@@ -148,213 +160,105 @@
     <!-- Load Global Style First (3 levels up) -->
     <link rel="stylesheet" href="../../../js/style.css">
 
+    <!-- Theme & Zero-Flicker Engine Initialization in <head> -->
+    <script>
+        document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') || 'light');
+        window.TOPIC_META = {
+            category: 'hp-land-section-118',
+            title: 'Section 118',
+            subtitle: 'Deep Dive',
+            iconClass: 'fa-solid fa-scale-balanced',
+            headerLink: '../',
+            isQuizPage: false,
+            rootPath: '../../..'
+        };
+    </script>
+    <script src="../../../js/topic-page-engine.js"></script>
+
     <!-- PAGE SPECIFIC STYLESHEET -->
     <style>
-        :root {
-            --site-width: 1100px;
-            
-            /* Professional Blue Theme for Revenue */
-            --primary: #1d4ed8;        
-            --primary-hover: #1e3a8a; 
-            --primary-light: rgba(29, 78, 216, 0.1); 
-            --primary-dark: #172554;  
-            
-            --bg-gradient: linear-gradient(135deg, #eff6ff 0%, #dbeafe 50%, #f3e8ff 100%);
-            
-            /* Uniform Glassmorphism Card Backgrounds */
-            --card-bg: rgba(255, 255, 255, 0.65); 
-            --card-border: rgba(148, 163, 184, 0.4); 
-            --glass-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.07);
-            
-            --text-main: #0f172a;     
-            --text-body: #1e293b;     
-            --text-sec: #334155;      
-            
-            --accent: #b91c1c; /* Red for warnings/penalties */
-            --accent-bg: rgba(185, 28, 28, 0.1);
-            
-            --radius-md: 8px;
-            --radius-lg: 12px;
-            --radius-xl: 16px;
+        .page-layout {
+            width: 100%;
+            max-width: var(--site-width);
+            margin: 0 auto;
+            padding: 0 15px;
+            box-sizing: border-box;
+        }
+        @media (max-width: 480px) {
+            .page-layout { padding: 0 12px !important; }
         }
 
-        [data-theme="dark"] {
-            --primary: #60a5fa;        
-            --primary-hover: #93c5fd; 
-            --primary-light: rgba(96, 165, 250, 0.15); 
-            --primary-dark: #bfdbfe;  
-            
-            --bg-gradient: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #020617 100%);
-            
-            --card-bg: rgba(30, 41, 59, 0.5); 
-            --card-border: rgba(255, 255, 255, 0.08); 
-            --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
-            
-            --text-main: #f8fafc;     
-            --text-body: #e2e8f0;     
-            --text-sec: #cbd5e1;      
-            
-            --accent: #fca5a5; 
-            --accent-bg: rgba(252, 165, 165, 0.15);
+        /* Companion Tools Quick Strip */
+        .companion-tools-strip {
+            background: var(--card-bg);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--card-border);
+            border-radius: var(--radius-lg);
+            padding: 10px 14px;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            flex-wrap: wrap;
+            box-shadow: var(--glass-shadow);
+            box-sizing: border-box;
         }
-
-        body { background: var(--bg-gradient); color: var(--text-body); font-family: 'Inter', sans-serif; }
-        .font-sans { font-family: 'Inter', sans-serif; }
-        .font-heading { font-family: 'Poppins', sans-serif; }
-        .font-hindi { font-family: 'Noto Sans Devanagari', sans-serif; }
-
-        .hub-main-wrapper { flex: 1; width: 100%; padding: 15px 0 40px 0 !important; box-sizing: border-box; }
-        .page-layout, .top-meta-bar { width: 100%; max-width: var(--site-width); margin: 0 auto; padding: 0 15px; box-sizing: border-box; display: block !important; }
-        @media (max-width: 480px) { .page-layout, .top-meta-bar { padding: 0 12px !important; } }
-
-        /* Top Meta Bar & Print / PDF Controls */
-        .top-meta-bar { display: flex !important; justify-content: space-between; align-items: center; margin: 0 auto 5px auto; flex-wrap: nowrap; gap: 10px; }
-        .top-meta-right { display: flex; align-items: center; gap: 8px; }
-
-        /* Compact Breadcrumbs (Height: 20px desktop / 18px mobile) */
-        .breadcrumb-nav { margin: 0; flex-shrink: 1; display: flex; align-items: center; height: 20px; overflow-x: auto; scrollbar-width: none; }
-        .breadcrumb-nav::-webkit-scrollbar { display: none; }
-        
-        .breadcrumb-list { 
-            list-style: none; padding: 0 8px; margin: 0; display: flex; flex-wrap: nowrap; 
-            align-items: center; gap: 4px; background: rgba(255, 255, 255, 0.35); border-radius: 10px; 
-            border: 1px solid var(--card-border); backdrop-filter: blur(8px); 
-            box-shadow: 0 1px 2px rgba(0,0,0,0.05); height: 100%; box-sizing: border-box;
+        .companion-tools-label {
+            font-size: 0.78rem;
+            font-weight: 800;
+            color: var(--text-main);
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
         }
-        [data-theme="dark"] .breadcrumb-list { background: rgba(30, 41, 59, 0.4); box-shadow: 0 1px 3px rgba(0,0,0,0.2); }
-        .breadcrumb-item { font-size: 0.58rem; font-weight: 600; color: var(--text-sec); display: flex; align-items: center; white-space: nowrap; height: 100%; }
-        .breadcrumb-item a { color: var(--text-sec); text-decoration: none; transition: color 0.2s; display: flex; align-items: center; gap: 4px; }
-        .breadcrumb-item a:hover { color: var(--primary); }
-        .breadcrumb-item.active { color: var(--primary); pointer-events: none; }
-        .breadcrumb-separator { font-size: 0.52rem; color: var(--text-sec); opacity: 0.6; margin: 0 2px; }
-
-        /* Compact Hero Badge (Height: 18px desktop / 16px mobile) */
-        .hero-badge { 
-            display: inline-flex; align-items: center; justify-content: center; height: 18px; 
-            background: var(--primary); color: white; padding: 0 7px; border-radius: 9px; 
-            font-size: 0.55rem; font-weight: 800; text-transform: uppercase; margin: 0; 
-            border: 1px solid var(--primary-dark); letter-spacing: 0.3px; white-space: nowrap; flex-shrink: 0; box-sizing: border-box; line-height: 1;
+        .companion-tools-label i { color: var(--primary); }
+        .companion-tools-btns {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
         }
-
-        .print-btn {
-            display: inline-flex; align-items: center; gap: 5px; height: 20px;
-            background: var(--card-bg); color: var(--text-sec); border: 1px solid var(--card-border);
-            padding: 0 8px; border-radius: 10px; font-size: 0.58rem; font-weight: 700;
-            cursor: pointer; transition: all 0.2s ease; box-sizing: border-box; white-space: nowrap;
+        .companion-pill-btn {
+            background: var(--input-bg);
+            color: var(--text-main);
+            border: 1px solid var(--card-border);
+            padding: 6px 13px;
+            border-radius: 999px;
+            font-size: 0.74rem;
+            font-weight: 700;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: all 0.18s ease;
         }
-        .print-btn:hover { color: var(--primary); border-color: var(--primary); background: var(--primary-light); }
-
-        /* Compact Hero Section */
-        .page-header-top { text-align: center; margin-bottom: 25px; margin-top: 0; padding-top: 0; width: 100%; }
-        
-        .hero-title {
-            margin: 0 0 8px 0; letter-spacing: -0.8px; background: linear-gradient(135deg, var(--text-main) 0%, var(--primary) 100%);
-            -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; color: var(--primary); font-size: 32px; font-weight: 800; line-height: 1.2;
+        .companion-pill-btn:hover {
+            background: var(--primary);
+            color: #ffffff;
+            border-color: var(--primary);
         }
-        .hero-desc { font-size: 14px !important; color: var(--text-sec); line-height: 1.6; margin: 0 auto; max-width: 650px; font-weight: 500;}
-        .hero-desc span.hi-desc { font-family: 'Noto Sans Devanagari', sans-serif; font-size: 0.85rem; color: var(--text-sec); display: block; margin-top: 4px; font-weight: 500;}
-
-        /* HIGH-CONTRAST INTERLINKING PILL WITH RETAINED ORIGINAL COLORS (EXACTLY 3 LINKS) */
-        .hero-interlinks {
-            display: inline-flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 8px; margin-top: 15px; padding: 10px 20px;
-            background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 30px; box-shadow: 0 4px 15px rgba(0,0,0,0.05);
-        }
-        [data-theme="dark"] .hero-interlinks { background: #1e293b; border-color: #334155; box-shadow: 0 4px 15px rgba(0,0,0,0.2); }
-        .hero-interlinks .interlink-label { font-size: 0.8rem; font-weight: 800; color: var(--text-sec); text-transform: uppercase; letter-spacing: 0.5px; }
-        .hero-interlinks .interlink-label i { color: var(--primary); margin-right: 4px; }
-        .hero-interlinks a { font-size: 0.9rem; font-weight: 700; color: #1d4ed8; text-decoration: none; transition: all 0.2s ease; }
-        .hero-interlinks a:hover { color: #1e3a8a; text-decoration: underline; }
-        [data-theme="dark"] .hero-interlinks a { color: #60a5fa; }
-        [data-theme="dark"] .hero-interlinks a:hover { color: #93c5fd; }
-        .hero-interlinks .dot { color: var(--text-sec); font-size: 0.8rem; opacity: 0.6; }
-
-        /* DISTINCT REDDISH / ACCENT TOOLS STRIP */
-        .tools-strip {
-            margin-top: 20px; background: rgba(234, 88, 12, 0.08); border: 1px solid rgba(234, 88, 12, 0.3);
-            border-radius: var(--radius-lg); padding: 8px 14px; display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap;
-            width: 100%; transition: all 0.3s ease; box-sizing: border-box;
-        }
-        .tools-strip:hover { border-color: #ea580c; box-shadow: 0 4px 12px rgba(234, 88, 12, 0.15); }
-        .tools-strip-left { display: flex; align-items: center; gap: 12px; flex: 1 1 auto; min-width: 260px; }
-        .tools-strip-title { font-weight: 800; color: var(--text-main); font-size: 0.95rem; text-align: left; font-family: 'Inter', sans-serif;}
-        .tools-strip-desc { font-size: 0.75rem; color: var(--text-sec); margin-top: 2px; text-align: left; font-weight: 500;}
-        .tools-strip-btn-group { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; justify-content: flex-end;}
-        
-        .tools-strip-btn {
-            background: #1d4ed8; color: white !important; padding: 5px 12px; border-radius: 6px;
-            font-size: 12px; font-weight: 700; text-decoration: none; display: flex; align-items: center; gap: 5px;
-            transition: all 0.2s; white-space: nowrap; letter-spacing: 0.2px;
-        }
-        .tools-strip-btn:hover { background: #1e3a8a; }
-        [data-theme="dark"] .tools-strip-btn { background: #3b82f6; }
-        [data-theme="dark"] .tools-strip-btn:hover { background: #2563eb; }
-        
-        .tools-strip-btn.outline {
-            background: transparent; color: #1d4ed8 !important; border: 1px solid #1d4ed8;
-        }
-        .tools-strip-btn.outline:hover { background: rgba(29, 78, 216, 0.1); color: #1e3a8a !important; }
-        [data-theme="dark"] .tools-strip-btn.outline { color: #60a5fa !important; border-color: #60a5fa; }
-        [data-theme="dark"] .tools-strip-btn.outline:hover { background: rgba(96, 165, 250, 0.15); color: #60a5fa !important;}
-
-        /* 6 KEY INDICATORS AT-A-GLANCE STRIP */
-        .key-indicators-grid {
-            display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-top: 16px; width: 100%;
-        }
-        @media (min-width: 600px) { .key-indicators-grid { grid-template-columns: repeat(3, 1fr); } }
-        @media (min-width: 900px) { .key-indicators-grid { grid-template-columns: repeat(6, 1fr); } }
-
-        .indicator-card {
-            background: var(--card-bg); border: 1px solid var(--card-border); border-radius: var(--radius-lg);
-            padding: 8px 10px; display: flex; align-items: center; gap: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.02); transition: all 0.2s ease;
-        }
-        .indicator-card:hover { border-color: var(--primary); transform: translateY(-2px); }
-        .indicator-icon {
-            width: 32px; height: 32px; border-radius: 8px; background: var(--primary-light); color: var(--primary);
-            display: flex; align-items: center; justify-content: center; font-size: 0.95rem; flex-shrink: 0;
-        }
-        [data-theme="dark"] .indicator-icon { color: #60a5fa; background: rgba(96, 165, 250, 0.15); }
-        .indicator-content { text-align: left; min-width: 0; }
-        .indicator-value { font-size: 0.95rem; font-weight: 800; color: var(--primary-dark); line-height: 1.1; white-space: nowrap; }
-        [data-theme="dark"] .indicator-value { color: #60a5fa; }
-        .indicator-label { font-size: 0.65rem; font-weight: 600; color: var(--text-sec); margin-top: 2px; line-height: 1.15; }
-
-        /* Section Heading Divider */
-        .section-heading-divider {
-            display: flex; align-items: center; justify-content: center;
-            margin: 35px 0 25px 0; position: relative; text-align: center; width: 100%;
-        }
-        .section-heading-divider::before {
-            content: ''; position: absolute; top: 50%; left: 0; right: 0; height: 1px;
-            background: linear-gradient(90deg, transparent, var(--primary), transparent); opacity: 0.3; z-index: 1;
-        }
-        .divider-tag {
-            position: relative; z-index: 2; background: var(--card-bg); border: 1px solid var(--primary);
-            color: var(--primary-dark); padding: 6px 18px; border-radius: 20px; font-size: 0.8rem;
-            font-weight: 800; letter-spacing: 0.4px; box-shadow: 0 4px 12px rgba(29, 78, 216, 0.08);
-            display: inline-flex; align-items: center; gap: 8px; max-width: 92%; box-sizing: border-box;
-        }
-        .divider-tag i { flex-shrink: 0; }
-        [data-theme="dark"] .divider-tag { color: #60a5fa; background: #1e293b; border-color: #3b82f6; }
 
         /* Sleek & Compact Quiz Banner */
         .quiz-banner {
-            background: linear-gradient(90deg, #172554 0%, #1e3a8a 100%);
-            border-radius: var(--radius-md); padding: 10px 16px; margin-bottom: 25px;
-            display: flex; justify-content: space-between; align-items: center; color: white; 
-            box-shadow: 0 4px 12px rgba(23, 37, 84, 0.25); border: 1px solid rgba(255,255,255,0.1);
+            background: linear-gradient(90deg, #172554 0%, #1e40af 100%);
+            border-radius: var(--radius-lg); padding: 12px 16px; margin-bottom: 14px;
+            display: flex; justify-content: space-between; align-items: center; color: white;
+            box-shadow: 0 4px 14px rgba(23, 37, 84, 0.2); border: 1px solid rgba(255,255,255,0.12);
         }
         .quiz-banner-left { display: flex; align-items: center; gap: 12px; }
-        .quiz-banner-icon { font-size: 22px; color: #fbbf24; }
+        .quiz-banner-icon { font-size: 20px; color: #fbbf24; }
         .quiz-banner-text { display: flex; flex-direction: column; justify-content: center; }
-        .quiz-banner-text h3 { font-family: 'Poppins', sans-serif; font-size: 14px; font-weight: 800; margin: 0; color: #fff; letter-spacing: 0.2px;}
-        .quiz-banner-text p { font-size: 11px; margin: 2px 0 0 0; color: rgba(255,255,255,0.85); font-family: 'Inter', sans-serif; font-weight: 500;}
-        
+        .quiz-banner-text h3 { font-family: 'Poppins', sans-serif; font-size: 14px; font-weight: 800; margin: 0; color: #fff; letter-spacing: 0.2px; }
+        .quiz-banner-text p { font-size: 11.5px; margin: 2px 0 0 0; color: rgba(255,255,255,0.88); font-family: 'Inter', sans-serif; font-weight: 500; }
+
         .quiz-btn {
-            background: #fbbf24; color: #78350f !important; padding: 6px 14px; border-radius: 6px;
-            font-weight: 800; font-size: 11px; text-decoration: none; display: flex; align-items: center; gap: 6px;
-            transition: all 0.2s; white-space: nowrap; text-transform: uppercase; letter-spacing: 0.5px;
+            background: #fbbf24; color: #0f172a !important; padding: 7px 14px; border-radius: 8px;
+            font-weight: 800; font-size: 11.5px; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;
+            transition: background-color 0.2s ease, transform 0.15s ease; white-space: nowrap; text-transform: uppercase; letter-spacing: 0.4px;
         }
-        .quiz-btn:hover { background: #f59e0b; color: #78350f !important; transform: translateY(-1px); box-shadow: 0 2px 8px rgba(0,0,0,0.2); }
+        .quiz-btn:hover { background: #f59e0b; transform: translateY(-1px); }
 
         /* 2-COLUMN & FULL-WIDTH ARTICLE SECTION GRID SYSTEM */
         .section-grid-2col {
@@ -365,19 +269,19 @@
         }
 
         .section-card {
-            background: var(--card-bg); border: 1px solid var(--card-border); border-radius: var(--radius-lg);
-            padding: 22px 24px; display: flex; flex-direction: column; box-shadow: 0 4px 20px rgba(0,0,0,0.03);
-            backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); box-sizing: border-box; width: 100%;
+            background: var(--card-bg); border: 1px solid var(--card-border); border-radius: var(--radius-xl);
+            padding: 22px 24px; display: flex; flex-direction: column; box-shadow: var(--glass-shadow);
+            backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); box-sizing: border-box; width: 100%;
             height: 100%;
         }
         @media (max-width: 600px) { .section-card { padding: 16px 14px; } }
 
         .section-card h2 {
-            font-family: 'Poppins', sans-serif; font-size: 19px; font-weight: 800; color: var(--primary);
+            font-family: 'Poppins', sans-serif; font-size: 18px; font-weight: 800; color: var(--primary);
             margin: 0 0 12px 0; padding-bottom: 8px; border-bottom: 2px solid var(--primary-light);
             display: flex; align-items: center; gap: 10px;
         }
-        .section-card h2 i { font-size: 17px; color: var(--text-main); opacity: 0.7; }
+        .section-card h2 i { font-size: 16px; color: var(--text-main); opacity: 0.7; }
 
         .section-card h3 {
             font-family: 'Inter', sans-serif; font-size: 15px; font-weight: 800; color: var(--text-main);
@@ -391,87 +295,85 @@
         }
 
         /* Clean & Highly Readable Paragraphs */
-        .text-en { font-size: 14px; line-height: 1.68; color: var(--text-main); font-weight: 500; margin: 0 0 6px 0; }
-        .text-hi { font-size: 13px; line-height: 1.68; color: var(--text-sec); font-family: 'Noto Sans Devanagari', sans-serif; font-weight: 500; margin: 0 0 15px 0; padding-left: 11px; border-left: 3px solid var(--card-border); }
+        .text-en { font-size: 13.5px; line-height: 1.65; color: var(--text-main); font-weight: 500; margin: 0 0 6px 0; }
+        .text-hi { font-size: 12.8px; line-height: 1.65; color: var(--text-sec); font-family: 'Noto Sans Devanagari', sans-serif; font-weight: 500; margin: 0 0 14px 0; padding-left: 11px; border-left: 3px solid var(--card-border); }
 
         .text-en strong { font-weight: 800; color: var(--primary); }
         .text-hi strong { font-weight: 700; color: var(--primary); }
 
         /* Compact Side-by-Side Flex Box for Section 3 */
         .compact-clause-box {
-            display: grid; grid-template-columns: 1fr; gap: 14px; margin-top: 10px; margin-bottom: 10px;
+            display: grid; grid-template-columns: 1fr; gap: 14px; margin-top: 10px; margin-bottom: 6px;
         }
         @media (min-width: 768px) {
             .compact-clause-box { grid-template-columns: repeat(2, 1fr); }
         }
 
         .clause-subcard {
-            background: rgba(0,0,0,0.02); border: 1px solid var(--card-border); border-radius: var(--radius-md);
+            background: var(--input-bg); border: 1px solid var(--card-border); border-radius: var(--radius-md);
             padding: 12px 14px; display: flex; flex-direction: column;
         }
-        [data-theme="dark"] .clause-subcard { background: rgba(0,0,0,0.2); }
 
         /* Info & Alert Boxes */
         .info-box {
-            background: var(--primary-light); border: 1px solid rgba(29, 78, 216, 0.2);
+            background: var(--primary-light); border: 1px solid rgba(37, 99, 235, 0.2);
             border-radius: var(--radius-md); padding: 14px 16px; margin: 12px 0; box-sizing: border-box;
         }
         [data-theme="dark"] .info-box { border-color: rgba(96, 165, 250, 0.3); }
-        
+
         .alert-box {
             background: var(--accent-bg); border: 1px solid rgba(185, 28, 28, 0.2);
             border-radius: var(--radius-md); padding: 14px 16px; margin: 12px 0; box-sizing: border-box;
         }
         [data-theme="dark"] .alert-box { border-color: rgba(252, 165, 165, 0.3); }
 
-        .box-title { font-size: 12.5px; font-weight: 800; text-transform: uppercase; margin-bottom: 6px; display: flex; align-items: center; gap: 7px; letter-spacing: 0.4px;}
+        .box-title { font-size: 12.5px; font-weight: 800; text-transform: uppercase; margin-bottom: 6px; display: flex; align-items: center; gap: 7px; letter-spacing: 0.4px; }
         .info-box .box-title { color: var(--primary); }
         .alert-box .box-title { color: var(--accent); }
-        
+
         .box-text-en { font-size: 13px; font-weight: 600; color: var(--text-main); margin: 0 0 5px 0; line-height: 1.55; }
         .box-text-hi { font-size: 12.2px; font-weight: 500; color: var(--text-sec); font-family: 'Noto Sans Devanagari', sans-serif; margin: 0; line-height: 1.55; }
-        
+
         .box-text-en strong { color: var(--primary-dark); }
         [data-theme="dark"] .box-text-en strong { color: #93c5fd; }
 
         /* Step Process Layout */
         .step-container { margin: 12px 0; }
         .step-item { display: flex; gap: 12px; margin-bottom: 14px; }
-        .step-num { 
-            background: var(--primary); color: white; width: 28px; height: 28px; border-radius: 50%; 
+        .step-num {
+            background: var(--primary); color: white; width: 28px; height: 28px; border-radius: 50%;
             display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 12.5px; flex-shrink: 0; margin-top: 2px;
         }
         .step-content { flex-grow: 1; }
-        
+
         /* Data Tables */
         .data-grid { display: grid; grid-template-columns: 1fr; gap: 12px; margin: 14px 0; }
         @media (min-width: 600px) { .data-grid { grid-template-columns: repeat(2, 1fr); } }
-        
+
         .data-card {
-            background: rgba(0,0,0,0.02); border: 1px solid var(--card-border);
+            background: var(--input-bg); border: 1px solid var(--card-border);
             border-radius: var(--radius-md); padding: 14px 16px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;
         }
-        [data-theme="dark"] .data-card { background: rgba(0,0,0,0.2); }
-        
-        .data-val { font-size: 22px; font-weight: 900; color: var(--primary); margin-bottom: 3px; font-family: 'Poppins', sans-serif;}
-        .data-label-en { font-size: 11.8px; font-weight: 800; color: var(--text-main); text-transform: uppercase; letter-spacing: 0.4px;}
-        .data-label-hi { font-size: 11.2px; font-weight: 600; color: var(--text-sec); font-family: 'Noto Sans Devanagari', sans-serif; margin-top: 3px;}
+
+        .data-val { font-size: 22px; font-weight: 900; color: var(--primary); margin-bottom: 3px; font-family: 'Poppins', sans-serif; }
+        .data-label-en { font-size: 11.8px; font-weight: 800; color: var(--text-main); text-transform: uppercase; letter-spacing: 0.4px; }
+        .data-label-hi { font-size: 11.2px; font-weight: 600; color: var(--text-sec); font-family: 'Noto Sans Devanagari', sans-serif; margin-top: 3px; }
 
         /* Myth vs Fact Layout */
         .myth-fact-item { margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px dashed var(--card-border); }
         .myth-fact-item:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: none; }
-        
-        .myth-tag { display: inline-block; background: var(--accent-bg); color: var(--accent); font-size: 10.5px; font-weight: 800; padding: 2px 8px; border-radius: 4px; text-transform: uppercase; margin-bottom: 4px; letter-spacing: 0.4px;}
-        .fact-tag { display: inline-block; background: rgba(16, 185, 129, 0.15); color: #059669; font-size: 10.5px; font-weight: 800; padding: 2px 8px; border-radius: 4px; text-transform: uppercase; margin-bottom: 4px; margin-top: 6px; letter-spacing: 0.4px;}
+
+        .myth-tag { display: inline-block; background: var(--accent-bg); color: var(--accent); font-size: 10.5px; font-weight: 800; padding: 2px 8px; border-radius: 4px; text-transform: uppercase; margin-bottom: 4px; letter-spacing: 0.4px; }
+        .fact-tag { display: inline-block; background: rgba(16, 185, 129, 0.15); color: #059669; font-size: 10.5px; font-weight: 800; padding: 2px 8px; border-radius: 4px; text-transform: uppercase; margin-bottom: 4px; margin-top: 6px; letter-spacing: 0.4px; }
         [data-theme="dark"] .fact-tag { color: #34d399; }
-        
+
         /* Clause Lists & Listicles */
         .clause-list { list-style: none; padding-left: 0; margin: 8px 0 12px 0; }
         .clause-list li { margin-bottom: 10px; padding-left: 16px; position: relative; }
-        .clause-list li::before { 
-            content: '\2022'; 
-            position: absolute; left: 0; top: -2px; 
-            font-weight: 900; color: var(--primary); font-size: 16px; 
+        .clause-list li::before {
+            content: '\2022';
+            position: absolute; left: 0; top: -2px;
+            font-weight: 900; color: var(--primary); font-size: 16px;
         }
 
         /* Listicle Card Boxes for Section 10 */
@@ -479,26 +381,36 @@
         @media (min-width: 768px) { .listicle-grid { grid-template-columns: repeat(3, 1fr); } }
 
         .listicle-card {
-            background: rgba(0,0,0,0.02); border: 1px solid var(--card-border);
+            background: var(--input-bg); border: 1px solid var(--card-border);
             border-radius: var(--radius-md); padding: 12px 14px; display: flex; flex-direction: column; gap: 4px;
         }
-        [data-theme="dark"] .listicle-card { background: rgba(0,0,0,0.25); }
 
         .listicle-header { font-size: 13px; font-weight: 800; color: var(--primary); display: flex; align-items: center; gap: 6px; }
         .listicle-header i { font-size: 14px; color: var(--primary); }
 
-        /* 2-COLUMN STATIC FAQ STYLES */
-        .faq-section { margin-top: 30px; margin-bottom: 30px; width: 100%; }
+        /* 2-COLUMN STATIC FAQ STYLES (Exact Topic Page Style) */
+        .faq-section {
+            margin: 20px auto 30px auto;
+            width: 100%;
+            background: var(--card-bg);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--card-border);
+            box-shadow: var(--glass-shadow);
+            border-radius: var(--radius-xl);
+            padding: 18px 16px !important;
+            box-sizing: border-box;
+        }
 
-        .faq-grid { display: grid; grid-template-columns: 1fr; gap: 12px; margin-top: 15px; }
-        @media (min-width: 768px) { .faq-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; } }
+        .faq-grid { display: grid; grid-template-columns: 1fr; gap: 12px; margin-top: 4px; }
+        @media (min-width: 768px) { .faq-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; } }
 
         .faq-static-card {
-            background: var(--card-bg); border: 1px solid var(--card-border); border-radius: var(--radius-lg);
-            padding: 12px 16px; box-shadow: 0 2px 6px rgba(0,0,0,0.02); display: flex; flex-direction: column;
+            background: var(--input-bg); border: 1px solid var(--card-border); border-radius: var(--radius-lg);
+            padding: 12px 15px; display: flex; flex-direction: column;
             justify-content: center; gap: 6px; transition: border-color 0.2s, box-shadow 0.2s; box-sizing: border-box;
         }
-        .faq-static-card:hover { border-color: var(--primary); box-shadow: 0 4px 12px rgba(29, 78, 216, 0.08); }
+        .faq-static-card:hover { border-color: var(--primary); box-shadow: 0 4px 12px rgba(37, 99, 235, 0.08); }
 
         .faq-q { font-size: 0.85rem; font-weight: 700; color: var(--text-main); display: flex; align-items: flex-start; gap: 8px; line-height: 1.35; }
         .faq-q i { color: var(--primary); margin-top: 2px; flex-shrink: 0; font-size: 0.85rem; }
@@ -507,58 +419,91 @@
         .faq-a strong { color: var(--primary-dark); font-weight: 700; }
         [data-theme="dark"] .faq-a strong { color: #60a5fa; }
 
-        /* Bottom Interlinked Modules Box */
+        /* Bottom Interlinked Modules Box (Exact Topic Page Style) */
         .related-modules-box {
-            margin-top: 25px; margin-bottom: 25px; width: 100%;
-            background: rgba(15, 23, 42, 0.03); border: 1px dashed rgba(148, 163, 184, 0.5);
-            border-radius: var(--radius-lg); padding: 12px 16px; text-align: center;
-            box-shadow: inset 0 1px 3px rgba(0,0,0,0.02); transition: all 0.3s ease; box-sizing: border-box;
+            width: 100%; margin: 28px auto 12px auto;
+            background: var(--card-bg); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--card-border); border-radius: var(--radius-xl);
+            padding: 18px 20px; text-align: center;
+            box-shadow: var(--glass-shadow); box-sizing: border-box;
+            display: flex; flex-direction: column; align-items: center; gap: 10px;
         }
-        [data-theme="dark"] .related-modules-box { background: rgba(30, 41, 59, 0.3); border-color: rgba(100, 116, 139, 0.4); }
-        .related-modules-box:hover { border-style: solid; border-color: var(--primary); }
         .related-tag {
-            display: inline-flex; align-items: center; gap: 5px; font-size: 0.65rem; font-weight: 800;
-            text-transform: uppercase; letter-spacing: 0.6px; color: var(--primary-dark);
-            background: rgba(29, 78, 216, 0.12); padding: 2px 8px; border-radius: 4px; margin-bottom: 8px;
+            display: inline-flex; align-items: center; gap: 6px; font-size: 0.65rem; font-weight: 800;
+            text-transform: uppercase; letter-spacing: 0.6px; color: var(--primary);
+            background: var(--primary-light); border: 1px solid rgba(37, 99, 235, 0.2);
+            padding: 4px 12px; border-radius: 999px; margin-bottom: 2px;
         }
-        [data-theme="dark"] .related-tag { color: #60a5fa; background: rgba(96, 165, 250, 0.18); }
+        [data-theme="dark"] .related-tag { color: #60a5fa; background: rgba(96, 165, 250, 0.15); border-color: rgba(96, 165, 250, 0.3); }
+        .tools-strip-left {
+            justify-content: center; text-align: center; width: 100%; margin-bottom: 2px !important;
+        }
+        .tools-strip-title {
+            font-size: 1.05rem !important; font-weight: 800; color: var(--text-main); margin: 0 0 3px 0 !important; text-align: center;
+        }
+        .tools-strip-desc {
+            font-size: 0.78rem !important; color: var(--text-sec); margin: 0 !important; text-align: center;
+        }
+        .tools-strip-btn-group {
+            display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; width: 100%; margin-top: 2px;
+        }
+        .tools-strip-btn {
+            background: #2563eb; color: #ffffff !important;
+            padding: 8px 16px !important; border-radius: 10px !important; font-size: 0.78rem !important;
+            font-weight: 700 !important; text-decoration: none; display: inline-flex; align-items: center;
+            gap: 7px !important; box-shadow: 0 2px 8px rgba(37, 99, 235, 0.12);
+            transition: transform 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease;
+            white-space: nowrap;
+        }
+        .tools-strip-btn:hover {
+            background: #1d4ed8; transform: translateY(-2px); box-shadow: 0 6px 16px rgba(37, 99, 235, 0.22);
+        }
+        .tools-strip-btn.outline {
+            background: var(--input-bg) !important; color: var(--text-main) !important;
+            border: 1px solid var(--card-border) !important; box-shadow: none;
+        }
+        .tools-strip-btn.outline:hover {
+            border-color: var(--primary) !important; color: var(--primary) !important;
+            background: var(--primary-light) !important;
+        }
 
         @media (max-width: 600px) {
             .hide-mobile { display: none; }
-            .page-header-top { margin-top: 25px; margin-bottom: 20px; padding-top: 0; }
-            .hero-title { font-size: 25px !important; white-space: normal; padding: 0 10px; line-height: 1.2; }
+            .page-header-top { margin-top: 6px; margin-bottom: 20px; }
+            .hero-glass-section { padding: 16px 12px; }
+            .hero-title { font-size: 22px !important; white-space: normal; padding: 0 8px; line-height: 1.2 !important; margin-bottom: 6px; }
+            .hero-desc { font-size: 12px !important; line-height: 1.4 !important; max-width: 96%; }
+            .hero-desc span.hi-desc { font-size: 11px !important; line-height: 1.35 !important; margin-top: 2px; }
             .top-meta-bar { flex-wrap: nowrap; justify-content: space-between; }
             .breadcrumb-nav { height: 18px; }
-            .hero-badge { height: 16px; padding: 0 6px; border-radius: 8px; font-size: 0.50rem; }
             .print-btn { height: 19px; padding: 0 6px; font-size: 0.55rem; }
 
-            .indicator-card { padding: 6px 8px; gap: 6px; }
-            .indicator-icon { width: 28px; height: 28px; font-size: 0.85rem; border-radius: 6px; }
-            .indicator-value { font-size: 0.85rem; }
-            .indicator-label { font-size: 0.6rem; }
+            .indicator-card { padding: 6px 5px; gap: 5px; }
+            .indicator-icon { width: 22px; height: 22px; font-size: 0.72rem; border-radius: 6px; }
+            .indicator-value { font-size: 0.72rem; letter-spacing: -0.3px; }
+            .indicator-label { font-size: 0.54rem; }
 
-            .hero-interlinks { flex-direction: row; flex-wrap: wrap; gap: 6px; padding: 8px 12px; border-radius: 30px; }
-            .hero-interlinks .dot { font-size: 0.7rem; }
-            .hero-interlinks a { font-size: 0.8rem; }
-            .hero-interlinks .interlink-label { font-size: 0.75rem; }
+            .quiz-banner { padding: 10px 12px; flex-direction: column; align-items: stretch; gap: 8px; }
+            .quiz-banner-left { display: flex; flex-direction: row; align-items: center; justify-content: flex-start; text-align: left; gap: 10px; }
+            .quiz-banner-icon { font-size: 18px; flex-shrink: 0; }
+            .quiz-banner-title { font-size: 13.5px; white-space: nowrap; }
+            .quiz-banner-text p { font-size: 11px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+            .quiz-btn { width: 100%; justify-content: center; }
 
-            .tools-strip { flex-direction: column; align-items: stretch; gap: 12px; }
-            .tools-strip-left { flex-direction: column; text-align: center; justify-content: center; width: 100%; }
-            .tools-strip-title, .tools-strip-desc { text-align: center !important; }
-            .tools-strip-btn-group { width: 100%; justify-content: center; display: flex; gap: 8px; flex-wrap: wrap; }
-            .tools-strip-btn { justify-content: center; padding: 6px 12px; font-size: 11.5px; width: fit-content; margin: 0; }
-            
-            .step-item { flex-direction: column; gap: 10px; }
+            .companion-tools-strip { flex-direction: column; align-items: stretch; text-align: center; gap: 7px; padding: 9px 10px; }
+            .companion-tools-label { justify-content: center; width: 100%; font-size: 0.72rem; }
+            .companion-tools-btns { width: 100%; display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; }
+            .companion-pill-btn { justify-content: center; padding: 6px 6px; font-size: 0.68rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
-            .quiz-banner { padding: 10px 14px; flex-direction: row; flex-wrap: wrap; justify-content: center; gap: 10px; }
-            .quiz-banner-left { justify-content: center; text-align: center; }
+            .step-item { flex-direction: column; gap: 8px; }
 
+            .faq-section { padding: 14px 12px !important; }
             .faq-q { font-size: 0.8rem; }
             .faq-a { font-size: 0.78rem; padding-left: 20px; }
         }
 
         @media print {
-            #site-header, #site-footer, .top-meta-bar, .hero-interlinks, .tools-strip, .quiz-banner, .related-modules-box, .print-btn, .section-heading-divider, .faq-section {
+            #site-header, #site-footer, .top-meta-bar, .quiz-banner, .companion-tools-strip, .related-modules-box, .print-btn, .section-heading-divider, .faq-section {
                 display: none !important;
             }
             body { background: #ffffff !important; color: #000000 !important; font-size: 11pt !important; }
@@ -571,12 +516,6 @@
             .text-en, .text-hi { color: #222222 !important; }
         }
     </style>
-
-    <!-- Theme Initialization Script -->
-    <script>
-        const savedTheme = localStorage.getItem('theme') || 'light';
-        document.documentElement.setAttribute('data-theme', savedTheme);
-    </script>
 </head>
 <body>
 
@@ -591,7 +530,7 @@
 
 <main class="hub-main-wrapper">
     
-    <!-- Top Meta Bar: Breadcrumb (Left) & Print/Badge (Right) -->
+    <!-- Top Meta Bar: Breadcrumb (Left) & Print (Right via topic-page-engine.js) -->
     <div class="top-meta-bar">
         <nav aria-label="breadcrumb" class="breadcrumb-nav">
             <ol class="breadcrumb-list">
@@ -604,50 +543,16 @@
                 <li class="breadcrumb-item active" aria-current="page">Section 118</li>
             </ol>
         </nav>
-        <div class="top-meta-right">
-            <button onclick="window.print()" class="print-btn" title="Print or Save Page as PDF">
-                <i class="fa-solid fa-print"></i> Print / PDF
-            </button>
-            <span class="hero-badge"><span class="hide-mobile">Sec 118 </span>Masterclass</span>
-        </div>
     </div>
 
-    <div class="page-layout">
-        <!-- Compact Hero Section -->
-        <div class="page-header-top">
-            <h1 class="hero-title">Section 118: HP Tenancy & Land Reforms Act</h1>
+    <!-- Focused Hero Section (Direct Child of <main>, Exact Topic-Page Width) -->
+    <div class="page-header-top">
+        <div class="hero-glass-section">
+            <h1 class="hero-title">Section 118: HP Land Reforms Act</h1>
             <p class="hero-desc">
-                The most critical and heavily debated land law in Himachal Pradesh. Master the exact rules of land transfer, Agriculturist definitions, Rule 38-A, and strict penalties for HPPSC exams.
-                <span class="hi-desc">हिमाचल प्रदेश का सबसे महत्वपूर्ण और चर्चित भूमि कानून। हि.प्र. लोक सेवा आयोग परीक्षाओं के लिए भूमि हस्तांतरण, कृषक की परिभाषा, नियम 38-A और सख्त दंड के सटीक नियमों में महारत हासिल करें।</span>
+                Master rules of agricultural land transfer, Agriculturist definitions, Rule 38-A limits, High Court rulings &amp; Benami penalties.
+                <span class="hi-desc">हिमाचल प्रदेश काश्तकारी एवं भूमि सुधार अधिनियम की धारा 118, कृषक की परिभाषा, नियम 38-A और सख्त दंड के सटीक नियम।</span>
             </p>
-            
-            <!-- High-Contrast Interlinking Hook (EXACTLY 3 LINKS) -->
-            <div class="hero-interlinks">
-                <span class="interlink-label"><i class="fa-solid fa-layer-group"></i> Explore:</span>
-                <a href="../../govt-schemes/">Govt Schemes</a>
-                <span class="dot">•</span>
-                <a href="../../hp-budget/">HP Budget</a>
-                <span class="dot">•</span>
-                <a href="../../economic-survey/">Eco Survey</a>
-            </div>
-
-            <!-- DEDICATED REDDISH / AMBER STRIP FOR TOOLS & CALCULATOR -->
-            <div class="tools-strip">
-                <div class="tools-strip-left">
-                    <div>
-                        <div class="tools-strip-title font-heading">Explore Tools & Acts</div>
-                        <div class="tools-strip-desc font-sans">Access Bigha calculator and full land laws index</div>
-                    </div>
-                </div>
-                <div class="tools-strip-btn-group">
-                    <a href="../land-calculator/" class="tools-strip-btn outline">
-                        <i class="fa-solid fa-calculator"></i> Calculator
-                    </a>
-                    <a href="../" class="tools-strip-btn">
-                        <i class="fa-solid fa-gavel"></i> Revenue Laws
-                    </a>
-                </div>
-            </div>
 
             <!-- 6 AT-A-GLANCE INDICATOR CHIPS -->
             <div class="key-indicators-grid">
@@ -662,7 +567,7 @@
                     <div class="indicator-icon"><i class="fa-solid fa-clock"></i></div>
                     <div class="indicator-content">
                         <div class="indicator-value">2 Years</div>
-                        <div class="indicator-label">Utilization Deadline</div>
+                        <div class="indicator-label">Use Deadline</div>
                     </div>
                 </div>
                 <div class="indicator-card">
@@ -683,26 +588,28 @@
                     <div class="indicator-icon"><i class="fa-solid fa-file-invoice"></i></div>
                     <div class="indicator-content">
                         <div class="indicator-value">LR-XIV</div>
-                        <div class="indicator-label">Application Form</div>
+                        <div class="indicator-label">Apply Form</div>
                     </div>
                 </div>
                 <div class="indicator-card">
                     <div class="indicator-icon"><i class="fa-solid fa-gavel"></i></div>
                     <div class="indicator-content">
                         <div class="indicator-value">Sec 3D</div>
-                        <div class="indicator-label">Benami Forfeiture</div>
+                        <div class="indicator-label">Benami Penalty</div>
                     </div>
                 </div>
             </div>
         </div>
+    </div>
 
+    <div class="page-layout">
         <!-- QUIZ BANNER (Sleek, Compact & Engaging) -->
         <div class="quiz-banner">
             <div class="quiz-banner-left">
                 <i class="fa-solid fa-bolt quiz-banner-icon"></i>
                 <div class="quiz-banner-text">
-                    <h3>Revenue Mock Quiz</h3>
-                    <p>Test Section 118, Patwari terms & Acts</p>
+                    <h3>Revenue &amp; Section 118 Quiz</h3>
+                    <p>Practice Sec 118, Patwari terms &amp; Acts MCQs</p>
                 </div>
             </div>
             <a href="../quiz/" class="quiz-btn">
@@ -710,10 +617,25 @@
             </a>
         </div>
 
+        <!-- COMPANION TOOLS STRIP (Revenue Laws Guide & Bigha Calculator) -->
+        <div class="companion-tools-strip">
+            <span class="companion-tools-label">
+                <i class="fa-solid fa-compass"></i> Revenue Companion Modules:
+            </span>
+            <div class="companion-tools-btns">
+                <a href="../" class="companion-pill-btn">
+                    <i class="fa-solid fa-gavel"></i> Revenue Laws Guide
+                </a>
+                <a href="../land-calculator/" class="companion-pill-btn">
+                    <i class="fa-solid fa-calculator"></i> Bigha Land Calculator
+                </a>
+            </div>
+        </div>
+
         <!-- SECTION HEADING DIVIDER 1: START OF MASTERCLASS CONTENT -->
         <div class="section-heading-divider">
             <span class="divider-tag">
-                <i class="fa-solid fa-scale-balanced"></i> Section 118 Masterclass Notes • धारा 118 विस्तृत गाइड
+                <i class="fa-solid fa-scale-balanced"></i> Section 118 Masterclass Notes
             </span>
         </div>
 
@@ -721,7 +643,7 @@
         <div class="section-grid-2col">
             <!-- SECTION 1: Introduction -->
             <div class="section-card">
-                <h2><i class="fa-solid fa-book-open"></i> 1. Historical Background & Objective</h2>
+                <h2><i class="fa-solid fa-book-open"></i> 1. Historical Background &amp; Objective</h2>
                 
                 <p class="text-en"><strong>Section 118</strong> is a protective provision embedded within Chapter 11 of the <em>Himachal Pradesh Tenancy and Land Reforms Act, 1972</em> (which came into force in 1974). It was conceptualized during the tenure of the first Chief Minister, <strong>Dr. Y.S. Parmar</strong>.</p>
                 <p class="text-hi"><strong>धारा 118</strong> <em>हिमाचल प्रदेश काश्तकारी और भूमि सुधार अधिनियम, 1972</em> (जो 1974 में लागू हुआ) के अध्याय 11 के भीतर सन्निहित एक सुरक्षात्मक प्रावधान है। इसकी परिकल्पना पहले मुख्यमंत्री <strong>डॉ. वाई.एस. परमार</strong> के कार्यकाल के दौरान की गई थी।</p>
@@ -807,7 +729,7 @@
                         <span class="text-hi"><strong>खंड (f):</strong> वह व्यक्ति जो गैर-कृषक बन गया क्योंकि उसकी भूमि सार्वजनिक उद्देश्य के लिए (भूमि अधिग्रहण अधिनियम के तहत) अधिग्रहित की गई थी या इस अधिनियम के तहत किरायेदारों में निहित हो गई थी।</span>
                     </li>
                     <li>
-                        <span class="text-en"><strong>Clause (g):</strong> Purchasing a built-up house/shop from HIMUDA, Town & Country Planning Authority, or any statutory housing Corporation.</span>
+                        <span class="text-en"><strong>Clause (g):</strong> Purchasing a built-up house/shop from HIMUDA, Town &amp; Country Planning Authority, or any statutory housing Corporation.</span>
                         <span class="text-hi"><strong>खंड (g):</strong> हिमुडा (HIMUDA), नगर एवं ग्राम नियोजन प्राधिकरण, या किसी वैधानिक आवास निगम से निर्मित घर/दुकान खरीदना।</span>
                     </li>
                     <li>
@@ -847,7 +769,7 @@
                     <div class="step-item">
                         <div class="step-num">3</div>
                         <div class="step-content">
-                            <p class="text-en"><strong>DC Recommendation & Final Approval:</strong> The Deputy Commissioner (Collector) forwards the vetted file to the State Govt. Final approval is granted by the Revenue Minister or the State Cabinet, and an NOC is issued.</p>
+                            <p class="text-en"><strong>DC Recommendation &amp; Final Approval:</strong> The Deputy Commissioner (Collector) forwards the vetted file to the State Govt. Final approval is granted by the Revenue Minister or the State Cabinet, and an NOC is issued.</p>
                             <p class="text-hi"><strong>डीसी की सिफारिश और अंतिम मंजूरी:</strong> उपायुक्त (कलेक्टर) जांच की गई फाइल को राज्य सरकार को भेजता है। अंतिम मंजूरी राजस्व मंत्री या राज्य मंत्रिमंडल द्वारा दी जाती है, और एक NOC जारी की जाती है।</p>
                         </div>
                     </div>
@@ -863,7 +785,7 @@
 
         <!-- GROUP 4: SECTIONS 6 & 7 IN A BALANCED 2-COLUMN GRID (DESKTOP) -->
         <div class="section-grid-2col">
-            <!-- SECTION 6: Permissible Limits (EXPANDED KNOWLEDGE & BULLETS) -->
+            <!-- SECTION 6: Permissible Limits -->
             <div class="section-card">
                 <h2><i class="fa-solid fa-ruler-combined"></i> 6. Permissible Land Limits (सीमाएँ)</h2>
                 
@@ -885,15 +807,15 @@
 
                 <ul class="clause-list">
                     <li>
-                        <span class="text-en"><strong>Tourism & Eco-Resorts:</strong> Up to 4,000 sq.m (~5 Bighas) permitted upon certification by the Director of Tourism.</span>
+                        <span class="text-en"><strong>Tourism &amp; Eco-Resorts:</strong> Up to 4,000 sq.m (~5 Bighas) permitted upon certification by the Director of Tourism.</span>
                         <span class="text-hi"><strong>पर्यटन व इको-रिसॉर्ट:</strong> पर्यटन निदेशक के प्रमाणीकरण पर 4,000 वर्ग मीटर (लगभग 5 बीघा) तक अनुमति।</span>
                     </li>
                     <li>
-                        <span class="text-en"><strong>Industrial & Hydro Units:</strong> Land sanctioned strictly as per actual technical requirement certified in the Essentiality Certificate (EC).</span>
+                        <span class="text-en"><strong>Industrial &amp; Hydro Units:</strong> Land sanctioned strictly as per actual technical requirement certified in the Essentiality Certificate (EC).</span>
                         <span class="text-hi"><strong>औद्योगिक व जलविद्युत इकाइयां:</strong> अनिवार्यता प्रमाण पत्र (EC) में प्रमाणित वास्तविक तकनीकी आवश्यकतानुसार भूमि स्वीकृत।</span>
                     </li>
                     <li>
-                        <span class="text-en"><strong>Educational & Healthcare Trusts:</strong> Up to 20,000 sq.m allowed for registered charitable educational or medical institutions.</span>
+                        <span class="text-en"><strong>Educational &amp; Healthcare Trusts:</strong> Up to 20,000 sq.m allowed for registered charitable educational or medical institutions.</span>
                         <span class="text-hi"><strong>शैक्षणिक व स्वास्थ्य ट्रस्ट:</strong> पंजीकृत धर्मार्थ शैक्षणिक/चिकित्सा संस्थानों हेतु 20,000 वर्ग मीटर तक अनुमति।</span>
                     </li>
                     <li>
@@ -905,7 +827,7 @@
 
             <!-- SECTION 7: Penalties & Benami -->
             <div class="section-card">
-                <h2><i class="fa-solid fa-gavel"></i> 7. The Enquiry & Penalty Process (Sec 3A to 3D)</h2>
+                <h2><i class="fa-solid fa-gavel"></i> 7. The Enquiry &amp; Penalty Process (Sec 3A to 3D)</h2>
                 
                 <p class="text-en">To bypass Section 118, individuals sometimes engage in <strong>Benami Transactions</strong>. Sub-sections 3A to 3D prescribe strict judicial proceedings:</p>
                 <p class="text-hi">धारा 118 से बचने के लिए लोग कभी-कभी <strong>बेनामी लेनदेन</strong> करते हैं। उप-धारा 3A से 3D सख्त न्यायिक कार्यवाही निर्धारित करती हैं:</p>
@@ -937,7 +859,7 @@
 
                 <div class="alert-box">
                     <div class="box-title"><i class="fa-solid fa-shield-halved"></i> Ultimate Penalty (3D)</div>
-                    <p class="box-text-en">Violative transactions declared <strong>void ab initio</strong>. Property & built structures <strong>vest in State Govt free from encumbrances</strong> with zero compensation.</p>
+                    <p class="box-text-en">Violative transactions declared <strong>void ab initio</strong>. Property &amp; built structures <strong>vest in State Govt free from encumbrances</strong> with zero compensation.</p>
                     <p class="box-text-hi">उल्लंघनकारी सौदे <strong>शुरू से अमान्य (void ab initio)</strong>। निर्मित संरचनाओं सहित संपत्ति <strong>बिना मुआवजे के सरकार में निहित</strong>।</p>
                 </div>
             </div>
@@ -945,9 +867,9 @@
 
         <!-- GROUP 5: SECTIONS 8 & 9 IN A BALANCED 2-COLUMN GRID (DESKTOP) -->
         <div class="section-grid-2col">
-            <!-- SECTION 8: Myths vs Facts (EXPANDED CONTENT FILLING CARD PERFECTLY) -->
+            <!-- SECTION 8: Myths vs Facts -->
             <div class="section-card">
-                <h2><i class="fa-solid fa-circle-check"></i> 8. Important Definitions & Legal Myths vs Facts</h2>
+                <h2><i class="fa-solid fa-circle-check"></i> 8. Important Definitions &amp; Legal Myths vs Facts</h2>
                 
                 <div class="myth-fact-item">
                     <span class="myth-tag"><i class="fa-solid fa-xmark"></i> Myth 1: Barren Land Exemption</span>
@@ -983,7 +905,7 @@
                 </div>
 
                 <div class="myth-fact-item">
-                    <span class="myth-tag"><i class="fa-solid fa-xmark"></i> Myth 4: Gift Deeds & Long Leases</span>
+                    <span class="myth-tag"><i class="fa-solid fa-xmark"></i> Myth 4: Gift Deeds &amp; Long Leases</span>
                     <p class="text-en">"Gift deeds or 99-year leases to non-agriculturists bypass Section 118."</p>
                     
                     <span class="fact-tag"><i class="fa-solid fa-check"></i> Legal Fact (Statutory Bar)</span>
@@ -994,7 +916,7 @@
                 </div>
 
                 <div class="myth-fact-item">
-                    <span class="myth-tag"><i class="fa-solid fa-xmark"></i> Myth 5: Corporate & Partnership Purchases</span>
+                    <span class="myth-tag"><i class="fa-solid fa-xmark"></i> Myth 5: Corporate &amp; Partnership Purchases</span>
                     <p class="text-en">"A company registered in HP with Himachali partners can buy land without permission."</p>
                     
                     <span class="fact-tag"><i class="fa-solid fa-check"></i> Legal Fact (Corporate Entity Status)</span>
@@ -1043,7 +965,7 @@
 
         <!-- GROUP 6: SECTION 10 FULL-WIDTH LISTICLE & BULLET POINTS -->
         <div class="section-card" style="margin-bottom: 25px;">
-            <h2><i class="fa-solid fa-laptop-code"></i> 10. Portals & Modern Digital Rules (ई-गवर्नेंस एवं आधुनिक नियम)</h2>
+            <h2><i class="fa-solid fa-laptop-code"></i> 10. Portals &amp; Modern Digital Rules (ई-गवर्नेंस एवं आधुनिक नियम)</h2>
             
             <p class="text-en">The HP Government introduced digital single-window systems and time-bound guarantees to streamline processing while keeping land protections intact:</p>
             <p class="text-hi">हि.प्र. सरकार ने भूमि सुरक्षा को सख्ती से बनाए रखते हुए प्रक्रिया को पारदर्शी बनाने के लिए डिजिटल सिंगल-विंडो सिस्टम और गारंटीकृत समय सीमाएं लागू की हैं:</p>
@@ -1071,28 +993,29 @@
             <h4 style="margin-top: 18px;"><i class="fa-solid fa-timeline"></i> Stage-Wise Timeline Breakdown under PSG Act (समय-सीमा विवरण)</h4>
             <ul class="clause-list">
                 <li>
-                    <span class="text-en"><strong>Patwari & Field Verification:</strong> Scrutiny of Khasra, Jamabandi, and Tatima completed within <strong>7 days</strong> of online receipt.</span>
+                    <span class="text-en"><strong>Patwari &amp; Field Verification:</strong> Scrutiny of Khasra, Jamabandi, and Tatima completed within <strong>7 days</strong> of online receipt.</span>
                     <span class="text-hi"><strong>पटवारी व मैदानी जांच:</strong> खसरा, जमाबंदी और ततीमा का सत्यापन <strong>7 दिनों</strong> के भीतर पूर्ण।</span>
                 </li>
                 <li>
-                    <span class="text-en"><strong>Tehsildar & SDM Recommendation:</strong> Legal scrutiny and forwarding to Collector completed within <strong>10 to 15 days</strong>.</span>
+                    <span class="text-en"><strong>Tehsildar &amp; SDM Recommendation:</strong> Legal scrutiny and forwarding to Collector completed within <strong>10 to 15 days</strong>.</span>
                     <span class="text-hi"><strong>तहसीलदार व एसडीएम सिफारिश:</strong> कानूनी जांच और कलेक्टर को सिफारिश <strong>10 से 15 दिनों</strong> में पूरी।</span>
                 </li>
                 <li>
-                    <span class="text-en"><strong>Collector & State Govt Sanction:</strong> Final vetting and Revenue Cabinet approval processed within the remaining <strong>28 to 30 days</strong>.</span>
+                    <span class="text-en"><strong>Collector &amp; State Govt Sanction:</strong> Final vetting and Revenue Cabinet approval processed within the remaining <strong>28 to 30 days</strong>.</span>
                     <span class="text-hi"><strong>कलेक्टर व राज्य सरकार मंजूरी:</strong> अंतिम जांच और मंत्रिमंडल मंजूरी शेष <strong>28 से 30 दिनों</strong> में पूर्ण।</span>
                 </li>
             </ul>
         </div>
 
+        <!-- SECTION HEADING DIVIDER: FAQS -->
+        <div class="section-heading-divider" style="margin-top: 32px;">
+            <span class="divider-tag">
+                <i class="fa-solid fa-circle-question"></i> Frequently Asked Questions
+            </span>
+        </div>
+
         <!-- STATIC 2-COLUMN SECTION 118 FAQ SECTION -->
         <section class="faq-section">
-            <div class="section-heading-divider">
-                <span class="divider-tag">
-                    <i class="fa-solid fa-circle-question"></i> Frequently Asked Questions • 10 धारा 118 मुख्य प्रश्नोत्तर
-                </span>
-            </div>
-
             <div class="faq-grid">
                 <div class="faq-static-card">
                     <div class="faq-q"><i class="fa-solid fa-circle-question"></i> <span>1. What is Section 118 of HP Land Reforms Act?</span></div>
@@ -1149,22 +1072,22 @@
         <!-- BOTTOM INTERLINKED MODULES BOX -->
         <div class="related-modules-box">
             <div>
-                <span class="related-tag"><i class="fa-solid fa-network-wired"></i> Related Revenue Tools • अन्य उपयोगी संसाधन</span>
+                <span class="related-tag"><i class="fa-solid fa-network-wired"></i> Related Revenue Tools</span>
             </div>
-            <div class="tools-strip-left" style="margin-bottom: 8px; justify-content: center; text-align: center;">
+            <div class="tools-strip-left">
                 <div>
-                    <div class="tools-strip-title font-heading" style="font-size: 0.9rem; text-align: center;">Explore Interlinked Study Guides</div>
-                    <div class="tools-strip-desc font-sans" style="text-align: center;">Switch to Bigha Calculator, Revenue Laws Masterclass, or Patwari Mock Quiz</div>
+                    <h2 class="tools-strip-title font-heading">Explore Interlinked Study Guides</h2>
+                    <div class="tools-strip-desc font-sans">Switch to Bigha Calculator, Revenue Laws Masterclass, or Patwari Mock Quiz</div>
                 </div>
             </div>
-            <div class="tools-strip-btn-group" style="justify-content: center;">
-                <a href="../land-calculator/" class="tools-strip-btn outline" style="font-size: 11.5px; padding: 5px 10px;">
+            <div class="tools-strip-btn-group">
+                <a href="../land-calculator/" class="tools-strip-btn outline">
                     <i class="fa-solid fa-calculator"></i> Bigha Calculator <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 10px; opacity: 0.7;"></i>
                 </a>
-                <a href="../" class="tools-strip-btn outline" style="font-size: 11.5px; padding: 5px 10px;">
+                <a href="../" class="tools-strip-btn outline">
                     <i class="fa-solid fa-gavel"></i> Revenue Laws Guide <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 10px; opacity: 0.7;"></i>
                 </a>
-                <a href="../quiz/" class="tools-strip-btn" style="font-size: 11.5px; padding: 5px 10px; background: #1d4ed8;">
+                <a href="../quiz/" class="tools-strip-btn">
                     <i class="fa-solid fa-brain"></i> Revenue Mock Quiz <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 10px; opacity: 0.7;"></i>
                 </a>
             </div>
@@ -1178,23 +1101,5 @@
 
 <!-- Load Layout Manager (3 levels up) -->
 <script src="../../../js/layout.js"></script>
-
-<script>
-    document.addEventListener('DOMContentLoaded', () => {
-        if (typeof renderHeader === 'function') {
-            renderHeader({
-                title: 'Section 118',
-                subtitle: 'Deep Dive',
-                iconClass: 'fa-solid fa-scale-balanced',
-               link: '../', 
-                isQuizPage: false,
-                rootPath: '../../..' 
-            });
-        }
-        if (typeof renderFooter === 'function') {
-            renderFooter('../../..');
-        }
-    });
-</script>
 </body>
 </html>
