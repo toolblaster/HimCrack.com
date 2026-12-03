@@ -27,8 +27,8 @@ function initMobileMenu() {
         <div id="mobileMenuOverlay" class="mobile-menu-overlay" onclick="toggleMobileMenu()"></div>
         <nav id="mobileSideMenu" class="mobile-side-menu">
             <div class="side-menu-header">
-                <a href="${SiteConfig.root}/" class="brand" style="text-decoration:none; display:flex; align-items:center;">
-                    <i class="fa-solid fa-mountain-sun brand-icon" style="color:var(--primary); font-size:1.2rem; margin-right:8px;"></i>
+                <a href="${SiteConfig.root}/" class="brand" style="text-decoration:none; display:flex; align-items:center; gap:6px;">
+                    <i class="fa-solid fa-mountain-sun brand-icon" style="color:var(--primary); font-size:1.2rem; margin:0;"></i>
                     <div class="brand-name" style="color:var(--text-main); font-weight:800; font-size:1rem; line-height:1.1; letter-spacing:-0.5px;">
                         HPGK Quiz<br><span style="font-size:0.6rem; color:var(--text-sec); font-weight:600; letter-spacing:0;">by toolblaster.com</span>
                     </div>
@@ -62,9 +62,17 @@ function initMobileMenu() {
                         <div class="menu-icon"><i class="fa-solid fa-book-open"></i></div>
                         <span>HP Study Notes</span>
                     </a>
-                    <a href="${SiteConfig.root}/agriculture-quiz/" class="menu-link">
+                    <a href="${SiteConfig.root}/subject-quiz/general-agriculture/" class="menu-link">
                         <div class="menu-icon icon-green"><i class="fa-solid fa-seedling"></i></div>
-                        <span>Agriculture Quiz</span>
+                        <span>General Agriculture</span>
+                    </a>
+                    <a href="${SiteConfig.root}/study-notes/hpgk-one-liners/" class="menu-link">
+                        <div class="menu-icon" style="color: #d97706;"><i class="fa-solid fa-bolt"></i></div>
+                        <span>2250+ One-Liners</span>
+                    </a>
+                    <a href="${SiteConfig.root}/study-notes/hp-revenue-and-land-laws/quiz/" class="menu-link">
+                        <div class="menu-icon" style="color: #0d9488;"><i class="fa-solid fa-gavel"></i></div>
+                        <span>Revenue Laws Quiz</span>
                     </a>
                 </div>
 
@@ -74,15 +82,11 @@ function initMobileMenu() {
                         <div class="menu-icon icon-purple"><i class="fa-solid fa-circle-user"></i></div>
                         <span>My Dashboard</span>
                     </a>
-                    <a href="${SiteConfig.root}/user/leaderboard.html" class="menu-link">
-                        <div class="menu-icon" style="color: #f59e0b;"><i class="fa-solid fa-trophy"></i></div>
-                        <span>Leaderboard</span>
-                    </a>
                     <a href="${SiteConfig.root}/user/upgrade.html" class="menu-link">
                         <div class="menu-icon" style="color: #ef4444;"><i class="fa-solid fa-crown"></i></div>
                         <span>Mock Master Plans</span>
                     </a>
-                    <a href="${SiteConfig.root}/user/admin.html" class="menu-link">
+                    <a href="${SiteConfig.root}/user/admin.html" id="sideMenuAdminLink" class="menu-link" style="display: none;">
                         <div class="menu-icon" style="color: #3b82f6;"><i class="fa-solid fa-server"></i></div>
                         <span>Admin Control Room</span>
                     </a>
@@ -147,14 +151,17 @@ function initMobileMenu() {
                 padding: 5px 8px; border-radius: 8px; 
                 color: var(--text-main); text-decoration: none;
                 font-size: 13px; font-weight: 700; 
-                transition: all 0.2s ease; margin-bottom: 2px;
+                transition: background-color 0.18s ease, color 0.18s ease; margin-bottom: 2px;
                 border: 1px solid transparent;
             }
             .menu-link:hover {
                 background: var(--primary-light); color: var(--primary);
-                border-color: rgba(37, 99, 235, 0.1); transform: translateX(4px);
             }
-            [data-theme="dark"] .menu-link:hover { border-color: rgba(96, 165, 250, 0.1); }
+            .menu-link.active {
+                background: var(--primary-light); color: var(--primary);
+                border-color: rgba(37, 99, 235, 0.2); font-weight: 800;
+            }
+            [data-theme="dark"] .menu-link.active { border-color: rgba(96, 165, 250, 0.25); }
             
             .icon-primary { color: var(--primary); }
             .icon-green { color: #10b981; }
@@ -164,13 +171,7 @@ function initMobileMenu() {
                 width: 24px; height: 24px; border-radius: 6px; 
                 background: var(--input-bg); 
                 display: flex; align-items: center; justify-content: center;
-                font-size: 0.75rem; transition: all 0.2s; box-shadow: 0 2px 4px rgba(0,0,0,0.05);
-            }
-            
-            .menu-link:hover .menu-icon {
-                background: var(--primary) !important; 
-                color: #ffffff !important;
-                box-shadow: 0 4px 10px rgba(37,99,235,0.25);
+                font-size: 0.75rem;
             }
 
             .side-menu-footer {
@@ -186,6 +187,23 @@ function initMobileMenu() {
     const mobileBtn = document.getElementById('mobileThemeBtn');
     if (mobileBtn) {
         mobileBtn.innerHTML = currentTheme === 'dark' ? '<i class="fa-solid fa-sun"></i>' : '<i class="fa-solid fa-moon"></i>';
+    }
+
+    // Highlight active page link in side menu
+    const currentPath = window.location.pathname.replace(/\/index\.html$/, '/');
+    document.querySelectorAll('#mobileSideMenu .menu-link').forEach(link => {
+        try {
+            const linkPath = new URL(link.href).pathname.replace(/\/index\.html$/, '/');
+            if (linkPath === currentPath) {
+                link.classList.add('active');
+            }
+        } catch (e) {}
+    });
+
+    // Show Admin Control Room link if already signed in as admin
+    const adminLink = document.getElementById('sideMenuAdminLink');
+    if (adminLink && window.HPGK_User && window.HPGK_User.email === 'amanrana7350@gmail.com') {
+        adminLink.style.display = 'flex';
     }
 }
 
@@ -383,9 +401,9 @@ function renderHeader(options = {}) {
     headerEl.innerHTML = `
         <div class="header-content" style="position: relative; display: flex; align-items: center; justify-content: space-between;">
             
-            <a href="${cleanLink}" class="brand">
-                <i class="${iconClass} brand-icon" ${isQuizPage ? 'style="font-size:1.2rem;"' : ''}></i>
-                <div class="brand-name">
+            <a href="${cleanLink}" class="brand" style="display: inline-flex; align-items: center; gap: 6px; text-decoration: none;">
+                <i class="${iconClass} brand-icon" style="margin: 0 !important; flex-shrink: 0; ${isQuizPage ? 'font-size:1.15rem;' : ''}"></i>
+                <div class="brand-name" style="margin: 0; line-height: 1.15;">
                     ${title}
                     <span class="brand-sub">${subtitle}</span>
                 </div>
@@ -477,14 +495,29 @@ function renderHeader(options = {}) {
 
             .text-mobile { display: none; }
 
+            .brand {
+                display: inline-flex !important;
+                align-items: center !important;
+                gap: 6px !important;
+            }
+            .brand-icon {
+                margin: 0 !important;
+                flex-shrink: 0 !important;
+            }
+            .brand-name {
+                margin: 0 !important;
+                line-height: 1.15 !important;
+            }
+
             @media (max-width: 600px) {
                 #auth-ui-container { min-width: 125px; min-height: 34px; }
                 .skeleton-dash-btn { width: 34px !important; }
                 .skeleton-login-btn { width: 65px !important; }
 
-                .brand-name { font-size: 0.9rem !important; line-height: 1.1; }
-                .brand-sub { font-size: 0.65rem !important; display: block; }
-                .brand-icon { font-size: 1.1rem !important; margin-right: 6px !important; }
+                .brand { gap: 5px !important; }
+                .brand-name { font-size: 0.88rem !important; line-height: 1.1 !important; }
+                .brand-sub { font-size: 0.62rem !important; display: block; }
+                .brand-icon { font-size: 1.05rem !important; margin: 0 !important; }
                 .header-content { padding: 10px 12px !important; }
                 
                 .login-btn { padding: 5px 12px; font-size: 0.8rem; }
@@ -673,12 +706,21 @@ async function initFirebase() {
                 if (window.HPGK_Guard && typeof window.HPGK_Guard.claimBonusOnLogin === 'function') {
                     window.HPGK_Guard.claimBonusOnLogin();
                 }
+
+                // Show Admin Control Room link only for authorized admin email
+                const adminLink = document.getElementById('sideMenuAdminLink');
+                if (adminLink) {
+                    adminLink.style.display = (user.email === 'amanrana7350@gmail.com') ? 'flex' : 'none';
+                }
             } else {
                 window.HPGK_User.isLoggedIn = false;
                 window.HPGK_User.uid = null;
                 window.HPGK_User.email = null;
                 window.HPGK_User.displayName = null;
                 window.HPGK_User.photoURL = null;
+
+                const adminLink = document.getElementById('sideMenuAdminLink');
+                if (adminLink) adminLink.style.display = 'none';
             }
 
             // Update Header Auth UI state
