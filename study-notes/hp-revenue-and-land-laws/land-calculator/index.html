@@ -1,17 +1,28 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <!-- STREAMING_CHUNK:Configuring metadata, SEO meta tags, and accessibility schemas... -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <!-- SEO Meta Tags -->
-    <title>HP Land Calculator & Digital Tools | Patwari Prep</title>
+    <title>HP Land Calculator &amp; Digital Tools | Patwari Prep</title>
     <meta name="description" content="Free HP Land Calculator (Bigha to Sq Yards, Acre, Hectare), Revenue Officer Hierarchy, and 24 Digital Land Record tools for HPPSC Patwari exam preparation.">
     <meta name="keywords" content="HP Land Calculator, Bigha to Acre, HP Patwari Tools, Himbhoomi, HP Revenue Hierarchy, Bigha Conversion, Biswa, Karam">
     
     <!-- Clean Canonical Link -->
     <link rel="canonical" href="https://hpgk.toolblaster.com/study-notes/hp-revenue-and-land-laws/land-calculator/">
+
+    <!-- Open Graph / Twitter -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://hpgk.toolblaster.com/study-notes/hp-revenue-and-land-laws/land-calculator/">
+    <meta property="og:title" content="HP Land Calculator &amp; Digital Tools | Patwari Prep">
+    <meta property="og:description" content="Free HP Land Calculator (Bigha to Sq Yards, Acre, Hectare), Revenue Officer Hierarchy, and 24 Digital Land Record tools for HPPSC Patwari exam preparation.">
+    <meta property="og:image" content="https://hpgk.toolblaster.com/js/favicon/web-app-manifest-512x512.png">
+    <meta property="twitter:card" content="summary">
+    <meta property="twitter:url" content="https://hpgk.toolblaster.com/study-notes/hp-revenue-and-land-laws/land-calculator/">
+    <meta property="twitter:title" content="HP Land Calculator &amp; Digital Tools | Patwari Prep">
+    <meta property="twitter:description" content="Free HP Land Calculator (Bigha to Sq Yards, Acre, Hectare), Revenue Officer Hierarchy, and 24 Digital Land Record tools for HPPSC Patwari exam preparation.">
+    <meta property="twitter:image" content="https://hpgk.toolblaster.com/js/favicon/web-app-manifest-512x512.png">
 
     <!-- JSON-LD Schemas -->
     <script type="application/ld+json">
@@ -133,7 +144,7 @@
         }
       },{
         "@type": "Question",
-        "name": "What is the ULPIN code assigned to land plots?",
+        "name": "What is the ULPIN code structure?",
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "ULPIN (Unique Land Parcel Identification Number) is a 14-digit alphanumeric digital Aadhaar assigned to land plots based on geo-coordinates."
@@ -165,228 +176,122 @@
     <!-- Load Global Style First (3 levels up) -->
     <link rel="stylesheet" href="../../../js/style.css">
 
-    <!-- STREAMING_CHUNK:Styling page structure, single hero badge, and responsive containers... -->
+    <!-- Theme & Zero-Flicker Engine Initialization in <head> -->
+    <script>
+        document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') || 'light');
+        window.TOPIC_META = {
+            category: 'hp-land-calculator',
+            title: 'Land Calculator',
+            subtitle: 'Patwari Tools',
+            iconClass: 'fa-solid fa-calculator',
+            headerLink: '../',
+            isQuizPage: false,
+            showPrint: false,
+            rootPath: '../../..'
+        };
+    </script>
+    <script src="../../../js/topic-page-engine.js"></script>
+
     <!-- PAGE SPECIFIC STYLESHEET -->
     <style>
-        :root {
-            --site-width: 1100px;
-            
-            --primary: #1d4ed8;        
-            --primary-hover: #1e3a8a; 
-            --primary-light: rgba(29, 78, 216, 0.1); 
-            --primary-dark: #172554;  
-            
-            --bg-gradient: linear-gradient(135deg, #eff6ff 0%, #dbeafe 50%, #f3e8ff 100%);
-            --card-bg: rgba(255, 255, 255, 0.65); 
-            --card-border: rgba(148, 163, 184, 0.4); 
-            --glass-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.07);
-            
-            --text-main: #0f172a;     
-            --text-body: #1e293b;     
-            --text-sec: #334155;      
-            
-            --radius-md: 8px;
-            --radius-lg: 12px;
-            --radius-xl: 16px;
+        .page-layout {
+            width: 100%;
+            max-width: var(--site-width);
+            margin: 0 auto;
+            padding: 0 15px;
+            box-sizing: border-box;
+        }
+        @media (max-width: 480px) {
+            .page-layout { padding: 0 12px !important; }
         }
 
-        [data-theme="dark"] {
-            --primary: #60a5fa;        
-            --primary-hover: #93c5fd; 
-            --primary-light: rgba(96, 165, 250, 0.15); 
-            --primary-dark: #bfdbfe;  
-            
-            --bg-gradient: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #020617 100%);
-            --card-bg: rgba(30, 41, 59, 0.5); 
-            --card-border: rgba(255, 255, 255, 0.08); 
-            --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
-            
-            --text-main: #f8fafc;     
-            --text-body: #e2e8f0;     
-            --text-sec: #cbd5e1;      
+        /* Companion Tools Quick Strip */
+        .companion-tools-strip {
+            background: var(--card-bg);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--card-border);
+            border-radius: var(--radius-lg);
+            padding: 10px 14px;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            flex-wrap: wrap;
+            box-shadow: var(--glass-shadow);
+            box-sizing: border-box;
         }
-
-        body {
-            background: var(--bg-gradient);
-            color: var(--text-body);
-            font-family: 'Inter', sans-serif;
+        .companion-tools-label {
+            font-size: 0.78rem;
+            font-weight: 800;
+            color: var(--text-main);
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
         }
-
-        .font-sans { font-family: 'Inter', sans-serif; }
-        .font-heading { font-family: 'Poppins', sans-serif; }
-        .font-hindi { font-family: 'Noto Sans Devanagari', sans-serif; }
-
-        /* Hub Wrapper Overrides */
-        .hub-main-wrapper { flex: 1; width: 100%; padding: 15px 0 40px 0 !important; box-sizing: border-box; }
-        .page-layout, .top-meta-bar { width: 100%; max-width: var(--site-width); margin: 0 auto; padding: 0 15px; box-sizing: border-box; display: block !important; }
-        
-        @media (max-width: 480px) { .page-layout, .top-meta-bar { padding: 0 12px !important; } }
-
-        /* Top Bar & Breadcrumbs */
-        .top-meta-bar { display: flex !important; justify-content: space-between; align-items: center; margin: 0 auto 5px auto; flex-wrap: nowrap; gap: 10px; }
-        .top-meta-right { display: flex; align-items: center; gap: 8px; }
-
-        .breadcrumb-nav { margin: 0; flex-shrink: 1; display: flex; align-items: center; height: 20px; overflow-x: auto; scrollbar-width: none; }
-        .breadcrumb-nav::-webkit-scrollbar { display: none; }
-        
-        .breadcrumb-list { 
-            list-style: none; padding: 0 8px; margin: 0; display: flex; flex-wrap: nowrap; 
-            align-items: center; gap: 4px; background: rgba(255, 255, 255, 0.35); border-radius: 10px; 
-            border: 1px solid var(--card-border); backdrop-filter: blur(8px); 
-            box-shadow: 0 1px 2px rgba(0,0,0,0.05); height: 100%; box-sizing: border-box;
+        .companion-tools-label i { color: var(--primary); }
+        .companion-tools-btns {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
         }
-        [data-theme="dark"] .breadcrumb-list { background: rgba(30, 41, 59, 0.4); box-shadow: 0 1px 3px rgba(0,0,0,0.2); }
-        .breadcrumb-item { font-size: 0.58rem; font-weight: 600; color: var(--text-sec); display: flex; align-items: center; white-space: nowrap; height: 100%; }
-        .breadcrumb-item a { color: var(--text-sec); text-decoration: none; transition: color 0.2s; display: flex; align-items: center; gap: 4px; }
-        .breadcrumb-item a:hover { color: var(--primary); }
-        .breadcrumb-item.active { color: var(--primary); pointer-events: none; }
-        .breadcrumb-separator { font-size: 0.52rem; color: var(--text-sec); opacity: 0.6; margin: 0 2px; }
-
-        /* Single Hero Badge Pill */
-        .hero-badge { 
-            display: inline-flex; align-items: center; justify-content: center; height: 18px; 
-            background: var(--primary); color: white; padding: 0 8px; border-radius: 9px; 
-            font-size: 0.55rem; font-weight: 800; text-transform: uppercase; margin: 0; 
-            border: 1px solid var(--primary-dark); letter-spacing: 0.3px; white-space: nowrap; flex-shrink: 0; box-sizing: border-box; line-height: 1;
+        .companion-pill-btn {
+            background: var(--input-bg);
+            color: var(--text-main);
+            border: 1px solid var(--card-border);
+            padding: 6px 13px;
+            border-radius: 999px;
+            font-size: 0.74rem;
+            font-weight: 700;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: all 0.18s ease;
         }
-
-        .print-btn {
-            display: inline-flex; align-items: center; gap: 5px; height: 20px;
-            background: var(--card-bg); color: var(--text-sec); border: 1px solid var(--card-border);
-            padding: 0 8px; border-radius: 10px; font-size: 0.58rem; font-weight: 700;
-            cursor: pointer; transition: all 0.2s ease; box-sizing: border-box; white-space: nowrap;
+        .companion-pill-btn:hover {
+            background: var(--primary);
+            color: #ffffff;
+            border-color: var(--primary);
         }
-        .print-btn:hover { color: var(--primary); border-color: var(--primary); background: var(--primary-light); }
-
-        /* Compact Hero Section */
-        .page-header-top { text-align: center; margin-bottom: 25px; margin-top: 0; padding-top: 0; width: 100%; }
-        .hero-title {
-            margin: 0 0 8px 0; letter-spacing: -0.8px; background: linear-gradient(135deg, var(--text-main) 0%, var(--primary) 100%);
-            -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; color: var(--primary); font-size: 32px; font-weight: 800; line-height: 1.2;
-        }
-        .hero-desc { font-size: 14px !important; color: var(--text-sec); line-height: 1.6; margin: 0 auto; max-width: 650px; font-weight: 500;}
-        .hero-desc span.hi-desc { font-family: 'Noto Sans Devanagari', sans-serif; font-size: 0.85rem; color: var(--text-sec); display: block; margin-top: 4px; font-weight: 500;}
-
-        /* HIGH-CONTRAST INTERLINKING PILL WITH EXACT 3 LINKS */
-        .hero-interlinks {
-            display: inline-flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 8px; margin-top: 15px; padding: 10px 20px;
-            background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 30px; box-shadow: 0 4px 15px rgba(0,0,0,0.05);
-        }
-        [data-theme="dark"] .hero-interlinks { background: #1e293b; border-color: #334155; box-shadow: 0 4px 15px rgba(0,0,0,0.2); }
-        .hero-interlinks .interlink-label { font-size: 0.8rem; font-weight: 800; color: var(--text-sec); text-transform: uppercase; letter-spacing: 0.5px; }
-        .hero-interlinks .interlink-label i { color: var(--primary); margin-right: 4px; }
-        .hero-interlinks a { font-size: 0.9rem; font-weight: 700; color: #1d4ed8; text-decoration: none; transition: all 0.2s ease; }
-        .hero-interlinks a:hover { color: #1e3a8a; text-decoration: underline; }
-        [data-theme="dark"] .hero-interlinks a { color: #60a5fa; }
-        [data-theme="dark"] .hero-interlinks a:hover { color: #93c5fd; }
-        .hero-interlinks .dot { color: var(--text-sec); font-size: 0.8rem; opacity: 0.6; }
-
-        /* DISTINCT REDDISH / ACCENT TOOLS STRIP */
-        .tools-strip {
-            margin-top: 20px; background: rgba(234, 88, 12, 0.08); border: 1px solid rgba(234, 88, 12, 0.3);
-            border-radius: var(--radius-lg); padding: 8px 14px; display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap;
-            width: 100%; transition: all 0.3s ease; box-sizing: border-box;
-        }
-        .tools-strip:hover { border-color: #ea580c; box-shadow: 0 4px 12px rgba(234, 88, 12, 0.15); }
-        .tools-strip-left { display: flex; align-items: center; gap: 12px; flex: 1 1 auto; min-width: 260px; }
-        .tools-strip-title { font-weight: 800; color: var(--text-main); font-size: 0.95rem; text-align: left; font-family: 'Inter', sans-serif;}
-        .tools-strip-desc { font-size: 0.75rem; color: var(--text-sec); margin-top: 2px; text-align: left; font-weight: 500;}
-        .tools-strip-btn-group { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; justify-content: flex-end;}
-        
-        .tools-strip-btn {
-            background: #1d4ed8; color: white !important; padding: 5px 12px; border-radius: 6px;
-            font-size: 12px; font-weight: 700; text-decoration: none; display: flex; align-items: center; gap: 5px;
-            transition: all 0.2s; white-space: nowrap; letter-spacing: 0.2px;
-        }
-        .tools-strip-btn:hover { background: #1e3a8a; }
-        [data-theme="dark"] .tools-strip-btn { background: #3b82f6; }
-        [data-theme="dark"] .tools-strip-btn:hover { background: #2563eb; }
-        
-        .tools-strip-btn.outline {
-            background: transparent; color: #1d4ed8 !important; border: 1px solid #1d4ed8;
-        }
-        .tools-strip-btn.outline:hover { background: rgba(29, 78, 216, 0.1); color: #1e3a8a !important; }
-        [data-theme="dark"] .tools-strip-btn.outline { color: #60a5fa !important; border-color: #60a5fa; }
-        [data-theme="dark"] .tools-strip-btn.outline:hover { background: rgba(96, 165, 250, 0.15); color: #60a5fa !important;}
-
-        /* STREAMING_CHUNK:Configuring key indicators grid and quiz banner... */
-        /* 6 KEY INDICATORS AT-A-GLANCE STRIP */
-        .key-indicators-grid {
-            display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-top: 16px; width: 100%;
-        }
-        @media (min-width: 600px) { .key-indicators-grid { grid-template-columns: repeat(3, 1fr); } }
-        @media (min-width: 900px) { .key-indicators-grid { grid-template-columns: repeat(6, 1fr); } }
-
-        .indicator-card {
-            background: var(--card-bg); border: 1px solid var(--card-border); border-radius: var(--radius-lg);
-            padding: 8px 10px; display: flex; align-items: center; gap: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.02); transition: all 0.2s ease;
-        }
-        .indicator-card:hover { border-color: var(--primary); transform: translateY(-2px); }
-        .indicator-icon {
-            width: 32px; height: 32px; border-radius: 8px; background: var(--primary-light); color: var(--primary);
-            display: flex; align-items: center; justify-content: center; font-size: 0.95rem; flex-shrink: 0;
-        }
-        [data-theme="dark"] .indicator-icon { color: #60a5fa; background: rgba(96, 165, 250, 0.15); }
-        .indicator-content { text-align: left; min-width: 0; }
-        .indicator-value { font-size: 0.95rem; font-weight: 800; color: var(--primary-dark); line-height: 1.1; white-space: nowrap; }
-        [data-theme="dark"] .indicator-value { color: #60a5fa; }
-        .indicator-label { font-size: 0.65rem; font-weight: 600; color: var(--text-sec); margin-top: 2px; line-height: 1.15; }
-
-        /* Section Heading Divider */
-        .section-heading-divider {
-            display: flex; align-items: center; justify-content: center;
-            margin: 35px 0 25px 0; position: relative; text-align: center; width: 100%;
-        }
-        .section-heading-divider::before {
-            content: ''; position: absolute; top: 50%; left: 0; right: 0; height: 1px;
-            background: linear-gradient(90deg, transparent, var(--primary), transparent); opacity: 0.3; z-index: 1;
-        }
-        .divider-tag {
-            position: relative; z-index: 2; background: var(--card-bg); border: 1px solid var(--primary);
-            color: var(--primary-dark); padding: 6px 18px; border-radius: 20px; font-size: 0.8rem;
-            font-weight: 800; letter-spacing: 0.4px; box-shadow: 0 4px 12px rgba(29, 78, 216, 0.08);
-            display: inline-flex; align-items: center; gap: 8px; max-width: 92%; box-sizing: border-box;
-        }
-        .divider-tag i { flex-shrink: 0; }
-        [data-theme="dark"] .divider-tag { color: #60a5fa; background: #1e293b; border-color: #3b82f6; }
 
         /* Sleek & Compact Quiz Banner */
         .quiz-banner {
-            background: linear-gradient(90deg, #172554 0%, #1e3a8a 100%);
-            border-radius: var(--radius-md); padding: 10px 16px; margin-bottom: 25px;
-            display: flex; justify-content: space-between; align-items: center; color: white; 
-            box-shadow: 0 4px 12px rgba(23, 37, 84, 0.25); border: 1px solid rgba(255,255,255,0.1);
+            background: linear-gradient(90deg, #172554 0%, #1e40af 100%);
+            border-radius: var(--radius-lg); padding: 12px 16px; margin-bottom: 14px;
+            display: flex; justify-content: space-between; align-items: center; color: white;
+            box-shadow: 0 4px 14px rgba(23, 37, 84, 0.2); border: 1px solid rgba(255,255,255,0.12);
         }
         .quiz-banner-left { display: flex; align-items: center; gap: 12px; }
-        .quiz-banner-icon { font-size: 22px; color: #fbbf24; }
+        .quiz-banner-icon { font-size: 20px; color: #fbbf24; }
         .quiz-banner-text { display: flex; flex-direction: column; justify-content: center; }
-        .quiz-banner-title { font-family: 'Poppins', sans-serif; font-size: 14px; font-weight: 800; margin: 0; color: #fff; letter-spacing: 0.2px;}
-        .quiz-banner-text p { font-size: 11px; margin: 2px 0 0 0; color: rgba(255,255,255,0.85); font-family: 'Inter', sans-serif; font-weight: 500;}
-        
-        .quiz-btn {
-            background: #fbbf24; color: #78350f !important; padding: 6px 14px; border-radius: 6px;
-            font-weight: 800; font-size: 11px; text-decoration: none; display: flex; align-items: center; gap: 6px;
-            transition: all 0.2s; white-space: nowrap; text-transform: uppercase; letter-spacing: 0.5px;
-        }
-        .quiz-btn:hover { background: #f59e0b; color: #78350f !important; transform: translateY(-1px); box-shadow: 0 2px 8px rgba(0,0,0,0.2); }
+        .quiz-banner-title { font-family: 'Poppins', sans-serif; font-size: 14px; font-weight: 800; margin: 0; color: #fff; letter-spacing: 0.2px; }
+        .quiz-banner-text p { font-size: 11.5px; margin: 2px 0 0 0; color: rgba(255,255,255,0.88); font-family: 'Inter', sans-serif; font-weight: 500; }
 
-        /* STREAMING_CHUNK:Styling interactive calculator, form elements, and card grids... */
+        .quiz-btn {
+            background: #fbbf24; color: #0f172a !important; padding: 7px 14px; border-radius: 8px;
+            font-weight: 800; font-size: 11.5px; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;
+            transition: background-color 0.2s ease, transform 0.15s ease; white-space: nowrap; text-transform: uppercase; letter-spacing: 0.4px;
+        }
+        .quiz-btn:hover { background: #f59e0b; transform: translateY(-1px); }
+
         /* MODULE CONTAINERS & CUSTOM LAYOUT */
         .module-container {
-            background: var(--card-bg); border: 1px solid var(--card-border); border-radius: var(--radius-lg);
-            padding: 22px 24px; margin-bottom: 25px; box-shadow: 0 4px 20px rgba(0,0,0,0.03);
-            backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); box-sizing: border-box; width: 100%;
+            background: var(--card-bg); border: 1px solid var(--card-border); border-radius: var(--radius-xl);
+            padding: 22px 24px; margin-bottom: 25px; box-shadow: var(--glass-shadow);
+            backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); box-sizing: border-box; width: 100%;
         }
 
         .module-header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 15px; margin-bottom: 20px; }
-        .module-title-wrapper { display: flex; align-items: center; gap: 10px; }
-        .module-title { font-size: 1.25rem; font-weight: 800; color: var(--text-main); margin: 0; display: flex; align-items: center; gap: 10px; }
-        .module-title-dot { width: 4px; height: 24px; background: var(--primary); border-radius: 4px; }
+        .module-title-wrapper { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+        .module-title { font-size: 1.2rem; font-weight: 800; color: var(--text-main); margin: 0; display: flex; align-items: center; gap: 10px; }
+        .module-title-dot { width: 4px; height: 22px; background: var(--primary); border-radius: 4px; }
         
         .module-controls { display: flex; align-items: center; gap: 10px; }
-        .filter-group { display: flex; align-items: center; gap: 5px; background: rgba(0,0,0,0.03); padding: 4px; border-radius: var(--radius-md); border: 1px solid var(--card-border); }
-        [data-theme="dark"] .filter-group { background: rgba(255,255,255,0.03); }
-        .filter-btn { background: transparent; color: var(--text-sec); border: none; padding: 4px 10px; border-radius: 4px; font-size: 10px; font-weight: 700; cursor: pointer; transition: all 0.2s; }
+        .filter-group { display: flex; align-items: center; gap: 5px; background: var(--input-bg); padding: 4px; border-radius: var(--radius-md); border: 1px solid var(--card-border); }
+        .filter-btn { background: transparent; color: var(--text-sec); border: none; padding: 5px 11px; border-radius: 6px; font-size: 10.5px; font-weight: 700; cursor: pointer; transition: all 0.2s; }
         .filter-btn:hover { color: var(--primary); }
         .filter-btn.active { background: var(--primary-hover); color: white; }
 
@@ -394,15 +299,14 @@
         .calc-wrapper { display: flex; flex-direction: column; gap: 15px; }
         @media(min-width: 900px) { .calc-wrapper { flex-direction: row; } .calc-left { flex: 1; } .calc-right { flex: 2; } }
         
-        .calc-input-panel { background: rgba(0,0,0,0.015); border: 1px solid var(--card-border); padding: 20px 15px; border-radius: var(--radius-md); margin-bottom: 15px; box-shadow: inset 0 2px 4px rgba(0,0,0,0.01); }
-        [data-theme="dark"] .calc-input-panel { background: rgba(0,0,0,0.2); box-shadow: inset 0 2px 4px rgba(0,0,0,0.2); }
-        .input-group { margin-bottom: 20px; }
-        .input-label { display: block; font-size: 11px; font-weight: 800; color: var(--text-sec); text-transform: uppercase; margin-bottom: 8px; letter-spacing: 0.5px; }
+        .calc-input-panel { background: var(--input-bg); border: 1px solid var(--card-border); padding: 18px 15px; border-radius: var(--radius-lg); margin-bottom: 15px; }
+        .input-group { margin-bottom: 16px; }
+        .input-label { display: block; font-size: 11px; font-weight: 800; color: var(--text-sec); text-transform: uppercase; margin-bottom: 7px; letter-spacing: 0.5px; }
         
         .input-wrapper { position: relative; width: 100%; }
         
         .calc-input, .calc-select { 
-            width: 100%; padding: 12px 16px; border: 1px solid var(--card-border); border-radius: 8px; 
+            width: 100%; padding: 11px 14px; border: 1px solid var(--card-border); border-radius: 8px; 
             background: var(--card-bg); color: var(--text-main); font-family: 'Inter', 'Noto Sans Devanagari', sans-serif; 
             font-size: 15px; font-weight: 600; line-height: 1.5; box-sizing: border-box; transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
             appearance: none; -webkit-appearance: none; -moz-appearance: none; box-shadow: 0 1px 3px rgba(0,0,0,0.04);
@@ -415,7 +319,7 @@
             pointer-events: none; color: var(--text-sec); font-size: 13px; transition: transform 0.3s ease;
         }
 
-        .calc-input:hover, .calc-select:hover { border-color: var(--primary); box-shadow: 0 2px 6px rgba(29, 78, 216, 0.08); }
+        .calc-input:hover, .calc-select:hover { border-color: var(--primary); box-shadow: 0 2px 6px rgba(37, 99, 235, 0.08); }
         [data-theme="dark"] .calc-input:hover, [data-theme="dark"] .calc-select:hover { border-color: var(--primary); box-shadow: 0 2px 6px rgba(96, 165, 250, 0.15); }
         
         .calc-input:focus, .calc-select:focus { 
@@ -425,26 +329,26 @@
         
         .calc-select:focus + .select-icon { transform: translateY(-50%) rotate(180deg); color: var(--primary); }
         
-        .standards-panel { background: var(--card-bg); border: 1px solid var(--card-border); padding: 15px; border-radius: var(--radius-md); display: none; }
+        .standards-panel { background: var(--input-bg); border: 1px solid var(--card-border); padding: 14px; border-radius: var(--radius-lg); display: none; }
         @media(min-width: 768px) { .standards-panel { display: block; } }
-        .standards-title { font-size: 10px; font-weight: 800; color: var(--text-main); text-transform: uppercase; margin-bottom: 10px; display: flex; align-items: center; gap: 5px; }
+        .standards-title { font-size: 10.5px; font-weight: 800; color: var(--text-main); text-transform: uppercase; margin-bottom: 8px; display: flex; align-items: center; gap: 6px; }
         .standards-list { list-style: none; padding: 0; margin: 0; }
-        .standards-list li { display: flex; justify-content: space-between; font-size: 11px; font-weight: 700; color: var(--text-sec); padding: 4px 0; border-bottom: 1px solid var(--card-border); }
+        .standards-list li { display: flex; justify-content: space-between; font-size: 11px; font-weight: 700; color: var(--text-sec); padding: 5px 0; border-bottom: 1px solid var(--card-border); }
         .standards-list li:last-child { border-bottom: none; }
         .standards-list li span:last-child { color: var(--text-main); }
         
         .res-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
         @media(min-width: 768px) { .res-grid { grid-template-columns: repeat(4, 1fr); } }
-        .res-card { padding: 12px; border-radius: var(--radius-md); border: 1px solid var(--card-border); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; background: var(--card-bg); }
+        .res-card { padding: 12px; border-radius: var(--radius-md); border: 1px solid var(--card-border); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; background: var(--input-bg); }
         .res-label { font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 4px; color: var(--lbl-color, var(--text-sec)); }
         .res-value { font-size: 16px; font-weight: 900; color: var(--text-main); font-family: 'Inter', sans-serif; }
         
-        .c-bigha { border-color: rgba(37, 99, 235, 0.4); background: rgba(37, 99, 235, 0.05); --lbl-color: #1d4ed8; } 
-        .c-biswa { border-color: rgba(71, 85, 105, 0.4); background: rgba(71, 85, 105, 0.05); --lbl-color: #334155; } 
-        .c-acre { border-color: rgba(5, 150, 105, 0.4); background: rgba(5, 150, 105, 0.05); --lbl-color: #047857; } 
-        .c-hect { border-color: rgba(147, 51, 234, 0.4); background: rgba(147, 51, 234, 0.05); --lbl-color: #6b21a8; } 
-        .c-kanal { border-color: rgba(234, 88, 12, 0.4); background: rgba(234, 88, 12, 0.05); --lbl-color: #c2410c; } 
-        .c-marla { border-color: rgba(217, 119, 6, 0.4); background: rgba(217, 119, 6, 0.05); --lbl-color: #b45309; } 
+        .c-bigha { border-color: rgba(37, 99, 235, 0.4); background: rgba(37, 99, 235, 0.06); --lbl-color: #1d4ed8; } 
+        .c-biswa { border-color: rgba(71, 85, 105, 0.4); background: rgba(71, 85, 105, 0.06); --lbl-color: #334155; } 
+        .c-acre { border-color: rgba(5, 150, 105, 0.4); background: rgba(5, 150, 105, 0.06); --lbl-color: #047857; } 
+        .c-hect { border-color: rgba(147, 51, 234, 0.4); background: rgba(147, 51, 234, 0.06); --lbl-color: #6b21a8; } 
+        .c-kanal { border-color: rgba(234, 88, 12, 0.4); background: rgba(234, 88, 12, 0.06); --lbl-color: #c2410c; } 
+        .c-marla { border-color: rgba(217, 119, 6, 0.4); background: rgba(217, 119, 6, 0.06); --lbl-color: #b45309; } 
 
         [data-theme="dark"] .c-bigha { --lbl-color: #60a5fa; border-color: rgba(96, 165, 250, 0.3); }
         [data-theme="dark"] .c-biswa { --lbl-color: #94a3b8; border-color: rgba(148, 163, 184, 0.3); }
@@ -453,9 +357,9 @@
         [data-theme="dark"] .c-kanal { --lbl-color: #fb923c; border-color: rgba(251, 146, 60, 0.3); }
         [data-theme="dark"] .c-marla { --lbl-color: #fbbf24; border-color: rgba(251, 191, 36, 0.3); }
         
-        .info-tip { background: rgba(180, 83, 9, 0.05); border: 1px solid rgba(180, 83, 9, 0.3); border-radius: var(--radius-md); padding: 10px; display: flex; gap: 8px; align-items: flex-start; margin-top: 10px; }
-        .info-tip i { color: #b45309; font-size: 11px; margin-top: 2px; }
-        .info-tip p { font-size: 11px; color: #92400e; line-height: 1.4; margin: 0; font-weight: 600;}
+        .info-tip { background: rgba(180, 83, 9, 0.06); border: 1px solid rgba(180, 83, 9, 0.3); border-radius: var(--radius-md); padding: 10px 12px; display: flex; gap: 8px; align-items: flex-start; margin-top: 12px; }
+        .info-tip i { color: #b45309; font-size: 12px; margin-top: 2px; }
+        .info-tip p { font-size: 11.5px; color: #92400e; line-height: 1.45; margin: 0; font-weight: 600; }
         [data-theme="dark"] .info-tip { background: rgba(253, 224, 71, 0.1); border-color: rgba(253, 224, 71, 0.3); }
         [data-theme="dark"] .info-tip i { color: #fde047; }
         [data-theme="dark"] .info-tip p { color: #fef08a; }
@@ -467,8 +371,8 @@
         @media(min-width: 1280px) { .hier-grid { grid-template-columns: repeat(4, 1fr); } }
         
         .hier-card { 
-            background: var(--card-bg); border-style: solid; border-width: 1px;
-            border-radius: var(--radius-lg); padding: 15px; display: flex; flex-direction: column; position: relative; box-shadow: 0 1px 3px rgba(0,0,0,0.03); 
+            background: var(--input-bg); border-style: solid; border-width: 1px;
+            border-radius: var(--radius-lg); padding: 15px; display: flex; flex-direction: column; position: relative;
         }
         
         .hier-badge-text { 
@@ -480,10 +384,10 @@
             border-radius: 4px; color: #fff; font-size: 11px; font-weight: 800; flex-shrink: 0;
         }
         
-        .hier-role { font-size: 13px; font-weight: 800; color: var(--text-main); line-height: 1.2; margin: 0 0 4px 0; }
-        .hier-role-hi { font-size: 12px; font-weight: 700; color: var(--text-main); line-height: 1.2; margin: 0 0 4px 0; }
-        .hier-desc { font-size: 11px; font-weight: 500; color: var(--text-sec); line-height: 1.4; font-family: 'Inter', sans-serif; margin: 0; }
-        .hier-desc-hi { font-size: 11px; font-weight: 500; color: var(--text-sec); line-height: 1.4; font-family: 'Noto Sans Devanagari', sans-serif; margin: 0; }
+        .hier-role { font-size: 13px; font-weight: 800; color: var(--text-main); line-height: 1.25; margin: 0 0 4px 0; }
+        .hier-role-hi { font-size: 12px; font-weight: 700; color: var(--text-main); line-height: 1.25; margin: 0 0 4px 0; }
+        .hier-desc { font-size: 11.5px; font-weight: 500; color: var(--text-sec); line-height: 1.45; font-family: 'Inter', sans-serif; margin: 0; }
+        .hier-desc-hi { font-size: 11.5px; font-weight: 500; color: var(--text-sec); line-height: 1.45; font-family: 'Noto Sans Devanagari', sans-serif; margin: 0; }
         
         /* DIGITAL TOOLS GRID */
         .tools-grid { display: grid; grid-template-columns: 1fr; gap: 15px; align-items: start; }
@@ -491,8 +395,8 @@
         @media(min-width: 1024px) { .tools-grid { grid-template-columns: repeat(4, 1fr); } }
         
         .tool-card { 
-            background: var(--card-bg); border: 1px solid var(--card-border); border-radius: var(--radius-lg); 
-            padding: 15px; display: flex; flex-direction: column; box-shadow: 0 1px 3px rgba(0,0,0,0.03); 
+            background: var(--input-bg); border: 1px solid var(--card-border); border-radius: var(--radius-lg); 
+            padding: 15px; display: flex; flex-direction: column;
         }
         
         .tool-header { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
@@ -504,21 +408,32 @@
         
         .tool-title { font-size: 13px; font-weight: 800; color: var(--text-main); line-height: 1.2; margin: 0; }
         .tool-title-hi { font-size: 11px; font-weight: 700; color: var(--text-sec); line-height: 1.2; font-family: 'Noto Sans Devanagari', sans-serif; display: block; margin-top: 1px;}
-        .tool-desc { font-size: 11px; font-weight: 500; color: var(--text-sec); line-height: 1.4; margin: 0; }
-        .tool-desc-hi { font-size: 11px; font-weight: 500; color: var(--text-sec); line-height: 1.4; font-family: 'Noto Sans Devanagari', sans-serif; margin: 0; }
+        .tool-desc { font-size: 11.5px; font-weight: 500; color: var(--text-sec); line-height: 1.45; margin: 0; }
+        .tool-desc-hi { font-size: 11.5px; font-weight: 500; color: var(--text-sec); line-height: 1.45; font-family: 'Noto Sans Devanagari', sans-serif; margin: 0; }
 
-        /* 2-COLUMN STATIC FAQ STYLES */
-        .faq-section { margin-top: 30px; margin-bottom: 30px; width: 100%; }
+        /* 2-COLUMN STATIC FAQ STYLES (Exact Topic Page Style) */
+        .faq-section {
+            margin: 20px auto 30px auto;
+            width: 100%;
+            background: var(--card-bg);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--card-border);
+            box-shadow: var(--glass-shadow);
+            border-radius: var(--radius-xl);
+            padding: 18px 16px !important;
+            box-sizing: border-box;
+        }
 
-        .faq-grid { display: grid; grid-template-columns: 1fr; gap: 12px; margin-top: 15px; }
-        @media (min-width: 768px) { .faq-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; } }
+        .faq-grid { display: grid; grid-template-columns: 1fr; gap: 12px; margin-top: 4px; }
+        @media (min-width: 768px) { .faq-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; } }
 
         .faq-static-card {
-            background: var(--card-bg); border: 1px solid var(--card-border); border-radius: var(--radius-lg);
-            padding: 12px 16px; box-shadow: 0 2px 6px rgba(0,0,0,0.02); display: flex; flex-direction: column;
+            background: var(--input-bg); border: 1px solid var(--card-border); border-radius: var(--radius-lg);
+            padding: 12px 15px; display: flex; flex-direction: column;
             justify-content: center; gap: 6px; transition: border-color 0.2s, box-shadow 0.2s; box-sizing: border-box;
         }
-        .faq-static-card:hover { border-color: var(--primary); box-shadow: 0 4px 12px rgba(29, 78, 216, 0.08); }
+        .faq-static-card:hover { border-color: var(--primary); box-shadow: 0 4px 12px rgba(37, 99, 235, 0.08); }
 
         .faq-q { font-size: 0.85rem; font-weight: 700; color: var(--text-main); display: flex; align-items: flex-start; gap: 8px; line-height: 1.35; }
         .faq-q i { color: var(--primary); margin-top: 2px; flex-shrink: 0; font-size: 0.85rem; }
@@ -527,58 +442,92 @@
         .faq-a strong { color: var(--primary-dark); font-weight: 700; }
         [data-theme="dark"] .faq-a strong { color: #60a5fa; }
 
-        /* Bottom Interlinked Modules Box */
+        /* Bottom Interlinked Modules Box (Exact Topic Page Style) */
         .related-modules-box {
-            margin-top: 25px; margin-bottom: 25px; width: 100%;
-            background: rgba(15, 23, 42, 0.03); border: 1px dashed rgba(148, 163, 184, 0.5);
-            border-radius: var(--radius-lg); padding: 12px 16px; text-align: center;
-            box-shadow: inset 0 1px 3px rgba(0,0,0,0.02); transition: all 0.3s ease; box-sizing: border-box;
+            width: 100%; margin: 28px auto 12px auto;
+            background: var(--card-bg); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--card-border); border-radius: var(--radius-xl);
+            padding: 18px 20px; text-align: center;
+            box-shadow: var(--glass-shadow); box-sizing: border-box;
+            display: flex; flex-direction: column; align-items: center; gap: 10px;
         }
-        [data-theme="dark"] .related-modules-box { background: rgba(30, 41, 59, 0.3); border-color: rgba(100, 116, 139, 0.4); }
-        .related-modules-box:hover { border-style: solid; border-color: var(--primary); }
         .related-tag {
-            display: inline-flex; align-items: center; gap: 5px; font-size: 0.65rem; font-weight: 800;
-            text-transform: uppercase; letter-spacing: 0.6px; color: var(--primary-dark);
-            background: rgba(29, 78, 216, 0.12); padding: 2px 8px; border-radius: 4px; margin-bottom: 8px;
+            display: inline-flex; align-items: center; gap: 6px; font-size: 0.65rem; font-weight: 800;
+            text-transform: uppercase; letter-spacing: 0.6px; color: var(--primary);
+            background: var(--primary-light); border: 1px solid rgba(37, 99, 235, 0.2);
+            padding: 4px 12px; border-radius: 999px; margin-bottom: 2px;
         }
-        [data-theme="dark"] .related-tag { color: #60a5fa; background: rgba(96, 165, 250, 0.18); }
+        [data-theme="dark"] .related-tag { color: #60a5fa; background: rgba(96, 165, 250, 0.15); border-color: rgba(96, 165, 250, 0.3); }
+        .tools-strip-left {
+            justify-content: center; text-align: center; width: 100%; margin-bottom: 2px !important;
+        }
+        .tools-strip-title {
+            font-size: 1.05rem !important; font-weight: 800; color: var(--text-main); margin: 0 0 3px 0 !important; text-align: center;
+        }
+        .tools-strip-desc {
+            font-size: 0.78rem !important; color: var(--text-sec); margin: 0 !important; text-align: center;
+        }
+        .tools-strip-btn-group {
+            display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; width: 100%; margin-top: 2px;
+        }
+        .tools-strip-btn {
+            background: #2563eb; color: #ffffff !important;
+            padding: 8px 16px !important; border-radius: 10px !important; font-size: 0.78rem !important;
+            font-weight: 700 !important; text-decoration: none; display: inline-flex; align-items: center;
+            gap: 7px !important; box-shadow: 0 2px 8px rgba(37, 99, 235, 0.12);
+            transition: transform 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease;
+            white-space: nowrap;
+        }
+        .tools-strip-btn:hover {
+            background: #1d4ed8; transform: translateY(-2px); box-shadow: 0 6px 16px rgba(37, 99, 235, 0.22);
+        }
+        .tools-strip-btn.outline {
+            background: var(--input-bg) !important; color: var(--text-main) !important;
+            border: 1px solid var(--card-border) !important; box-shadow: none;
+        }
+        .tools-strip-btn.outline:hover {
+            border-color: var(--primary) !important; color: var(--primary) !important;
+            background: var(--primary-light) !important;
+        }
 
         @media (max-width: 600px) {
             .hide-mobile { display: none; }
-            .page-header-top { margin-top: 25px; margin-bottom: 20px; padding-top: 0; }
-            .hero-title { font-size: 25px !important; white-space: normal; padding: 0 10px; line-height: 1.2; }
+            .page-header-top { margin-top: 6px; margin-bottom: 20px; }
+            .hero-glass-section { padding: 16px 12px; }
+            .hero-title { font-size: 22px !important; white-space: normal; padding: 0 8px; line-height: 1.2 !important; margin-bottom: 6px; }
+            .hero-desc { font-size: 12px !important; line-height: 1.4 !important; max-width: 96%; }
+            .hero-desc span.hi-desc { font-size: 11px !important; line-height: 1.35 !important; margin-top: 2px; }
             .top-meta-bar { flex-wrap: nowrap; justify-content: space-between; }
             .breadcrumb-nav { height: 18px; }
-            .hero-badge { height: 16px; padding: 0 6px; border-radius: 8px; font-size: 0.50rem; }
-            .print-btn { height: 19px; padding: 0 6px; font-size: 0.55rem; }
 
-            .indicator-card { padding: 6px 8px; gap: 6px; }
-            .indicator-icon { width: 28px; height: 28px; font-size: 0.85rem; border-radius: 6px; }
-            .indicator-value { font-size: 0.85rem; }
-            .indicator-label { font-size: 0.6rem; }
+            .indicator-card { padding: 6px 5px; gap: 5px; }
+            .indicator-icon { width: 22px; height: 22px; font-size: 0.72rem; border-radius: 6px; }
+            .indicator-value { font-size: 0.72rem; letter-spacing: -0.3px; }
+            .indicator-label { font-size: 0.54rem; }
 
-            .hero-interlinks { flex-direction: row; flex-wrap: wrap; gap: 6px; padding: 8px 12px; border-radius: 30px; }
-            .hero-interlinks .dot { font-size: 0.7rem; }
-            .hero-interlinks a { font-size: 0.8rem; }
-            .hero-interlinks .interlink-label { font-size: 0.75rem; }
+            .quiz-banner { padding: 10px 12px; flex-direction: column; align-items: stretch; gap: 8px; }
+            .quiz-banner-left { display: flex; flex-direction: row; align-items: center; justify-content: flex-start; text-align: left; gap: 10px; }
+            .quiz-banner-icon { font-size: 18px; flex-shrink: 0; }
+            .quiz-banner-title { font-size: 13.5px; white-space: nowrap; }
+            .quiz-banner-text p { font-size: 11px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+            .quiz-btn { width: 100%; justify-content: center; }
 
-            .module-header { flex-direction: column; align-items: flex-start; gap: 12px; }
+            .companion-tools-strip { flex-direction: column; align-items: stretch; text-align: center; gap: 7px; padding: 9px 10px; }
+            .companion-tools-label { justify-content: center; width: 100%; font-size: 0.72rem; }
+            .companion-tools-btns { width: 100%; display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; }
+            .companion-pill-btn { justify-content: center; padding: 6px 6px; font-size: 0.68rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+            .module-container { padding: 16px 14px; }
+            .module-header { flex-direction: column; align-items: flex-start; gap: 10px; }
             .module-controls { width: 100%; justify-content: space-between; }
-            .tools-strip { flex-direction: column; align-items: stretch; gap: 12px; }
-            .tools-strip-left { flex-direction: column; text-align: center; justify-content: center; width: 100%; }
-            .tools-strip-title, .tools-strip-desc { text-align: center !important; }
-            .tools-strip-btn-group { width: 100%; justify-content: center; display: flex; gap: 8px; flex-wrap: wrap; }
-            .tools-strip-btn { justify-content: center; padding: 6px 12px; font-size: 11.5px; width: fit-content; margin: 0; }
 
-            .quiz-banner { padding: 10px 14px; flex-direction: row; flex-wrap: wrap; justify-content: center; gap: 10px; }
-            .quiz-banner-left { justify-content: center; text-align: center; }
-
+            .faq-section { padding: 14px 12px !important; }
             .faq-q { font-size: 0.8rem; }
             .faq-a { font-size: 0.78rem; padding-left: 20px; }
         }
 
         @media print {
-            #site-header, #site-footer, .top-meta-bar, .hero-interlinks, .tools-strip, .quiz-banner, .related-modules-box, .print-btn, .section-heading-divider, .faq-section {
+            #site-header, #site-footer, .top-meta-bar, .quiz-banner, .companion-tools-strip, .related-modules-box, .print-btn, .section-heading-divider, .faq-section {
                 display: none !important;
             }
             body { background: #ffffff !important; color: #000000 !important; font-size: 11pt !important; }
@@ -590,12 +539,6 @@
             .module-container { border: 1px solid #cccccc !important; box-shadow: none !important; page-break-inside: avoid !important; break-inside: avoid !important; background: #ffffff !important; }
         }
     </style>
-
-    <!-- Theme Initialization Script -->
-    <script>
-        const savedTheme = localStorage.getItem('theme') || 'light';
-        document.documentElement.setAttribute('data-theme', savedTheme);
-    </script>
 </head>
 <body>
 
@@ -609,9 +552,8 @@
 <div id="site-header"></div>
 
 <main class="hub-main-wrapper">
-    <!-- STREAMING_CHUNK:Rendering header meta bar with single badge pill... -->
     
-    <!-- Top Meta Bar: Breadcrumb (Left) & Single Hero Badge (Right) -->
+    <!-- Top Meta Bar: Breadcrumb (Left) -->
     <div class="top-meta-bar">
         <nav aria-label="breadcrumb" class="breadcrumb-nav">
             <ol class="breadcrumb-list">
@@ -624,51 +566,16 @@
                 <li class="breadcrumb-item active" aria-current="page">Land Calculator</li>
             </ol>
         </nav>
-        <div class="top-meta-right">
-            <button onclick="window.print()" class="print-btn" title="Print or Save Page as PDF">
-                <i class="fa-solid fa-print"></i> Print / PDF
-            </button>
-            <!-- Single Hero Badge Pill with Two Words -->
-            <span class="hero-badge">Land Calculator</span>
-        </div>
     </div>
 
-    <div class="page-layout">
-        <!-- Hero Section -->
-        <div class="page-header-top">
-            <h1 class="hero-title">HP Land Calculator & Digital Tools</h1>
+    <!-- Focused Hero Section (Direct Child of <main>, Exact Topic-Page Width) -->
+    <div class="page-header-top">
+        <div class="hero-glass-section">
+            <h1 class="hero-title">HP Land Calculator &amp; Digital Tools</h1>
             <p class="hero-desc">
-                Interactive Bigha calculator, administrative hierarchy of HP Revenue officers, and a guide to essential digital land record tools.
-                <span class="hi-desc">बीघा कैलकुलेटर, हि.प्र. राजस्व अधिकारियों का प्रशासनिक पदानुक्रम और आवश्यक डिजिटल भूमि रिकॉर्ड उपकरणों के लिए गाइड।</span>
+                Convert Bigha, Kanal &amp; Marla using HP standards, explore the Revenue Officer hierarchy &amp; 24 digital land record portals.
+                <span class="hi-desc">बीघा कैलकुलेटर, हि.प्र. राजस्व अधिकारियों का प्रशासनिक पदानुक्रम और 24 डिजिटल भूमि रिकॉर्ड उपकरणों की संपूर्ण गाइड।</span>
             </p>
-            
-            <!-- High-Contrast Interlinking Hook (EXACTLY 3 LINKS) -->
-            <div class="hero-interlinks">
-                <span class="interlink-label"><i class="fa-solid fa-layer-group"></i> Explore:</span>
-                <a href="../../govt-schemes/">Govt Schemes</a>
-                <span class="dot">•</span>
-                <a href="../../hp-budget/">HP Budget</a>
-                <span class="dot">•</span>
-                <a href="../../economic-survey/">Eco Survey</a>
-            </div>
-
-            <!-- DEDICATED REDDISH / AMBER STRIP FOR MASTERCLASS & ACTS -->
-            <div class="tools-strip">
-                <div class="tools-strip-left">
-                    <div>
-                        <div class="tools-strip-title font-heading">Explore Masterclass & Acts</div>
-                        <div class="tools-strip-desc font-sans">Read Section 118 Guide & Revenue Laws Index</div>
-                    </div>
-                </div>
-                <div class="tools-strip-btn-group">
-                    <a href="../hp-land-section-118/" class="tools-strip-btn outline">
-                        <i class="fa-solid fa-scale-balanced"></i> Sec 118
-                    </a>
-                    <a href="../" class="tools-strip-btn">
-                        <i class="fa-solid fa-gavel"></i> Revenue Laws
-                    </a>
-                </div>
-            </div>
 
             <!-- 6 AT-A-GLANCE INDICATOR CHIPS -->
             <div class="key-indicators-grid">
@@ -716,14 +623,16 @@
                 </div>
             </div>
         </div>
+    </div>
 
-        <!-- QUIZ BANNER (Sleek & Sequential Heading Structure) -->
+    <div class="page-layout">
+        <!-- QUIZ BANNER (Sleek, Compact & Engaging) -->
         <div class="quiz-banner">
             <div class="quiz-banner-left">
                 <i class="fa-solid fa-bolt quiz-banner-icon"></i>
                 <div class="quiz-banner-text">
-                    <h2 class="quiz-banner-title">Revenue Mock Quiz</h2>
-                    <p>Test Section 118, Patwari terms & Acts</p>
+                    <h2 class="quiz-banner-title">Revenue &amp; Measurement Quiz</h2>
+                    <p>Test Section 118, Patwari terms &amp; Acts MCQs</p>
                 </div>
             </div>
             <a href="../quiz/" class="quiz-btn">
@@ -731,10 +640,31 @@
             </a>
         </div>
 
+        <!-- COMPANION TOOLS STRIP (Section 118 Deep Dive & Revenue Laws Guide) -->
+        <div class="companion-tools-strip">
+            <span class="companion-tools-label">
+                <i class="fa-solid fa-compass"></i> Revenue Companion Modules:
+            </span>
+            <div class="companion-tools-btns">
+                <a href="../hp-land-section-118/" class="companion-pill-btn">
+                    <i class="fa-solid fa-scale-balanced"></i> Section 118 Deep Dive
+                </a>
+                <a href="../" class="companion-pill-btn">
+                    <i class="fa-solid fa-gavel"></i> Revenue Laws Guide
+                </a>
+            </div>
+        </div>
+
         <!-- APP CONTENT -->
         <div id="app-content">
 
-            <!-- STREAMING_CHUNK:Rendering Module 1 with accessible input labels... -->
+            <!-- SECTION HEADING DIVIDER 1 -->
+            <div class="section-heading-divider">
+                <span class="divider-tag">
+                    <i class="fa-solid fa-calculator"></i> Interactive HP Land Unit Converter
+                </span>
+            </div>
+
             <!-- MODULE 1: MEASUREMENTS -->
             <section id="measurements" class="module-container">
                 <div class="module-header">
@@ -756,7 +686,6 @@
                     <div class="calc-left">
                         <div class="calc-input-panel">
                             <div class="input-group">
-                                <!-- Explicit label association using for="unit-selector" -->
                                 <label class="input-label" id="lbl-unit" for="unit-selector">Unit</label>
                                 <div class="input-wrapper">
                                     <select id="unit-selector" name="unit-selector" onchange="convertLand()" class="calc-select">
@@ -773,7 +702,6 @@
                                 </div>
                             </div>
                             <div class="input-group" style="margin-bottom:0;">
-                                <!-- Explicit label association using for="land-input" -->
                                 <label class="input-label" id="lbl-value" for="land-input">Value</label>
                                 <div class="input-wrapper">
                                     <input type="number" id="land-input" name="land-input" placeholder="1" value="1" min="0" oninput="convertLand()" class="calc-input">
@@ -837,7 +765,13 @@
                 </div>
             </section>
 
-            <!-- STREAMING_CHUNK:Rendering Module 2: Administrative Hierarchy... -->
+            <!-- SECTION HEADING DIVIDER 2 -->
+            <div class="section-heading-divider">
+                <span class="divider-tag">
+                    <i class="fa-solid fa-sitemap"></i> HP Revenue Officer Hierarchy
+                </span>
+            </div>
+
             <!-- MODULE 2: HIERARCHY -->
             <section id="hierarchy" class="module-container">
                 <div class="module-header">
@@ -861,7 +795,13 @@
                 <div id="hierarchy-container" class="hier-grid" style="display: none;"></div>
             </section>
 
-            <!-- STREAMING_CHUNK:Rendering Module 3: 24 Digital Land Record Tools... -->
+            <!-- SECTION HEADING DIVIDER 3 -->
+            <div class="section-heading-divider">
+                <span class="divider-tag">
+                    <i class="fa-solid fa-laptop-code"></i> 24 Digital Land Record Portals &amp; Tools
+                </span>
+            </div>
+
             <!-- MODULE 3: TOOLS -->
             <section id="tools-section" class="module-container">
                 <div class="module-header">
@@ -879,15 +819,15 @@
             
         </div>
 
-        <!-- STREAMING_CHUNK:Rendering FAQ grid and interlinked bottom navigation... -->
+        <!-- SECTION HEADING DIVIDER 4: FAQS -->
+        <div class="section-heading-divider" style="margin-top: 32px;">
+            <span class="divider-tag">
+                <i class="fa-solid fa-circle-question"></i> Frequently Asked Questions
+            </span>
+        </div>
+
         <!-- STATIC 2-COLUMN LAND CALCULATOR FAQ SECTION -->
         <section class="faq-section">
-            <div class="section-heading-divider">
-                <span class="divider-tag">
-                    <i class="fa-solid fa-circle-question"></i> Frequently Asked Questions • 10 भूमि माप एवं टूल प्रश्नोत्तर
-                </span>
-            </div>
-
             <div class="faq-grid">
                 <div class="faq-static-card">
                     <div class="faq-q"><i class="fa-solid fa-circle-question"></i> <span>1. How many Sq. Yards (Gaj) equal 1 Bigha in HP?</span></div>
@@ -916,7 +856,7 @@
 
                 <div class="faq-static-card">
                     <div class="faq-q"><i class="fa-solid fa-circle-question"></i> <span>6. Who is the highest revenue authority in HP?</span></div>
-                    <div class="faq-a">The <strong>Financial Commissioner (Revenue)</strong> holds ultimate judicial & administrative revenue authority.</div>
+                    <div class="faq-a">The <strong>Financial Commissioner (Revenue)</strong> holds ultimate judicial &amp; administrative revenue authority.</div>
                 </div>
 
                 <div class="faq-static-card">
@@ -944,22 +884,22 @@
         <!-- BOTTOM INTERLINKED MODULES BOX -->
         <div class="related-modules-box">
             <div>
-                <span class="related-tag"><i class="fa-solid fa-network-wired"></i> Related Revenue Tools • अन्य उपयोगी संसाधन</span>
+                <span class="related-tag"><i class="fa-solid fa-network-wired"></i> Related Revenue Tools</span>
             </div>
-            <div class="tools-strip-left" style="margin-bottom: 8px; justify-content: center; text-align: center;">
+            <div class="tools-strip-left">
                 <div>
-                    <h2 class="tools-strip-title font-heading" style="font-size: 0.9rem; text-align: center; margin:0;">Explore Interlinked Study Guides</h2>
-                    <div class="tools-strip-desc font-sans" style="text-align: center; margin-top:2px;">Switch to Section 118 Masterclass, Revenue Laws Guide, or Patwari Mock Quiz</div>
+                    <h2 class="tools-strip-title font-heading">Explore Interlinked Study Guides</h2>
+                    <div class="tools-strip-desc font-sans">Switch to Section 118 Masterclass, Revenue Laws Guide, or Patwari Mock Quiz</div>
                 </div>
             </div>
-            <div class="tools-strip-btn-group" style="justify-content: center;">
-                <a href="../hp-land-section-118/" class="tools-strip-btn outline" style="font-size: 11.5px; padding: 5px 10px;">
+            <div class="tools-strip-btn-group">
+                <a href="../hp-land-section-118/" class="tools-strip-btn outline">
                     <i class="fa-solid fa-scale-balanced"></i> Section 118 Masterclass <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 10px; opacity: 0.7;"></i>
                 </a>
-                <a href="../" class="tools-strip-btn outline" style="font-size: 11.5px; padding: 5px 10px;">
+                <a href="../" class="tools-strip-btn outline">
                     <i class="fa-solid fa-gavel"></i> Revenue Laws Guide <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 10px; opacity: 0.7;"></i>
                 </a>
-                <a href="../quiz/" class="tools-strip-btn" style="font-size: 11.5px; padding: 5px 10px; background: #1d4ed8;">
+                <a href="../quiz/" class="tools-strip-btn">
                     <i class="fa-solid fa-brain"></i> Revenue Mock Quiz <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 10px; opacity: 0.7;"></i>
                 </a>
             </div>
@@ -976,7 +916,6 @@
 
 <!-- Embedded JS Logic -->
 <script>
-    /* STREAMING_CHUNK:Initializing embedded dataset and calculator conversion handlers... */
     // --- EMBEDDED JSON DATA ---
     const hierarchyDataRaw = [
         { "role": "Financial Commissioner (Revenue)", "role_hi": "वित्तीय आयुक्त (राजस्व)", "desc": "Highest Revenue Authority. Ultimate appellate court for revenue cases. Equivalent to High Court for Revenue matters.", "desc_hi": "सर्वोच्च राजस्व प्राधिकारी। राजस्व मामलों के लिए अंतिम अपीलीय अदालत। राजस्व मामलों के लिए उच्च न्यायालय के बराबर।", "themeColor": "#0f766e", "rank_group": "State Head" },
@@ -1176,20 +1115,6 @@
     }
 
     document.addEventListener('DOMContentLoaded', () => {
-        if (typeof renderHeader === 'function') {
-            renderHeader({
-                title: 'Revenue Laws',
-                subtitle: 'Study Material',
-                iconClass: 'fa-solid fa-gavel',
-                link: '../', 
-                isQuizPage: false,
-                rootPath: '../../..' 
-            });
-        }
-        if (typeof renderFooter === 'function') {
-            renderFooter('../../..');
-        }
-
         renderHierarchy();
         renderTools();
 
