@@ -1515,12 +1515,15 @@
 
             const todayStart = new Date();
             todayStart.setHours(0,0,0,0);
-            let todaySolvedCount = 0;
-            records.forEach(r => {
-                if (r.timestamp && r.timestamp >= todayStart.getTime()) {
-                    todaySolvedCount += (r._safeTotal || 0);
-                }
-            });
+            const todayKey = `hpgk_daily_solved_${user.uid}_${todayStart.toDateString()}`;
+            let todaySolvedCount = Number(localStorage.getItem(todayKey) || 0);
+            if (!todaySolvedCount) {
+                records.forEach(r => {
+                    if (r.testId && r.timestamp && r.timestamp >= todayStart.getTime()) {
+                        todaySolvedCount += (r._safeTotal || 0);
+                    }
+                });
+            }
             const goalTarget = 20;
             const goalFillPct = Math.min(100, Math.round((todaySolvedCount / goalTarget) * 100));
             const goalBarEl = document.getElementById('goal-bar-fill');
@@ -1699,7 +1702,7 @@
 
             // SMART WEAK-SPOTS TARGETER
             const weakSpotContainer = document.getElementById('weak-spot-banner-container');
-            const weakCats = window.rawSortedTopics.filter(c => c.acc < 50);
+            const weakCats = window.rawSortedTopics.filter(c => c.acc < 50).sort((a, b) => a.acc - b.acc);
 
             if (weakCats.length > 0 && weakSpotContainer) {
                 const weakRawKeys = weakCats.map(c => c.rawCat || c.name);
