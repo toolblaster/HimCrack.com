@@ -79,7 +79,9 @@
                 transform: translateZ(0);
                 -webkit-transform: translateZ(0);
                 will-change: transform;
+                backface-visibility: hidden;
                 -webkit-backface-visibility: hidden;
+                contain: layout style;
                 backface-visibility: hidden;
                 -webkit-transform-style: preserve-3d;
                 transform-style: preserve-3d;
@@ -123,7 +125,8 @@
 
             .hero-glass-section {
                 background: var(--card-bg);
-                
+                backdrop-filter: blur(16px);
+                -webkit-backdrop-filter: blur(16px);
                 border: 1px solid var(--card-border);
                 box-shadow: var(--glass-shadow);
                 border-radius: var(--radius-xl);
@@ -333,7 +336,7 @@
             .intro-list { margin: 8px 0 0 0; padding-left: 20px; font-size: 0.85rem; color: var(--text-body); line-height: 1.5; font-weight: 500; }
             .intro-list li { margin-bottom: 6px; }
 
-            .quiz-card { border-radius: var(--radius-xl); display: flex; flex-direction: column; overflow: hidden; height: auto; min-height: 480px; background: var(--card-bg);  border: 1px solid var(--card-border); box-shadow: var(--glass-shadow); position: sticky; top: 80px; box-sizing: border-box; width: 100%; }
+            .quiz-card { border-radius: var(--radius-xl); display: flex; flex-direction: column; overflow: hidden; height: auto; min-height: 480px; background: var(--card-bg); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid var(--card-border); box-shadow: var(--glass-shadow); position: sticky; top: 80px; box-sizing: border-box; width: 100%; }
             .quick-start-ribbon { background: var(--primary); color: #fff; border: none; padding: 12px; font-size: 0.95rem; font-weight: 700; cursor: pointer; display: flex; justify-content: center; align-items: center; gap: 8px; transition: background 0.2s; width: 100%; flex-shrink: 0; min-height: 45px; box-sizing: border-box; }
             .quick-start-ribbon:hover { background: var(--primary-dark); }
 
@@ -542,7 +545,7 @@
 
             .related-modules-box {
                 width: 100%; max-width: var(--site-width); margin: 28px auto 12px auto;
-                background: var(--card-bg); 
+                background: var(--card-bg); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
                 border: 1px solid var(--card-border); border-radius: var(--radius-xl);
                 padding: 18px 20px; text-align: center;
                 box-shadow: var(--glass-shadow); box-sizing: border-box;
