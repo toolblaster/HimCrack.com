@@ -11,59 +11,77 @@
         isLoggedIn: false,
         uid: null,
         displayName: null,
+        email: null,
         photoURL: null,
         passes: {}
     };
 
     // CENTRALIZED PASS EXPIRATION VALIDATOR
     window.HPGK_IsPassValid = function(passData) {
-        if (!passData) return false;
+        if (!passData || typeof passData !== 'object') return false;
 
         // 1. Permanent / Lifetime check
         if (passData.expiryDate === 'Lifetime' || passData.expiryTimestamp === 9999) return true;
 
         // 2. Direct millisecond comparison (if expiryTimestamp exists)
-        if (passData.expiryTimestamp && passData.expiryTimestamp !== 9999) {
-            return Date.now() < Number(passData.expiryTimestamp);
+        if (passData.expiryTimestamp !== undefined && passData.expiryTimestamp !== null && passData.expiryTimestamp !== 9999) {
+            const ts = Number(passData.expiryTimestamp);
+            if (Number.isFinite(ts) && ts > 0) {
+                return Date.now() < ts;
+            }
         }
 
-        // 3. String parsing fallback for legacy records
-        if (passData.expiryDate) {
-            const parsed = Date.parse(passData.expiryDate);
-            if (!isNaN(parsed)) {
-                return Date.now() < parsed;
+        // 2b. ISO timestamp fallback
+        if (passData.expiryISO) {
+            const isoMs = Date.parse(passData.expiryISO);
+            if (!isNaN(isoMs)) {
+                return Date.now() < isoMs;
             }
-            // Custom Indian string format parser: "DD/MM/YYYY, HH:MM am/pm"
-            try {
-                const parts = passData.expiryDate.split(/[\s,]+/);
-                if (parts.length >= 2) {
-                    const dateParts = parts[0].split('/');
-                    if (dateParts.length === 3) {
-                        const day = parseInt(dateParts[0], 10);
-                        const month = parseInt(dateParts[1], 10) - 1;
-                        const year = parseInt(dateParts[2], 10);
+        }
 
-                        let hours = 0, minutes = 0;
-                        if (parts[1]) {
-                            const timeParts = parts[1].split(':');
-                            hours = parseInt(timeParts[0], 10) || 0;
-                            minutes = parseInt(timeParts[1], 10) || 0;
-                            if (parts[2] && parts[2].toLowerCase() === 'pm' && hours < 12) hours += 12;
-                            if (parts[2] && parts[2].toLowerCase() === 'am' && hours === 12) hours = 0;
-                        }
-                        const expTime = new Date(year, month, day, hours, minutes).getTime();
-                        if (!isNaN(expTime)) {
-                            return Date.now() < expTime;
-                        }
+        // 3. String parsing fallback for legacy records (Indian DD/MM/YYYY FIRST before Date.parse!)
+        if (typeof passData.expiryDate === 'string' && passData.expiryDate.trim()) {
+            const rawDate = passData.expiryDate.trim();
+
+            // Custom Indian string format parser: "DD/MM/YYYY" or "DD/MM/YYYY, HH:MM am/pm"
+            try {
+                const parts = rawDate.split(/[\s,]+/);
+                if (parts.length >= 1 && /^\d{1,2}\/\d{1,2}\/\d{4}$/.test(parts[0])) {
+                    const dateParts = parts[0].split('/');
+                    const day = parseInt(dateParts[0], 10);
+                    const month = parseInt(dateParts[1], 10) - 1;
+                    const year = parseInt(dateParts[2], 10);
+
+                    let hours = 23, minutes = 59, seconds = 59;
+                    if (parts[1] && parts[1].includes(':')) {
+                        const timeParts = parts[1].split(':');
+                        hours = parseInt(timeParts[0], 10) || 0;
+                        minutes = parseInt(timeParts[1], 10) || 0;
+                        seconds = 0;
+                        if (parts[2] && parts[2].toLowerCase() === 'pm' && hours < 12) hours += 12;
+                        if (parts[2] && parts[2].toLowerCase() === 'am' && hours === 12) hours = 0;
+                    }
+                    const expTime = new Date(year, month, day, hours, minutes, seconds).getTime();
+                    if (Number.isFinite(expTime)) {
+                        return Date.now() < expTime;
                     }
                 }
             } catch (e) {}
+
+            // Fallback standard Date.parse (e.g., ISO or "Month DD, YYYY")
+            const parsed = Date.parse(rawDate);
+            if (!isNaN(parsed)) {
+                return Date.now() < parsed;
+            }
         }
 
         // 4. Default purchase timestamp fallback (30 days)
-        if (passData.timestamp) {
-            const default30Days = 30 * 24 * 60 * 60 * 1000;
-            return Date.now() < (Number(passData.timestamp) + default30Days);
+        if (passData.timestamp !== undefined && passData.timestamp !== null) {
+            const baseTs = Number(passData.timestamp);
+            if (Number.isFinite(baseTs) && baseTs > 0) {
+                const default30Days = 30 * 24 * 60 * 60 * 1000;
+                return Date.now() < (baseTs + default30Days);
+            }
         }
 
         return false;
@@ -82,6 +100,8 @@
                window.HPGK_HasActivePass('mega_combo_pass');
     };
 
+    const PREMIUM_BTN_SELECTOR = 'button[onclick*="handleTestClick("][onclick*="true)"], button[onclick*="checkAccessAndRedirect("][onclick*="true)"]';
+
     // CENTRALIZED UI UNLOCKER (For Mock Tests & Master Passes)
     window.HPGK_AutoUnlockPremiumUI = function() {
         if (!window.HPGK_User || !window.HPGK_User.passes) return;
@@ -89,7 +109,7 @@
         const hasMockMaster = window.HPGK_HasMockMaster();
 
         if (hasMockMaster) {
-            document.querySelectorAll('button[onclick*="true)"]').forEach(btn => {
+            document.querySelectorAll(PREMIUM_BTN_SELECTOR).forEach(btn => {
                 btn.innerHTML = 'Attempt Free <i class="fa-solid fa-arrow-right"></i>';
                 btn.classList.remove('btn-pro');
                 btn.classList.add('btn-free');
@@ -111,7 +131,7 @@
 
     // CENTRALIZED UI LOCKER (For Mock Tests & Master Passes)
     window.HPGK_LockPremiumUI = function() {
-        document.querySelectorAll('button[onclick*="true)"]').forEach(btn => {
+        document.querySelectorAll(PREMIUM_BTN_SELECTOR).forEach(btn => {
             btn.innerHTML = 'Unlock <i class="fa-solid fa-lock"></i>';
             btn.classList.remove('btn-free');
             btn.classList.add('btn-pro');
@@ -144,13 +164,7 @@
                 appId: "1:273909571419:web:20d5e06d8b582f4d2dc47e"
             };
 
-            let app;
-            if (getApps().length === 0) {
-                app = initializeApp(firebaseConfig);
-            } else {
-                app = getApp();
-            }
-
+            const app = getApps().length === 0 ? initializeApp(firebaseConfig) : getApp();
             const auth = getAuth(app);
             const db = getFirestore(app);
 
@@ -165,8 +179,10 @@
                 if (user && !user.isAnonymous) {
                     window.HPGK_User.isLoggedIn = true;
                     window.HPGK_User.uid = user.uid;
-                    window.HPGK_User.displayName = user.displayName;
-                    window.HPGK_User.photoURL = user.photoURL;
+                    window.HPGK_User.displayName = user.displayName || null;
+                    window.HPGK_User.email = user.email || null;
+                    window.HPGK_User.photoURL = user.photoURL || null;
+                    window.HPGK_User.passes = {};
 
                     try {
                         const userDoc = await getDoc(doc(db, 'artifacts', 'hpgk-quiz', 'users', user.uid));
@@ -187,15 +203,18 @@
                     if (typeof window.HPGK_Engine_Refresh === 'function') {
                         window.HPGK_Engine_Refresh();
                     }
-
                 } else {
                     window.HPGK_User.isLoggedIn = false;
                     window.HPGK_User.uid = null;
                     window.HPGK_User.displayName = null;
+                    window.HPGK_User.email = null;
                     window.HPGK_User.photoURL = null;
                     window.HPGK_User.passes = {};
 
                     if (typeof window.HPGK_LockPremiumUI === 'function') window.HPGK_LockPremiumUI();
+                    if (typeof window.HPGK_Engine_Refresh === 'function') {
+                        window.HPGK_Engine_Refresh();
+                    }
                 }
             });
 
