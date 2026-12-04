@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Exam Interface | HPGK Quiz</title>
     
     <link rel="apple-touch-icon" sizes="180x180" href="../js/favicon/apple-touch-icon.png">
@@ -341,6 +341,7 @@
         /* =========================================================================
            MOBILE RESPONSIVE TWEAKS
            ========================================================================= */
+        .hide-desktop { display: none !important; }
         @media (max-width: 800px) {
             .hide-mobile { display: none !important; }
             .hide-desktop { display: flex !important; }
@@ -783,12 +784,18 @@
 
             updateScreenState();
 
-            // Bind MathJax Observer to Question Area changes
-            if(qContent) {
-                const contentObserver = new MutationObserver(() => {
-                    renderMath();
-                });
-                contentObserver.observe(qContent, { childList: true, subtree: true });
+            // Bind MathJax Observer to Question Area & Detailed Solutions
+            const resDetailed = document.getElementById('res-detailed-list');
+            let mathTimer = null;
+            const scheduleMath = () => {
+                clearTimeout(mathTimer);
+                mathTimer = setTimeout(renderMath, 60);
+            };
+            if (qContent) {
+                new MutationObserver(scheduleMath).observe(qContent, { childList: true, subtree: true });
+            }
+            if (resDetailed) {
+                new MutationObserver(scheduleMath).observe(resDetailed, { childList: true, subtree: true });
             }
             
             // Sync Dynamic Negative Marking from Instructions to Header Badge
@@ -798,8 +805,13 @@
             if (penaltyText && headerNegativeMark) {
                 const penaltyObserver = new MutationObserver(() => {
                     let val = penaltyText.innerText.trim();
-                    if(!val.startsWith('-')) val = '-' + val;
-                    headerNegativeMark.innerText = val;
+                    const numVal = parseFloat(val);
+                    if (!isNaN(numVal) && numVal === 0) {
+                        headerNegativeMark.innerText = '0';
+                    } else {
+                        if (!val.startsWith('-')) val = '-' + val;
+                        headerNegativeMark.innerText = val;
+                    }
                 });
                 penaltyObserver.observe(penaltyText, { childList: true, characterData: true, subtree: true });
             }
