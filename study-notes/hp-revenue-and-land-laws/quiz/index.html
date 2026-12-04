@@ -168,6 +168,25 @@
         };
     </script>
     <script src="../../../js/topic-page-engine.js"></script>
+    <style>
+        @media (max-width: 600px) {
+            .related-modules-box .tools-strip-btn-group {
+                display: grid !important;
+                grid-template-columns: repeat(2, 1fr) !important;
+                gap: 8px !important;
+                width: 100% !important;
+            }
+            .related-modules-box .tools-strip-btn {
+                width: 100% !important;
+                justify-content: center !important;
+                padding: 8px 10px !important;
+                font-size: 0.72rem !important;
+                white-space: nowrap !important;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+        }
+    </style>
 </head>
 <body>
 
@@ -463,11 +482,14 @@
             <a href="../" class="tools-strip-btn" style="font-size: 11.5px; padding: 5px 10px; background: #2563eb;">
                 <i class="fa-solid fa-book-open"></i> Revenue Guide <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 10px; opacity: 0.7;"></i>
             </a>
-            <a href="../hp-land-section-118/" class="tools-strip-btn outline" style="font-size: 11.5px; padding: 5px 10px;">
+            <a href="../hp-land-section-118.html" class="tools-strip-btn outline" style="font-size: 11.5px; padding: 5px 10px;">
                 <i class="fa-solid fa-scale-balanced"></i> Section 118 <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 10px; opacity: 0.7;"></i>
             </a>
-            <a href="../land-calculator/" class="tools-strip-btn outline" style="font-size: 11.5px; padding: 5px 10px;">
+            <a href="../land-calculator.html" class="tools-strip-btn outline" style="font-size: 11.5px; padding: 5px 10px;">
                 <i class="fa-solid fa-calculator"></i> Bigha Calculator <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 10px; opacity: 0.7;"></i>
+            </a>
+            <a href="../../hp-agriculture-and-horticulture/" class="tools-strip-btn outline" style="font-size: 11.5px; padding: 5px 10px;">
+                <i class="fa-solid fa-seedling"></i> HP Agriculture <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 10px; opacity: 0.7;"></i>
             </a>
         </div>
     </div>
