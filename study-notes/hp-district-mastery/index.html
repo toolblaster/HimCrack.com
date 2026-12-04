@@ -171,93 +171,43 @@
     <!-- Global Stylesheet -->
     <link rel="stylesheet" href="../../js/style.css">
 
+    <!-- Theme & Zero-Flicker Engine Initialization in <head> -->
+    <script>
+        document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') || 'light');
+        window.TOPIC_META = {
+            category: 'hp-district-mastery-hub',
+            title: 'District Mastery',
+            subtitle: 'HP GK Hub',
+            iconClass: 'fa-solid fa-map-location-dot',
+            headerLink: '../../',
+            isQuizPage: false,
+            showPrint: false,
+            rootPath: '../..'
+        };
+    </script>
+    <script src="../../js/topic-page-engine.js"></script>
+
     <style>
-        :root {
-            --site-width: 1100px;
-            --primary: #2563eb;
-            --primary-hover: #1d4ed8;
-            --primary-light: rgba(37, 99, 235, 0.1);
-            --primary-dark: #1e3a8a;
-            --accent: #ea580c;
-            --emerald: #047857;
-            --purple: #6d28d9;
-            --amber: #b45309;
+        .page-layout { width: 100%; max-width: var(--site-width); margin: 0 auto; padding: 0 15px; box-sizing: border-box; }
+        @media (max-width: 480px) { .page-layout { padding: 0 12px !important; } }
 
-            --bg-gradient: linear-gradient(135deg, #eff6ff 0%, #dbeafe 50%, #f3e8ff 100%);
-            --card-bg: rgba(255, 255, 255, 0.85);
-            --card-border: rgba(148, 163, 184, 0.4);
-            --input-bg: rgba(255, 255, 255, 0.4);
-            --glass-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.07);
+        /* Divider Tag Mobile Wrap Fix */
+        .divider-tag { display: inline-block !important; text-align: center; line-height: 1.4; }
+        .divider-tag-lead { white-space: nowrap; display: inline-flex; align-items: center; gap: 6px; }
+        .divider-tag i { flex-shrink: 0; }
 
-            --text-main: #0f172a;
-            --text-body: #334155;
-            --text-sec: #475569;
-
-            --radius-md: 8px;
-            --radius-lg: 12px;
-            --radius-xl: 16px;
-        }
-
-        [data-theme="dark"] {
-            --primary: #60a5fa;
-            --primary-hover: #93c5fd;
-            --primary-light: rgba(96, 165, 250, 0.15);
-            --primary-dark: #bfdbfe;
-            --accent: #fbbf24;
-            --emerald: #34d399;
-            --purple: #a78bfa;
-            --amber: #fbbf24;
-
-            --bg-gradient: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #020617 100%);
-            --card-bg: rgba(30, 41, 59, 0.7);
-            --card-border: rgba(255, 255, 255, 0.08);
-            --input-bg: rgba(0, 0, 0, 0.2);
-            --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
-
-            --text-main: #f8fafc;
-            --text-body: #cbd5e1;
-            --text-sec: #94a3b8;
-        }
-
-        .soft-glass, .district-card, .framework-section, .filter-control-panel, .hero-glass-section {
+        .hero-glass-section, .indicator-card, .soft-glass, .district-card, .framework-section, .framework-item, .filter-control-panel, .faq-section-wrapper, .faq-static-card, .related-modules-box {
             -webkit-backface-visibility: hidden;
             backface-visibility: hidden;
             transform: translateZ(0);
             -webkit-transform: translateZ(0);
+            will-change: transform;
         }
-
-        body {
-            background: var(--bg-gradient);
-            color: var(--text-body);
-            font-family: 'Inter', 'Noto Sans Devanagari', sans-serif;
-            margin: 0;
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-            scroll-behavior: smooth;
-        }
-
-        #site-header {
-            min-height: 64px;
-        }
-
-        main {
-            flex: 1;
-            width: 100%;
-            padding: 8px 0 35px 0 !important;
-            box-sizing: border-box;
-        }
-
-        .page-layout, .top-meta-bar {
-            width: 100%;
-            max-width: var(--site-width);
-            margin: 0 auto;
-            padding: 0 15px;
-            box-sizing: border-box;
-        }
-
-        @media (max-width: 480px) {
-            .page-layout, .top-meta-bar { padding: 0 12px !important; }
+        /* Prevent 12-card backdrop-filter GPU layer exhaustion / text flicker on scroll */
+        .district-card.soft-glass {
+            backdrop-filter: none;
+            -webkit-backdrop-filter: none;
+            background: var(--card-bg);
         }
 
         .soft-glass {
@@ -267,124 +217,6 @@
             border: 1px solid var(--card-border);
             box-shadow: var(--glass-shadow);
         }
-
-        /* Top Meta Bar & Breadcrumbs (Exact Topic Page Style) */
-        .top-meta-bar { 
-            display: flex; justify-content: space-between; align-items: center; 
-            margin: 0 auto 8px auto; flex-wrap: nowrap; gap: 10px;
-        }
-        .top-meta-right { display: flex; align-items: center; gap: 8px; }
-
-        .breadcrumb-nav { margin: 0; flex-shrink: 1; display: flex; align-items: center; height: 20px; overflow-x: auto; scrollbar-width: none; }
-        .breadcrumb-nav::-webkit-scrollbar { display: none; }
-
-        .breadcrumb-list { 
-            list-style: none; padding: 0 8px; margin: 0; display: flex; flex-wrap: nowrap; 
-            align-items: center; gap: 4px; background: rgba(255, 255, 255, 0.35); border-radius: 10px; 
-            border: 1px solid var(--card-border); backdrop-filter: blur(8px); 
-            box-shadow: 0 1px 2px rgba(0,0,0,0.05); height: 100%; box-sizing: border-box;
-        }
-        [data-theme="dark"] .breadcrumb-list { background: rgba(30, 41, 59, 0.4); box-shadow: 0 1px 3px rgba(0,0,0,0.2); }
-        .breadcrumb-item { font-size: 0.58rem; font-weight: 600; color: var(--text-sec); display: flex; align-items: center; white-space: nowrap; height: 100%; }
-        .breadcrumb-item a { color: var(--text-sec); text-decoration: none; transition: color 0.2s; display: flex; align-items: center; gap: 4px; }
-        .breadcrumb-item a:hover { color: var(--primary); }
-        .breadcrumb-item.active { color: var(--primary); pointer-events: none; }
-        .breadcrumb-separator { font-size: 0.52rem; color: var(--text-sec); opacity: 0.6; margin: 0 2px; }
-
-        .print-btn {
-            display: inline-flex; align-items: center; gap: 5px; height: 20px;
-            background: var(--card-bg); color: var(--text-sec); border: 1px solid var(--card-border);
-            padding: 0 8px; border-radius: 10px; font-size: 0.58rem; font-weight: 700;
-            cursor: pointer; transition: all 0.2s ease; box-sizing: border-box; white-space: nowrap;
-        }
-        .print-btn:hover { color: var(--primary); border-color: var(--primary); background: var(--primary-light); }
-
-        /* Exact Topic Page Hero Glass Section */
-        .page-header-top {
-            margin-bottom: 18px;
-            width: 100%;
-            box-sizing: border-box;
-        }
-
-        .hero-glass-section {
-            background: var(--card-bg);
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
-            border: 1px solid var(--card-border);
-            box-shadow: var(--glass-shadow);
-            border-radius: var(--radius-xl);
-            padding: 22px 20px;
-            text-align: center;
-        }
-
-        .hero-title { 
-            margin: 0 0 8px 0; letter-spacing: -0.5px; background: linear-gradient(135deg, var(--text-main) 0%, var(--primary) 100%);
-            -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
-            color: var(--primary); font-size: 28px !important; font-weight: 800; line-height: 1.2;
-        }
-
-        .hero-desc {
-            font-size: 13.5px !important;
-            color: var(--text-sec);
-            margin: 0 auto;
-            line-height: 1.5;
-            font-weight: 500;
-            max-width: 800px;
-            text-align: center;
-        }
-
-        .hero-desc span.hi-desc {
-            font-family: 'Noto Sans Devanagari', sans-serif;
-            font-size: 0.82rem;
-            color: var(--text-sec);
-            display: block;
-            margin-top: 3px;
-            font-weight: 500;
-        }
-
-        /* 6 KEY INDICATORS AT-A-GLANCE STRIP (Exact Topic Page Grid) */
-        .key-indicators-grid {
-            display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: 14px; width: 100%;
-        }
-        @media (min-width: 900px) { .key-indicators-grid { grid-template-columns: repeat(6, 1fr); gap: 8px; margin-top: 16px; } }
-
-        .indicator-card {
-            background: var(--card-bg);
-            border: 1px solid var(--card-border);
-            border-radius: var(--radius-lg);
-            padding: 8px 10px;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            box-shadow: 0 2px 6px rgba(0,0,0,0.02);
-        }
-        .indicator-icon {
-            width: 32px; height: 32px; border-radius: 8px; background: var(--primary-light); color: var(--primary);
-            display: flex; align-items: center; justify-content: center; font-size: 0.95rem; flex-shrink: 0;
-        }
-        [data-theme="dark"] .indicator-icon { color: #60a5fa; background: rgba(96, 165, 250, 0.15); }
-        .indicator-content { text-align: left; min-width: 0; }
-        .indicator-value { font-size: 0.95rem; font-weight: 800; color: var(--primary-dark); line-height: 1.1; white-space: nowrap; }
-        [data-theme="dark"] .indicator-value { color: #60a5fa; }
-        .indicator-label { font-size: 0.65rem; font-weight: 600; color: var(--text-sec); margin-top: 2px; line-height: 1.15; }
-
-        /* Section Heading Divider */
-        .section-heading-divider {
-            display: flex; align-items: center; justify-content: center;
-            margin: 28px 0 18px 0; position: relative; text-align: center; width: 100%;
-        }
-        .section-heading-divider::before {
-            content: ''; position: absolute; top: 50%; left: 0; right: 0; height: 1px;
-            background: linear-gradient(90deg, transparent, var(--primary), transparent); opacity: 0.35; z-index: 1;
-        }
-        .divider-tag {
-            position: relative; z-index: 2; background: var(--card-bg); border: 1px solid var(--primary);
-            color: var(--primary-dark); padding: 6px 18px; border-radius: 20px; font-size: 0.8rem;
-            font-weight: 800; letter-spacing: 0.4px; box-shadow: 0 4px 12px rgba(37, 99, 235, 0.08);
-            display: inline-flex; align-items: center; gap: 8px; max-width: 92%; box-sizing: border-box;
-        }
-        .divider-tag i { flex-shrink: 0; }
-        [data-theme="dark"] .divider-tag { color: #60a5fa; background: #1e293b; border-color: #3b82f6; }
 
         /* Phase Filter Control Bar */
         .filter-control-panel {
@@ -628,7 +460,7 @@
         }
         .matrix-table tr:hover td { background: var(--input-bg); }
 
-        /* 2-COLUMN STATIC FAQ STYLES (Exact Topic Page Style) */
+        /* 2-COLUMN STATIC FAQ STYLES */
         .faq-section-wrapper {
             margin: 0 auto 24px auto;
             width: 100%;
@@ -659,7 +491,7 @@
         .faq-a strong { color: var(--primary-dark); font-weight: 700; }
         [data-theme="dark"] .faq-a strong { color: #60a5fa; }
 
-        /* Bottom Interlinked Modules Box (Exact Topic Page Style) */
+        /* Bottom Interlinked Modules Box */
         .related-modules-box {
             width: 100%; margin: 24px auto 10px auto;
             background: var(--card-bg); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
@@ -690,20 +522,6 @@
         .tools-strip-btn.outline:hover { border-color: var(--primary); color: var(--primary) !important; background: var(--primary-light); }
 
         @media (max-width: 600px) {
-            .page-header-top { margin-top: 6px; margin-bottom: 20px; }
-            .hero-glass-section { padding: 16px 12px; }
-            .hero-title { font-size: 22px !important; white-space: normal; padding: 0 8px; line-height: 1.2 !important; margin-bottom: 6px; }
-            .hero-desc { font-size: 12px !important; line-height: 1.4 !important; max-width: 96%; }
-            .hero-desc span.hi-desc { font-size: 11px !important; line-height: 1.35 !important; margin-top: 2px; }
-            .top-meta-bar { flex-wrap: nowrap; justify-content: space-between; }
-            .breadcrumb-nav { height: 18px; }
-            .print-btn { height: 19px; padding: 0 6px; font-size: 0.55rem; }
-
-            .indicator-card { padding: 6px 5px; gap: 5px; }
-            .indicator-icon { width: 24px; height: 24px; font-size: 0.75rem; border-radius: 6px; }
-            .indicator-value { font-size: 0.75rem; }
-            .indicator-label { font-size: 0.56rem; }
-
             .stat-pills-row { grid-template-columns: repeat(3, 1fr); }
             .district-grid { grid-template-columns: 1fr; }
             .framework-grid { grid-template-columns: 1fr; }
@@ -712,35 +530,23 @@
             .faq-a { font-size: 0.78rem; padding-left: 20px; }
             .phase-tabs { justify-content: flex-start; }
             .phase-tab-btn { padding: 6px 12px; font-size: 0.72rem; }
+            .related-modules-box { padding: 14px 12px !important; }
+            .related-modules-box .tools-strip-btn-group { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 8px !important; width: 100% !important; }
+            .related-modules-box .tools-strip-btn { width: 100% !important; justify-content: center !important; padding: 7px 8px !important; font-size: 0.7rem !important; border-radius: 8px !important; box-sizing: border-box !important; }
         }
 
         @media print {
-            #site-header, #site-footer, .top-meta-bar, .filter-control-panel, .related-modules-box, .print-btn, .section-heading-divider, .faq-section-wrapper { display: none !important; }
+            #site-header, #site-footer, .top-meta-bar, .filter-control-panel, .related-modules-box, .section-heading-divider, .faq-section-wrapper { display: none !important; }
             body { background: #ffffff !important; color: #000000 !important; font-size: 10pt !important; }
             main { padding: 0 !important; margin: 0 !important; }
             .page-layout { max-width: 100% !important; padding: 0 !important; margin: 0 !important; }
-            .page-header-top, .hero-glass-section { background: transparent !important; border: none !important; box-shadow: none !important; padding: 0 0 15px 0 !important; text-align: left !important; }
-            .hero-title { 
-                display: block !important;
-                font-size: 22pt !important; 
-                color: #000000 !important; 
-                -webkit-text-fill-color: #000000 !important; 
-                background: none !important; 
-                margin-bottom: 8px !important;
-                text-align: left !important;
-            }
-            .hero-desc { color: #222222 !important; text-align: left !important; font-size: 10pt !important; margin-bottom: 15px !important; }
-            .hero-desc span.hi-desc { color: #444444 !important; text-align: left !important; }
-            .key-indicators-grid { grid-template-columns: repeat(3, 1fr) !important; gap: 8px !important; margin-top: 10px !important; margin-bottom: 15px !important; }
-            .indicator-card { border: 1px solid #ccc !important; box-shadow: none !important; background: #fff !important; padding: 6px 8px !important; }
-            .indicator-value, .indicator-label { color: #000000 !important; }
             .district-grid { grid-template-columns: repeat(2, 1fr) !important; gap: 10px !important; }
-            .district-card { 
-                border: 1px solid #cccccc !important; 
-                box-shadow: none !important; 
-                background: #ffffff !important; 
-                break-inside: avoid; 
-                page-break-inside: avoid; 
+            .district-card {
+                border: 1px solid #cccccc !important;
+                box-shadow: none !important;
+                background: #ffffff !important;
+                break-inside: avoid;
+                page-break-inside: avoid;
                 color: #000000 !important;
             }
             .district-name { color: #000000 !important; }
@@ -761,12 +567,6 @@
             .matrix-table td { border-bottom: 1px solid #eee !important; color: #000000 !important; }
         }
     </style>
-
-    <!-- Theme Initializer -->
-    <script>
-        const savedTheme = localStorage.getItem('theme') || 'light';
-        document.documentElement.setAttribute('data-theme', savedTheme);
-    </script>
 </head>
 <body>
 
@@ -784,16 +584,10 @@
                 <li class="breadcrumb-item active" aria-current="page">District Mastery</li>
             </ol>
         </nav>
-        <div class="top-meta-right">
-            <button onclick="window.print()" class="print-btn" title="Print or Save Page as PDF">
-                <i class="fa-solid fa-print"></i> Print / PDF
-            </button>
-        </div>
     </div>
 
-    <div class="page-layout">
-        <!-- Hero Header (Exact Topic Page Hero Glass Section) -->
-        <div class="page-header-top">
+    <!-- Focused Above-the-Fold Hero Section (Direct Child of <main>, Exact Topic-Page Width) -->
+    <div class="page-header-top">
             <div class="hero-glass-section">
                 <h1 class="hero-title">Himachal Pradesh District Mastery Hub</h1>
                 <p class="hero-desc">
@@ -847,12 +641,13 @@
                     </div>
                 </div>
             </div>
-        </div>
+    </div>
 
+    <div class="page-layout">
         <!-- SECTION HEADING DIVIDER: 12 DISTRICTS -->
         <div class="section-heading-divider">
             <span class="divider-tag">
-                <i class="fa-solid fa-map-location-dot"></i> Explore All 12 Districts of Himachal Pradesh
+                <span class="divider-tag-lead"><i class="fa-solid fa-map-location-dot"></i> Explore</span> All 12 Districts of Himachal Pradesh
             </span>
         </div>
 
@@ -1158,7 +953,7 @@
         <!-- SECTION HEADING DIVIDER: 10-POINT FRAMEWORK -->
         <div class="section-heading-divider">
             <span class="divider-tag">
-                <i class="fa-solid fa-list-check"></i> Universal 10-Point District Framework
+                <span class="divider-tag-lead"><i class="fa-solid fa-list-check"></i> Universal</span> 10-Point District Framework
             </span>
         </div>
 
@@ -1246,7 +1041,7 @@
         <!-- SECTION HEADING DIVIDER: COMPARISON TABLES -->
         <div class="section-heading-divider">
             <span class="divider-tag">
-                <i class="fa-solid fa-table"></i> Master Comparison Matrices
+                <span class="divider-tag-lead"><i class="fa-solid fa-table"></i> Master</span> Comparison Matrices
             </span>
         </div>
 
@@ -1534,7 +1329,7 @@
         <!-- Section Heading Divider: FAQs -->
         <div class="section-heading-divider" style="margin-top: 32px;">
             <span class="divider-tag">
-                <i class="fa-solid fa-circle-question"></i> Frequently Asked Questions
+                <span class="divider-tag-lead"><i class="fa-solid fa-circle-question"></i> Frequently</span> Asked Questions
             </span>
         </div>
 
@@ -1624,23 +1419,6 @@
 <script src="../../js/layout.js"></script>
 
 <script>
-    // Initialize Header and Footer
-    document.addEventListener('DOMContentLoaded', () => {
-        if (typeof renderHeader === 'function') {
-            renderHeader({
-                title: 'District Mastery',
-                subtitle: 'HP GK Hub',
-                iconClass: 'fa-solid fa-map-location-dot',
-                link: '../../',
-                isQuizPage: false,
-                rootPath: '../..'
-            });
-        }
-        if (typeof renderFooter === 'function') {
-            renderFooter('../..');
-        }
-    });
-
     let currentPhase = 'all';
 
     function setPhaseFilter(phase, btn) {
