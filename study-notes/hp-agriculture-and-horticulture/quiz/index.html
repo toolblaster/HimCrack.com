@@ -168,6 +168,25 @@
         };
     </script>
     <script src="../../../js/topic-page-engine.js"></script>
+    <style>
+        @media (max-width: 600px) {
+            .related-modules-box .tools-strip-btn-group {
+                display: grid !important;
+                grid-template-columns: repeat(2, 1fr) !important;
+                gap: 8px !important;
+                width: 100% !important;
+            }
+            .related-modules-box .tools-strip-btn {
+                width: 100% !important;
+                justify-content: center !important;
+                padding: 8px 10px !important;
+                font-size: 0.72rem !important;
+                white-space: nowrap !important;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+        }
+    </style>
 </head>
 <body>
 
@@ -462,12 +481,15 @@
         <div class="tools-strip-left" style="margin-bottom: 8px; justify-content: center; text-align: center;">
             <div>
                 <h2 class="tools-strip-title font-heading" style="font-size: 0.9rem; text-align: center; margin:0;">Explore Interlinked Study Guides</h2>
-                <div class="tools-strip-desc font-sans" style="text-align: center; margin-top:2px;">Switch to HP Agriculture Masterclass, General Agriculture Quiz, or Economic Survey</div>
+                <div class="tools-strip-desc font-sans" style="text-align: center; margin-top:2px;">Switch to HP Agriculture Masterclass, Agri One-Liners, General Agri Quiz, or Economic Survey</div>
             </div>
         </div>
         <div class="tools-strip-btn-group" style="justify-content: center;">
             <a href="../" class="tools-strip-btn" style="font-size: 11.5px; padding: 5px 10px; background: #2563eb;">
                 <i class="fa-solid fa-leaf"></i> Agri Masterclass <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 10px; opacity: 0.7;"></i>
+            </a>
+            <a href="../hp-agri-one-liners-part-1.html" class="tools-strip-btn outline" style="font-size: 11.5px; padding: 5px 10px;">
+                <i class="fa-solid fa-list-check"></i> Agri One-Liners <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 10px; opacity: 0.7;"></i>
             </a>
             <a href="../../../subject-quiz/general-agriculture/" class="tools-strip-btn outline" style="font-size: 11.5px; padding: 5px 10px;">
                 <i class="fa-solid fa-wheat-awn"></i> General Agri Quiz <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 10px; opacity: 0.7;"></i>
