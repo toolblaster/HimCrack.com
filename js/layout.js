@@ -683,17 +683,22 @@ async function initFirebase() {
                 window.HPGK_User.displayName = user.displayName;
                 window.HPGK_User.photoURL = user.photoURL;
 
-                // Global auto-sync of student profile to Firestore
+                // Global auto-sync of student profile to Firestore (throttled to once per 10 mins)
                 try {
-                    const { getFirestore, doc, setDoc } = await import("https://www.gstatic.com/firebasejs/10.10.0/firebase-firestore.js");
-                    const db = getFirestore(app);
-                    const userRef = doc(db, 'artifacts', 'hpgk-quiz', 'users', user.uid);
-                    await setDoc(userRef, {
-                        name: user.displayName || 'Student',
-                        email: user.email || '',
-                        photo: user.photoURL || '',
-                        lastSeen: Date.now()
-                    }, { merge: true });
+                    const syncKey = `hpgk_profile_synced_${user.uid}`;
+                    const lastSync = Number(sessionStorage.getItem(syncKey) || 0);
+                    if (Date.now() - lastSync > 10 * 60 * 1000) {
+                        const { getFirestore, doc, setDoc } = await import("https://www.gstatic.com/firebasejs/10.10.0/firebase-firestore.js");
+                        const db = getFirestore(app);
+                        const userRef = doc(db, 'artifacts', 'hpgk-quiz', 'users', user.uid);
+                        await setDoc(userRef, {
+                            name: user.displayName || 'Student',
+                            email: user.email || '',
+                            photo: user.photoURL || '',
+                            lastSeen: Date.now()
+                        }, { merge: true });
+                        sessionStorage.setItem(syncKey, String(Date.now()));
+                    }
                 } catch (err) {
                     console.warn("Global profile email sync skipped:", err);
                 }
@@ -702,6 +707,7 @@ async function initFirebase() {
                 closeLoginModal();
                 const bonusModal = document.getElementById('hpgk-bonus-modal');
                 if (bonusModal) bonusModal.classList.remove('active');
+                if (countdownInterval) { clearInterval(countdownInterval); countdownInterval = null; }
                 
                 if (window.HPGK_Guard && typeof window.HPGK_Guard.claimBonusOnLogin === 'function') {
                     window.HPGK_Guard.claimBonusOnLogin();
@@ -1128,7 +1134,7 @@ function showUpgradeModal(quota) {
                     </div>
                 </div>
 
-                <button class="hpgk-btn-primary" onclick="window.location.href='https://hpgk.toolblaster.com/user/upgrade.html'">
+                <button class="hpgk-btn-primary" onclick="window.location.href='${SiteConfig.root}/user/upgrade.html'">
                     View Mock Master Pass Options
                 </button>
                 <button class="hpgk-btn-secondary" onclick="document.getElementById('hpgk-upgrade-modal').classList.remove('active')">
@@ -1159,7 +1165,9 @@ function showToast(message) {
 
     const toast = document.createElement('div');
     toast.className = 'hpgk-toast';
-    toast.innerHTML = `<span>${message}</span>`;
+    const span = document.createElement('span');
+    span.textContent = message;
+    toast.appendChild(span);
     container.appendChild(toast);
 
     setTimeout(() => {
@@ -1182,4 +1190,24 @@ document.addEventListener('DOMContentLoaded', () => {
     initMobileMenu(); 
     initThemeState(); 
     initFirebase(); 
+});
+
+// Capture referral code on any landing page (so ?ref= isn't lost before visiting dashboard)
+try {
+    const refParam = new URLSearchParams(window.location.search).get('ref');
+    if (refParam && refParam.trim()) {
+        localStorage.setItem('hpgk_pending_ref', refParam.trim());
+    }
+} catch (e) {}
+
+// Global Escape key handler for modals & drawer
+document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    if (typeof window.closeLoginModal === 'function') window.closeLoginModal();
+    if (typeof window.closeSideMenu === 'function') window.closeSideMenu();
+    const bonusModal = document.getElementById('hpgk-bonus-modal');
+    if (bonusModal) bonusModal.classList.remove('active');
+    const upgradeModal = document.getElementById('hpgk-upgrade-modal');
+    if (upgradeModal) upgradeModal.classList.remove('active');
+    if (countdownInterval) { clearInterval(countdownInterval); countdownInterval = null; }
 });
