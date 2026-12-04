@@ -425,8 +425,7 @@
             <div id="mod-msg" style="font-size:0.75rem; font-weight:700;"></div>
         </div>
 
-    <!-- TAB 2: REWARDS & TOKEN CLAIMS VAULT -->
-    <div id="tab-rewards" class="tab-content">
+        <!-- STUDENT REWARD CLAIMS & TOKEN CONVERTER -->
         <!-- STUDENT REWARD CLAIMS & TOKEN CONVERTER -->
         <div class="panel-box">
             <h2 style="margin: 0 0 8px 0; font-size: 1rem; color: var(--text-main); display: inline-flex; align-items: center; gap: 8px;">
@@ -700,7 +699,7 @@
 <script type="module">
     import { initializeApp, getApps, getApp } from "https://www.gstatic.com/firebasejs/10.10.0/firebase-app.js";
     import { getAuth, onAuthStateChanged, signInWithPopup, GoogleAuthProvider, signOut } from "https://www.gstatic.com/firebasejs/10.10.0/firebase-auth.js";
-    import { getFirestore, collection, getDocs, doc, setDoc, deleteDoc, addDoc } from "https://www.gstatic.com/firebasejs/10.10.0/firebase-firestore.js";
+    import { getFirestore, collection, getDocs, doc, setDoc, updateDoc, deleteDoc, addDoc, deleteField } from "https://www.gstatic.com/firebasejs/10.10.0/firebase-firestore.js";
 
     // STRICT ADMIN SECURITY ACCESS LIST
     const ADMIN_EMAILS = ['amanrana7350@gmail.com'];
@@ -725,6 +724,15 @@
     window.currentAdminEmail = '';
     window.currentUserFilter = 'all';
     window.currentTxFilter = 'all';
+
+    function escapeHtml(str) {
+        return String(str ?? '')
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;')
+            .replace(/'/g, '&#39;');
+    }
 
     function showAdminToast(message) {
         const toast = document.getElementById('admin-toast');
@@ -1007,11 +1015,11 @@
                 let dStr = l.timestamp ? new Date(l.timestamp).toLocaleString('en-IN') : 'N/A';
                 html += `
                     <tr>
-                        <td style="font-family:monospace; font-size:0.65rem;">${dStr}</td>
-                        <td><strong style="color:var(--text-main);">${l.adminEmail}</strong></td>
-                        <td><span class="badge bg-pro">${l.actionType}</span></td>
-                        <td><span class="uid-pill">${l.targetUid}</span></td>
-                        <td style="color:var(--text-sec); font-size:0.7rem;">${l.details}</td>
+                        <td style="font-family:monospace; font-size:0.65rem;">${escapeHtml(dStr)}</td>
+                        <td><strong style="color:var(--text-main);">${escapeHtml(l.adminEmail)}</strong></td>
+                        <td><span class="badge bg-pro">${escapeHtml(l.actionType)}</span></td>
+                        <td><span class="uid-pill">${escapeHtml(l.targetUid)}</span></td>
+                        <td style="color:var(--text-sec); font-size:0.7rem;">${escapeHtml(l.details)}</td>
                     </tr>
                 `;
             });
@@ -1025,10 +1033,40 @@
     function getPassExpiryMs(pData) {
         if (!pData) return null;
         if (pData.expiryDate === 'Lifetime' || pData.expiryTimestamp === 9999) return Infinity;
-        if (pData.expiryTimestamp && pData.expiryTimestamp !== 9999) return Number(pData.expiryTimestamp);
-        if (pData.expiryDate) {
-            const parsed = Date.parse(pData.expiryDate);
+        if (pData.expiryTimestamp !== undefined && pData.expiryTimestamp !== null && pData.expiryTimestamp !== 9999) {
+            const ts = Number(pData.expiryTimestamp);
+            if (Number.isFinite(ts) && ts > 0) return ts;
+        }
+        if (pData.expiryISO) {
+            const iso = Date.parse(pData.expiryISO);
+            if (!isNaN(iso)) return iso;
+        }
+        if (typeof pData.expiryDate === 'string' && pData.expiryDate.trim()) {
+            const rawDate = pData.expiryDate.trim();
+            const parts = rawDate.split(/[\s,]+/);
+            if (parts.length >= 1 && /^\d{1,2}\/\d{1,2}\/\d{4}$/.test(parts[0])) {
+                const dp = parts[0].split('/');
+                const day = parseInt(dp[0], 10);
+                const month = parseInt(dp[1], 10) - 1;
+                const year = parseInt(dp[2], 10);
+                let hours = 23, minutes = 59, seconds = 59;
+                if (parts[1] && parts[1].includes(':')) {
+                    const tp = parts[1].split(':');
+                    hours = parseInt(tp[0], 10) || 0;
+                    minutes = parseInt(tp[1], 10) || 0;
+                    seconds = 0;
+                    if (parts[2] && parts[2].toLowerCase() === 'pm' && hours < 12) hours += 12;
+                    if (parts[2] && parts[2].toLowerCase() === 'am' && hours === 12) hours = 0;
+                }
+                const expTime = new Date(year, month, day, hours, minutes, seconds).getTime();
+                if (Number.isFinite(expTime)) return expTime;
+            }
+            const parsed = Date.parse(rawDate);
             if (!isNaN(parsed)) return parsed;
+        }
+        if (pData.timestamp) {
+            const base = Number(pData.timestamp);
+            if (Number.isFinite(base) && base > 0) return base + 30 * 24 * 60 * 60 * 1000;
         }
         return null;
     }
@@ -1099,7 +1137,7 @@
                                 passType = 'mock';
                                 isPro = true;
                             }
-                            amt = isComp ? 0 : 89;
+                            amt = isComp ? 0 : (Number.isFinite(Number(pData.amount)) && Number(pData.amount) > 0 ? Number(pData.amount) : 89);
                             if (!isComp) { mockRev += amt; mockCount++; }
                         } else if (planKey === 'mcq_pro_pass') {
                             if (isCurrentlyValid && passType !== 'mock') {
@@ -1213,50 +1251,57 @@
             if(u.passType === 'mock') badge = `<span class="badge bg-pro"><i class="fa-solid fa-crown"></i> Mock VIP Master</span>`;
             if(u.passType === 'mcq') badge = `<span class="badge bg-mcq"><i class="fa-solid fa-bolt"></i> Legacy MCQ Pro</span>`;
 
-            let expiringTag = u.isExpiringSoon ? `<span style="color:var(--warning); font-size:0.6rem; font-weight:800; display:block;" title="Subscription expires within 7 days"><i class="fa-solid fa-clock"></i> Expiring: ${u.expiryStr}</span>` : '';
-            let noteIndicator = u.adminNote ? `<i class="fa-solid fa-note-sticky" style="color:var(--warning); margin-left:4px;" title="Has Private Admin Support Memo: ${u.adminNote}"></i>` : '';
+            let safeUid = escapeHtml(u.uid);
+            let safeName = escapeHtml(u.name);
+            let safePhoto = escapeHtml(u.photo);
+            let safeNote = escapeHtml(u.adminNote);
+            let safeExpiry = escapeHtml(u.expiryStr);
+            let safeEmail = escapeHtml(u.email);
+
+            let expiringTag = u.isExpiringSoon ? `<span style="color:var(--warning); font-size:0.6rem; font-weight:800; display:block;" title="Subscription expires within 7 days"><i class="fa-solid fa-clock"></i> Expiring: ${safeExpiry}</span>` : '';
+            let noteIndicator = u.adminNote ? `<i class="fa-solid fa-note-sticky" style="color:var(--warning); margin-left:4px;" title="Has Private Admin Support Memo: ${safeNote}"></i>` : '';
 
             let inactiveTag = u.daysInactive > 30 ? `<span style="color:var(--danger); font-size:0.6rem; display:block;" title="Student inactive for over 30 days">Inactive (${u.daysInactive}d)</span>` : '';
             
-            let emailDisplay = u.email ? `<span style="color:var(--text-sec); font-size:0.68rem; font-weight:600;"><i class="fa-regular fa-envelope" style="margin-right:3px;"></i>${u.email}</span>` : `<span style="color:var(--warning); font-size:0.65rem;"><i class="fa-solid fa-user-slash"></i> No Email Recorded</span>`;
+            let emailDisplay = u.email ? `<span style="color:var(--text-sec); font-size:0.68rem; font-weight:600;"><i class="fa-regular fa-envelope" style="margin-right:3px;"></i>${safeEmail}</span>` : `<span style="color:var(--warning); font-size:0.65rem;"><i class="fa-solid fa-user-slash"></i> No Email Recorded</span>`;
 
             let waMsg = encodeURIComponent(`Hi ${u.name}, regarding your HPGK Quiz platform account (UID: ${u.uid})...`);
             let waBtn = `<a href="https://wa.me/?text=${waMsg}" target="_blank" class="btn-action btn-wa" title="Open direct WhatsApp support chat"><i class="fa-brands fa-whatsapp"></i> Chat</a>`;
 
             let quickExtBtn = u.isPro 
-                ? `<button class="btn-action btn-quick-ext" title="Instantly grant +7 Days extension to Mock Master Pass" onclick="quickExtendUser('${u.uid}', 7)"><i class="fa-solid fa-bolt"></i> +7d</button>`
+                ? `<button class="btn-action btn-quick-ext" title="Instantly grant +7 Days extension to Mock Master Pass" onclick="quickExtendUser('${safeUid}', 7)"><i class="fa-solid fa-bolt"></i> +7d</button>`
                 : `<button class="btn-action btn-quick-ext" style="opacity:0.35; cursor:not-allowed;" title="Cannot extend: User has no active Mock Master pass." disabled><i class="fa-solid fa-bolt"></i> +7d</button>`;
 
-            let quickGrantBtn = `<button class="btn-action" style="background:rgba(245,158,11,0.15); color:var(--warning);" title="Auto-fill UID in Command Center for pass allocation" onclick="quickSelectUserForGrant('${u.uid}')"><i class="fa-solid fa-wand-magic-sparkles"></i> Grant</button>`;
+            let quickGrantBtn = `<button class="btn-action" style="background:rgba(245,158,11,0.15); color:var(--warning);" title="Auto-fill UID in Command Center for pass allocation" onclick="quickSelectUserForGrant('${safeUid}')"><i class="fa-solid fa-wand-magic-sparkles"></i> Grant</button>`;
 
             let actionBtns = `
-                <button class="btn-action btn-inspect" title="Inspect score history & save private support notes" onclick="inspectUser('${u.uid}')"><i class="fa-solid fa-magnifying-glass"></i> Inspect</button>
+                <button class="btn-action btn-inspect" title="Inspect score history & save private support notes" onclick="inspectUser('${safeUid}')"><i class="fa-solid fa-magnifying-glass"></i> Inspect</button>
                 ${quickExtBtn}
                 ${quickGrantBtn}
                 ${waBtn}
             `;
             
             if (u.isPro || u.passType === 'mcq') {
-                actionBtns += `<button class="btn-action btn-revoke" title="Revoke active passes for this user" onclick="revokeAccess('${u.uid}')"><i class="fa-solid fa-ban"></i> Revoke</button>`;
+                actionBtns += `<button class="btn-action btn-revoke" title="Revoke active passes for this user" onclick="revokeAccess('${safeUid}')"><i class="fa-solid fa-ban"></i> Revoke</button>`;
             }
 
             html += `
             <tr>
                 <td>
-                    <div class="u-profile" onclick="inspectUser('${u.uid}')" title="Click to inspect student profile & scores">
-                        <img src="${u.photo}" onerror="this.src='https://ui-avatars.com/api/?name=S&background=334155&color=fff'">
+                    <div class="u-profile" onclick="inspectUser('${safeUid}')" title="Click to inspect student profile & scores">
+                        <img src="${safePhoto}" onerror="this.src='https://ui-avatars.com/api/?name=S&background=334155&color=fff'">
                         <div>
-                            <strong style="font-size:0.8rem; color:var(--text-main); display:block;">${u.name} ${noteIndicator}</strong>
+                            <strong style="font-size:0.8rem; color:var(--text-main); display:block;">${safeName} ${noteIndicator}</strong>
                             <span class="u-email">${emailDisplay}</span>
                         </div>
                     </div>
                 </td>
                 <td>
-                    <span class="uid-pill" title="Unique User ID">${u.uid}</span>
-                    <button class="btn-copy-uid" onclick="copyTextAdmin('${u.uid}')" title="Copy UID"><i class="fa-regular fa-copy"></i></button>
+                    <span class="uid-pill" title="Unique User ID">${safeUid}</span>
+                    <button class="btn-copy-uid" onclick="copyTextAdmin('${safeUid}')" title="Copy UID"><i class="fa-regular fa-copy"></i></button>
                 </td>
                 <td>${badge} ${expiringTag}</td>
-                <td><span style="color:var(--text-sec); font-weight:700;">${u.lastSeen}</span> ${inactiveTag}</td>
+                <td><span style="color:var(--text-sec); font-weight:700;">${escapeHtml(u.lastSeen)}</span> ${inactiveTag}</td>
                 <td>
                     <div style="display:flex; gap:4px; align-items:center;">
                         ${actionBtns}
@@ -1265,6 +1310,140 @@
             </tr>`;
         });
         tbody.innerHTML = html;
+    };
+
+    function getFilteredUsers() {
+        const searchVal = (document.getElementById('user-search')?.value || '').trim().toLowerCase();
+        const f = window.currentUserFilter || 'all';
+        return (window.AdminGlobalData || []).filter(u => {
+            if (f === 'pro' && !u.isPro) return false;
+            if (f === 'expiring' && !u.isExpiringSoon) return false;
+            if (f === 'free' && u.isPro) return false;
+            if (f === 'inactive' && u.daysInactive <= 30) return false;
+            if (searchVal && !u.rawText.includes(searchVal)) return false;
+            return true;
+        });
+    }
+
+    window.applyFilter = function(filterType, btnEl) {
+        window.currentUserFilter = filterType;
+        document.querySelectorAll('#user-filter-group .filter-btn').forEach(b => b.classList.remove('active'));
+        if (btnEl) btnEl.classList.add('active');
+        renderTable(getFilteredUsers());
+    };
+
+    window.handleSearch = function() {
+        renderTable(getFilteredUsers());
+    };
+
+    window.renderTxTable = function(txArr) {
+        const tbody = document.getElementById('tx-table-body');
+        if (!tbody) return;
+        if (!txArr || txArr.length === 0) {
+            tbody.innerHTML = `<tr><td colspan="6" style="text-align:center; padding:20px; color:var(--text-sec);">No transactions match this filter.</td></tr>`;
+            return;
+        }
+        let html = '';
+        txArr.forEach(t => {
+            const dStr = t.timestamp ? new Date(t.timestamp).toLocaleString('en-IN') : 'N/A';
+            html += `
+            <tr>
+                <td style="font-family:monospace; font-size:0.65rem;">${escapeHtml(dStr)}</td>
+                <td>
+                    <strong style="color:var(--text-main); display:block;">${escapeHtml(t.name)}</strong>
+                    <span style="color:var(--text-sec); font-size:0.65rem;">${escapeHtml(t.email)}</span>
+                </td>
+                <td>
+                    <span class="uid-pill">${escapeHtml(t.paymentId)}</span>
+                    <div style="font-size:0.62rem; color:var(--text-sec); margin-top:2px;">${escapeHtml(t.mode)}</div>
+                </td>
+                <td><strong style="color:var(--text-main);">${escapeHtml(t.planName)}</strong></td>
+                <td><strong style="color:var(--success);">₹${Number(t.amount || 0).toLocaleString('en-IN')}</strong></td>
+                <td>${t.statusHtml}</td>
+            </tr>`;
+        });
+        tbody.innerHTML = html;
+    };
+
+    function getFilteredTx() {
+        const searchVal = (document.getElementById('tx-search')?.value || '').trim().toLowerCase();
+        const f = window.currentTxFilter || 'all';
+        return (window.AdminTxData || []).filter(t => {
+            if (f === 'mock' && !(t.planId === 'mock_master_pass' || t.planId === 'mega_combo_pass' || t.planId === 'vip_lifetime_pass')) return false;
+            if (f === 'mcq' && t.planId !== 'mcq_pro_pass') return false;
+            if (f === 'webhook' && !String(t.mode || '').toLowerCase().includes('webhook')) return false;
+            if (f === 'manual' && String(t.mode || '').toLowerCase().includes('webhook')) return false;
+            if (searchVal && !t.rawText.includes(searchVal)) return false;
+            return true;
+        });
+    }
+
+    window.applyTxFilter = function(filterType, btnEl) {
+        window.currentTxFilter = filterType;
+        document.querySelectorAll('#tx-filter-group .filter-btn').forEach(b => b.classList.remove('active'));
+        if (btnEl) btnEl.classList.add('active');
+        renderTxTable(getFilteredTx());
+    };
+
+    window.handleTxSearch = function() {
+        renderTxTable(getFilteredTx());
+    };
+
+    window.inspectUser = async function(uid) {
+        const u = (window.AdminGlobalData || []).find(item => item.uid === uid);
+        if (!u) return;
+        window.activeInspectedUid = uid;
+
+        document.getElementById('modal-u-name').innerText = u.name || 'Student';
+        document.getElementById('modal-u-email').innerText = u.email || 'No Email Recorded';
+        document.getElementById('modal-u-uid').innerText = uid;
+        document.getElementById('modal-admin-note').value = u.adminNote || '';
+        document.getElementById('note-saved-status').innerText = '';
+        document.getElementById('modal-quick-ext-msg').innerText = '';
+
+        const passEl = document.getElementById('modal-u-passes');
+        const passKeys = Object.keys(u.passes || {});
+        if (passKeys.length === 0) {
+            passEl.style.color = 'var(--text-sec)';
+            passEl.innerText = 'No Active Passes';
+        } else {
+            const now = Date.now();
+            const passLines = passKeys.map(k => {
+                const p = u.passes[k];
+                const expMs = getPassExpiryMs(p);
+                const valid = expMs === Infinity || (expMs !== null && now < expMs);
+                return `${escapeHtml(p.name || k)} (${valid ? 'Active' : 'Expired'} • ${escapeHtml(p.expiryDate || 'N/A')})`;
+            });
+            passEl.style.color = u.isPro ? 'var(--success)' : 'var(--warning)';
+            passEl.innerHTML = passLines.join('<br>');
+        }
+
+        const scoresBox = document.getElementById('modal-u-scores');
+        scoresBox.innerHTML = '<div style="text-align:center; padding:20px; color:var(--text-sec);"><i class="fa-solid fa-circle-notch fa-spin"></i> Loading user activity...</div>';
+        document.getElementById('userModal').style.display = 'flex';
+
+        try {
+            const scoresSnap = await getDocs(collection(db, 'artifacts', 'hpgk-quiz', 'users', uid, 'scores'));
+            if (scoresSnap.empty) {
+                scoresBox.innerHTML = '<div style="text-align:center; padding:20px; color:var(--text-sec);">No quiz or mock scores recorded yet.</div>';
+                return;
+            }
+            const items = [];
+            scoresSnap.forEach(d => items.push({ id: d.id, ...d.data() }));
+            items.sort((a, b) => (b.timestamp || 0) - (a.timestamp || 0));
+
+            scoresBox.innerHTML = items.map(s => {
+                const dt = s.timestamp ? new Date(s.timestamp).toLocaleDateString('en-IN', { day: '2-digit', month: 'short' }) : '';
+                const label = s.testId || s.category || s.id;
+                const scoreStr = (s.score !== undefined) ? `${s.score}/${s.total}` : `${s.correct || 0}/${s.total || 0}`;
+                return `<div style="display:flex; justify-content:space-between; padding:6px 4px; border-bottom:1px solid var(--border-color); font-size:0.74rem;">
+                    <span style="color:var(--text-main); font-weight:600;">${escapeHtml(label)}</span>
+                    <span style="color:var(--success); font-weight:700;">${escapeHtml(scoreStr)} <span style="color:var(--text-sec); font-weight:500;">(${escapeHtml(dt)})</span></span>
+                </div>`;
+            }).join('');
+        } catch (err) {
+            scoresBox.innerHTML = '<div style="text-align:center; padding:20px; color:var(--danger);">Failed to load score history.</div>';
+        }
     };
 
     window.copyTextAdmin = function(text) {
@@ -1338,7 +1517,7 @@
             async () => {
                 try {
                     const userRef = doc(db, 'artifacts', 'hpgk-quiz', 'users', uid);
-                    await setDoc(userRef, { passes: {} }, { merge: true });
+                    await updateDoc(userRef, { passes: deleteField() });
                     await logAdminAction('PASS_REVOKE', uid, 'Revoked all active subscription passes.');
                     showAdminToast('Passes revoked successfully.');
                     forceFetchData();
