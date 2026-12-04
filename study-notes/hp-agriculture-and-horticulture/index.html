@@ -176,6 +176,8 @@
             background: var(--card-bg);
             backdrop-filter: blur(16px);
             -webkit-backdrop-filter: blur(16px);
+            transform: translateZ(0);
+            backface-visibility: hidden;
             border: 1px solid var(--card-border);
             border-radius: var(--radius-lg);
             padding: 10px 14px;
@@ -265,6 +267,8 @@
             background: var(--card-bg);
             backdrop-filter: blur(16px);
             -webkit-backdrop-filter: blur(16px);
+            transform: translateZ(0);
+            backface-visibility: hidden;
             border: 1px solid var(--card-border);
             border-left: 4px solid var(--accent); border-radius: var(--radius-lg);
             padding: 14px 18px; margin: 18px 0; display: flex; gap: 14px; align-items: flex-start;
@@ -293,6 +297,7 @@
             border-radius: var(--radius-xl); padding: 20px; display: flex; flex-direction: column;
             box-shadow: var(--glass-shadow); transition: border-color 0.2s, box-shadow 0.2s;
             backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+            transform: translateZ(0); backface-visibility: hidden;
         }
         .info-card:hover { border-color: var(--primary); box-shadow: 0 6px 18px rgba(37, 99, 235, 0.1); }
         [data-theme="dark"] .info-card:hover { border-color: rgba(96, 165, 250, 0.4); }
@@ -354,6 +359,8 @@
             background: var(--card-bg);
             backdrop-filter: blur(16px);
             -webkit-backdrop-filter: blur(16px);
+            transform: translateZ(0);
+            backface-visibility: hidden;
             border: 1px solid var(--card-border);
             box-shadow: var(--glass-shadow);
             border-radius: var(--radius-xl);
@@ -382,6 +389,7 @@
         .related-modules-box {
             width: 100%; margin: 28px auto 12px auto;
             background: var(--card-bg); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+            transform: translateZ(0); backface-visibility: hidden;
             border: 1px solid var(--card-border); border-radius: var(--radius-xl);
             padding: 18px 20px; text-align: center;
             box-shadow: var(--glass-shadow); box-sizing: border-box;
@@ -446,6 +454,21 @@
             .faq-section { padding: 14px 12px !important; }
             .faq-q { font-size: 0.8rem; }
             .faq-a { font-size: 0.78rem; padding-left: 20px; }
+
+            .related-modules-box .tools-strip-btn-group {
+                display: grid !important;
+                grid-template-columns: repeat(2, 1fr) !important;
+                gap: 8px !important;
+            }
+            .related-modules-box .tools-strip-btn {
+                width: 100% !important;
+                justify-content: center !important;
+                padding: 8px 10px !important;
+                font-size: 0.72rem !important;
+                white-space: nowrap !important;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
         }
     </style>
 </head>
@@ -552,10 +575,10 @@
                 <i class="fa-solid fa-bolt"></i> Agri &amp; Horti One-Liners (600 Facts):
             </span>
             <div class="oneliner-parts-btns">
-                <a href="agri-one-liners-part-1/" class="part-pill-btn"><i class="fa-solid fa-list-ol"></i> Part 1 (1–150)</a>
-                <a href="agri-one-liners-part-2/" class="part-pill-btn"><i class="fa-solid fa-list-ol"></i> Part 2 (151–300)</a>
-                <a href="agri-one-liners-part-3/" class="part-pill-btn"><i class="fa-solid fa-list-ol"></i> Part 3 (301–450)</a>
-                <a href="agri-one-liners-part-4/" class="part-pill-btn"><i class="fa-solid fa-list-ol"></i> Part 4 (451–600)</a>
+                <a href="hp-agri-one-liners-part-1.html" class="part-pill-btn"><i class="fa-solid fa-list-ol"></i> Part 1 (1–150)</a>
+                <a href="hp-agri-one-liners-part-2.html" class="part-pill-btn"><i class="fa-solid fa-list-ol"></i> Part 2 (151–300)</a>
+                <a href="hp-agri-one-liners-part-3.html" class="part-pill-btn"><i class="fa-solid fa-list-ol"></i> Part 3 (301–450)</a>
+                <a href="hp-agri-one-liners-part-4.html" class="part-pill-btn"><i class="fa-solid fa-list-ol"></i> Part 4 (451–600)</a>
             </div>
         </div>
 
@@ -829,7 +852,7 @@
                     </li>
                     <li>
                         <span class="detail-en"><strong>Carp &amp; Mahseer:</strong> Mahseer fish is extensively found in Pong Dam reservoir (Maharana Pratap Sagar) and Gobind Sagar.</span>
-                        <span class="detail-hi"><strong>महसीर:</strong> महसीर मछली पोंग बांध जलाशय और गोबिंद सागर में बड़े पैमाने पर पाई जाती है।</span>
+                        <span class="detail-hi"><strong>महसीर:</strong> महसीर मछली पोंग बांध जलाशय और गोबिंद सागर में बड़े पैमाने पर पाई जाती जाती है।</span>
                     </li>
                     <li>
                         <span class="detail-en"><strong>Forest Resources:</strong> Chir Pine trees are tapped heavily for resin (Leesa) extraction. Deodar timber is culturally and commercially the most prized. TD (Timber Distribution) rights allow villagers to get wood for house construction.</span>
@@ -1015,14 +1038,17 @@
             <div class="tools-strip-left">
                 <div>
                     <h2 class="tools-strip-title font-heading">Explore Interlinked Study Guides</h2>
-                    <div class="tools-strip-desc font-sans">Switch to Economic Survey, Agri One-Liners, or Agriculture Mock Quiz</div>
+                    <div class="tools-strip-desc font-sans">Switch to Economic Survey, Revenue Laws, Agri One-Liners, or Mock Quiz</div>
                 </div>
             </div>
             <div class="tools-strip-btn-group">
                 <a href="../economic-survey/" class="tools-strip-btn outline">
                     <i class="fa-solid fa-chart-line"></i> Economic Survey <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 10px; opacity: 0.7;"></i>
                 </a>
-                <a href="agri-one-liners-part-1/" class="tools-strip-btn outline">
+                <a href="../hp-revenue-and-land-laws/" class="tools-strip-btn outline">
+                    <i class="fa-solid fa-scale-balanced"></i> Revenue Laws <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 10px; opacity: 0.7;"></i>
+                </a>
+                <a href="hp-agri-one-liners-part-1.html" class="tools-strip-btn outline">
                     <i class="fa-solid fa-list-check"></i> Agri One-Liners <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 10px; opacity: 0.7;"></i>
                 </a>
                 <a href="quiz/" class="tools-strip-btn">
