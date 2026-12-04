@@ -715,12 +715,14 @@
         const searchContainer = getEl('searchContainer');
         if (searchInput && !searchInput.dataset.bound) {
             searchInput.dataset.bound = 'true';
+            let searchTimer = null;
             searchInput.addEventListener('input', (e) => {
                 currentSearchTerm = e.target.value.toLowerCase().trim();
                 if (searchContainer) {
                     searchContainer.classList.toggle('active', currentSearchTerm.length > 0);
                 }
-                applyFilters(true);
+                clearTimeout(searchTimer);
+                searchTimer = setTimeout(() => applyFilters(true), 180);
             });
         }
     }
@@ -753,8 +755,19 @@
         }
     }
 
-    window.resetProgress = function() {
+    window.resetProgress = async function() {
         localStorage.removeItem(getStorageKey());
+        try {
+            if (isUserAuthenticated() && window.QUIZ_CONFIG && window.QUIZ_CONFIG.category) {
+                const { getApp, getApps } = await import("https://www.gstatic.com/firebasejs/10.10.0/firebase-app.js");
+                if (getApps().length > 0) {
+                    const { getFirestore, doc, deleteDoc } = await import("https://www.gstatic.com/firebasejs/10.10.0/firebase-firestore.js");
+                    const db = getFirestore(getApp());
+                    const safeCatId = window.QUIZ_CONFIG.category.toLowerCase().replace(/[^a-z0-9]/g, '-');
+                    await deleteDoc(doc(db, 'artifacts', 'hpgk-quiz', 'users', window.HPGK_User.uid, 'scores', 'topic_' + safeCatId));
+                }
+            }
+        } catch (e) { console.warn("Cloud reset skipped:", e); }
         if (window.HPGK_Layout && typeof window.HPGK_Layout.showToast === 'function') {
             window.HPGK_Layout.showToast('Quiz history reset for this section.');
         }
