@@ -19,7 +19,8 @@ const engine = (function() {
         responses: {},
         timerInterval: null,
         timeLeftSeconds: 0,
-        totalDurationMinutes: 120, 
+        totalDurationMinutes: 120,
+        positiveMark: 1, 
         language: 'en', 
         isPanelHidden: false,
         fontSize: 14
@@ -223,7 +224,7 @@ const engine = (function() {
                 }
             }
 
-            const isFree = testParam.endsWith('-1'); 
+            const isFree = /-(?:mock-test-)?1$/.test(testParam); 
             
             // Strictly validate Mock Master Pass expiration
             const checkPass = window.HPGK_IsPassValid || (p => !!p);
@@ -380,6 +381,16 @@ const engine = (function() {
             if (data.negativeMarking !== undefined && DOM.penaltyText) {
                 DOM.penaltyText.innerText = data.negativeMarking;
             }
+            const parsedPos = Number(data.positiveMarking ?? data.positiveMark);
+            if (Number.isFinite(parsedPos) && parsedPos > 0) {
+                state.positiveMark = parsedPos;
+            } else if (state.exam === 'hp-hrtc-conductor-mock' && state.testId.includes('2020')) {
+                state.positiveMark = 0.5;
+            } else {
+                state.positiveMark = 1;
+            }
+            const headerPosEl = document.getElementById('header-positive-mark');
+            if (headerPosEl) headerPosEl.innerText = `+${state.positiveMark}`;
             
             let flatQs = [];
             state.sections = [];
@@ -404,7 +415,7 @@ const engine = (function() {
                 throw new Error("No questions found in JSON payload");
             }
 
-            totalMarks = state.questions.length; 
+            totalMarks = Number((state.questions.length * state.positiveMark).toFixed(2)); 
             state.totalDurationMinutes = data.durationMinutes || 120; 
             state.timeLeftSeconds = state.totalDurationMinutes * 60;
 
@@ -419,7 +430,7 @@ const engine = (function() {
             const modeParam = new URLSearchParams(window.location.search).get('mode');
             
             if (modeParam === 'summary') {
-                const savedResponses = localStorage.getItem(`mock_history_${state.testId}`);
+                const savedResponses = (localStorage.getItem(`mock_history_${window.HPGK_User?.uid || 'guest'}_${state.testId}`) || localStorage.getItem(`mock_history_${state.testId}`));
                 if (savedResponses) {
                     state.responses = JSON.parse(savedResponses);
                 } else {
@@ -717,7 +728,10 @@ const engine = (function() {
     }
 
     function selectOption(idx) {
-        state.responses[state.currentIndex].selected = idx;
+        const res = state.responses[state.currentIndex];
+        res.selected = idx;
+        res.status = (res.status === 'review' || res.status === 'review_answered') ? 'review_answered' : 'answered';
+        renderPalette();
     }
 
     function saveAndNext() {
@@ -1007,7 +1021,7 @@ const engine = (function() {
             }
         });
 
-        let rawScore = correct - (wrong * penaltyAmount);
+        let rawScore = (correct * (state.positiveMark || 1)) - (wrong * penaltyAmount);
         let finalScore = Math.max(0, rawScore).toFixed(2); 
         let totalQs = state.questions.length;
         let accuracy = (correct + wrong) > 0 ? Math.round((correct / (correct + wrong)) * 100) : 0;
@@ -1018,7 +1032,7 @@ const engine = (function() {
         let timeSec = timeTakenSecs % 60;
         let timeTakenStr = `${timeMin}m ${timeSec}s`;
 
-        localStorage.setItem(`mock_history_${state.testId}`, JSON.stringify(state.responses));
+        localStorage.setItem(`mock_history_${window.HPGK_User?.uid || 'guest'}_${state.testId}`, JSON.stringify(state.responses));
 
         try {
             const { getApp, getApps } = await import("https://www.gstatic.com/firebasejs/10.10.0/firebase-app.js");
@@ -1067,7 +1081,7 @@ const engine = (function() {
             }
         });
 
-        let rawScore = correct - (wrong * penaltyAmount);
+        let rawScore = (correct * (state.positiveMark || 1)) - (wrong * penaltyAmount);
         let finalScore = Math.max(0, rawScore).toFixed(2); 
         let totalQs = state.questions.length;
         let accuracy = (correct + wrong) > 0 ? Math.round((correct / (correct + wrong)) * 100) : 0;
@@ -1097,3 +1111,4 @@ const engine = (function() {
     };
 
 })();
+window.engine = engine;
