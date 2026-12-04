@@ -36,11 +36,11 @@
                 };
             }),
             pyps: [
-                { testId: 'hpgkdata.patwari-pyp-2019', title: 'HP Patwari 2019 Official Paper', qs: 100, mins: 120, pos: '+1', neg: '0', isFree: false },
-                { testId: 'hpgkdata.patwari-pyp-2016', title: 'HP Patwari 2016 Official Paper', qs: 100, mins: 120, pos: '+1', neg: '0', isFree: false },
-                { testId: 'hpgkdata.patwari-pyp-2015', title: 'HP Patwari 2015 Official Paper', qs: 100, mins: 120, pos: '+1', neg: '0', isFree: false },
-                { testId: 'hpgkdata.patwari-pyp-2013', title: 'HP Patwari 2013 Official Paper', qs: 100, mins: 120, pos: '+1', neg: '0', isFree: false },
-                { testId: 'hpgkdata.patwari-pyp-2011', title: 'HP Patwari 2011 Official Paper', qs: 100, mins: 120, pos: '+1', neg: '0', isFree: false }
+                { testId: 'hpgkdata.patwari-previous-year-paper-2019', title: 'HP Patwari 2019 Official Paper', qs: 100, mins: 120, pos: '+1', neg: '0', isFree: false },
+                { testId: 'hpgkdata.patwari-previous-year-paper-2016', title: 'HP Patwari 2016 Official Paper', qs: 100, mins: 120, pos: '+1', neg: '0', isFree: false },
+                { testId: 'hpgkdata.patwari-previous-year-paper-2015', title: 'HP Patwari 2015 Official Paper', qs: 100, mins: 120, pos: '+1', neg: '0', isFree: false },
+                { testId: 'hpgkdata.patwari-previous-year-paper-2013', title: 'HP Patwari 2013 Official Paper', qs: 100, mins: 120, pos: '+1', neg: '0', isFree: false },
+                { testId: 'hpgkdata.patwari-previous-year-paper-2012', title: 'HP Patwari 2012 Official Paper', qs: 100, mins: 120, pos: '+1', neg: '0', isFree: false }
             ],
             relatedSeries: [
                 { slug: 'hp-police-constable-mock', title: 'HP Police Constable', meta: '10 Mocks • 9 PYPs', icon: 'fa-solid fa-shield-halved', bg: 'rgba(37, 99, 235, 0.1)', color: 'var(--primary)' },
