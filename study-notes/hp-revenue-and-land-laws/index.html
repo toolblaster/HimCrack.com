@@ -204,6 +204,8 @@
             background: var(--card-bg);
             backdrop-filter: blur(16px);
             -webkit-backdrop-filter: blur(16px);
+            transform: translateZ(0);
+            backface-visibility: hidden;
             border: 1px solid var(--card-border);
             border-radius: var(--radius-lg);
             padding: 10px 14px;
@@ -276,6 +278,7 @@
             background: var(--card-bg); border: 1px solid var(--card-border); border-radius: var(--radius-xl);
             padding: 18px; margin-bottom: 26px; box-shadow: var(--glass-shadow);
             backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+            transform: translateZ(0); backface-visibility: hidden;
             box-sizing: border-box; width: 100%;
         }
 
@@ -409,6 +412,8 @@
             background: var(--card-bg);
             backdrop-filter: blur(16px);
             -webkit-backdrop-filter: blur(16px);
+            transform: translateZ(0);
+            backface-visibility: hidden;
             border: 1px solid var(--card-border);
             box-shadow: var(--glass-shadow);
             border-radius: var(--radius-xl);
@@ -437,6 +442,7 @@
         .related-modules-box {
             width: 100%; margin: 28px auto 12px auto;
             background: var(--card-bg); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+            transform: translateZ(0); backface-visibility: hidden;
             border: 1px solid var(--card-border); border-radius: var(--radius-xl);
             padding: 18px 20px; text-align: center;
             box-shadow: var(--glass-shadow); box-sizing: border-box;
@@ -497,6 +503,21 @@
             .faq-section { padding: 14px 12px !important; }
             .faq-q { font-size: 0.8rem; }
             .faq-a { font-size: 0.78rem; padding-left: 20px; }
+
+            .related-modules-box .tools-strip-btn-group {
+                display: grid !important;
+                grid-template-columns: repeat(2, 1fr) !important;
+                gap: 8px !important;
+            }
+            .related-modules-box .tools-strip-btn {
+                width: 100% !important;
+                justify-content: center !important;
+                padding: 8px 10px !important;
+                font-size: 0.72rem !important;
+                white-space: nowrap !important;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
         }
 
         @media print {
@@ -617,10 +638,10 @@
                 <i class="fa-solid fa-compass"></i> Revenue Companion Modules:
             </span>
             <div class="companion-tools-btns">
-                <a href="hp-land-section-118/" class="companion-pill-btn">
+                <a href="hp-land-section-118.html" class="companion-pill-btn">
                     <i class="fa-solid fa-scale-balanced"></i> Section 118 Deep Dive
                 </a>
-                <a href="land-calculator/" class="companion-pill-btn">
+                <a href="land-calculator.html" class="companion-pill-btn">
                     <i class="fa-solid fa-calculator"></i> Bigha Land Calculator
                 </a>
             </div>
@@ -856,11 +877,14 @@
                     </div>
                 </div>
                 <div class="tools-strip-btn-group">
-                    <a href="hp-land-section-118/" class="tools-strip-btn outline">
+                    <a href="hp-land-section-118.html" class="tools-strip-btn outline">
                         <i class="fa-solid fa-scale-balanced"></i> Section 118 <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 10px; opacity: 0.7;"></i>
                     </a>
-                    <a href="land-calculator/" class="tools-strip-btn outline">
+                    <a href="land-calculator.html" class="tools-strip-btn outline">
                         <i class="fa-solid fa-calculator"></i> Bigha Calculator <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 10px; opacity: 0.7;"></i>
+                    </a>
+                    <a href="../hp-agriculture-and-horticulture/" class="tools-strip-btn outline">
+                        <i class="fa-solid fa-seedling"></i> HP Agriculture <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 10px; opacity: 0.7;"></i>
                     </a>
                     <a href="quiz/" class="tools-strip-btn">
                         <i class="fa-solid fa-brain"></i> Revenue Quiz <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 10px; opacity: 0.7;"></i>
