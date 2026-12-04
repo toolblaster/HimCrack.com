@@ -197,7 +197,7 @@
             .hero-title {
                 margin: 0 0 8px 0; letter-spacing: -0.5px; background: linear-gradient(135deg, var(--text-main) 0%, var(--primary) 100%);
                 -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
-                color: var(--primary); font-size: 28px !important; font-weight: 800; line-height: 1.2;
+                color: var(--primary); font-size: 25px !important; font-weight: 800; line-height: 1.2;
             }
 
             .hero-interlinks {
@@ -614,7 +614,7 @@
             @media (max-width: 600px) {
                 .page-header-top { margin-top: 6px; }
                 .hero-glass-section { padding: 16px 12px; }
-                .hero-title { font-size: 22px !important; white-space: normal; padding: 0 8px; line-height: 1.2; margin-bottom: 6px; }
+                .hero-title { font-size: 20px !important; white-space: normal; padding: 0 8px; line-height: 1.2; margin-bottom: 6px; }
                 .hero-desc { font-size: 12px !important; line-height: 1.4 !important; max-width: 96%; }
                 .hero-desc span.hi-desc { font-size: 11px !important; line-height: 1.35 !important; margin-top: 2px; }
                 .top-meta-bar { flex-wrap: nowrap; justify-content: space-between; }
