@@ -287,7 +287,7 @@
             background: var(--card-bg); border: 1px solid var(--card-border);
             border-radius: var(--radius-xl); padding: 18px 18px; box-shadow: var(--glass-shadow);
             display: flex; flex-direction: column; height: 100%; position: relative; overflow: hidden;
-            transition: border-color 0.2s ease, box-shadow 0.2s ease; backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+            transition: border-color 0.2s ease, box-shadow 0.2s ease; backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); transform: translateZ(0); backface-visibility: hidden;
             box-sizing: border-box;
         }
         .scheme-card:hover { border-color: var(--primary); box-shadow: 0 6px 18px rgba(37, 99, 235, 0.1); }
@@ -402,6 +402,10 @@
             .oneliner-parts-btns { width: 100%; display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; }
             .part-pill-btn { justify-content: center; }
 
+            .related-modules-box { padding: 14px 12px !important; }
+            .related-modules-box .tools-strip-btn-group { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 8px !important; width: 100% !important; }
+            .related-modules-box .tools-strip-btn { width: 100% !important; justify-content: center !important; padding: 7px 8px !important; font-size: 0.7rem !important; border-radius: 8px !important; box-sizing: border-box !important; }
+
             .faq-section { padding: 14px 12px !important; }
             .faq-q { font-size: 0.8rem; }
             .faq-a { font-size: 0.78rem; padding-left: 20px; }
@@ -512,10 +516,10 @@
                 <i class="fa-solid fa-bolt"></i> Eco Survey One-Liners (600+ Facts):
             </span>
             <div class="oneliner-parts-btns">
-                <a href="eco-one-liners-part-1/" class="part-pill-btn"><i class="fa-solid fa-list-ol"></i> Part 1 (1–200)</a>
-                <a href="eco-one-liners-part-2/" class="part-pill-btn"><i class="fa-solid fa-list-ol"></i> Part 2 (201–350)</a>
-                <a href="eco-one-liners-part-3/" class="part-pill-btn"><i class="fa-solid fa-list-ol"></i> Part 3 (351–500)</a>
-                <a href="eco-one-liners-part-4/" class="part-pill-btn"><i class="fa-solid fa-list-ol"></i> Part 4 (501–600)</a>
+                <a href="eco-one-liners-part-1.html" class="part-pill-btn"><i class="fa-solid fa-list-ol"></i> Part 1 (1–200)</a>
+                <a href="eco-one-liners-part-2.html" class="part-pill-btn"><i class="fa-solid fa-list-ol"></i> Part 2 (201–350)</a>
+                <a href="eco-one-liners-part-3.html" class="part-pill-btn"><i class="fa-solid fa-list-ol"></i> Part 3 (351–500)</a>
+                <a href="eco-one-liners-part-4.html" class="part-pill-btn"><i class="fa-solid fa-list-ol"></i> Part 4 (501–600)</a>
             </div>
         </div>
 
@@ -1021,24 +1025,24 @@
             <div class="tools-strip-left">
                 <div>
                     <h2 class="tools-strip-title font-heading">Explore Interlinked Study Guides</h2>
-                    <div class="tools-strip-desc font-sans">Switch to Eco One-Liners (Parts 1–4), HP Budget Analysis, or Eco Survey Quiz</div>
+                    <div class="tools-strip-desc font-sans">Switch to Eco One-Liners (Parts 1–4), Govt Schemes, or Eco Survey Quiz</div>
                 </div>
             </div>
             <div class="tools-strip-btn-group">
-                <a href="eco-one-liners-part-1/" class="tools-strip-btn outline">
+                <a href="eco-one-liners-part-1.html" class="tools-strip-btn outline">
                     <i class="fa-solid fa-list-check"></i> Part 1
                 </a>
-                <a href="eco-one-liners-part-2/" class="tools-strip-btn outline">
+                <a href="eco-one-liners-part-2.html" class="tools-strip-btn outline">
                     <i class="fa-solid fa-list-check"></i> Part 2
                 </a>
-                <a href="eco-one-liners-part-3/" class="tools-strip-btn outline">
+                <a href="eco-one-liners-part-3.html" class="tools-strip-btn outline">
                     <i class="fa-solid fa-list-check"></i> Part 3
                 </a>
-                <a href="eco-one-liners-part-4/" class="tools-strip-btn outline">
+                <a href="eco-one-liners-part-4.html" class="tools-strip-btn outline">
                     <i class="fa-solid fa-list-check"></i> Part 4
                 </a>
-                <a href="../hp-budget/" class="tools-strip-btn outline">
-                    <i class="fa-solid fa-file-invoice-dollar"></i> HP Budget
+                <a href="../govt-schemes/" class="tools-strip-btn outline">
+                    <i class="fa-solid fa-hands-holding-circle"></i> Govt Schemes
                 </a>
                 <a href="quiz/" class="tools-strip-btn">
                     <i class="fa-solid fa-brain"></i> Eco Survey Quiz
