@@ -101,8 +101,7 @@
 
             .glass-panel {
                 background: var(--card-bg);
-                backdrop-filter: blur(16px);
-                -webkit-backdrop-filter: blur(16px);
+                
                 border: 1px solid var(--card-border);
                 box-shadow: var(--glass-shadow);
             }
@@ -124,8 +123,7 @@
 
             .hero-glass-section {
                 background: var(--card-bg);
-                backdrop-filter: blur(16px);
-                -webkit-backdrop-filter: blur(16px);
+                
                 border: 1px solid var(--card-border);
                 box-shadow: var(--glass-shadow);
                 border-radius: var(--radius-xl);
@@ -335,7 +333,7 @@
             .intro-list { margin: 8px 0 0 0; padding-left: 20px; font-size: 0.85rem; color: var(--text-body); line-height: 1.5; font-weight: 500; }
             .intro-list li { margin-bottom: 6px; }
 
-            .quiz-card { border-radius: var(--radius-xl); display: flex; flex-direction: column; overflow: hidden; height: auto; min-height: 480px; background: var(--card-bg); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid var(--card-border); box-shadow: var(--glass-shadow); position: sticky; top: 80px; box-sizing: border-box; width: 100%; }
+            .quiz-card { border-radius: var(--radius-xl); display: flex; flex-direction: column; overflow: hidden; height: auto; min-height: 480px; background: var(--card-bg);  border: 1px solid var(--card-border); box-shadow: var(--glass-shadow); position: sticky; top: 80px; box-sizing: border-box; width: 100%; }
             .quick-start-ribbon { background: var(--primary); color: #fff; border: none; padding: 12px; font-size: 0.95rem; font-weight: 700; cursor: pointer; display: flex; justify-content: center; align-items: center; gap: 8px; transition: background 0.2s; width: 100%; flex-shrink: 0; min-height: 45px; box-sizing: border-box; }
             .quick-start-ribbon:hover { background: var(--primary-dark); }
 
@@ -386,7 +384,7 @@
             .v-divider { width: 1px; height: 16px; background: var(--card-border); margin: 0 2px; border-radius: 2px; flex-shrink: 0; }
 
             .quiz-mcq-container {
-                display: flex; flex-direction: column; flex: 1; overflow: hidden; margin: 10px 15px 15px 15px;
+                display: flex; flex-direction: column; flex: 1; overflow: visible; margin: 10px 15px 15px 15px;
                 border: 1px solid rgba(37, 99, 235, 0.25); border-radius: var(--radius-lg); background: var(--input-bg);
                 box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.03); box-sizing: border-box;
             }
@@ -480,8 +478,7 @@
             .seo-content-wrapper {
                 margin: 0 auto 30px auto;
                 background: var(--card-bg);
-                backdrop-filter: blur(16px);
-                -webkit-backdrop-filter: blur(16px);
+                
                 border: 1px solid var(--card-border);
                 box-shadow: var(--glass-shadow);
                 border-radius: var(--radius-xl);
@@ -519,8 +516,7 @@
                 margin: 20px auto 30px auto;
                 width: 100%;
                 background: var(--card-bg);
-                backdrop-filter: blur(16px);
-                -webkit-backdrop-filter: blur(16px);
+                
                 border: 1px solid var(--card-border);
                 box-shadow: var(--glass-shadow);
                 border-radius: var(--radius-xl);
@@ -546,7 +542,7 @@
 
             .related-modules-box {
                 width: 100%; max-width: var(--site-width); margin: 28px auto 12px auto;
-                background: var(--card-bg); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+                background: var(--card-bg); 
                 border: 1px solid var(--card-border); border-radius: var(--radius-xl);
                 padding: 18px 20px; text-align: center;
                 box-shadow: var(--glass-shadow); box-sizing: border-box;
@@ -736,7 +732,7 @@
         if (!widgetSlot.innerHTML.trim()) {
             widgetSlot.innerHTML = `
                 <div class="quiz-card glass-panel">
-                    <button class="quick-start-ribbon" onclick="toggleQuickMode(true)">
+                    <button class="quick-start-ribbon" onclick="toggleQuickMode('start')">
                         <i class="fa-solid fa-bolt"></i> Start Quick 10 Quiz
                     </button>
 
