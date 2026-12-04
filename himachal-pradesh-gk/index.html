@@ -112,169 +112,14 @@
     <!-- Load Global Style First -->
     <link rel="stylesheet" href="../js/style.css">
 
-    <!-- PAGE SPECIFIC STYLESHEET -->
+    <!-- HUB-SPECIFIC STYLES (Shared hero, chips, divider, FAQ & related styles come from topic-page-engine.js) -->
     <style>
-        :root {
-            --site-width: 1100px;
-
-            --primary: #2563eb;
-            --primary-hover: #1d4ed8;
-            --primary-light: rgba(37, 99, 235, 0.09);
-            --primary-dark: #1e3a8a;
-            --accent: #ea580c;
-
-            --bg-gradient:
-                radial-gradient(ellipse 80% 45% at 50% -10%, rgba(37, 99, 235, 0.14), transparent 70%),
-                linear-gradient(135deg, #f8fafc 0%, #eff6ff 50%, #f5f3ff 100%);
-            --card-bg: rgba(255, 255, 255, 0.94);
-            --card-bg-soft: rgba(255, 255, 255, 0.78);
-            --card-border: rgba(15, 23, 42, 0.08);
-            --card-border-hover: rgba(37, 99, 235, 0.38);
-            --card-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.9);
-            --card-shadow: 0 1px 3px rgba(15, 23, 42, 0.04), 0 8px 24px -6px rgba(15, 23, 42, 0.06);
-
-            --text-main: #0f172a;
-            --text-body: #334155;
-            --text-sec: #475569;
-            --input-bg: rgba(241, 245, 249, 0.85);
-
-            --correct-bg: #dcfce7;
-            --correct-text: #166534;
-
-            --radius-md: 10px;
-            --radius-lg: 14px;
-            --radius-xl: 18px;
-        }
-
-        [data-theme="dark"] {
-            --primary: #60a5fa;
-            --primary-hover: #93c5fd;
-            --primary-light: rgba(96, 165, 250, 0.14);
-            --primary-dark: #bfdbfe;
-            --accent: #fbbf24;
-
-            --bg-gradient:
-                radial-gradient(ellipse 80% 45% at 50% -10%, rgba(59, 130, 246, 0.2), transparent 70%),
-                linear-gradient(135deg, #090d1a 0%, #0f172a 50%, #111827 100%);
-            --card-bg: rgba(30, 41, 59, 0.86);
-            --card-bg-soft: rgba(30, 41, 59, 0.6);
-            --card-border: rgba(255, 255, 255, 0.09);
-            --card-border-hover: rgba(96, 165, 250, 0.45);
-            --card-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.06);
-            --card-shadow: 0 2px 6px rgba(0, 0, 0, 0.25), 0 10px 24px -8px rgba(0, 0, 0, 0.4);
-
-            --text-main: #f8fafc;
-            --text-body: #cbd5e1;
-            --text-sec: #94a3b8;
-            --input-bg: rgba(15, 23, 42, 0.55);
-
-            --correct-bg: #064e3b;
-            --correct-text: #a7f3d0;
-        }
-
-        body {
-            background: var(--bg-gradient);
-            color: var(--text-body);
-            font-family: 'Inter', 'Noto Sans Devanagari', sans-serif;
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-        }
-
-        #site-header {
-            min-height: 64px;
-        }
-
-        .font-sans { font-family: 'Inter', sans-serif; }
-        .font-heading { font-family: 'Poppins', sans-serif; }
-
         .hub-main-wrapper { flex: 1; width: 100%; padding: 8px 0 40px 0 !important; box-sizing: border-box; }
-        .page-layout, .top-meta-bar { width: 100%; max-width: var(--site-width); margin: 0 auto; padding: 0 15px; box-sizing: border-box; display: block !important; }
+        .page-layout, .top-meta-bar { width: 100%; max-width: var(--site-width); margin: 0 auto; padding: 0 15px; box-sizing: border-box; }
+        .page-layout { display: block !important; }
         @media (max-width: 480px) { .page-layout, .top-meta-bar { padding: 0 12px !important; } }
 
-        /* Top Meta Bar & Breadcrumbs */
-        .top-meta-bar { display: flex !important; justify-content: space-between; align-items: center; margin: 0 auto 8px auto; flex-wrap: nowrap; gap: 10px; }
-        .top-meta-right { display: flex; align-items: center; gap: 8px; }
-
-        .breadcrumb-nav { margin: 0; flex-shrink: 1; display: flex; align-items: center; height: 22px; overflow-x: auto; scrollbar-width: none; }
-        .breadcrumb-nav::-webkit-scrollbar { display: none; }
-
-        .breadcrumb-list {
-            list-style: none; padding: 0 10px; margin: 0; display: flex; flex-wrap: nowrap;
-            align-items: center; gap: 4px; background: var(--card-bg-soft); border-radius: 999px;
-            border: 1px solid var(--card-border);
-            box-shadow: 0 1px 2px rgba(0,0,0,0.04); height: 100%; box-sizing: border-box;
-        }
-        [data-theme="dark"] .breadcrumb-list { background: rgba(30, 41, 59, 0.7); box-shadow: 0 1px 3px rgba(0,0,0,0.2); }
-        .breadcrumb-item { font-size: 0.62rem; font-weight: 600; color: var(--text-sec); display: flex; align-items: center; white-space: nowrap; height: 100%; }
-        .breadcrumb-item a { color: var(--text-sec); text-decoration: none; transition: color 0.2s; display: flex; align-items: center; gap: 4px; }
-        .breadcrumb-item a:hover { color: var(--primary); }
-        .breadcrumb-item.active { color: var(--primary); pointer-events: none; }
-        .breadcrumb-separator { font-size: 0.52rem; color: var(--text-sec); opacity: 0.6; margin: 0 2px; }
-
-        /* Hero Section Container */
-        .page-header-top {
-            text-align: center; margin-bottom: 20px; margin-top: 0; width: 100%;
-            position: relative; box-sizing: border-box;
-            background: var(--card-bg-soft);
-            border: 1px solid var(--card-border);
-            border-radius: var(--radius-xl);
-            box-shadow: var(--card-highlight), var(--card-shadow);
-            padding: 18px 16px;
-        }
-
-        .hero-title {
-            margin: 0 0 8px 0; letter-spacing: -0.5px; background: linear-gradient(135deg, var(--text-main) 10%, var(--primary) 100%);
-            -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
-            color: var(--primary); font-size: 26px !important; font-weight: 800; line-height: 1.25;
-        }
-
-        .hero-desc { font-size: 14px !important; color: var(--text-sec); line-height: 1.55; margin: 0 auto; max-width: 720px; font-weight: 500; }
-        .hero-desc span.hi-desc { font-family: 'Noto Sans Devanagari', sans-serif; font-size: 0.85rem; color: var(--text-sec); display: block; margin-top: 4px; font-weight: 500; }
-        [data-theme="dark"] .hero-desc span.hi-desc { color: #e2e8f0; }
-
-        /* 6 KEY INDICATORS AT-A-GLANCE STRIP (3x2 on Mobile, 6x1 on Desktop) */
-        .key-indicators-grid {
-            display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: 14px; width: 100%;
-        }
-        @media (min-width: 900px) { .key-indicators-grid { grid-template-columns: repeat(6, 1fr); gap: 8px; } }
-
-        .indicator-card {
-            background: var(--card-bg); border: 1px solid var(--card-border); border-radius: var(--radius-md);
-            padding: 8px 10px; display: flex; align-items: center; gap: 8px;
-            box-shadow: var(--card-highlight), 0 2px 6px rgba(0,0,0,0.02);
-            transition: border-color 0.2s ease, box-shadow 0.2s ease;
-        }
-        .indicator-card:hover { border-color: var(--card-border-hover); box-shadow: 0 4px 12px rgba(37, 99, 235, 0.08); }
-        .indicator-icon {
-            width: 30px; height: 30px; border-radius: 8px; background: var(--primary-light); color: var(--primary);
-            display: flex; align-items: center; justify-content: center; font-size: 0.9rem; flex-shrink: 0;
-        }
-        [data-theme="dark"] .indicator-icon { color: #60a5fa; background: rgba(96, 165, 250, 0.15); }
-        .indicator-content { text-align: left; min-width: 0; }
-        .indicator-value { font-size: 0.9rem; font-weight: 800; color: var(--primary-dark); line-height: 1.1; white-space: nowrap; }
-        [data-theme="dark"] .indicator-value { color: #60a5fa; }
-        .indicator-label { font-size: 0.64rem; font-weight: 600; color: var(--text-sec); margin-top: 2px; line-height: 1.15; }
-
-        /* Section Heading Divider */
-        .section-heading-divider {
-            display: flex; align-items: center; justify-content: center;
-            margin: 26px 0 18px 0; position: relative; text-align: center; width: 100%;
-        }
-        .section-heading-divider::before {
-            content: ''; position: absolute; top: 50%; left: 0; right: 0; height: 1px;
-            background: linear-gradient(90deg, transparent, var(--primary), transparent); opacity: 0.35; z-index: 1;
-        }
-        .divider-tag {
-            position: relative; z-index: 2; background: var(--card-bg); border: 1px solid var(--primary);
-            color: var(--primary-dark); padding: 6px 18px; border-radius: 20px; font-size: 0.8rem;
-            font-weight: 800; letter-spacing: 0.4px; box-shadow: 0 4px 12px rgba(37, 99, 235, 0.08);
-            display: inline-flex; align-items: center; gap: 8px; max-width: 92%; box-sizing: border-box;
-        }
-        .divider-tag i { flex-shrink: 0; }
-        [data-theme="dark"] .divider-tag { color: #60a5fa; background: #1e293b; border-color: #3b82f6; }
-
-        /* CATEGORY GRID FOR TOPIC CARDS (Direct on Page) */
+        /* CATEGORY GRID FOR TOPIC CARDS */
         .topic-grid {
             display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; width: 100%; margin-bottom: 25px;
         }
@@ -286,14 +131,16 @@
             padding: 15px 12px; text-decoration: none; color: var(--text-main);
             transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
             display: flex; flex-direction: column; align-items: center; text-align: center;
-            box-shadow: var(--card-highlight), 0 2px 8px rgba(0,0,0,0.03);
+            box-shadow: var(--glass-shadow);
             box-sizing: border-box; width: 100%; position: relative;
         }
-
         .topic-card:hover {
-            border-color: var(--card-border-hover);
-            box-shadow: var(--card-highlight), 0 10px 24px -8px rgba(37, 99, 235, 0.2);
+            border-color: rgba(37, 99, 235, 0.38);
+            box-shadow: 0 10px 24px -8px rgba(37, 99, 235, 0.2);
             transform: translateY(-2px);
+        }
+        [data-theme="dark"] .topic-card:hover {
+            border-color: rgba(96, 165, 250, 0.45);
         }
 
         .topic-icon {
@@ -312,7 +159,6 @@
             font-size: 0.92rem; font-weight: 800; margin: 0 0 5px 0; line-height: 1.25;
             font-family: 'Inter', sans-serif; color: var(--text-main);
         }
-
         .topic-desc {
             font-size: 0.74rem; color: var(--text-sec); margin: 0 0 10px 0;
             line-height: 1.38; flex-grow: 1; font-weight: 500; width: 100%;
@@ -324,10 +170,7 @@
             border: 1px solid var(--card-border); white-space: nowrap; text-transform: uppercase;
         }
         [data-theme="dark"] .topic-badge { color: #60a5fa; }
-
-        .topic-badge.active {
-            background: var(--primary); color: #ffffff; border-color: var(--primary-dark);
-        }
+        .topic-badge.active { background: var(--primary); color: #ffffff; border-color: var(--primary-dark); }
         .topic-badge.badge-amber {
             background: rgba(217, 119, 6, 0.14) !important; color: #b45309 !important;
             border-color: rgba(217, 119, 6, 0.35) !important;
@@ -350,16 +193,14 @@
             display: flex; justify-content: space-between; align-items: center; padding: 18px 22px;
             border-radius: var(--radius-lg); margin: 25px 0; width: 100%; box-sizing: border-box;
             background: linear-gradient(135deg, rgba(37,99,235,0.08) 0%, var(--card-bg) 100%);
-            border: 1px solid rgba(37,99,235,0.22); box-shadow: var(--card-highlight), 0 4px 15px rgba(0,0,0,0.03);
+            border: 1px solid rgba(37,99,235,0.22); box-shadow: 0 4px 15px rgba(0,0,0,0.03);
         }
         [data-theme="dark"] .cta-banner { background: linear-gradient(135deg, rgba(96,165,250,0.1) 0%, #1e293b 100%); border-color: rgba(96,165,250,0.25); }
-
         .cta-content h3 {
             font-size: 1.05rem; margin: 0 0 4px 0; color: var(--text-main);
             display: flex; align-items: center; gap: 8px; font-weight: 800; font-family: 'Inter', sans-serif;
         }
         .cta-content p { margin: 0; font-size: 0.82rem; color: var(--text-sec); line-height: 1.4; font-weight: 500; }
-
         .cta-btn {
             background: var(--primary); color: #fff !important; padding: 8px 18px; border-radius: 999px;
             font-weight: 800; font-size: 0.8rem; text-decoration: none; transition: all 0.2s; white-space: nowrap;
@@ -367,107 +208,47 @@
         }
         .cta-btn:hover { background: var(--primary-hover); }
 
-        /* STATIC 2-COLUMN FAQ STYLES */
         .faq-section {
             margin-top: 25px; margin-bottom: 25px; width: 100%;
             background: var(--card-bg); border: 1px solid var(--card-border);
-            border-radius: var(--radius-xl); box-shadow: var(--card-shadow);
+            border-radius: var(--radius-xl); box-shadow: var(--glass-shadow);
             padding: 18px 16px; box-sizing: border-box;
         }
 
-        .faq-grid { display: grid; grid-template-columns: 1fr; gap: 12px; margin-top: 4px; }
-        @media (min-width: 768px) { .faq-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; } }
-
-        .faq-static-card {
-            background: var(--input-bg); border: 1px solid var(--card-border); border-radius: var(--radius-lg);
-            padding: 12px 15px; display: flex; flex-direction: column;
-            justify-content: center; gap: 6px; transition: border-color 0.2s, box-shadow 0.2s; box-sizing: border-box;
-        }
-        .faq-static-card:hover { border-color: var(--primary); box-shadow: 0 4px 12px rgba(37, 99, 235, 0.08); }
-
-        .faq-q { font-size: 0.85rem; font-weight: 700; color: var(--text-main); display: flex; align-items: flex-start; gap: 8px; line-height: 1.35; }
-        .faq-q i { color: var(--primary); margin-top: 2px; flex-shrink: 0; font-size: 0.85rem; }
-
-        .faq-a { font-size: 0.82rem; color: var(--text-body); line-height: 1.4; padding-left: 22px; }
-        .faq-a strong { color: var(--primary-dark); font-weight: 700; }
-        [data-theme="dark"] .faq-a strong { color: #60a5fa; }
-
-        /* Bottom Interlinked Modules Box */
-        .related-modules-box {
-            margin-top: 25px; margin-bottom: 12px; width: 100%;
-            background: var(--card-bg); border: 1px solid var(--card-border);
-            border-radius: var(--radius-xl); padding: 18px 20px; text-align: center;
-            box-shadow: var(--card-highlight), var(--card-shadow); box-sizing: border-box;
-            display: flex; flex-direction: column; align-items: center; gap: 10px;
-        }
-        .related-tag {
-            display: inline-flex; align-items: center; gap: 6px; font-size: 0.65rem; font-weight: 800;
-            text-transform: uppercase; letter-spacing: 0.6px; color: var(--primary);
-            background: var(--primary-light); border: 1px solid rgba(37, 99, 235, 0.2);
-            padding: 4px 12px; border-radius: 999px; margin-bottom: 2px;
-        }
-        [data-theme="dark"] .related-tag { color: #60a5fa; background: rgba(96, 165, 250, 0.15); border-color: rgba(96, 165, 250, 0.3); }
-
-        .tools-strip-title { font-weight: 800; color: var(--text-main); font-size: 1.05rem; font-family: 'Inter', sans-serif; }
-        .tools-strip-desc { font-size: 0.78rem; color: var(--text-sec); margin-top: 3px; font-weight: 500; }
-        .tools-strip-btn-group { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; justify-content: center; }
-
-        .tools-strip-btn {
-            background: #2563eb; color: white !important; padding: 8px 16px; border-radius: 10px;
-            font-size: 0.78rem; font-weight: 700; text-decoration: none; display: inline-flex; align-items: center; gap: 7px;
-            box-shadow: 0 2px 8px rgba(37, 99, 235, 0.12);
-            transition: transform 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease; white-space: nowrap;
-        }
-        .tools-strip-btn:hover { background: #1d4ed8; transform: translateY(-2px); box-shadow: 0 6px 16px rgba(37, 99, 235, 0.22); }
-        .tools-strip-btn.outline {
-            background: var(--input-bg); color: var(--text-main) !important; border: 1px solid var(--card-border); box-shadow: none;
-        }
-        .tools-strip-btn.outline:hover { border-color: var(--primary); color: var(--primary) !important; background: var(--primary-light); }
-
         @media (max-width: 600px) {
-            .hide-mobile { display: none; }
-            .page-header-top { margin-top: 6px; margin-bottom: 18px; padding: 14px 12px; }
-            .hero-title { font-size: 19px !important; white-space: normal; padding: 0 8px; line-height: 1.25; }
-            .top-meta-bar { flex-wrap: nowrap; justify-content: space-between; }
-            .breadcrumb-nav { height: 20px; }
-
             .topic-grid { gap: 8px; }
             .topic-card { padding: 12px 8px; }
             .topic-icon { width: 38px; height: 38px; font-size: 1.15rem; margin-bottom: 8px; border-radius: 10px; }
             .topic-title { font-size: 0.84rem; margin-bottom: 4px; }
             .topic-desc { font-size: 0.69rem; line-height: 1.32; margin-bottom: 8px; }
             .topic-badge { font-size: 0.6rem; padding: 3px 8px; }
-
-            .indicator-card { padding: 6px 5px; gap: 5px; }
-            .indicator-icon { width: 24px; height: 24px; font-size: 0.75rem; border-radius: 6px; }
-            .indicator-value { font-size: 0.75rem; }
-            .indicator-label { font-size: 0.56rem; }
-
             .cta-banner { flex-direction: column; text-align: center; gap: 12px; padding: 15px; }
-            .cta-content h3 { justify-content: center; }
-
-            .faq-q { font-size: 0.8rem; }
-            .faq-a { font-size: 0.78rem; padding-left: 20px; }
+            .cta-content h3 { display: block !important; text-align: center; line-height: 1.35; }
+            .cta-content h3 i { margin-right: 6px; }
+            .related-modules-box { padding: 14px 12px !important; }
+            .related-modules-box .tools-strip-btn-group { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 8px !important; width: 100% !important; }
+            .related-modules-box .tools-strip-btn { width: 100% !important; justify-content: center !important; padding: 7px 8px !important; font-size: 0.7rem !important; border-radius: 8px !important; box-sizing: border-box !important; }
         }
 
         @media print {
-            #site-header, #site-footer, .top-meta-bar, .cta-banner, .related-modules-box, .section-heading-divider, .faq-section {
-                display: none !important;
-            }
-            body { background: #ffffff !important; color: #000000 !important; font-size: 11pt !important; }
-            main, .page-layout { max-width: 100% !important; padding: 0 !important; margin: 0 !important; }
-            .hero-title { color: #000000 !important; -webkit-text-fill-color: #000000 !important; font-size: 20pt !important; text-align: left !important; }
-            .hero-desc { color: #333333 !important; text-align: left !important; margin-bottom: 20px !important; }
-            .key-indicators-grid { grid-template-columns: repeat(3, 1fr) !important; gap: 10px !important; margin-bottom: 20px !important; }
+            .cta-banner, .faq-section { display: none !important; }
             .topic-card { border: 1px solid #cccccc !important; box-shadow: none !important; page-break-inside: avoid !important; break-inside: avoid !important; background: #ffffff !important; }
         }
     </style>
 
-    <!-- Theme Initialization Script -->
+    <!-- Theme & Zero-Flicker Engine Initialization in <head> -->
     <script>
-        const savedTheme = localStorage.getItem('theme') || 'light';
-        document.documentElement.setAttribute('data-theme', savedTheme);
+        document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') || 'light');
+        window.TOPIC_META = {
+            title: 'HP GK Hub',
+            subtitle: 'Topic-Wise MCQs',
+            iconClass: 'fa-solid fa-layer-group',
+            headerLink: 'https://hpgk.toolblaster.com/',
+            isQuizPage: false,
+            rootPath: '..'
+        };
     </script>
+    <script src="../js/topic-page-engine.js"></script>
 </head>
 <body>
 
@@ -492,12 +273,12 @@
         </nav>
     </div>
 
-    <div class="page-layout">
-        <!-- Focused Above-the-Fold Hero Section -->
-        <div class="page-header-top">
+    <!-- Focused Above-the-Fold Hero Section -->
+    <div class="page-header-top">
+            <div class="hero-glass-section">
             <h1 class="hero-title">Master Himachal Pradesh GK</h1>
             <p class="hero-desc">
-                Practice 6500+ free topic-wise bilingual MCQs &amp; study notes for HPAS, HPPSC, Allied Services &amp; Patwari exams.
+                Practice 6,500+ free bilingual HP GK MCQs for HPAS, HPPSC, Allied &amp; Patwari exams.
                 <span class="hi-desc">HPAS, HPPSC और अन्य राज्य परीक्षाओं की तैयारी के लिए विषय-वार, द्विभाषी प्रश्नों का निःशुल्क अभ्यास करें।</span>
             </p>
 
@@ -547,7 +328,9 @@
                 </div>
             </div>
         </div>
+    </div>
 
+    <div class="page-layout">
         <!-- SECTION HEADING DIVIDER -->
         <div class="section-heading-divider">
             <span class="divider-tag">
@@ -644,7 +427,7 @@
         <div class="cta-banner">
             <div class="cta-content">
                 <h3><i class="fa-solid fa-book-open" style="color: var(--primary);"></i> Want Rapid Revision Before Attempting MCQs?</h3>
-                <p>Study our expanded <strong>2250+ One-Liners (across 8 structured parts)</strong>, State Budget 2026-27, and Government Welfare Schemes.</p>
+                <p>Study our expanded <strong>2250+ One-Liners (across 8 structured parts)</strong>, HP Economic Survey, and Government Welfare Schemes.</p>
             </div>
             <a href="../study-notes/hpgk-one-liners/" class="cta-btn">
                 Read 2250+ One-Liners <i class="fa-solid fa-arrow-right" style="font-size: 0.75rem;"></i>
@@ -699,7 +482,7 @@
             </div>
             <div style="margin-bottom: 4px;">
                 <h2 class="tools-strip-title font-heading" style="margin:0;">Explore Interlinked Study Modules</h2>
-                <div class="tools-strip-desc font-sans">Switch to Study Notes Hub, Govt Schemes, Economic Survey, or HP Budget Highlights</div>
+                <div class="tools-strip-desc font-sans">Switch to Study Notes Hub, Govt Schemes, Economic Survey, or Revenue Laws</div>
             </div>
             <div class="tools-strip-btn-group">
                 <a href="../study-notes/" class="tools-strip-btn">
@@ -711,8 +494,8 @@
                 <a href="../study-notes/economic-survey/" class="tools-strip-btn outline">
                     <i class="fa-solid fa-chart-line"></i> Eco Survey <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 10px; opacity: 0.7;"></i>
                 </a>
-                <a href="../study-notes/hp-budget/" class="tools-strip-btn outline">
-                    <i class="fa-solid fa-file-invoice-dollar"></i> HP Budget <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 10px; opacity: 0.7;"></i>
+                <a href="../study-notes/hp-revenue-and-land-laws/" class="tools-strip-btn outline">
+                    <i class="fa-solid fa-gavel"></i> Revenue Laws <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 10px; opacity: 0.7;"></i>
                 </a>
             </div>
         </div>
@@ -765,26 +548,15 @@
                     badge.classList.remove('active', 'badge-emerald');
                     badge.classList.add('badge-amber');
                 }
+            } else if (totalEst > 0) {
+                badge.textContent = `${totalEst}+ MCQs`;
+                badge.classList.remove('badge-amber', 'badge-emerald');
+                badge.classList.add('active');
             }
         });
     }
 
-    document.addEventListener('DOMContentLoaded', () => {
-        if (typeof renderHeader === 'function') {
-            renderHeader({
-                title: 'HP GK Hub',
-                subtitle: 'Topic-Wise MCQs',
-                iconClass: 'fa-solid fa-layer-group',
-                link: 'https://hpgk.toolblaster.com/',
-                isQuizPage: false,
-                rootPath: '..'
-            });
-        }
-        if (typeof renderFooter === 'function') {
-            renderFooter('..');
-        }
-        hydrateHubProgressBadges();
-    });
+    document.addEventListener('DOMContentLoaded', hydrateHubProgressBadges);
 
     window.addEventListener('hpgk_auth_changed', hydrateHubProgressBadges);
 </script>
