@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Attempt full-length, syllabus-based mock tests for HP Patwari, Police, and HRTC. Get detailed subject-wise analytics, negative marking & bilingual interface.">
+    <meta name="description" content="Attempt full-length, syllabus-based mock tests for HP Patwari (incl. HPRCA Shifts), Police, and HRTC. Get detailed subject-wise analytics, negative marking &amp; bilingual interface.">
     <title>HP Exam Full Mock Tests - Patwari, Police, HRTC</title>
 
     <!-- Canonical Link -->
@@ -13,13 +13,13 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://hpgk.toolblaster.com/hp-exam-full-mock-test/">
     <meta property="og:title" content="HP Exam Full Mock Tests - Patwari, Police, HRTC">
-    <meta property="og:description" content="Attempt full-length, syllabus-based mock tests for HP Patwari, Police, and HRTC. Get detailed subject-wise analytics, negative marking & bilingual interface.">
+    <meta property="og:description" content="Attempt full-length, syllabus-based mock tests for HP Patwari (incl. HPRCA Shifts), Police, and HRTC. Get detailed subject-wise analytics, negative marking &amp; bilingual interface.">
     <meta property="og:image" content="https://hpgk.toolblaster.com/js/favicon/web-app-manifest-512x512.png">
 
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="https://hpgk.toolblaster.com/hp-exam-full-mock-test/">
     <meta property="twitter:title" content="HP Exam Full Mock Tests - Patwari, Police, HRTC">
-    <meta property="twitter:description" content="Attempt full-length, syllabus-based mock tests for HP Patwari, Police, and HRTC. Get detailed subject-wise analytics, negative marking & bilingual interface.">
+    <meta property="twitter:description" content="Attempt full-length, syllabus-based mock tests for HP Patwari, Police, and HRTC. Get detailed subject-wise analytics, negative marking &amp; bilingual interface.">
     <meta property="twitter:image" content="https://hpgk.toolblaster.com/js/favicon/web-app-manifest-512x512.png">
 
     <!-- Clean URL Script -->
@@ -236,6 +236,13 @@
             main { padding: 8px 12px 28px 12px; }
         }
 
+        .hero-glass-card, .indicator-card, .series-card, .section-glass-panel, .faq-static-card, .related-modules-box {
+            transform: translateZ(0);
+            -webkit-transform: translateZ(0);
+            backface-visibility: hidden;
+            -webkit-backface-visibility: hidden;
+        }
+
         /* Meta Breadcrumbs Bar */
         .top-meta-bar { display: flex; justify-content: space-between; align-items: center; width: 100%; margin: 0 auto; padding: 0; flex-wrap: nowrap; gap: 8px; box-sizing: border-box; }
         .breadcrumb-nav { margin: 0; flex-shrink: 1; display: flex; align-items: center; height: 22px; overflow-x: auto; scrollbar-width: none; }
@@ -365,11 +372,17 @@
             font-weight: 800;
             letter-spacing: 0.4px;
             box-shadow: 0 4px 12px rgba(37, 99, 235, 0.08);
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
+            display: inline-block;
+            text-align: center;
+            line-height: 1.4;
             max-width: 92%;
             box-sizing: border-box;
+        }
+        .divider-tag-lead {
+            white-space: nowrap;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
         }
         [data-theme="dark"] .divider-tag { color: #60a5fa; background: #1e293b; border-color: #3b82f6; }
 
@@ -390,7 +403,7 @@
             padding: 16px;
             text-decoration: none;
             color: var(--text-main);
-            transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+            transition: border-color 0.2s ease, box-shadow 0.2s ease;
             display: flex;
             flex-direction: column;
             position: relative;
@@ -399,11 +412,10 @@
 
         .series-card:hover {
             border-color: var(--series-color, var(--primary));
-            box-shadow: var(--card-highlight), 0 12px 26px -8px rgba(37, 99, 235, 0.18);
-            transform: translateY(-2px);
+            box-shadow: var(--card-highlight), 0 8px 22px -6px rgba(37, 99, 235, 0.16);
         }
         [data-theme="dark"] .series-card:hover {
-            box-shadow: var(--card-highlight), 0 12px 26px -8px rgba(0, 0, 0, 0.5);
+            box-shadow: var(--card-highlight), 0 8px 22px -6px rgba(0, 0, 0, 0.48);
         }
 
         .card-arrow {
@@ -495,6 +507,17 @@
             border-color: rgba(5, 150, 105, 0.25);
         }
 
+        .sc-stat-pill.hprca-pill {
+            background: rgba(13, 148, 136, 0.12);
+            color: #0f766e;
+            border-color: rgba(13, 148, 136, 0.28);
+        }
+        [data-theme="dark"] .sc-stat-pill.hprca-pill {
+            background: rgba(45, 212, 191, 0.16);
+            color: #5eead4;
+            border-color: rgba(45, 212, 191, 0.32);
+        }
+
         .sc-action {
             display: flex;
             align-items: center;
@@ -504,11 +527,6 @@
             font-weight: 800;
             font-size: 0.76rem;
             color: var(--series-color, var(--primary));
-        }
-
-        .series-card:hover .sc-action i {
-            transform: translateX(4px);
-            transition: transform 0.2s ease;
         }
 
         /* SECTION CONTAINER PANEL */
@@ -621,10 +639,10 @@
             align-items: center;
             gap: 7px;
             box-shadow: 0 2px 8px rgba(37, 99, 235, 0.14);
-            transition: transform 0.18s ease, background-color 0.18s ease;
+            transition: background-color 0.18s ease, border-color 0.18s ease;
             white-space: nowrap;
         }
-        .tools-strip-btn:hover { background: var(--primary-hover); transform: translateY(-2px); }
+        .tools-strip-btn:hover { background: var(--primary-hover); }
         .tools-strip-btn.outline {
             background: var(--input-bg);
             color: var(--text-main) !important;
@@ -644,12 +662,14 @@
             .indicator-label { font-size: 0.56rem; }
             .section-glass-panel { padding: 14px 12px; }
             .series-card { padding: 13px 12px; }
+            .related-modules-box .tools-strip-btn-group { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; width: 100%; }
+            .related-modules-box .tools-strip-btn { width: 100%; justify-content: center; padding: 7px 8px; font-size: 0.72rem; box-sizing: border-box; }
         }
     </style>
 
     <!-- Theme Initialization Script -->
     <script>
-        const savedTheme = localStorage.getItem('theme') || 'light';
+        const savedTheme = localStorage.getItem('hpgk_theme') || localStorage.getItem('theme') || 'light';
         document.documentElement.setAttribute('data-theme', savedTheme);
     </script>
 </head>
@@ -681,8 +701,8 @@
         <div class="hero-title-wrap">
             <h1 class="hero-title">HP Full Mock Test Series Hub</h1>
             <p class="hero-desc">
-                Practice syllabus-aligned full-length mock tests &amp; official PYPs for HP Patwari, Police &amp; HRTC.
-                <span class="hi-desc">हिमाचल पटवारी, पुलिस कांस्टेबल और HRTC कंडक्टर परीक्षाओं के लिए द्विभाषी फुल मॉक टेस्ट व पिछले प्रश्न पत्र।</span>
+                Practice syllabus-aligned full-length mock tests &amp; official PYPs for HP Patwari (incl. HPRCA Shifts), Police &amp; HRTC.
+                <span class="hi-desc">हिमाचल पटवारी (HPRCA शिफ्ट पेपर सहित), पुलिस कांस्टेबल और HRTC कंडक्टर परीक्षाओं के लिए द्विभाषी फुल मॉक टेस्ट।</span>
             </p>
         </div>
 
@@ -698,8 +718,8 @@
             <div class="indicator-card">
                 <div class="indicator-icon"><i class="fa-solid fa-clock-rotate-left"></i></div>
                 <div class="indicator-content">
-                    <div class="indicator-value">18 PYPs</div>
-                    <div class="indicator-label">Official Papers</div>
+                    <div class="indicator-value">18+ PYPs</div>
+                    <div class="indicator-label">Official &amp; HPRCA</div>
                 </div>
             </div>
             <div class="indicator-card">
@@ -736,7 +756,7 @@
     <!-- SECTION HEADING DIVIDER: EXAM SERIES -->
     <div class="section-heading-divider">
         <span class="divider-tag">
-            <i class="fa-solid fa-layer-group"></i> Select Your Target Exam Series
+            <span class="divider-tag-lead"><i class="fa-solid fa-layer-group"></i> Select</span> Your Target Exam Series
         </span>
     </div>
 
@@ -755,10 +775,11 @@
                     <span class="sc-subtag">120 Qs • -0.25 Negative Marking</span>
                 </div>
             </div>
-            <p class="sc-desc">Covers Arithmetic, Hindi, English, and General Knowledge aligned with the latest official syllabus.</p>
+            <p class="sc-desc">Covers Arithmetic, Hindi, English &amp; GK with full mocks, legacy PYPs &amp; latest HPRCA CBT shift papers.</p>
             <div class="sc-stats">
                 <span class="sc-stat-pill"><i class="fa-solid fa-clipboard-list" style="color:var(--primary);"></i> 12 Mocks</span>
                 <span class="sc-stat-pill"><i class="fa-solid fa-clock-rotate-left" style="color:var(--accent);"></i> 5 PYPs</span>
+                <span class="sc-stat-pill hprca-pill"><i class="fa-solid fa-bolt"></i> HPRCA Shifts</span>
                 <span class="sc-stat-pill free-demo"><i class="fa-solid fa-unlock"></i> 1st Free</span>
             </div>
             <div class="sc-action">
@@ -820,7 +841,7 @@
     <!-- SECTION HEADING DIVIDER: WHY ATTEMPT -->
     <div class="section-heading-divider">
         <span class="divider-tag">
-            <i class="fa-solid fa-circle-check"></i> Exam Simulator Features
+            <span class="divider-tag-lead"><i class="fa-solid fa-circle-check"></i> Exam</span> Simulator Features
         </span>
     </div>
 
@@ -852,7 +873,7 @@
     <!-- SECTION HEADING DIVIDER: FAQS -->
     <div class="section-heading-divider">
         <span class="divider-tag">
-            <i class="fa-solid fa-circle-question"></i> Frequently Asked Questions
+            <span class="divider-tag-lead"><i class="fa-solid fa-circle-question"></i> Frequently</span> Asked Questions
         </span>
     </div>
 
@@ -875,7 +896,7 @@
 
             <div class="faq-static-card">
                 <div class="faq-q"><i class="fa-solid fa-circle-question"></i> <span>4. How do I unlock all full-length mocks and PYPs?</span></div>
-                <div class="faq-a">Upgrade to the <strong>Mock Master Pass (₹89/month)</strong> to unlock all 34 full mocks and 18 official previous year papers instantly.</div>
+                <div class="faq-a">Upgrade to the <strong>Mock Master Pass (₹89/month)</strong> to unlock all full-length mocks, HPRCA shift papers, and official previous year papers instantly.</div>
             </div>
         </div>
     </section>
@@ -887,11 +908,14 @@
         </div>
         <div>
             <h2 class="tools-strip-title" style="margin:0;">Prepare Topic-Wise Before Taking Full Mocks</h2>
-            <div class="tools-strip-desc">Practice 6,500+ free HP GK MCQs, 2250+ One-Liners, or HP Revenue Laws Quiz</div>
+            <div class="tools-strip-desc">Practice 6,500+ free HP GK MCQs, 3,600 District Facts, 2250+ One-Liners, or Revenue Laws Quiz</div>
         </div>
         <div class="tools-strip-btn-group">
             <a href="../himachal-pradesh-gk/" class="tools-strip-btn">
                 <i class="fa-solid fa-layer-group"></i> HP GK Topic MCQs <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 10px; opacity: 0.7;"></i>
+            </a>
+            <a href="../study-notes/hp-district-mastery/" class="tools-strip-btn outline">
+                <i class="fa-solid fa-map-location-dot"></i> District Mastery <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 10px; opacity: 0.7;"></i>
             </a>
             <a href="../study-notes/hpgk-one-liners/" class="tools-strip-btn outline">
                 <i class="fa-solid fa-bolt"></i> 2250+ One-Liners <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 10px; opacity: 0.7;"></i>
