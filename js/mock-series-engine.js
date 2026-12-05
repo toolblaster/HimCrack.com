@@ -36,7 +36,7 @@
                 };
             }),
             shifts: [
-                { testId: 'hprca-patwari-shifts-2026/patwari-hprca-2026-shift-1', title: 'HPRCA Patwari 2026 — Shift 1', qs: 120, mins: 120, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: true }
+                { testId: 'hprca-patwari-shifts-2026/patwari-hprca-2026-shift-1', title: 'HPRCA Patwari 2026 — Shift 1', qs: 120, mins: 90, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: true }
             ],
             pyps: [
                 { testId: 'hpgkdata.patwari-pyp-2019', title: 'HP Patwari 2019 Official Paper', qs: 100, mins: 120, pos: '+1', neg: '0', isFree: false },
