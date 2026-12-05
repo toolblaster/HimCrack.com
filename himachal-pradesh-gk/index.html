@@ -7,7 +7,7 @@
     <!-- Premium SEO Meta Tags -->
     <meta name="description" content="Practice 6500+ free topic-wise Himachal Pradesh GK MCQs & mock tests for HPAS, Allied Services, Naib Tehsildar, Police & Patwari exams.">
     <meta name="keywords" content="HP GK MCQs, Himachal Pradesh GK, HPAS Study Material, HPPSC GK Questions, Topic wise HP GK, HP History Quiz, HP Geography Quiz">
-    <title>HP GK Topic-wise MCQs | Free Practice Hub for HPAS & HPPSC</title>
+    <title>HP GK Topic-wise MCQs | Free Practice Hub for HPAS &amp; HPPSC</title>
 
     <!-- Clean Canonical Link -->
     <link rel="canonical" href="https://hpgk.toolblaster.com/himachal-pradesh-gk/">
@@ -119,6 +119,25 @@
         .page-layout { display: block !important; }
         @media (max-width: 480px) { .page-layout, .top-meta-bar { padding: 0 12px !important; } }
 
+        .topic-card, .cta-banner, .faq-section, .related-modules-box {
+            transform: translateZ(0);
+            -webkit-transform: translateZ(0);
+            backface-visibility: hidden;
+            -webkit-backface-visibility: hidden;
+        }
+
+        .divider-tag {
+            display: inline-block !important;
+            text-align: center;
+            line-height: 1.4;
+        }
+        .divider-tag-lead {
+            white-space: nowrap;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
         /* CATEGORY GRID FOR TOPIC CARDS */
         .topic-grid {
             display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; width: 100%; margin-bottom: 25px;
@@ -137,7 +156,7 @@
         .topic-card:hover {
             border-color: rgba(37, 99, 235, 0.38);
             box-shadow: 0 10px 24px -8px rgba(37, 99, 235, 0.2);
-            transform: translateY(-2px);
+            transform: translateY(-2px) translateZ(0);
         }
         [data-theme="dark"] .topic-card:hover {
             border-color: rgba(96, 165, 250, 0.45);
@@ -238,13 +257,14 @@
 
     <!-- Theme & Zero-Flicker Engine Initialization in <head> -->
     <script>
-        document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') || 'light');
+        document.documentElement.setAttribute('data-theme', localStorage.getItem('hpgk_theme') || localStorage.getItem('theme') || 'light');
         window.TOPIC_META = {
             title: 'HP GK Hub',
             subtitle: 'Topic-Wise MCQs',
             iconClass: 'fa-solid fa-layer-group',
             headerLink: 'https://hpgk.toolblaster.com/',
             isQuizPage: false,
+            showPrint: false,
             rootPath: '..'
         };
     </script>
@@ -334,7 +354,7 @@
         <!-- SECTION HEADING DIVIDER -->
         <div class="section-heading-divider">
             <span class="divider-tag">
-                <i class="fa-solid fa-layer-group"></i> HP GK Topic-Wise MCQ Modules
+                <span class="divider-tag-lead"><i class="fa-solid fa-layer-group"></i> HP</span> GK Topic-Wise MCQ Modules
             </span>
         </div>
 
@@ -437,7 +457,7 @@
         <!-- STATIC 2-COLUMN FAQ SECTION -->
         <div class="section-heading-divider">
             <span class="divider-tag">
-                <i class="fa-solid fa-circle-question"></i> Frequently Asked Questions
+                <span class="divider-tag-lead"><i class="fa-solid fa-circle-question"></i> Frequently</span> Asked Questions
             </span>
         </div>
 
@@ -482,20 +502,20 @@
             </div>
             <div style="margin-bottom: 4px;">
                 <h2 class="tools-strip-title font-heading" style="margin:0;">Explore Interlinked Study Modules</h2>
-                <div class="tools-strip-desc font-sans">Switch to Study Notes Hub, Govt Schemes, Economic Survey, or Revenue Laws</div>
+                <div class="tools-strip-desc font-sans">Switch to Study Notes Hub, Govt Schemes, Economic Survey, or District Mastery</div>
             </div>
             <div class="tools-strip-btn-group">
                 <a href="../study-notes/" class="tools-strip-btn">
                     <i class="fa-solid fa-book-open"></i> Study Notes Hub <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 10px; opacity: 0.7;"></i>
                 </a>
-                <a href="../study-notes/govt-schemes/" class="tools-strip-btn outline">
+                <a href="../study-notes/hp-govt-schemes.html" class="tools-strip-btn outline">
                     <i class="fa-solid fa-hands-holding-circle"></i> Govt Schemes <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 10px; opacity: 0.7;"></i>
                 </a>
                 <a href="../study-notes/economic-survey/" class="tools-strip-btn outline">
                     <i class="fa-solid fa-chart-line"></i> Eco Survey <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 10px; opacity: 0.7;"></i>
                 </a>
-                <a href="../study-notes/hp-revenue-and-land-laws/" class="tools-strip-btn outline">
-                    <i class="fa-solid fa-gavel"></i> Revenue Laws <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 10px; opacity: 0.7;"></i>
+                <a href="../study-notes/hp-district-mastery/" class="tools-strip-btn outline">
+                    <i class="fa-solid fa-map-location-dot"></i> District Mastery <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 10px; opacity: 0.7;"></i>
                 </a>
             </div>
         </div>
