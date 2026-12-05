@@ -169,6 +169,27 @@
             color: #ffffff;
             border-color: var(--primary);
         }
+        .part-pill-btn.budget-pill-btn {
+            background: linear-gradient(135deg, #0d9488 0%, #0f766e 100%);
+            color: #ffffff;
+            border-color: #0f766e;
+            font-weight: 800;
+            box-shadow: 0 3px 10px rgba(13, 148, 136, 0.25);
+        }
+        .part-pill-btn.budget-pill-btn:hover {
+            background: linear-gradient(135deg, #0f766e 0%, #115e59 100%);
+            color: #ffffff;
+            border-color: #115e59;
+        }
+        [data-theme="dark"] .part-pill-btn.budget-pill-btn {
+            background: linear-gradient(135deg, #14b8a6 0%, #0d9488 100%);
+            color: #ffffff;
+            border-color: #2dd4bf;
+        }
+        [data-theme="dark"] .part-pill-btn.budget-pill-btn:hover {
+            background: linear-gradient(135deg, #0d9488 0%, #0f766e 100%);
+            color: #ffffff;
+        }
         .part-pill-btn.quiz-pill-btn {
             background: linear-gradient(135deg, #059669 0%, #047857 100%);
             color: #ffffff;
@@ -237,6 +258,7 @@
             .oneliner-parts-label { justify-content: center; width: 100%; }
             .oneliner-parts-btns { width: 100%; display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; }
             .part-pill-btn { justify-content: center; }
+            .part-pill-btn.budget-pill-btn { grid-column: 1 / -1; width: 100%; justify-content: center; box-sizing: border-box; }
             .part-pill-btn.quiz-pill-btn { width: 100%; justify-content: center; }
             .fact-row { padding: 10px 12px; }
             .content-en { padding-right: 45px; }
@@ -336,11 +358,11 @@
                 <i class="fa-solid fa-chart-line"></i> Economic Survey &amp; HP Budget:
             </span>
             <div class="oneliner-parts-btns">
-                <a href="eco-one-liners-part-1/" class="part-pill-btn">Eco Part 1</a>
-                <a href="eco-one-liners-part-2/" class="part-pill-btn">Eco Part 2</a>
-                <a href="eco-one-liners-part-3/" class="part-pill-btn">Eco Part 3</a>
-                <a href="eco-one-liners-part-4/" class="part-pill-btn">Eco Part 4</a>
-                <a href="#" class="part-pill-btn active">HP Budget (170)</a>
+                <a href="eco-one-liners-part-1.html" class="part-pill-btn">Eco Part 1</a>
+                <a href="eco-one-liners-part-2.html" class="part-pill-btn">Eco Part 2</a>
+                <a href="eco-one-liners-part-3.html" class="part-pill-btn">Eco Part 3</a>
+                <a href="eco-one-liners-part-4.html" class="part-pill-btn">Eco Part 4</a>
+                <a href="#" class="part-pill-btn budget-pill-btn active"><i class="fa-solid fa-landmark"></i> HP Budget 2026-27 (170 Facts)</a>
             </div>
             <a href="quiz/" class="part-pill-btn quiz-pill-btn"><i class="fa-solid fa-bolt"></i> Eco Survey Quiz</a>
         </div>
