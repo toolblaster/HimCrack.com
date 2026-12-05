@@ -35,12 +35,15 @@
                     isFree: num === 1
                 };
             }),
+            shifts: [
+                { testId: 'hprca-patwari-shifts-2026/patwari-hprca-2026-shift-1', title: 'HPRCA Patwari 2026 — Shift 1', qs: 120, mins: 120, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: true }
+            ],
             pyps: [
-                { testId: 'hpgkdata.patwari-previous-year-paper-2019', title: 'HP Patwari 2019 Official Paper', qs: 100, mins: 120, pos: '+1', neg: '0', isFree: false },
-                { testId: 'hpgkdata.patwari-previous-year-paper-2016', title: 'HP Patwari 2016 Official Paper', qs: 100, mins: 120, pos: '+1', neg: '0', isFree: false },
-                { testId: 'hpgkdata.patwari-previous-year-paper-2015', title: 'HP Patwari 2015 Official Paper', qs: 100, mins: 120, pos: '+1', neg: '0', isFree: false },
-                { testId: 'hpgkdata.patwari-previous-year-paper-2013', title: 'HP Patwari 2013 Official Paper', qs: 100, mins: 120, pos: '+1', neg: '0', isFree: false },
-                { testId: 'hpgkdata.patwari-previous-year-paper-2012', title: 'HP Patwari 2012 Official Paper', qs: 100, mins: 120, pos: '+1', neg: '0', isFree: false }
+                { testId: 'hpgkdata.patwari-pyp-2019', title: 'HP Patwari 2019 Official Paper', qs: 100, mins: 120, pos: '+1', neg: '0', isFree: false },
+                { testId: 'hpgkdata.patwari-pyp-2016', title: 'HP Patwari 2016 Official Paper', qs: 100, mins: 120, pos: '+1', neg: '0', isFree: false },
+                { testId: 'hpgkdata.patwari-pyp-2015', title: 'HP Patwari 2015 Official Paper', qs: 100, mins: 120, pos: '+1', neg: '0', isFree: false },
+                { testId: 'hpgkdata.patwari-pyp-2013', title: 'HP Patwari 2013 Official Paper', qs: 100, mins: 120, pos: '+1', neg: '0', isFree: false },
+                { testId: 'hpgkdata.patwari-pyp-2011', title: 'HP Patwari 2011 Official Paper', qs: 100, mins: 120, pos: '+1', neg: '0', isFree: false }
             ],
             relatedSeries: [
                 { slug: 'hp-police-constable-mock', title: 'HP Police Constable', meta: '10 Mocks • 9 PYPs', icon: 'fa-solid fa-shield-halved', bg: 'rgba(37, 99, 235, 0.1)', color: 'var(--primary)' },
@@ -309,7 +312,7 @@
     function buildTestCardHTML(examSlug, item, isPyp) {
         const isFree = Boolean(item.isFree);
         const testUrl = `../../mock-engine/index.html?exam=${encodeURIComponent(examSlug)}&testId=${encodeURIComponent(item.testId)}`;
-        const negHtml = item.neg !== undefined ? ` <span class="mark-negative">${item.neg}</span>` : '';
+        const negHtml = item.neg !== undefined ? (item.neg === '0' ? ' <span class="mark-positive">• No Negative</span>' : ` <span class="mark-negative">${item.neg}</span>`) : '';
         const extraTag = item.tag
             ? `<span class="tc-badge-common" style="background:#ef4444; color:#fff; border-color:transparent;">${item.tag}</span>`
             : '';
@@ -354,7 +357,9 @@
         const appContainer = document.getElementById('series-app');
         if (!appContainer || !config) return;
 
+        const hasShifts = Array.isArray(config.shifts) && config.shifts.length > 0;
         const mocksHtml = config.mocks.map(m => buildTestCardHTML(examSlug, m, false)).join('');
+        const shiftsHtml = hasShifts ? config.shifts.map(s => buildTestCardHTML(examSlug, s, true)).join('') : '';
         const pypsHtml = config.pyps.map(p => buildTestCardHTML(examSlug, p, true)).join('');
         const relatedHtml = (config.relatedSeries || []).map(rel => `
             <a href="../${rel.slug}/" class="cross-link-card soft-glass">
@@ -397,6 +402,7 @@
                     <div class="hero-stats-row">
                         <div class="stat-pill"><i class="fa-solid fa-list-check"></i> ${config.mocks.length} Full Mock Tests</div>
                         <div class="stat-pill"><i class="fa-solid fa-clock-rotate-left"></i> ${config.pyps.length} Official PYPs</div>
+                        ${hasShifts ? `<div class="stat-pill"><i class="fa-solid fa-layer-group"></i> ${config.shifts.length} HPRCA 2026 Shifts</div>` : ''}
                         <div class="stat-pill"><i class="fa-solid fa-language"></i> English &amp; Hindi</div>
                         <div class="stat-pill"><i class="${config.thirdPill.icon}"></i> ${config.thirdPill.text}</div>
                     </div>
@@ -438,6 +444,10 @@
                             <button id="btn-mocks" class="toggle-btn active" onclick="switchTab('mocks')">
                                 Mock Tests <span class="t-count">${config.mocks.length}</span>
                             </button>
+                            ${hasShifts ? `
+                            <button id="btn-shifts" class="toggle-btn" onclick="switchTab('shifts')">
+                                HPRCA 2026 Shifts <span class="t-count">${config.shifts.length}</span>
+                            </button>` : ''}
                             <button id="btn-pyps" class="toggle-btn" onclick="switchTab('pyps')">
                                 Previous Papers <span class="t-count">${config.pyps.length}</span>
                             </button>
@@ -447,6 +457,14 @@
                     <div id="tab-mocks" class="tab-content active">
                         <div class="test-list">${mocksHtml}</div>
                     </div>
+
+                    ${hasShifts ? `
+                    <div id="tab-shifts" class="tab-content">
+                        <div style="margin-bottom: 10px;">
+                            <input type="text" id="shift-search-input" oninput="filterShifts(this.value)" placeholder="Search HPRCA 2026 shifts (e.g., Shift 1)..." style="width:100%; box-sizing:border-box; padding:8px 12px; border-radius:10px; border:1px solid var(--card-border); background:var(--input-bg); color:var(--text-main); font-size:0.78rem; font-family:'Inter',sans-serif; outline:none;">
+                        </div>
+                        <div id="shifts-list" class="test-list">${shiftsHtml}</div>
+                    </div>` : ''}
 
                     <div id="tab-pyps" class="tab-content">
                         <div class="test-list">${pypsHtml}</div>
@@ -633,21 +651,28 @@
     };
 
     window.switchTab = function(tabId) {
-        const btnMocks = document.getElementById('btn-mocks');
-        const btnPyps = document.getElementById('btn-pyps');
-        const tabMocks = document.getElementById('tab-mocks');
-        const tabPyps = document.getElementById('tab-pyps');
-
-        if (btnMocks) btnMocks.classList.remove('active');
-        if (btnPyps) btnPyps.classList.remove('active');
-        if (tabMocks) tabMocks.classList.remove('active');
-        if (tabPyps) tabPyps.classList.remove('active');
+        ['mocks', 'shifts', 'pyps'].forEach(id => {
+            const btn = document.getElementById('btn-' + id);
+            const tab = document.getElementById('tab-' + id);
+            if (btn) btn.classList.remove('active');
+            if (tab) tab.classList.remove('active');
+        });
 
         const activeBtn = document.getElementById('btn-' + tabId);
         const activeTab = document.getElementById('tab-' + tabId);
 
         if (activeBtn) activeBtn.classList.add('active');
         if (activeTab) activeTab.classList.add('active');
+    };
+
+    window.filterShifts = function(query) {
+        const list = document.getElementById('shifts-list');
+        if (!list) return;
+        const q = (query || '').trim().toLowerCase();
+        list.querySelectorAll('.test-card').forEach(card => {
+            const title = (card.querySelector('h3')?.textContent || '').toLowerCase();
+            card.style.display = (!q || title.includes(q)) ? '' : 'none';
+        });
     };
 
     window.handleTestClick = function(url, isPremium) {
