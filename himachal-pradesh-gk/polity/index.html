@@ -152,7 +152,7 @@
 
     <!-- Theme & Zero-Flicker Engine Initialization in <head> -->
     <script>
-        document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') || 'light');
+        document.documentElement.setAttribute('data-theme', localStorage.getItem('hpgk_theme') || localStorage.getItem('theme') || 'light');
         window.TOPIC_META = {
             category: 'polity',
             title: 'Polity & Admin',
@@ -163,6 +163,122 @@
         };
     </script>
     <script src="../../js/topic-page-engine.js"></script>
+
+    <style>
+        .hero-glass-section, .indicator-card, .oneliner-parts-strip, .intro-card, .seo-card, .faq-static-card, .related-modules-box {
+            transform: translateZ(0);
+            -webkit-transform: translateZ(0);
+            backface-visibility: hidden;
+            -webkit-backface-visibility: hidden;
+        }
+        .oneliner-parts-strip {
+            background: var(--card-bg);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--card-border);
+            border-radius: var(--radius-lg);
+            padding: 10px 14px;
+            margin: 14px auto 0 auto;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            flex-wrap: wrap;
+            box-shadow: var(--glass-shadow);
+            box-sizing: border-box;
+        }
+        .oneliner-parts-label {
+            font-size: 0.78rem;
+            font-weight: 800;
+            color: var(--text-main);
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+        }
+        .oneliner-parts-label i { color: var(--primary); }
+        .oneliner-parts-btns {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            flex-wrap: wrap;
+        }
+        .part-pill-btn {
+            background: var(--input-bg);
+            color: var(--text-main);
+            border: 1px solid var(--card-border);
+            padding: 5px 11px;
+            border-radius: 999px;
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            transition: all 0.18s ease;
+        }
+        .part-pill-btn:hover {
+            background: var(--primary);
+            color: #ffffff;
+            border-color: var(--primary);
+        }
+        .part-pill-btn.active {
+            background: var(--primary);
+            color: #ffffff;
+            border-color: var(--primary);
+        }
+        .part-pill-btn.quiz-pill-btn {
+            background: linear-gradient(135deg, #059669 0%, #047857 100%);
+            color: #ffffff;
+            border-color: #047857;
+            font-weight: 800;
+            box-shadow: 0 3px 10px rgba(5, 150, 105, 0.25);
+        }
+        .part-pill-btn.quiz-pill-btn:hover {
+            background: linear-gradient(135deg, #047857 0%, #065f46 100%);
+            color: #ffffff;
+            border-color: #065f46;
+        }
+        [data-theme="dark"] .part-pill-btn.quiz-pill-btn {
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            color: #ffffff;
+            border-color: #34d399;
+        }
+        [data-theme="dark"] .part-pill-btn.quiz-pill-btn:hover {
+            background: linear-gradient(135deg, #059669 0%, #047857 100%);
+            color: #ffffff;
+        }
+        .intro-card h2 {
+            font-size: 0.94rem !important;
+            line-height: 1.35;
+            flex-wrap: wrap;
+            text-align: center;
+        }
+        .intro-list {
+            font-size: 0.82rem !important;
+            line-height: 1.48;
+        }
+        .divider-tag {
+            display: inline-block !important;
+            text-align: center;
+            line-height: 1.4;
+        }
+        .divider-tag-lead {
+            white-space: nowrap;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+        @media (max-width: 600px) {
+            .intro-card h2 { font-size: 0.86rem !important; }
+            .intro-list { font-size: 0.78rem !important; }
+            .oneliner-parts-strip { flex-direction: column; align-items: center; text-align: center; padding: 10px 12px; }
+            .oneliner-parts-label { justify-content: center; width: 100%; }
+            .oneliner-parts-btns { width: 100%; display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; }
+            .part-pill-btn { justify-content: center; }
+            .part-pill-btn.quiz-pill-btn { width: 100%; justify-content: center; }
+        }
+    </style>
 </head>
 <body>
 
@@ -251,12 +367,26 @@
                 </div>
             </div>
         </div>
+    
+        <!-- TOPIC NAVIGATION STRIP (Full 1100px Width Below Hero Card) -->
+        <div class="oneliner-parts-strip">
+            <span class="oneliner-parts-label">
+                <i class="fa-solid fa-layer-group"></i> Explore HP GK Modules:
+            </span>
+            <div class="oneliner-parts-btns">
+                <a href="#" class="part-pill-btn active">Polity (580+)</a>
+                <a href="../economy/" class="part-pill-btn">Economy (510+)</a>
+                <a href="../famous-people/" class="part-pill-btn">Famous People (460+)</a>
+                <a href="../history/" class="part-pill-btn">History (480+)</a>
+            </div>
+            <a href="../" class="part-pill-btn quiz-pill-btn"><i class="fa-solid fa-compass"></i> HP GK Hub</a>
+        </div>
     </div>
 
     <!-- SECTION HEADING DIVIDER -->
     <div class="section-heading-divider">
         <span class="divider-tag">
-            <i class="fa-solid fa-scale-balanced"></i> Interactive Polity Practice Engine
+            <span class="divider-tag-lead"><i class="fa-solid fa-scale-balanced"></i> Interactive</span> Polity Practice Engine
         </span>
     </div>
 
@@ -291,8 +421,8 @@
     <section class="seo-content-wrapper">
         <div class="section-heading-divider" style="margin-top: 10px;">
             <span class="divider-tag">
-                <i class="fa-solid fa-book-open"></i> Detailed Polity Notes
-            </span>
+            <span class="divider-tag-lead"><i class="fa-solid fa-book-open"></i> Detailed</span> Polity Notes
+        </span>
         </div>
         <div class="seo-header">
             <p>From constitutional statehood milestones to local self-governance - an in-depth administrative guide. <br>(संवैधानिक राज्यत्व के मील के पत्थरों से लेकर स्थानीय स्वशासन तक - एक गहन प्रशासनिक गाइड।)</p>
@@ -448,7 +578,7 @@
     <!-- Section Heading Divider: FAQs -->
     <div class="section-heading-divider" style="margin-top: 35px;">
         <span class="divider-tag">
-            <i class="fa-solid fa-circle-question"></i> Frequently Asked Questions
+            <span class="divider-tag-lead"><i class="fa-solid fa-circle-question"></i> Frequently</span> Asked Questions
         </span>
     </div>
 
@@ -519,7 +649,7 @@
             </div>
         </div>
         <div class="tools-strip-btn-group" style="justify-content: center;">
-            <a href="../../study-notes/hpgk-one-liners/hp-gk-one-liner-250-part-8/" class="tools-strip-btn" style="font-size: 11.5px; padding: 5px 10px; background: #2563eb;">
+            <a href="../../study-notes/hpgk-one-liners/hp-gk-one-liner-250-part-8.html" class="tools-strip-btn" style="font-size: 11.5px; padding: 5px 10px; background: #2563eb;">
                 <i class="fa-solid fa-bolt"></i> Part 8 One-Liners <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 10px; opacity: 0.7;"></i>
             </a>
             <a href="../history/" class="tools-strip-btn outline" style="font-size: 11.5px; padding: 5px 10px;">
