@@ -4,14 +4,14 @@
   "negativeMarking": "0",
   "customInstructions": [
     "This full-length official HPRCA Patwari 2026 (Shift 1) paper contains strictly 120 questions.",
-    "The test is divided into 2 sections: 10+2 Level Syllabus (85 Qs) and General Awareness (35 Qs).",
+    "The test is divided into 2 sections: Part A: Core Subjects (85 Qs) and Part B: General Awareness (35 Qs).",
     "Every correct answer awards +1 mark.",
     "There is no negative marking for incorrect answers.",
     "Do not refresh the page or switch tabs during the test as it may submit your test automatically."
   ],
   "sections": [
     {
-      "name": "10+2 Level Syllabus",
+      "name": "Part A: Core Subjects",
       "questions": [
         {
           "questionEn": "A multinational company operating in India follows all labor laws, pays taxes, and provides health insurance to employees. Under which sector division does this company fall?",
@@ -1036,7 +1036,7 @@
       ]
     },
     {
-      "name": "General Awareness",
+      "name": "Part B: General Awareness",
       "questions": [
         {
           "questionEn": "Which Article of the Indian Constitution deals with the Power of President to promulgate Ordinances during recess of Parliament, contained in Chapter III (legislative powers of the President)?",
