@@ -191,41 +191,42 @@
         @media (min-width: 600px) { .core-notes-grid { grid-template-columns: repeat(2, 1fr); gap: 15px; } }
         @media (min-width: 960px) { .core-notes-grid { grid-template-columns: repeat(3, 1fr); gap: 16px; } }
 
-        /* Modern Card System matching One-Liners Hub */
+        /* Modern Compact Horizontal-Aligned Card System */
         .modern-card {
             background: var(--card-bg); border: 1px solid var(--card-border);
             border-top: 3px solid var(--part-color, var(--primary));
             border-radius: var(--radius-lg);
-            padding: 15px 16px; display: flex; flex-direction: column; text-decoration: none !important;
-            position: relative; overflow: hidden; z-index: 1; transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+            padding: 13px 15px; display: flex; flex-direction: column; justify-content: flex-start;
+            text-decoration: none !important; position: relative; overflow: hidden; z-index: 1;
+            transition: border-color 0.2s ease, box-shadow 0.2s ease;
             box-shadow: var(--glass-shadow); box-sizing: border-box;
             transform: translateZ(0); backface-visibility: hidden;
         }
 
         .modern-card:hover {
             border-color: var(--part-color, var(--primary));
-            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
-            transform: translateY(-2px);
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.07);
         }
         [data-theme="dark"] .modern-card:hover {
-            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.32);
         }
 
-        .card-header-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+        .card-top-row {
+            display: flex; align-items: center; gap: 11px; margin-bottom: 7px;
+        }
 
         .icon-box {
-            width: 36px; height: 36px; border-radius: 10px; display: flex; align-items: center;
-            justify-content: center; font-size: 16px; flex-shrink: 0;
+            width: 38px; height: 38px; border-radius: 10px; display: flex; align-items: center;
+            justify-content: center; font-size: 15px; flex-shrink: 0;
         }
 
-        .card-badge {
-            font-size: 10px; font-weight: 800; padding: 3px 9px; border-radius: 999px;
-            text-transform: uppercase; letter-spacing: 0.4px;
+        .card-title-wrap {
+            flex: 1; min-width: 0;
         }
 
         .modern-card-title {
-            font-size: 15px; font-weight: 800; color: var(--text-main); margin: 0 0 2px 0;
-            font-family: 'Inter', sans-serif; line-height: 1.25;
+            font-size: 14.5px; font-weight: 800; color: var(--text-main); margin: 0 0 1px 0;
+            font-family: 'Inter', sans-serif; line-height: 1.22;
         }
 
         .hi-title {
@@ -234,66 +235,47 @@
             font-size: 11px;
             font-weight: 600;
             color: var(--text-sec);
-            margin-bottom: 6px;
+            margin: 0;
+            line-height: 1.25;
+        }
+
+        .card-chevron {
+            color: var(--part-color, var(--primary));
+            font-size: 11px;
+            opacity: 0.72;
+            flex-shrink: 0;
         }
 
         .modern-card-desc {
-            font-size: 12.5px; color: var(--text-sec); line-height: 1.45; margin: 0 0 14px 0;
-            font-weight: 500; flex-grow: 1;
+            font-size: 12px; color: var(--text-sec); line-height: 1.42; margin: 0;
+            font-weight: 500;
         }
-
-        .card-action {
-            font-size: 11.5px; font-weight: 800; display: flex; align-items: center; gap: 6px;
-            margin-top: auto; text-transform: uppercase; letter-spacing: 0.5px;
-        }
-        .card-action i { transition: transform 0.2s ease; font-size: 10px; }
-        .modern-card:hover .card-action i { transform: translateX(3px); }
 
         /* Theme Variants */
         .c-blue { --part-color: #2563eb; }
         .c-blue .icon-box { background: rgba(37, 99, 235, 0.1); color: #2563eb; border: 1px solid rgba(37, 99, 235, 0.18); }
-        .c-blue .card-badge { background: rgba(37, 99, 235, 0.12); color: #1d4ed8; }
-        .c-blue .card-action { color: #2563eb; }
         [data-theme="dark"] .c-blue { --part-color: #60a5fa; }
         [data-theme="dark"] .c-blue .icon-box { background: rgba(96, 165, 250, 0.15); color: #60a5fa; }
-        [data-theme="dark"] .c-blue .card-badge { background: rgba(96, 165, 250, 0.2); color: #93c5fd; }
-        [data-theme="dark"] .c-blue .card-action { color: #60a5fa; }
 
         .c-emerald { --part-color: #059669; }
         .c-emerald .icon-box { background: rgba(16, 185, 129, 0.1); color: #059669; border: 1px solid rgba(16, 185, 129, 0.18); }
-        .c-emerald .card-badge { background: rgba(16, 185, 129, 0.12); color: #047857; }
-        .c-emerald .card-action { color: #059669; }
         [data-theme="dark"] .c-emerald { --part-color: #34d399; }
         [data-theme="dark"] .c-emerald .icon-box { background: rgba(52, 211, 153, 0.15); color: #34d399; }
-        [data-theme="dark"] .c-emerald .card-badge { background: rgba(52, 211, 153, 0.2); color: #6ee7b7; }
-        [data-theme="dark"] .c-emerald .card-action { color: #34d399; }
 
         .c-violet { --part-color: #7c3aed; }
         .c-violet .icon-box { background: rgba(124, 58, 237, 0.1); color: #7c3aed; border: 1px solid rgba(124, 58, 237, 0.18); }
-        .c-violet .card-badge { background: rgba(124, 58, 237, 0.12); color: #6d28d9; }
-        .c-violet .card-action { color: #7c3aed; }
         [data-theme="dark"] .c-violet { --part-color: #a78bfa; }
         [data-theme="dark"] .c-violet .icon-box { background: rgba(167, 139, 250, 0.15); color: #a78bfa; }
-        [data-theme="dark"] .c-violet .card-badge { background: rgba(167, 139, 250, 0.2); color: #c4b5fd; }
-        [data-theme="dark"] .c-violet .card-action { color: #a78bfa; }
 
         .c-amber { --part-color: #d97706; }
         .c-amber .icon-box { background: rgba(217, 119, 6, 0.1); color: #d97706; border: 1px solid rgba(217, 119, 6, 0.18); }
-        .c-amber .card-badge { background: rgba(217, 119, 6, 0.12); color: #b45309; }
-        .c-amber .card-action { color: #d97706; }
         [data-theme="dark"] .c-amber { --part-color: #fbbf24; }
         [data-theme="dark"] .c-amber .icon-box { background: rgba(251, 191, 36, 0.15); color: #fbbf24; }
-        [data-theme="dark"] .c-amber .card-badge { background: rgba(251, 191, 36, 0.2); color: #fde68a; }
-        [data-theme="dark"] .c-amber .card-action { color: #fbbf24; }
 
         .c-teal { --part-color: #0d9488; }
         .c-teal .icon-box { background: rgba(13, 148, 136, 0.1); color: #0d9488; border: 1px solid rgba(13, 148, 136, 0.18); }
-        .c-teal .card-badge { background: rgba(13, 148, 136, 0.12); color: #0f766e; }
-        .c-teal .card-action { color: #0d9488; }
         [data-theme="dark"] .c-teal { --part-color: #2dd4bf; }
         [data-theme="dark"] .c-teal .icon-box { background: rgba(45, 212, 191, 0.15); color: #2dd4bf; }
-        [data-theme="dark"] .c-teal .card-badge { background: rgba(45, 212, 191, 0.2); color: #5eead4; }
-        [data-theme="dark"] .c-teal .card-action { color: #2dd4bf; }
 
         /* 4-Column Syllabus Breakdown Section */
         .seo-section-wrapper {
@@ -394,14 +376,13 @@
         .tools-strip-btn.outline:hover { border-color: var(--primary); color: var(--primary) !important; background: var(--primary-light); }
 
         @media (max-width: 600px) {
-            .modern-card { padding: 11px 10px; }
-            .card-header-row { margin-bottom: 7px; gap: 4px; }
-            .icon-box { width: 28px; height: 28px; font-size: 13px; border-radius: 8px; }
-            .card-badge { font-size: 8.5px; padding: 2px 6px; letter-spacing: 0.2px; }
-            .modern-card-title { font-size: 13px; }
-            .hi-title { font-size: 10px; margin-bottom: 4px; }
-            .modern-card-desc { font-size: 11px; line-height: 1.35; margin-bottom: 10px; }
-            .card-action { font-size: 10px; }
+            .modern-card { padding: 10px 10px; }
+            .card-top-row { gap: 8px; margin-bottom: 5px; }
+            .icon-box { width: 30px; height: 30px; font-size: 13px; border-radius: 8px; }
+            .modern-card-title { font-size: 12.5px; }
+            .hi-title { font-size: 9.5px; }
+            .card-chevron { font-size: 9.5px; }
+            .modern-card-desc { font-size: 11px; line-height: 1.35; }
 
             .related-modules-box { padding: 14px 12px !important; }
             .related-modules-box .tools-strip-btn-group { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 8px !important; width: 100% !important; }
@@ -504,74 +485,80 @@
 
             <!-- 1. Govt Schemes (Blue Theme) -->
             <a href="hp-govt-schemes.html" class="modern-card c-blue">
-                <div class="card-header-row">
+                <div class="card-top-row">
                     <div class="icon-box"><i class="fa-solid fa-hands-holding-circle"></i></div>
-                    <span class="card-badge">Welfare</span>
+                    <div class="card-title-wrap">
+                        <h2 class="modern-card-title">Govt. Schemes</h2>
+                        <span class="hi-title">सरकारी योजनाएं</span>
+                    </div>
+                    <span class="card-chevron"><i class="fa-solid fa-chevron-right"></i></span>
                 </div>
-                <h2 class="modern-card-title">Govt. Schemes</h2>
-                <span class="hi-title">सरकारी योजनाएं</span>
                 <p class="modern-card-desc">Flagship welfare initiatives, subsidies &amp; social schemes by HP Govt.</p>
-                <div class="card-action">Read Notes <i class="fa-solid fa-arrow-right"></i></div>
             </a>
 
             <!-- 2. Eco Survey (Violet Theme) -->
             <a href="economic-survey/" class="modern-card c-violet">
-                <div class="card-header-row">
+                <div class="card-top-row">
                     <div class="icon-box"><i class="fa-solid fa-chart-line"></i></div>
-                    <span class="card-badge">Macro Data</span>
+                    <div class="card-title-wrap">
+                        <h2 class="modern-card-title">Economic Survey</h2>
+                        <span class="hi-title">आर्थिक सर्वेक्षण</span>
+                    </div>
+                    <span class="card-chevron"><i class="fa-solid fa-chevron-right"></i></span>
                 </div>
-                <h2 class="modern-card-title">Economic Survey</h2>
-                <span class="hi-title">आर्थिक सर्वेक्षण</span>
-                <p class="modern-card-desc">Analysis of HP's GSDP growth, per capita income &amp; key indicators.</p>
-                <div class="card-action">Read Notes <i class="fa-solid fa-arrow-right"></i></div>
+                <p class="modern-card-desc">HP GSDP growth, per capita income, HP Budget 2026-27 &amp; key indicators.</p>
             </a>
 
             <!-- 3. HP Revenue & Land Laws (Amber Theme) -->
             <a href="hp-revenue-and-land-laws/" class="modern-card c-amber">
-                <div class="card-header-row">
+                <div class="card-top-row">
                     <div class="icon-box"><i class="fa-solid fa-gavel"></i></div>
-                    <span class="card-badge">Patwari Prep</span>
+                    <div class="card-title-wrap">
+                        <h2 class="modern-card-title">Revenue &amp; Land Laws</h2>
+                        <span class="hi-title">राजस्व एवं भूमि कानून</span>
+                    </div>
+                    <span class="card-chevron"><i class="fa-solid fa-chevron-right"></i></span>
                 </div>
-                <h2 class="modern-card-title">Revenue &amp; Land Laws</h2>
-                <span class="hi-title">राजस्व एवं भूमि कानून</span>
                 <p class="modern-card-desc">Patwari guide covering Jamabandi, Khasra, Sec 118 &amp; Bigha units.</p>
-                <div class="card-action">Read Notes <i class="fa-solid fa-arrow-right"></i></div>
             </a>
 
             <!-- 4. Agriculture & Horticulture (Emerald Theme) -->
             <a href="hp-agriculture-and-horticulture/" class="modern-card c-emerald">
-                <div class="card-header-row">
+                <div class="card-top-row">
                     <div class="icon-box"><i class="fa-solid fa-seedling"></i></div>
-                    <span class="card-badge">Agri &amp; Horti</span>
+                    <div class="card-title-wrap">
+                        <h2 class="modern-card-title">Agri &amp; Horticulture</h2>
+                        <span class="hi-title">कृषि एवं बागवानी</span>
+                    </div>
+                    <span class="card-chevron"><i class="fa-solid fa-chevron-right"></i></span>
                 </div>
-                <h2 class="modern-card-title">Agri &amp; Horticulture</h2>
-                <span class="hi-title">कृषि एवं बागवानी</span>
                 <p class="modern-card-desc">Apple economy, agro-climatic zones, cash crops &amp; livestock data.</p>
-                <div class="card-action">Read Notes <i class="fa-solid fa-arrow-right"></i></div>
             </a>
 
             <!-- 5. One Liners Hub (Teal Theme) -->
             <a href="hpgk-one-liners/" class="modern-card c-teal">
-                <div class="card-header-row">
+                <div class="card-top-row">
                     <div class="icon-box"><i class="fa-solid fa-layer-group"></i></div>
-                    <span class="card-badge">All 8 Parts</span>
+                    <div class="card-title-wrap">
+                        <h2 class="modern-card-title">One Liners Master Hub</h2>
+                        <span class="hi-title">वन-लाइनर्स मास्टर हब</span>
+                    </div>
+                    <span class="card-chevron"><i class="fa-solid fa-chevron-right"></i></span>
                 </div>
-                <h2 class="modern-card-title">One Liners Master Hub</h2>
-                <span class="hi-title">वन-लाइनर्स मास्टर हब</span>
                 <p class="modern-card-desc">Master 2250+ bilingual facts divided across 8 structured parts.</p>
-                <div class="card-action">Explore Hub <i class="fa-solid fa-arrow-right"></i></div>
             </a>
 
             <!-- 6. District Mastery Hub (Blue Theme) -->
             <a href="hp-district-mastery/" class="modern-card c-blue">
-                <div class="card-header-row">
+                <div class="card-top-row">
                     <div class="icon-box"><i class="fa-solid fa-map-location-dot"></i></div>
-                    <span class="card-badge">12 Districts</span>
+                    <div class="card-title-wrap">
+                        <h2 class="modern-card-title">District Mastery Hub</h2>
+                        <span class="hi-title">जिला मास्टरी हब (12 जिले)</span>
+                    </div>
+                    <span class="card-chevron"><i class="fa-solid fa-chevron-right"></i></span>
                 </div>
-                <h2 class="modern-card-title">District Mastery Hub</h2>
-                <span class="hi-title">जिला मास्टरी हब (12 जिले)</span>
-                <p class="modern-card-desc">10-point profiles, census matrices &amp; 7,200+ one-liners for all 12 HP districts.</p>
-                <div class="card-action">Explore Districts <i class="fa-solid fa-arrow-right"></i></div>
+                <p class="modern-card-desc">10-point profiles, census matrices &amp; 3,600 bilingual one-liners for all 12 districts.</p>
             </a>
 
         </div>
