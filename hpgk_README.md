@@ -6,15 +6,19 @@ Welcome to the comprehensive technical documentation for the HPGK Quiz Platform 
 
 The HPGK Quiz Platform is a high-performance, zero-framework EdTech web application tailored for Himachal Pradesh state competitive examinations (HPAS, HPPSC, Allied Services, HP Patwari, Police Constable, HRTC Conductor, etc.) as well as specialized agricultural exams (ICAR JRF, IBPS AFO, NABARD, ADO).
 
-Key Platform Features:
+Key Platform Features
 
 Bilingual Engine: Simultaneous rendering of questions, options, and detailed explanations in both English (Inter) and Hindi (Noto Sans Devanagari).
 
 Unified Visual & Hero Architecture:
 
-Topic MCQ & Study Note Hubs (himachal-pradesh-gk/*, subject-quiz/*, study-notes/index.html, study-notes/hpgk-one-liners/index.html, study-notes/hp-revenue-and-land-laws/index.html) share the Topic-Page Glass Hero (.hero-glass-section with 6 At-a-Glance indicator chips), English-only section divider pills (.section-heading-divider), 2-column FAQ cards, and bottom interlinked study guide boxes.
+Topic MCQ & Study Note Hubs (himachal-pradesh-gk/*, subject-quiz/*, study-notes/index.html, study-notes/hpgk-one-liners/index.html, study-notes/hp-district-mastery/index.html, study-notes/hp-revenue-and-land-laws/index.html) share the Topic-Page Glass Hero (.hero-glass-section placed inside .page-header-top directly under <main> with 6 At-a-Glance indicator chips), English-only section divider pills (.section-heading-divider with .divider-tag-lead icon wrapping), 2-column FAQ cards, and bottom interlinked study guide boxes.
 
-Zero-Lag Platform Hubs & User Workspace (index.html, himachal-pradesh-gk/index.html, hp-exam-full-mock-test/*, user/dashboard.html, user/upgrade.html) use clean solid/soft surface cards (--card-bg, --card-bg-soft, --card-highlight) without heavy scroll-blocking backdrop blurs, paired with the signature Royal Blue (#2563eb) radial top glow.
+Flat One-Liner Mastery Pages: Both study-notes/hpgk-one-liners/ (8 parts, 2,250+ bilingual facts) and study-notes/hp-district-mastery/ (12 districts, 3,600 bilingual facts — 300 per district) use flat <slug>.html URLs connected to ../../js/topic-page-engine.js with showPrint: false and a responsive pill navigation strip.
+
+GPU Anti-Flicker Rendering: High-density grids (.modern-card, .district-card, .fact-row 300-card lists) use hardware-accelerated compositing (transform: translateZ(0); backface-visibility: hidden;) while omitting expensive backdrop-filter blurs on dense card grids to prevent scroll-time text flicker.
+
+Zero-Lag Platform Hubs & User Workspace (index.html, himachal-pradesh-gk/index.html, hp-exam-full-mock-test/*, user/dashboard.html, user/upgrade.html) use clean solid/soft surface cards (--card-bg, --card-bg-soft, --card-highlight) without scroll-blocking backdrop blurs, paired with the signature Royal Blue (#2563eb) radial top glow.
 
 Centralized Zero-Flicker Page Engines:
 
@@ -103,7 +107,7 @@ Edge-cached static asset delivery.
 │   └── index.html                       # Bilingual TCS/NTA Full-Length Mock Test Interface
 ├── user/
 │   ├── admin.html                       # Super Admin Control Center, Token Vault & Audit Logs
-│   ├── dashboard.html                     # Student Analytics, XP Levels, Streak Rewards, Referrals & Pass Vault
+│   ├── dashboard.html                   # Student Analytics, XP Levels, Streak Rewards, Referrals & Pass Vault
 │   ├── upgrade.html                     # 2-Card Store (Free MCQ Access ₹0 vs. Mock Master Pass ₹89/mo)
 │   └── legal/                           # Platform Legal Documents
 │       ├── about.html                   # Platform Overview & Vision
@@ -130,11 +134,38 @@ Edge-cached static asset delivery.
 │   ├── hp-patwari-mock/index.html
 │   ├── hp-police-constable-mock/index.html
 │   └── hp-hrtc-conductor-mock/index.html
-└── study-notes/                         # HP GK Revision Notes & One-Liners (Topic-Page Glass Hero Style)
-    ├── index.html                       # Study Notes Master Hub
-    ├── hpgk-one-liners/index.html       # 2250+ One-Liners Master Hub (8 Parts)
-    └── hp-revenue-and-land-laws/        # HP Revenue & Land Laws Guide + Quiz
-
+└── study-notes/                         # HP GK Revision Notes & Bilingual One-Liners (Glass Hero Style)
+    ├── index.html                       # Study Notes Master Hub (6 Core Modules)
+    ├── hp-govt-schemes.html             # HP Government Schemes Study Guide
+    ├── economic-survey/                 # HP Economic Survey Notes
+    ├── hp-agriculture-and-horticulture/ # HP Agriculture & Horticulture Study Notes
+    ├── hp-revenue-and-land-laws/        # HP Revenue & Land Laws Guide + Quiz
+    │   ├── index.html
+    │   └── quiz/index.html
+    ├── hpgk-one-liners/                 # 2,250+ Bilingual One-Liners (8 Flat Parts)
+    │   ├── index.html                   # One-Liners Master Hub
+    │   ├── hp-gk-one-liner-500-part-1.html
+    │   ├── hp-gk-one-liner-250-part-2.html
+    │   ├── hp-gk-one-liner-250-part-3.html
+    │   ├── hp-gk-one-liner-250-part-4.html
+    │   ├── hp-gk-one-liner-250-part-5.html
+    │   ├── hp-gk-one-liner-250-part-6.html
+    │   ├── hp-gk-one-liner-250-part-7.html
+    │   └── hp-gk-one-liner-250-part-8.html
+    └── hp-district-mastery/             # 12-District Mastery Hub (3,600 Bilingual One-Liners)
+        ├── index.html                   # District Mastery Hub (All 12 Districts, Phase 1–3)
+        ├── kangra.html                  # Phase 1: 300 Facts
+        ├── mandi.html                   # Phase 1: 300 Facts
+        ├── shimla.html                  # Phase 1: 300 Facts
+        ├── kullu.html                   # Phase 1: 300 Facts
+        ├── chamba.html                  # Phase 2: 300 Facts
+        ├── sirmaur.html                 # Phase 2: 300 Facts
+        ├── kinnaur.html                 # Phase 2: 300 Facts
+        ├── lahaul-spiti.html            # Phase 2: 300 Facts
+        ├── solan.html                   # Phase 3: 300 Facts
+        ├── bilaspur.html                # Phase 3: 300 Facts
+        ├── hamirpur.html                # Phase 3: 300 Facts
+        └── una.html                     # Phase 3: 300 Facts
 
 
 ⚙️ 4. Core System Subsystem Architectures
@@ -163,7 +194,7 @@ Loaded synchronously inside <head> so all layout CSS (hero-glass-section, unifie
 
 Automatically renders the interactive quiz card (#topic-quiz-widget), Quick 10 ribbon, toolbar controls (Backup, Restore, Reset, Quick 10, Shuffle, Mistakes, Bookmarks, A-/A+), stats dashboard, Help Modal, and mobile-only "Jump to MCQ Quiz" button.
 
-Automatically removes any legacy breadcrumb .hero-badge and ensures the Print / PDF button appears on topic pages by default (configurable via showPrint: false in window.TOPIC_META).
+Automatically removes any legacy breadcrumb .hero-badge and ensures the Print / PDF button appears on topic pages by default (set showPrint: false in window.TOPIC_META for study-note hubs and flat one-liner pages).
 
 Mobile Hero Typography Standard: H1 at 22px, English description at 12px, and Hindi subtitle at 11px with a compact 3x2 indicator chip grid.
 
@@ -187,20 +218,22 @@ Injects the global header (renderHeader()), compact footer (renderFooter()), sli
 
 🔐 5. Access Configuration (window.TOPIC_META & window.PAGE_ACCESS)
 
-Every topic page configures its metadata in <head> before loading js/topic-page-engine.js:
+Every topic page or study-notes page configures its metadata in <head> before loading js/topic-page-engine.js:
 
 window.TOPIC_META = {
-    category: 'art-culture',        // Category slug for localStorage & Firestore sync
-    title: 'Art & Culture',         // Header brand title
-    quizName: 'Art & Culture of HP',// Display name saved in Firestore score records
-    subtitle: 'HPGK Series',        // Header subtitle
-    iconClass: 'fa-solid fa-palette',
+    category: 'district-una',       // Category slug for localStorage & Firestore sync
+    title: 'Una District',          // Header brand title
+    quizName: 'Una District GK',    // Optional display name saved in Firestore score records
+    subtitle: '300 One-Liners',     // Header subtitle
+    iconClass: 'fa-solid fa-map-location-dot',
+    headerLink: './',               // Optional header back-link (e.g. './' for hub)
+    isQuizPage: false,              // Set false on study-notes & one-liner pages
+    showPrint: false,               // Omit or set true on MCQ topic pages; false on hubs/one-liners
     rootPath: '../..'               // Relative path to site root
-    // showPrint: false             // Optional: omit or set true to show Print / PDF button
 };
 
 
-topic-page-engine.js automatically populates window.PAGE_ACCESS:
+topic-page-engine.js automatically populates window.PAGE_ACCESS for MCQ pages:
 
 window.PAGE_ACCESS = {
     category: 'art-culture',
@@ -365,11 +398,17 @@ Keep all bilingual Study Notes (<section class="seo-content-wrapper">) and FAQs 
 
 Place <section class="quiz-widget-wrapper" id="topic-quiz-widget"></section> in the quiz column, and load core.js, layout.js, access-guard.js, your question .js parts, and mcq-main.js before </body>.
 
-B. Creating a New Study Notes Hub Page
+B. Creating a New Study Notes Hub or Flat One-Liner Page
 
-Match the Topic-Page Glass Hero structure (.hero-glass-section + 6 .indicator-card chips) used in study-notes/index.html, study-notes/hpgk-one-liners/index.html, and study-notes/hp-revenue-and-land-laws/index.html.
+Configure window.TOPIC_META in <head> with isQuizPage: false and showPrint: false, then load ../../js/topic-page-engine.js synchronously.
 
-Use English-only section divider pills (.section-heading-divider > .divider-tag), a 2-column .faq-grid section, and a .related-modules-box cross-linking strip at the bottom.
+Place .page-header-top (containing .hero-glass-section + 6 .indicator-card chips + optional .oneliner-parts-strip) directly under <main> so its width matches Topic MCQ pages.
+
+For child revision pages (such as study-notes/hpgk-one-liners/*.html and study-notes/hp-district-mastery/*.html), prefer flat <slug>.html files inside the module folder for cleaner URLs and easier interlinking.
+
+Use English-only section divider pills (.section-heading-divider > .divider-tag with <span class="divider-tag-lead"> wrapping the icon and first word), a 2-column .faq-grid section, and a .related-modules-box cross-linking strip at the bottom.
+
+Add GPU compositing (transform: translateZ(0); backface-visibility: hidden;) to cards/sections and omit backdrop-filter on high-density grids (12+ cards or 300-row one-liner lists) to prevent scroll flicker.
 
 C. Adding a New Exam Mock Series or Test
 
