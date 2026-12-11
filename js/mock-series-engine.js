@@ -40,7 +40,12 @@
                 { testId: 'hprca-patwari-shifts-2026/patwari-hprca-2026-shift-2', title: 'HPRCA Patwari 2026 — Shift 2', qs: 120, mins: 90, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: true },
                 { testId: 'hprca-patwari-shifts-2026/patwari-hprca-2026-shift-3', title: 'HPRCA Patwari 2026 — Shift 3', qs: 120, mins: 90, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: false },
                 { testId: 'hprca-patwari-shifts-2026/patwari-hprca-2026-shift-4', title: 'HPRCA Patwari 2026 — Shift 4', qs: 120, mins: 90, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: false },
-                { testId: 'hprca-patwari-shifts-2026/patwari-hprca-2026-shift-5', title: 'HPRCA Patwari 2026 — Shift 5', qs: 120, mins: 90, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: false }
+                { testId: 'hprca-patwari-shifts-2026/patwari-hprca-2026-shift-5', title: 'HPRCA Patwari 2026 — Shift 5', qs: 120, mins: 90, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: false },
+                { testId: 'hprca-patwari-shifts-2026/patwari-hprca-2026-shift-6', title: 'HPRCA Patwari 2026 — Shift 6', qs: 120, mins: 90, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: false },
+                { testId: 'hprca-patwari-shifts-2026/patwari-hprca-2026-shift-7', title: 'HPRCA Patwari 2026 — Shift 7', qs: 120, mins: 90, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: false },
+                { testId: 'hprca-patwari-shifts-2026/patwari-hprca-2026-shift-8', title: 'HPRCA Patwari 2026 — Shift 8', qs: 120, mins: 90, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: false },
+                { testId: 'hprca-patwari-shifts-2026/patwari-hprca-2026-shift-9', title: 'HPRCA Patwari 2026 — Shift 9', qs: 120, mins: 90, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: false },
+                { testId: 'hprca-patwari-shifts-2026/patwari-hprca-2026-shift-10', title: 'HPRCA Patwari 2026 — Shift 10', qs: 120, mins: 90, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: false }
             ],
             pyps: [
                 { testId: 'hpgkdata.patwari-pyp-2019', title: 'HP Patwari 2019 Official Paper', qs: 100, mins: 120, pos: '+1', neg: '0', isFree: false },
