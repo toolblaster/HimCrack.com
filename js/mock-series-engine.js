@@ -45,7 +45,21 @@
                 { testId: 'hprca-patwari-shifts-2026/patwari-hprca-2026-shift-7', title: 'HPRCA Patwari 2026 — Shift 7', qs: 120, mins: 90, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: false },
                 { testId: 'hprca-patwari-shifts-2026/patwari-hprca-2026-shift-8', title: 'HPRCA Patwari 2026 — Shift 8', qs: 120, mins: 90, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: false },
                 { testId: 'hprca-patwari-shifts-2026/patwari-hprca-2026-shift-9', title: 'HPRCA Patwari 2026 — Shift 9', qs: 120, mins: 90, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: false },
-                { testId: 'hprca-patwari-shifts-2026/patwari-hprca-2026-shift-10', title: 'HPRCA Patwari 2026 — Shift 10', qs: 120, mins: 90, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: false }
+                { testId: 'hprca-patwari-shifts-2026/patwari-hprca-2026-shift-10', title: 'HPRCA Patwari 2026 — Shift 10', qs: 120, mins: 90, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: false },
+                { testId: 'hprca-patwari-shifts-2026/patwari-hprca-2026-shift-11', title: 'HPRCA Patwari 2026 — Shift 11', qs: 120, mins: 90, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: false },
+                { testId: 'hprca-patwari-shifts-2026/patwari-hprca-2026-shift-12', title: 'HPRCA Patwari 2026 — Shift 12', qs: 120, mins: 90, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: false },
+                { testId: 'hprca-patwari-shifts-2026/patwari-hprca-2026-shift-13', title: 'HPRCA Patwari 2026 — Shift 13', qs: 120, mins: 90, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: false },
+                { testId: 'hprca-patwari-shifts-2026/patwari-hprca-2026-shift-14', title: 'HPRCA Patwari 2026 — Shift 14', qs: 120, mins: 90, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: false },
+                { testId: 'hprca-patwari-shifts-2026/patwari-hprca-2026-shift-15', title: 'HPRCA Patwari 2026 — Shift 15', qs: 120, mins: 90, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: false },
+                { testId: 'hprca-patwari-shifts-2026/patwari-hprca-2026-shift-16', title: 'HPRCA Patwari 2026 — Shift 16', qs: 120, mins: 90, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: false },
+                { testId: 'hprca-patwari-shifts-2026/patwari-hprca-2026-shift-17', title: 'HPRCA Patwari 2026 — Shift 17', qs: 120, mins: 90, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: false },
+                { testId: 'hprca-patwari-shifts-2026/patwari-hprca-2026-shift-18', title: 'HPRCA Patwari 2026 — Shift 18', qs: 120, mins: 90, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: false },
+                { testId: 'hprca-patwari-shifts-2026/patwari-hprca-2026-shift-19', title: 'HPRCA Patwari 2026 — Shift 19', qs: 120, mins: 90, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: false },
+                { testId: 'hprca-patwari-shifts-2026/patwari-hprca-2026-shift-20', title: 'HPRCA Patwari 2026 — Shift 20', qs: 120, mins: 90, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: false },
+                { testId: 'hprca-patwari-shifts-2026/patwari-hprca-2026-shift-21', title: 'HPRCA Patwari 2026 — Shift 21', qs: 120, mins: 90, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: false },
+                { testId: 'hprca-patwari-shifts-2026/patwari-hprca-2026-shift-22', title: 'HPRCA Patwari 2026 — Shift 22', qs: 120, mins: 90, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: false },
+                { testId: 'hprca-patwari-shifts-2026/patwari-hprca-2026-shift-23', title: 'HPRCA Patwari 2026 — Shift 23', qs: 120, mins: 90, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: false },
+                { testId: 'hprca-patwari-shifts-2026/patwari-hprca-2026-shift-24', title: 'HPRCA Patwari 2026 — Shift 24', qs: 120, mins: 90, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: false }
             ],
             pyps: [
                 { testId: 'hpgkdata.patwari-pyp-2019', title: 'HP Patwari 2019 Official Paper', qs: 100, mins: 120, pos: '+1', neg: '0', isFree: false },
@@ -242,7 +256,7 @@
             .tc-left { display: flex; align-items: center; gap: 8px; flex: 1; }
             .tc-icon { width: 34px; height: 38px; background: var(--input-bg); color: var(--text-main); border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; font-size: 0.95rem; flex-shrink: 0; border: 1px solid var(--card-border); }
             .tc-info { display: flex; flex-direction: column; gap: 1px; }
-            .tc-info h3 { margin: 0; font-size: 0.94rem; color: var(--text-main); font-weight: 800; line-height: 1.2; }
+            .tc-info h3 { margin: 0; font-size: 14px !important; color: var(--text-main); font-weight: 800; line-height: 1.2; }
             .tc-meta { font-size: 0.64rem; color: var(--text-sec); font-weight: 600; display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
             .tc-badges { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; margin-top: 1px; }
             .tc-badge-common { display: inline-flex; align-items: center; justify-content: center; gap: 3px; font-size: 0.54rem; font-weight: 800; padding: 2px 5px; border-radius: 4px; border: 1px solid var(--card-border); letter-spacing: 0.2px; text-transform: uppercase; background: var(--input-bg); color: var(--text-sec); }
