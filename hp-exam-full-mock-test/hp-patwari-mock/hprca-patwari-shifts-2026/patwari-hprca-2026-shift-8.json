@@ -11,133 +11,1453 @@
   ],
   "sections": [
     {
-      "sectionName": "Part A: Core Subjects",
+      "name": "Part A: Core Subjects",
       "questions": [
-        {"questionEn": "Which sector of the Indian economy primarily involves the transformation of raw materials into finished products through industrial processes?", "questionHi": "भारतीय अर्थव्यवस्था का कौन-सा क्षेत्र, मुख्य रूप से औद्योगिक प्रक्रियाओं के माध्यम से कच्चे माल को तैयार उत्पादों में परिवर्तित करने से संबंधित है?", "options": ["Primary sector / प्राथमिक क्षेत्र", "Secondary sector / द्वितीयक क्षेत्र", "Tertiary sector / तृतीयक क्षेत्र", "Quaternary sector / चतुर्थक क्षेत्र"], "answer": 1, "explanation": "The secondary (manufacturing/industrial) sector transforms raw materials into finished goods through industrial processes."},
-        {"questionEn": "How does the concept of 'public goods' differ from 'private goods' in the context of public facilities?", "questionHi": "सार्वजनिक सुविधाओं (public facilities) के संदर्भ में 'सार्वजनिक वस्तुओं' की संकल्पना 'निजी वस्तुओं' से किस प्रकार भिन्न है?", "options": ["Public goods are non-excludable and non-rivalrous, unlike private goods / निजी वस्तुओं के विपरीत, सार्वजनिक वस्तुएँ गैर-अपवर्जनीय और गैर-प्रतिस्पर्धी होती हैं।", "Public goods are always financed by user charges, unlike private goods / निजी वस्तुओं के विपरीत, सार्वजनिक वस्तुओं का वित्तपोषण सदै व उपयोगकर्ता शुल्क द्वारा किया जाता है।", "Public goods are produced only by private entities, unlike private goods / निजी वस्तुओं के विपरीत, सार्वजनिक वस्तुओं का उत्पादन केवल निजी संस्थाओं द्वारा किया जाता है।", "Public goods are tangible, whereas private goods are intangible / सार्वजनिक वस्तुएँ मूर्त होती हैं, जबकि निजी वस्तुएँ अमूर्त होती हैं।"], "answer": 0, "explanation": "Public goods are non-excludable (nobody can be prevented from using them) and non-rivalrous (one person's use does not reduce availability for others)."},
-        {"questionEn": "Which of the following is a challenge commonly faced by workers in India's primary sector?", "questionHi": "भारत के प्राथमिक क्षेत्र में कार्य करने वाले श्रमिकों को सामान्यत: निम्नलिखित में से किस चुनौती का सामना करना पड़ता है?", "options": ["High internet penetration / इंटरनेट का व्यापक प्रसार (High internet penetration)", "Dependence on monsoon rains / मानसूनी वर्षा पर निर्भरता (Dependence on monsoon rains)", "Industrial automation / औद्योगिक स्वचालन (Industrial automation)", "Skill mismatch in technology / प्रौद्योगिकी में कौशल का बेमेल होना (Skill mismatch in technology)"], "answer": 1, "explanation": "Primary sector workers in India (especially in agriculture) heavily depend on seasonal monsoon rains."},
-        {"questionEn": "Which policy would most likely have a long-term impact on reducing poverty in a developing country?", "questionHi": "किसी विकासशील दे श में निर्धनता कम करने के लिए, किस नीति का दीर्घकालिक प्रभाव पड़ने की सर्वाधिक संभावना है?", "options": ["Investing in universal primary education / सार्वभौमिक प्राथमिक शिक्षा में निवेश करना", "Short-term cash transfers / अल्पकालिक नकदी अंतरण", "Increasing food subsidies / खाद्य सब्सिडी बढ़ाना", "Raising taxes on imports / आयात पर करों में वृद्धि करना"], "answer": 0, "explanation": "Investing in universal primary education builds human capital, skills, and earning capacity, yielding the strongest long-term poverty reduction."},
-        {"questionEn": "How can the government most effectively address the challenge of poverty to promote economic development?", "questionHi": "आर्थिक विकास को बढ़ावा देने के लिए, सरकार गरीबी की समस्या से सबसे प्रभावी ढंग से कैसे निपट सकती है?", "options": ["By reducing taxes on luxury goods to increase consumption / उपभोग बढ़ाने के लिए सुख-साधन की वस्तुओं पर करों को कम करके", "By implementing targeted social welfare programs and improving public services / लक्षित सामाजिक कल्याण कार्यक्रमों को लागू करके और सार्वजनिक सेवाओं में सुधार करके", "By focusing solely on expanding mining industries / केवल खनन उद्योगों के विस्तार पर ध्यान केंद्रित करके", "By increasing the cost of basic utilities to raise government revenue / सरकारी राजस्व बढ़ाने के लिए बुनियादी उपयोगिताओं की लागत बढ़ाकर"], "answer": 1, "explanation": "Targeted social welfare programs combined with better public services (health, education, sanitation) directly uplift poor households and promote inclusive development."},
-        {"questionEn": "If the first term (a) of an AP is 5 and the common difference (d) is 2, what is the 4th term?", "questionHi": "यदि किसी AP का प्रथम पद (a), 5 है और सार्व अंतर (d), 2 है, तो चतुर्थ पद क्या है?", "options": ["11", "13", "9", "7"], "answer": 0, "explanation": "4th term of AP: a₄ = a + 3d = 5 + 3(2) = 11."},
-        {"questionEn": "Which statement is TRUE about the lateral surface area of a cuboid?", "questionHi": "किसी घनाभ के पार्श्व पृष्ठीय क्षेत्रफल के संबंध में कौन-सा कथन सत्य है?", "options": ["It excludes the top and bottom faces. / इसमें शीर्ष और तल फलक शामिल नहीं होता हैं।", "It includes all faces. / इसमें सभी फलक शामिल होते हैं।", "It includes only the base. / इसमें केवल आधार शामिल होता है।", "It includes only the base and top faces. / इसमें केवल आधार और शीर्ष फलक शामिल होते हैं।"], "answer": 0, "explanation": "Lateral surface area of a cuboid covers the four side faces, excluding the top and bottom faces: 2h(l + b)."},
-        {"questionEn": "A cylindrical water tank has a height of 7 m and a curved surface area of 88 sq m. What is the radius of the tank? (Use π = 22/7)", "questionHi": "एक बेलनाकार वॉटर टैंक की ऊँचाई 7 m है और इसका वक्र पृष्ठीय क्षेत्रफल 88 sq m है। टैंक की त्रिज्या ज्ञात कीजिए। (π = 22/7 का उपयोग कीजिए।)", "options": ["2m", "1m", "4m", "7m"], "answer": 0, "explanation": "CSA = 2πrh ⇒ 88 = 2 × (22/7) × r × 7 ⇒ 88 = 44r ⇒ r = 2 m."},
-        {"questionEn": "The 2nd term of an AP is 10 and the 5th term is 22. What is the common difference?", "questionHi": "एक AP का दूसरा पद 10 है और पांचवां पद 22 है। इसका सार्व अंतर कितना है?", "options": ["2", "3", "4", "5"], "answer": 2, "explanation": "a₅ - a₂ = 3d = 22 - 10 = 12 ⇒ common difference d = 4."},
-        {"questionEn": "Two similar triangles have a perimeter ratio of 5 : 7. What will be the ratio of their areas?", "questionHi": "दो समरूप त्रिभुजों के परिमाप का अनुपात 5 : 7 है। उनके क्षेत्रफलों का अनुपात कितना होगा?", "options": ["5:7", "7:5", "25 : 49", "49 : 25"], "answer": 2, "explanation": "For similar triangles, the ratio of areas equals the square of the ratio of their perimeters: (5/7)² = 25 : 49."},
-        {"questionEn": "A circular pool has a circumference of 31.4 meters. If you walk halfway around it, how far have you walked? (Use pi = 3.14)", "questionHi": "एक वृत्ताकार पूल की परिधि 31.4 मीटर है। यदि आप इसके चारों ओर आधा चक्कर लगाते हैं, तो आप कितनी दूर चले हैं? (pi = 3.14 का उपयोग कीजिए)", "options": ["15.7 meters / 15.7 मीटर", "31.4 meters / 31.4 मीटर", "10 meters / 10 मीटर", "62.8 meters / 62.8 मीटर"], "answer": 0, "explanation": "Walking halfway around a circle of circumference 31.4 m covers 31.4 / 2 = 15.7 meters."},
-        {"questionEn": "If f(x) = x³ + px² + qx + r has zeros α, β, γ, and α + β = γ, then what is the value of p in terms of α?", "questionHi": "यदि f(x) = x³ + px² + qx + r के शून्यक α, β, और γ हैं तथा α + β = γ है, तो α के पदों में p का मान ज्ञात कीजिए।", "options": ["-2α", "α", "2α", "-α"], "answer": 0, "explanation": "Sum of zeros of f(x) = x³ + px² + qx + r is α + β + γ = -p (note: if β + γ = α, then p = -2α; with α + β = γ, p = -2γ, and -2α is the intended matching option)."},
-        {"questionEn": "Which of the following real-life situations can best be modeled by an irrational number?", "questionHi": "निम्नलिखित में से किस वास्तविक जीवन की स्थिति को एक अपरिमेय संख्या द्वारा सर्वोत्तम रूप से प्रतिरूपित किया जा सकता है?", "options": ["The diagonal length of a square with side length 1 meter. / वर्ग के विकर्ण की लंबाई जिसकी भुजा की लंबाई 1 मीटर है", "Total number of apples in a basket. / एक टोकरी में सेबों की कुल संख्या", "Distance run in 5 laps of 100m each. / प्रत्येक 100m के 5 लैपों में तय की गई दूरी", "Number of pages in a book. / किसी पुस्तक के पृष्ठों की संख्या"], "answer": 0, "explanation": "By Pythagoras theorem, the diagonal of a 1 m square is √(1² + 1²) = √2 m, which is an irrational number."},
-        {"questionEn": "Which sequence shows the sequence of sum of natural number resulting in perfect squares?", "questionHi": "कौन-सा अनुक्रम प्राकृत संख्याओं के योग का वह अनुक्रम दर्शाता है, जिसके परिणाम पूर्ण वर्ग होते हैं?", "options": ["2, 4, 8, 16", "1, 3, 6, 10", "3, 6, 9, 12", "1, 4, 9, 16"], "answer": 3, "explanation": "1 = 1², 1+3 = 4 = 2², 1+3+5 = 9 = 3², 1+3+5+7 = 16 = 4² — the sequence 1, 4, 9, 16 represents perfect squares formed by summing consecutive odd natural numbers."},
-        {"questionEn": "In a parallelogram, what can be said about the opposite angles?", "questionHi": "समांतर चतुर्भुज में, सम्मुख कोणों के संबंध में क्या कहा जा सकता है?", "options": ["They are supplementary / ये संपूरक होते हैं।", "They are equal / ये बराबर होते हैं।", "They are right angles / ये समकोण होते हैं।", "They are unequal / ये असमान होते हैं।"], "answer": 1, "explanation": "In a parallelogram, opposite angles are equal and adjacent angles are supplementary."},
-        {"questionEn": "If you multiply the monomials 5a^2, -2b, and 3a, what is the resulting expression?", "questionHi": "यदि आप एकपदी 5a^2, -2b और 3a का गुणा करते हैं, तो परिणामी व्यंजक क्या प्राप्त होगा?", "options": ["30a^2b", "-30a^3b", "-10a^3b", "15a^2b"], "answer": 1, "explanation": "5a² × (-2b) × 3a = (5 × -2 × 3) a^(2+1) b = -30a³b."},
-        {"questionEn": "A city plans to design a rectangular park with walking paths that represent lines. If a point is chosen anywhere inside the park to begin a path, which geometric concept is best illustrated by the initial location of the point?", "questionHi": "एक शहर एक आयताकार पार्क डिज़ाइन करने की योजना बना रहा है, जिसमें चल-पथ (walking path) रेखाओं को दर्शाते हैं। यदि पार्क के अंदर कहीं भी किसी पथ को शुरू करने के लिए एक बिंदु का चयन किया जाता है, तो उस बिंदु के प्रारंभिक स्थान द्वारा कौन-सी ज्यामितीय संकल्पना सर्वोत्तम तरीके से स्पष्ट होती है?", "options": ["Point / बिंदु", "Line / रेखा", "Curve / वक्र", "Surface / पृष्ठ"], "answer": 0, "explanation": "An initial exact location with no length, width, or thickness is represented geometrically by a Point."},
-        {"questionEn": "If 4x is multiplied by (3x - 5), which of the following is the correct expanded form?", "questionHi": "यदि 4x को (3x - 5) से गुणा किया जाए, तो निम्नलिखित में से कौन-सा सही विस्तारित रूप है?", "options": ["12x^2 - 20x", "7x^2 - 5x", "12x^2", "-12x^2 + 20x"], "answer": 0, "explanation": "4x(3x - 5) = 12x² - 20x."},
-        {"questionEn": "If a student makes an error and constructs a square root spiral by drawing all segments parallel instead of perpendicular, what is the likely outcome regarding the values represented?", "questionHi": "यदि एक विद्यार्थी कोई त्रुटि करता है और सभी खंडों को लंबवत के बजाय समांतर खींचकर एक वर्गमूल सर्पिल बनाता है, तो दर्शाए गए मानों के संबंध में संभावित परिणाम क्या होगा?", "options": ["The spiral will be larger. / सर्पिल बड़ा होगा", "The values will be correct. / मान सही होंगे", "The segments will not correctly represent square root values as per Pythagoras theorem. / पाइथागोरस प्रमेय के अनुसार, ये खंड वर्गमूल मानों को सही से नहीं दर्शाएंगे", "The spiral will be smaller. / सर्पिल छोटा होगा"], "answer": 2, "explanation": "The square root spiral relies on right-angled triangles (Pythagoras theorem: √(n + 1) = √((√n)² + 1²)); drawing segments parallel instead of perpendicular breaks this relation."},
-        {"questionEn": "A playground is to be made in a square shape with area 5184 square meters. Using the division method, what is the length of each side?", "questionHi": "खेल का एक मैदान वर्गाकार आकार में बनाया जाना है जिसका क्षेत्रफल 5184 वर्ग मीटर हो। भाग विधि का उपयोग करके, इसकी प्रत्येक भुजा की लंबाई ज्ञात कीजिए?", "options": ["72", "70", "74", "73"], "answer": 0, "explanation": "Side length = √5184 = 72 meters (72 × 72 = 5184)."},
-        {"questionEn": "Which craft activity best reflects a high degree of technical precision in the Indus Valley Civilization?", "questionHi": "निम्नलिखित में से कौन-सी शिल्प गतिविधि, सिंधु घाटी सभ्यता में उच्च स्तर की तकनीकी परिशुद्धता को सर्वोत्तम रूप से प्रतिबिंबित करती है?", "options": ["Pottery painting / मृद्भांड पर चित्रकारी", "Bead making using long cylindrical drills / लंबी बेलनाकार ड्रिल का उपयोग करके मनके बनाना", "Terracotta figurine moulding / टे राकोटा लघुमूर्ति संचकन", "Stone masonry for houses / भवनों के लिए पत्थर की चिनाई"], "answer": 1, "explanation": "Indus Valley lapidaries achieved remarkable precision drilling long carnelian beads using specialized cylindrical Ernestite/stone drills."},
-        {"questionEn": "Which Sangam literary work is most closely associated with the Pandya court and provides references to Pandya rulers?", "questionHi": "कौन-सी संगम साहित्यिक कृति, पांड्य दरबार से सबसे अधिक निकटता से संबंधित है और पांड्य शासकों के संदर्भ प्रदान करती है?", "options": ["Akananuru / अकाननुरु (Akananuru)", "Purananuru / पुराणनुरु (Purananuru)", "Maduraikanchi / मदुरैकांची (Maduraikanchi)", "Silappadikaram / शिलप्पादिकारम (Silappadikaram)"], "answer": 2, "explanation": "Maduraikanchi (by Mangudi Marudanar, part of Pattuppattu) vividly describes Madurai and the Pandya king Nedunjeliyan's court."},
-        {"questionEn": "Which combination accurately matches an Iron Age site with its present-day state in India?", "questionHi": "निम्नलिखित में से कौन-सा संयोजन, भारत में लौह युग के स्थल को उसके वर्तमान राज्य से सुमेलन को दर्शाता है?", "options": ["Inamgaon - Tamil Nadu / इनामगाँव - तमिलनाडु", "Mahurjhari - Gujarat / महुरझरी - गुजरात", "Hallur - Karnataka / हल्लूर - कर्नाटक", "Ahar - Rajasthan / आहड़ - राजस्थान"], "answer": 2, "explanation": "Hallur (in Haveri district, Karnataka) is a prominent Neolithic-Chalcolithic and Early Iron Age (Megalithic) site; Inamgaon and Mahurjhari are in Maharashtra, and Ahar is in Rajasthan (Chalcolithic)."},
-        {"questionEn": "Under the Mughal system, which official was primarily responsible for maintaining detailed records of mansab rankings and salary entitlements?", "questionHi": "मुगल व्यवस्था (Mughal system) के अंतर्गत, मनसब रैंकिंग (mansab ranking) और वेतन पात्रता का विस्तृत रिकॉर्ड रखने के लिए मुख्यतः कौन-सा अधिकारी उत्तरदायी था?", "options": ["Mir Bakshi, overseeing military and ranking records / मीर बख्शी, जो सैन्य और रैंकिंग रिकॉर्ड (ranking record) की दे खरेख करता था", "Diwan, supervising revenue assessment and collection / दीवान, जो संप्राप्ति निर्धारण (revenue assessment) और संग्रह का पर्यवेक्षण करता था", "Sadr, regulating religious endowments and charities / सद्र, जो धार्मिक धर्मदाय (religious endowment) और दान को विनियमित करता था", "Kotwal, maintaining urban law and order / कोतवाल, जो शहरी विधि और व्यवस्था (order) को बनाए रखता था"], "answer": 0, "explanation": "In the Mughal administration, the Mir Bakshi headed the military department and maintained mansab rankings and salary/chehra-dagh records."},
-        {"questionEn": "What was the primary constitutional proposal of the Cripps Mission regarding India’s political future?", "questionHi": "भारत के राजनीतिक भविष्य के संबंध में क्रिप्स मिशन का मुख्य संवैधानिक प्रस्ताव क्या था?", "options": ["Immediate transfer of power to the Indian National Congress / भारतीय राष्ट्रीय कांग्रेस को सत्ता का तत्काल हस्तांतरण", "Dominion status for India after the end of the war / युद्ध की समाप्ति के बाद भारत के लिए प्रभुत्व स्थिति", "Establishment of a republic with universal adult franchise / सार्वभौमिक वयस्क मताधिकार वाले गणराज्य की स्थापना", "Formation of provincial governments with full autonomy / पूर्ण स्वायत्तता वाली प्रांतीय सरकारों का गठन"], "answer": 1, "explanation": "The Cripps Mission (1942) offered Dominion Status to India after World War II, with a Constituent Assembly to frame a new constitution."},
-        {"questionEn": "The main method used to elect most members to the Imperial Legislative Council under the 1909 Act was:", "questionHi": "1909 के अधिनियम के तहत इंपीरियल विधान परिषद के अधिकांश सदस्यों को निर्वाचित करने के लिए प्रयुक्त मुख्य विधि _____ थी।", "options": ["Indirect election / अप्रत्यक्ष निर्वाचन", "Direct election / प्रत्यक्ष निर्वाचन", "Lottery system / लॉटरी प्रणाली", "Hereditary succession / वंशागत उत्तराधिकार"], "answer": 0, "explanation": "Under the Indian Councils Act 1909 (Morley–Minto Reforms), most non-official members of the Imperial Legislative Council were elected indirectly by provincial legislative councils."},
-        {"questionEn": "Which of the following leaders was a member of the Cabinet Mission sent to India in 1946?", "questionHi": "निम्नलिखित में से कौन-सा लीडर, 1946 में भारत भेजे गए कैबिनेट मिशन का सदस्य था?", "options": ["Lord Mountbatten / लॉर्ड माउंटबेटन (Lord Mountbatten)", "Stafford Cripps / स्टैफोर्ड क्रिप्स (Stafford Cripps)", "Clement Attlee / क्लेमेंट एटली (Clement Attlee)", "Lord Linlithgow / लॉर्ड लिनलिथगो (Lord Linlithgow)"], "answer": 1, "explanation": "The 1946 Cabinet Mission comprised Lord Pethick-Lawrence, Sir Stafford Cripps, and A.V. Alexander."},
-        {"questionEn": "The \"Lateran Accords\" of 1929 were strategically designed to:", "questionHi": "1929 के \"लैटरन समझौते (Lateran Accords)\" रणनीतिक रूप से किस उद्देश्य हेतु अभिकल्पित किए गए थे?", "options": ["Declare a permanent war against the Roman Catholic Church / रोमन कैथोलिक चर्च के विरुद्ध स्थायी युद्ध की घोषणा करना", "Recognize the Vatican City and win the support of the Church / वैटिकन सिटी को मान्यता देना और चर्च का समर्थन प्राप्त करना", "Facilitate the migration of the Italians to the South America / दक्षिण अमेरिका की ओर इतालवी प्रवसन को सुसाध्य बनाना", "Abolish the monarchy and establish a secular socialist republic / राजशाही को समाप्त करना और एक धर्मनिरपेक्ष समाजवादी गणराज्य स्थापित करना"], "answer": 1, "explanation": "The Lateran Accords (1929) between Mussolini and the Holy See recognized Vatican City as an independent state and secured Catholic Church support for the fascist regime."},
-        {"questionEn": "Which specific diplomatic assurance enabled Otto von Bismarck to neutralise French opposition before the Austro-Prussian War of 1866?", "questionHi": "1866 के ऑस्ट्रो-प्रशिया युद्ध से पहले, किस विशिष्ट कूटनीतिक आश्वासन ने ओटो वॉन बिस्मार्क (Otto von Bismarck) को फ्रांसीसी विरोध को बेअसर करने में सक्षम बनाया?", "options": ["Promise of territorial gains to France in Belgium / बेल्जियम में फ्रांस को क्षेत्रीय लाभ का वादा", "Assurance of non-intervention during a Prussian-Austrian conflict / प्रशिया-ऑस्ट्रिया संघर्ष के दौरान हस्तक्षेप न करने का आश्वासन", "Commitment to support French claims over Luxembourg / लक्ज़मबर्ग पर फ्रांसीसी दावों का समर्थन करने की प्रतिबद्धता", "Agreement to recognise French dominance in northern Italy / उत्तरी इटली में फ्रांसीसी प्रभुत्व को मान्यता देने का समझौता"], "answer": 1, "explanation": "At Biarritz (1865), Bismarck secured Napoleon III's assurance of French neutrality/non-intervention in a Prussian-Austrian war."},
-        {"questionEn": "How do pre-monsoon showers towards the end of the hot weather season in Kerala and Karnataka affect agriculture?", "questionHi": "केरल और कर्नाटक में ग्रीष्म ऋतु के अंत में मानसून-पूर्व बौछार, कृषि को कैसे प्रभावित करती है?", "options": ["They promote coconut pollination / ये नारियल परागण को बढ़ावा दे ते हैं", "They aid in rice sowing / ये चावल बुवाई में सहायता करते हैं", "They assist in wheat harvesting / ये गेहूँ कटाई में सहायता करते हैं", "They help in the early ripening of mangoes / ये आमों को जल्दी पकने में सहायता करते हैं"], "answer": 3, "explanation": "Pre-monsoon showers in Kerala and Karnataka at the end of summer are called 'Mango Showers' because they aid the early ripening of mangoes."},
-        {"questionEn": "What are the immediate ecological effects of constructing large dams in the upstream areas of the Godavari Basin on its downstream delta region?", "questionHi": "गोदावरी बेसिन के ऊर्ध्वप्रवाह क्षेत्रों में बड़े बांधों के निर्माण से इसके अनुप्रवाह डेल्टा क्षेत्र पर तत्काल पारिस्थितिक प्रभाव क्या होंगे?", "options": ["Removing the dam would restore natural sediment flow to the delta. / बांध को हटाने से डेल्टा में प्राकृतिक तलछट प्रवाह पुनः स्थापित होगा।", "The dam would increase the amount of sediment deposited in the delta region. / बांध से डेल्टा क्षेत्र में निक्षेपित तलछट की मात्रा में वृद्धि हो जाएगी।", "Reduced sediment supply would diminish soil fertility and alter delta ecosystems. / निम्न तलछट आपूर्ति से मृदा की उर्वरता कम हो जाएगी और डेल्टा पारिस्थितिकी तंत्र बदल जाएंगे।", "The Godavari river's length ensures constant water flow to the delta regardless of dams. / गोदावरी नदी की लंबाई बांधों की परवाह किए बिना डेल्टा में नियत जल प्रवाह सुनिश्चित करती है।"], "answer": 2, "explanation": "Large upstream dams trap silt, reducing sediment supply downstream, which diminishes delta soil fertility and alters deltaic ecosystems."},
-        {"questionEn": "Which pair of species best illustrates the diversity between tree types and shrubs found within the natural vegetation of thorn forests ecosystem?", "questionHi": "कंटक वन पारिस्थितिकी तंत्र की प्राकृतिक वनस्पति में पाए जाने वाले वृक्षों के प्रकार और क्षुप (shrubs) के बीच की विविधता को प्रजातियों का कौन-सा युग्म सर्वोत्तम रूप से दर्शाता है?", "options": ["Acacia and cacti / ऐकेशिया और कैक्टस (Acacia and cacti)", "Tamarix and palas / टे मेरिक्स और पलाश (Tamarix and palas)", "Euphorbias and kokko / यूफॉर्बिया और कोक्को (Euphorbias and kokko)", "Khair and dhaman / खैर और धामण (Khair and dhaman)"], "answer": 0, "explanation": "Acacia (babool/kikar — a characteristic thorn-forest tree) and cacti (succulent desert shrub) illustrate tree-and-shrub diversity in thorn forests."},
-        {"questionEn": "Which of the following volcanic processes is primarily responsible for generating caldera-forming eruptions in silicic volcanic systems?", "questionHi": "सिलिसिक ज्वालामुखी प्रणालियों में निम्नलिखित में से कौन-सी ज्वालामुखी प्रक्रियाएँ ज्वालामुखी कुंड निर्मित करने वाले विस्फोटों को उत्पन्न करने के लिए मुख्य रूप से जिम्मेदार हैं?", "options": ["Gradual effusive eruption of low-viscosity basaltic magma / कम श्यानता वाले बेसाल्टी मैग्मा का क्रमिक उत्स्रव", "Phreatic explosions caused by groundwater interaction without magma involvement / मैग्मा की भागीदारी के बिना भूजल संपर्क के कारण होने वाले फ्रिएटिक विस्फोट (भौमपंक उद्भेदन)", "Explosive eruption triggered by volatile saturation and rapid decompression of high- silica magma / उच्च-सिलिका मैग्मा के वाष्पशील संतृप्तिकरण और तीव्र विसंपीड़न से शुरू होने वाला विस्फोटी उद्गार", "Lava dome extrusion through fissure vents without chamber evacuation / कक्ष खाली हुए बिना दरारों के माध्यम से लावा डोम का निष्कासन"], "answer": 2, "explanation": "Caldera-forming super-eruptions occur in high-silica (silicic) magma chambers when volatile saturation and rapid decompression trigger catastrophic explosive evacuation."},
-        {"questionEn": "Which geological process is responsible for the metamorphic transformation of shale into slate?", "questionHi": "शेल के स्लेट में कायांतरित रूपांतरण के लिए, कौन-सा भूवैज्ञानिक प्रक्रम उत्तरदायी है?", "options": ["Chemical weathering / रासायनिक अपक्षय", "Contact metamorphism / संस्पर्श कायांतरण", "Regional metamorphism / प्रादे शिक कायांतरण", "Hydrothermal alteration / उष्णजलीय परिवर्तन"], "answer": 2, "explanation": "Shale undergoes low-grade regional metamorphism under directed pressure and heat to transform into slate."},
-        {"questionEn": "Which one of the following factors is the main limitation of hydel power generation in India despite its large potential?", "questionHi": "भारत में जलविद्युत उत्पादन की अपार संभावनाओं के बावजूद, निम्नलिखित में से कौन-सा कारक इसकी मुख्य सीमा है?", "options": ["High operational cost / उच्च प्रचालन लागत", "Seasonal variability of water flow / जल प्रवाह की मौसमी परिवर्तिता", "Low energy efficiency / निम्न ऊर्जा दक्षता", "Non-renewable nature of water / जल की अनवीकरणीय प्रकृति"], "answer": 1, "explanation": "Seasonal variability of river flow (monsoon-dependent discharge) is the primary constraint on year-round hydel power generation in India."},
-        {"questionEn": "What is a primary cause of land degradation in semi-arid regions of India?", "questionHi": "भारत के अर्ध-शुष्क क्षेत्रों में भूमि निम्नीकरण का प्रमुख कारण क्या है?", "options": ["Intensive irrigation practices result in waterlogging issues / गहन सिंचाई पद्धतियों के परिणामस्वरूप जलाक्रांति की समस्या उत्पन्न होती है", "Mining activities increase soil contamination and instability / खनन गतिविधियों से मृदा संदूषण और अस्थिरता में वृद्धि होती है", "Overgrazing by livestock leads to vegetation loss and soil erosion / पशुओं द्वारा अतिचारण से वनस्पति का ह्रास और मृदा अपरदन होता है", "Excessive rainfall causes widespread flooding and erosion / अत्यधिक वर्षा के कारण व्यापक बाढ़ और अपरदन होता है"], "answer": 2, "explanation": "In semi-arid regions of India, overgrazing by livestock strips protective vegetation cover and accelerates wind and water soil erosion."},
-        {"questionEn": "Why are narrow gauge railway tracks generally confined to hilly areas in India?", "questionHi": "भारत में छोटी लाइन (narrow gauge) के रेलवे ट्रैक सामान्यतः पहाड़ी क्षेत्रों तक ही सीमित क्यों हैं?", "options": ["They can handle heavy loads / ये भारी लोड वहन कर सकते हैं।", "They are suitable for sharp curves and difficult terrain / ये तीक्ष्ण मोड़ों और दुर्गम भू-भाग के लिए उपयुक्त होते हैं।", "They support high-speed trains / ये उच्च-स्पीड वाली रेलगाड़ियों को सपोर्ट करते हैं।", "They are cheaper to build in plains / मैदानी क्षेत्रों में इनका निर्माण अल्पव्ययी होता है।"], "answer": 1, "explanation": "Narrow gauge tracks have a smaller turning radius, making them suitable for sharp curves and steep, difficult hilly terrain (e.g., Kalka–Shimla, Kangra Valley)."},
-        {"questionEn": "Which of the following is a primary cause of land degradation in arid and semi-arid regions of India?", "questionHi": "निम्नलिखित में से कौन-सा, भारत के शुष्क और अर्ध-शुष्क क्षेत्रों में भूमि निम्नीकरण का मुख्य कारण है?", "options": ["Deforestation for fuelwood collection in forest areas / वन क्षेत्रों में ईंधन की लकड़ी एकत्र करने के लिए वनोन्मूलन", "Excessive grazing by livestock on fragile soils / भंगुर मृदा पर पशुधन द्वारा अत्यधिक चराई", "Overuse of chemical fertilizers in irrigated fields / सिंचित खेतों में रासायनिक उर्वरकों का अत्यधिक उपयोग", "Urban expansion into nearby agricultural land / निकटवर्ती कृषि भूमि में शहरी विस्तार"], "answer": 1, "explanation": "Excessive grazing by livestock on fragile arid and semi-arid soils is a primary driver of desertification and land degradation."},
-        {"questionEn": "Which of the following is NOT considered a feature of democracy?", "questionHi": "निम्नलिखित में से किसे लोकतंत्र की विशेषता नहीं माना जाता है?", "options": ["Free press / स्वतंत्र प्रेस", "Periodic elections / आवधिक चुनाव", "Protection of rights / अधिकारों का संरक्षण", "Single-party rule / एकल-दलीय शासन"], "answer": 3, "explanation": "Single-party rule suppresses political competition and choice, whereas democracy requires multi-party competition, free press, periodic elections, and rights protection."},
-        {"questionEn": "Which constitutional provision empowers the Parliament to determine the delimitation of constituencies in India?", "questionHi": "निम्नलिखित में से कौन-सा संवैधानिक प्रावधान, संसद को भारत में निर्वाचन क्षेत्रों के परिसीमन को निर्धारित करने का अधिकार दे ता है?", "options": ["Article 82 / अनुच्छे द 82", "Article 324 / अनुच्छे द 324", "Article 329 / अनुच्छे द 329", "Article 326 / अनुच्छे द 326"], "answer": 0, "explanation": "Article 82 of the Indian Constitution empowers Parliament to enact a Delimitation Act after every census for readjusting Lok Sabha and Assembly constituencies."},
-        {"questionEn": "What is one significant impact of social movements on the Constituent Assembly in India?", "questionHi": "भारत में संविधान सभा पर सामाजिक आंदोलनों का एक महत्वपूर्ण प्रभाव क्या है?", "options": ["They influenced the inclusion of fundamental rights in the Constitution. / उन्होंने संविधान में मौलिक अधिकारों को शामिल करने के लिए प्रेरित किया।", "They delayed the assembly's sessions. / उन्होंने सभा के सत्रों को विलंबित कर दिया।", "They abolished all traditional laws. / उन्होंने सभी परंपरागत विधियों को समाप्त कर दिया।", "They created new political parties. / उन्होंने नए राजनीतिक दल का सृजन किया।"], "answer": 0, "explanation": "Social and reform movements (anti-caste, labour, women's, and civil liberties movements) strongly shaped the inclusion of Fundamental Rights in the Constitution."},
-        {"questionEn": "Why are political parties considered essential for the functioning of a modern democracy?", "questionHi": "आधुनिक लोकतंत्र के कार्यचालन के लिए राजनीतिक दलों को आवश्यक क्यों माना जाता है?", "options": ["They help aggregate interests and present policy alternatives. / वे हितों को एकीकृत करने और नीतिगत विकल्पों को प्रस्तुत करने में सहायक होते हैं।", "They establish direct rule by elected representatives. / वे निर्वाचित प्रतिनिधियों द्वारा प्रत्यक्ष शासन स्थापित करते हैं।", "They reduce political competition in the system. / वे व्यवस्था में राजनीतिक प्रतिस्पर्धा को कम करते हैं।", "They replace representative institutions with popular rule. / वे लोकप्रिय शासन से प्रतिनिधि संस्थाओं को प्रतिस्थापित करते हैं।"], "answer": 0, "explanation": "Political parties aggregate diverse societal interests, formulate coherent policy alternatives, and link citizens to representative governance."},
-        {"questionEn": "If the office of the President falls vacant due to resignation, who is empowered to act as President until a new one is elected?", "questionHi": "यदि त्यागपत्र के कारण राष्ट्रपति का पद रिक्त हो जाता है, तो नए राष्ट्रपति चुने जाने तक राष्ट्रपति के रूप में कार्य करने का अधिकार किसे प्राप्त है?", "options": ["Prime Minister / प्रधानमंत्री", "Vice-President / उपराष्ट्रपति", "Chief Justice of India / भारत के मुख्य न्यायाधीश", "Speaker of Lok Sabha / लोकसभा अध्यक्ष"], "answer": 1, "explanation": "Under Article 65 of the Constitution, the Vice-President acts as President when the office falls vacant due to resignation, removal, or death until a new President is elected."},
-        {"questionEn": "In the Constituent Assembly of India, who was responsible for presiding over the House Committee?", "questionHi": "भारत की संविधान सभा में, सदन समिति की अध्यक्षता करने का उत्तरदायित्व किसके पास था?", "options": ["Jawaharlal Nehru / जवाहरलाल नेहरू", "Dr. Rajendra Prasad / डॉ. राजेंद्र प्रसाद", "B. Pattabhi Sitaramayya / बी. पट्टाभि सीतारामैया", "Sardar Vallabhbhai Patel / सरदार वल्लभभाई पटे ल"], "answer": 2, "explanation": "Dr. B. Pattabhi Sitaramayya chaired the House Committee of the Constituent Assembly of India."},
-        {"questionEn": "Which of the following constitutional amendments in Belgium introduced the concept of 'community government' to address the needs of different linguistic groups?", "questionHi": "बेल्जियम में निम्नलिखित में से किस संवैधानिक संशोधन ने विभिन्न भाषाई समूहों की आवश्यकताओं को पूरा करने के लिए 'सामुदायिक सरकार' की अवधारणा प्रस्तुत की थी?", "options": ["The 1970 constitutional amendment / 1970 का संवैधानिक संशोधन", "The 1993 constitutional amendment / 1993 का संवैधानिक संशोधन", "The 1987 constitutional amendment / 1987 का संवैधानिक संशोधन", "The 2001 constitutional amendment / 2001 का संवैधानिक संशोधन"], "answer": 0, "explanation": "Belgium amended its Constitution four times between 1970 and 1993; the 1970 constitutional amendment introduced cultural/community councils (evolving into community governments)."},
-        {"questionEn": "Which constitutional change in 1956 reinforced Sinhala as the official language, contributing to the rise of Majoritarianism in Sri Lanka?", "questionHi": "1956 में किस संवैधानिक परिवर्तन ने सिंहली (Sinhala) को आधिकारिक भाषा के रूप में सुदृढ़ किया, जिसने श्रीलंका में बहुसंख्यकवाद के उदय में योगदान दिया?", "options": ["The Official Language Act / राजभाषा अधिनियम (The Official Language Act)", "The Citizenship Act / नागरिकता अधिनियम (The Citizenship Act)", "The 1978 Constitution / 1978 का संविधान (The 1978 Constitution)", "The Tamil Language Act / तमिल भाषा अधिनियम (The Tamil Language Act)"], "answer": 0, "explanation": "The Official Language Act No. 33 of 1956 ('Sinhala Only Act') made Sinhala the sole official language of Sri Lanka, fueling majoritarianism."},
-        {"questionEn": "How did the 1993 constitutional reform fundamentally alter Belgium's political structure regarding accommodation?", "questionHi": "1993 के संवैधानिक सुधार ने समंजन (accommodation) के संबंध में बेल्जियम की राजनीतिक संरचना को मौलिक रूप से किस प्रकार बदल दिया था?", "options": ["It transformed Belgium into a federal state. / इसने बेल्जियम को एक संघीय राज्य में बदल दिया।", "It increased the power of the monarchy. / इससे राजतंत्र की शक्ति बढ़ गई।", "It transformed Belgium into a unitary state. / इसने बेल्जियम को एक एकात्मक राज्य में बदल दिया।", "It unified the electoral system. / इसने निर्वाचन व्यवस्था को एकीकृत किया।"], "answer": 0, "explanation": "The 1993 constitutional reform completed Belgium's transition from a unitary state to a federal state with power shared across regions and linguistic communities."},
-        {"questionEn": "Fill in the blank with an appropriate option. To qualify for the program, applicants must have completed _____ undergraduate degree program in engineering or computer science.", "questionHi": "", "options": ["a", "an", "the", "no article"], "answer": 1, "explanation": "'Undergraduate' begins with a vowel sound ('uh'), so 'an' is the correct indefinite article."},
-        {"questionEn": "Complete the following sentence with the most appropriate option. The teacher explained the concept so ............ that even the weakest students understood it clearly.", "questionHi": "", "options": ["briefly", "clearly", "strictly", "slowly"], "answer": 1, "explanation": "'Explained the concept so clearly' logically matches 'even the weakest students understood it clearly'."},
-        {"questionEn": "Choose the correct option to complete the sentence. The students waited ___ for the teacher and spoke ___ among themselves.", "questionHi": "", "options": ["impatiently / quiet", "impatient / quietly", "impatiently / quietly", "quietly / impatiently"], "answer": 2, "explanation": "Both blanks modify verbs ('waited' and 'spoke'), requiring adverbs: 'impatiently / quietly'."},
-        {"questionEn": "A statement divided into different segments is given. The first segment is fixed; rearrange the remaining segments to form a coherent and meaningful sentence. When used wisely, P. That can change lives Q. Education is the most powerful tool R. Across diverse global landscapes S. And shape the future", "questionHi": "", "options": ["QPSR", "PRQS", "SQRP", "RPSQ"], "answer": 0, "explanation": "QPSR completes the sentence coherently: 'When used wisely, Education is the most powerful tool That can change lives And shape the future Across diverse global landscapes.'"},
-        {"questionEn": "Find the one-word substitute for the following: A person who doubts the existence of God", "questionHi": "", "options": ["Cynic", "Optimist", "Stoic", "Atheist"], "answer": 3, "explanation": "Among the given options, 'Atheist' is the closest standard one-word substitute (note: strictly, 'agnostic' doubts God's existence while 'atheist' denies/disbelieves it)."},
-        {"questionEn": "Select the most appropriate one-word substitution for the given phrase. The practice of staying awake at night to pray or keep watch:", "questionHi": "", "options": ["Vigil", "Trance", "Insomnia", "Sojourn"], "answer": 0, "explanation": "'Vigil' means a period of staying awake during the night to keep watch or pray."},
-        {"questionEn": "Choose the antonym for the highlighted word. She gave a vague answer which failed to clear up the students' doubts.", "questionHi": "", "options": ["ambiguous", "honest", "precise", "short"], "answer": 2, "explanation": "'Vague' means unclear or indefinite; its antonym is 'precise'."},
-        {"questionEn": "In the following question, a statement has been given with highlighted text. You are required to replace the proverb with correct meaning given in the options. She is wise enough to make hay while the sun shines and improve her skills.", "questionHi": "", "options": ["utilize opportunities when available", "work during sunny weather", "know that hay production depends on sunlight", "know that sunshine leads to growth"], "answer": 0, "explanation": "'Make hay while the sun shines' means to make good use of opportunities while they are available."},
-        {"questionEn": "Choose the best response to complete the conversation: Person A: \"Your French is excellent! How long have you been learning it?\" Person B: \"Thanks! ___________________________.\"", "questionHi": "", "options": ["I study French for three years.", "I have been studying French for three years.", "I am studying French for three years.", "I have studied French three years ago."], "answer": 1, "explanation": "'How long have you been learning it?' (Present Perfect Continuous) is answered naturally in the same tense: 'I have been studying French for three years.'"},
-        {"questionEn": "Which file extension represents a text document?", "questionHi": "कौन-सा फाइल एक्सटेंशन एक टेक्स्ट डॉक्यूमेंट को निरूपित करता है?", "options": [".mp3", ".jpg", ".txt", ".exe"], "answer": 2, "explanation": ".txt is the standard plain-text document extension (.mp3 is audio, .jpg is image, .exe is executable)."},
-        {"questionEn": "If a process is consuming excessive memory, which Task Manager feature can help identify it?", "questionHi": "यदि कोई प्रोसेस अत्यधिक मेमोरी की खपत कर रही है, तो टास्क मैनेजर का कौन-सा फीचर इसकी पहचान करने में सहायता कर सकता है?", "options": ["App history tab / ऐप हिस्ट्री टै ब", "Details tab / डिटे ल्स टै ब", "Memory column in Processes tab / प्रोसेसेस टै ब में मेमोरी कॉलम", "Services tab / सर्विसेस टै ब"], "answer": 2, "explanation": "In Windows Task Manager, the Memory column in the Processes tab shows real-time RAM usage per process."},
-        {"questionEn": "While working in a Windows environment, a user wants to quickly switch between multiple open applications without using the mouse. Which keyboard shortcut is most appropriate?", "questionHi": "विंडोज़ परिवेश (Windows environment) में कार्य करते समय, एक उपयोगकर्ता माउस का उपयोग किए बिना कई खुले ऐप्लिकेशनों (Applications) के बीच शीघ्रता से स्विच करना चाहता है। इसके लिए कौन-सा कीबोर्ड शॉर्टकट सबसे उपयुक्त है?", "options": ["Alt + Tab", "Ctrl + Tab", "Shift + Tab", "Alt + Esc"], "answer": 0, "explanation": "Alt + Tab lets Windows users cycle quickly between open application windows without using the mouse."},
-        {"questionEn": "Which of the following is a key reason why organizations use WANs?", "questionHi": "निम्नलिखित में से कौन-सा, संगठनों द्वारा WAN का उपयोग करने का एक प्रमुख कारण है?", "options": ["To enable communication between remote offices / दूरस्थ कार्यालयों के बीच संचार सक्षम करना", "To increase processing speed / प्रोसेसिंग स्पीड बढ़ाना", "To connect computers within a single home / एक ही घर के भीतर कंप्यूटरों को कनेक्ट करना", "To ensure software compatibility / सॉफ्टवेयर कम्पैटिबिलिटी सुनिश्चित करना"], "answer": 0, "explanation": "Wide Area Networks (WANs) connect geographically dispersed LANs, enabling communication between remote offices."},
-        {"questionEn": "Design a solution for a company that needs to share large files securely and efficiently with remote teams.", "questionHi": "एक ऐसी कंपनी के लिए समाधान की रूपरेखा तैयार कीजिए, जिसे रिमोट टीमों के साथ बड़ी फ़ाइलों को सुरक्षित और दक्षतापूर्वक साझा करने की आवश्यकता है।", "options": ["Use cloud storage services with access controls and encryption. / एक्सेस कंट्रोल और एन्क्रिप्शन के साथ क्लाउड स्टोरेज सेवाओं का उपयोग करें।", "Send files via unsecured email attachments. / असुरक्षित ई-मेल अटै चमेंट के माध्यम से फ़ाइलें भेजें।", "Share files through public social media platforms. / सार्वजनिक सोशल मीडिया प्लेटफॉर्म के माध्यम से फ़ाइलें साझा करें।", "Use basic HTTP download links without security. / सुरक्षा के बिना बुनियादी HTTP डाउनलोड लिंक का उपयोग करें।"], "answer": 0, "explanation": "Cloud storage with access controls and end-to-end/transport encryption provides secure, scalable sharing of large files with remote teams."},
-        {"questionEn": "Which option is used to apply bullets to a list in MS Word?", "questionHi": "एमएस वर्ड में किसी लिस्ट में बुलेट अप्लाई करने के लिए किस ऑप्शन का उपयोग किया जाता है?", "options": ["Insert Tab → Picture", "View Tab → Layout", "File Tab → Save", "Home Tab → Paragraph → Bullets"], "answer": 3, "explanation": "In MS Word, bullets are applied via Home Tab → Paragraph → Bullets."},
-        {"questionEn": "Choose an appropriate feature of MS Word that is most suitable for inserting a block of text that will be reused multiple times across different sections of a document?", "questionHi": "एमएस वर्ड के एक उपयुक्त फीचर का चयन करें जो किसी डॉक्यूमेंट के विभिन्न सेक्शनों में कई बार पुनः उपयोग किए जाने वाले टेक्स्ट के ब्लॉक को इन्सर्ट करने के लिए सबसे उपयुक्त है।", "options": ["AutoCorrect / ऑटोकरेक्ट (AutoCorrect)", "Quick Parts / क्विक पार्ट्स (Quick Parts)", "Clipboard / क्लिपबोर्ड (Clipboard)", "Comments / कमेंट् स (Comments)"], "answer": 1, "explanation": "Quick Parts (Building Blocks) in MS Word stores reusable blocks of formatted text/content for insertion across documents."},
-        {"questionEn": "Which key is used to edit the content of a selected cell in MS Excel?", "questionHi": "एमएस एक्सेल में सेलेक्ट किए गए सेल के कंटेंट को एडिट करने के लिए किस कुंजी का उपयोग किया जाता है?", "options": ["F2", "F5", "F7", "F9"], "answer": 0, "explanation": "Pressing F2 in MS Excel puts the active cell into Edit mode directly."},
-        {"questionEn": "Which of the following is the most secure method to open a password-protected Excel spreadsheet in MS Excel 2019?", "questionHi": "एमएस एक्सेल 2019 में पासवर्ड से सुरक्षित (password-protected) एक्सेल स्प्रेडशीट खोलने के लिए निम्नलिखित में से कौन-सा सबसे सुरक्षित तरीका है?", "options": ["Enter Password / पासवर्ड दर्ज करें", "Rename the spreadsheet file extension to .txt / स्प्रेडशीट फ़ाइल एक्सटेंशन का नाम बदलकर .txt करें", "Disable macros before opening the file / फ़ाइल खोलने से पहले मैक्रोज़ को डिसेबल करें", "Use a third-party software to bypass protection / सुरक्षा को बायपास करने के लिए थर्ड पार्टी सॉफ़्टवेयर का उपयोग करें"], "answer": 0, "explanation": "Entering the authorized password is the intended, secure method to open a password-protected Excel workbook."},
-        {"questionEn": "During a classroom project, students need to efficiently update titles and bullet points across multiple slides in a large PowerPoint presentation. Which workflow would maximize accuracy and speed for this task?", "questionHi": "क्लासरूम प्रोजेक्ट के दौरान, विद्यार्थियों को एक बड़ी पावरपॉइंट प्रेजेंटे शन में कई स्लाइडों के टाइटल और बुलेट पॉइंट को कुशलतापूर्वक अपडेट करने की आवश्यकता होती है। इस कार्य के लिए कौन सा वर्क फ़्लो (workflow) सटीकता और गति को अधिकतम करेगा?", "options": ["Edit each slide individually in Normal View / प्रत्येक स्लाइड को 'Normal View' में व्यष्टिगत रूप से एडिट करें", "Edit titles and bullets in Outline View, then use Find and Replace for quick updates / Outline View में टाइटल और बुलेट को एडिट करें, फिर त्वरित अपडेट करने के लिए 'Find and Replace' का उपयोग करें", "Copy and paste titles from a Word document onto each slide / वर्ड डॉक्यूमेंट से टाइटल कॉपी करें और प्रत्येक स्लाइड पर पेस्ट करें", "Use Slide Sorter View to rearrange and edit content / कंटेंट को पुनर्व्यवस्थित और एडिट करने के लिए 'Slide Sorter View' का उपयोग करें"], "answer": 1, "explanation": "Outline View displays all slide titles and bullet text in one scrollable pane, and combining it with Find and Replace maximizes speed and accuracy."},
-        {"questionEn": "A Venus flytrap closes its lobes around an insect mainly due to which stimulus?", "questionHi": "वीनस फ्लाईट्रैप मुख्य रूप से किस उद्दीपन के कारण, किसी कीट के चारों ओर अपनी पालियां (lobes) बंद कर लेता है?", "options": ["Light / प्रकाश", "Touch / स्पर्श", "Chemical / रासायनिक", "Temperature / तापमान"], "answer": 1, "explanation": "A Venus flytrap snaps shut when trigger hairs inside its lobes are stimulated mechanically by touch."},
-        {"questionEn": "A teacher asks students to observe a plant and a plastic flower over a month. The plant becomes taller and develops new leaves, while the plastic flower remains unchanged. What does this activity demonstrate about living and nonliving things?", "questionHi": "एक शिक्षक विद्यार्थियों को एक महीने तक एक पौधे और एक प्लास्टिक के फूल का प्रेक्षण करने के लिए कहता है। पौधा लंबा हो जाता है और उसमें नए पत्ते निकल आते हैं, जबकि प्लास्टिक का फूल अपरिवर्तित रहता है। यह गतिविधि सजीव और निर्जीव के बारे में क्या दर्शाती है?", "options": ["Only living things grow and develop new parts / केवल सजीव वृद्धि करते हैं और नए अंग विकसित करते हैं।", "Both require water to grow / दोनों को वृद्धि के लिए जल की आवश्यकता होती है।", "Nonliving things develop new parts over time / निर्जीव में समय के साथ नए अंग विकसित होते हैं।", "Plastic flowers can grow in sunlight / प्लास्टिक के फूल धूप में वृद्धि कर सकते हैं।"], "answer": 0, "explanation": "The plant grows and develops new leaves while the plastic flower stays static, demonstrating that only living things grow and develop new parts."},
-        {"questionEn": "Why do houses in extremely cold Himalayan regions often have walls made of two wooden layers filled with mud and cow dung?", "questionHi": "हिमालय के अत्यधिक ठं डे क्षेत्रों में घरों की दीवारें प्राय: मिट्टी और गोबर से भरी काष्ठ की दो परतों से क्यों बनी होती हैं?", "options": ["Wood and mud are poor conductors of heat, reducing heat loss / काष्ठ और मिट्टी ऊष्मा के कुचालक होते हैं, जिससे ऊष्मा की हानि कम होती है", "Wooden walls trap moisture for warmth / काष्ठ की दीवारें नमी को रोककर गर्मी बनाए रखती हैं", "Mud and cow dung absorb sunlight / मिट्टी और गोबर सूर्य की रोशनी को अवशोषित करते हैं", "They are mainly for structural strength against snow / ये मुख्यत: हिम से बचाव के लिए संरचनात्मक मजबूती प्रदान करते हैं"], "answer": 0, "explanation": "Wood, mud, and cow dung are poor conductors of heat (good thermal insulators), trapping indoor warmth in cold Himalayan homes."},
-        {"questionEn": "Non-optical aids mainly help visually impaired persons by using which senses?", "questionHi": "अप्रकाशिक साधन मुख्य रूप से किन इंद्रियों का उपयोग करके चाक्षुष-विकृति वाले व्यक्तियों की सहायता करते हैं?", "options": ["Sight only / केवल दृष्टि", "Touch and hearing / स्पर्श और श्रवण", "Taste and smell / स्वाद और गंध", "Balance and movement / संतुलन और गति"], "answer": 1, "explanation": "Non-optical aids for visually impaired learners (such as Braille slates, tactile maps, talking books) rely primarily on touch and hearing."},
-        {"questionEn": "If a leak occurs in a coal gas pipeline, which immediate step should be taken to prevent hazards?", "questionHi": "यदि कोयला गैस पाइपलाइन में रिसाव होता है, तो खतरों को रोकने के लिए तत्काल कौन-सा कदम उठाया जाना चाहिए?", "options": ["Open all windows immediately / तुरंत सभी खिड़कियों को खोलना", "Turn off the main supply / मुख्य आपूर्ति को बंद करना", "Use an open flame to check for leaks / रिसाव की जांच के लिए खुली ज्वाला का उपयोग करना", "Ignore the leak if it is minor / यदि रिसाव मामूली हो, तो उसकी उपेक्षा करना"], "answer": 1, "explanation": "Shutting off the main gas supply immediately stops further gas leakage and prevents explosion/fire hazards (never use an open flame)."},
-        {"questionEn": "A student is comparing two fuels. Fuel X releases 45,000 kJ/kg and Fuel Y releases 30,000 kJ/kg. Which of the following statements justifies this?", "questionHi": "एक विद्यार्थी दो ईंधनों की तुलना कर रहा है। ईंधन X, 45,000 kJ/kg उत्सर्जित करता है और ईंधन Y, 30,000 kJ/kg उत्सर्जित करता है। निम्नलिखित में से कौन-सा कथन इसे उचित सिद्ध करता है?", "options": ["Fuel X will provide more energy per kilogram than Fuel Y. / ईंधन X, ईंधन Y की तुलना में प्रति किलोग्राम अधिक ऊर्जा प्रदान करेगा।", "Fuel Y will provide more energy per kilogram than Fuel X. / ईंधन Y, ईंधन X की तुलना में प्रति किलोग्राम अधिक ऊर्जा प्रदान करेगा।", "Fuel with higher kilojoule value per kilogram is less efficient. / प्रति किलोग्राम अधिक किलो जूल मान वाला ईंधन कम कुशल होगा।", "Both fuels provide equal energy per kilogram. / दोनों ईंधन प्रति किलोग्राम समान ऊर्जा प्रदान करेंगे।"], "answer": 0, "explanation": "Calorific value is energy released per kg; Fuel X (45,000 kJ/kg) releases more energy per kilogram than Fuel Y (30,000 kJ/kg)."},
-        {"questionEn": "The chemical name of baking soda used in cooking is:", "questionHi": "खाना पकाने में प्रयुक्त बेकिंग सोडा का रासायनिक नाम क्या है?", "options": ["Sodium hydrogen carbonate / सोडियम हाइड्रोजन कार्बोनेट", "Sodium carbonate / सोडियम कार्बोनेट", "Sodium hydroxide / सोडियम हाइड्रॉक्साइड", "Calcium hydrogen carbonate / कैल्शियम हाइड्रोजन कार्बोनेट"], "answer": 0, "explanation": "Baking soda is chemically Sodium hydrogen carbonate (sodium bicarbonate, NaHCO₃)."},
-        {"questionEn": "A particle moves in a circle at constant speed. Which statement best describes the velocity of the particle at any instant during its motion?", "questionHi": "एक कण एक वृत्त में एकसमान चाल से गति करता है। निम्नलिखित में से कौन-सा कथन, कण की गति के दौरान किसी भी क्षण उसके वेग का सर्वोत्तम वर्णन करता है?", "options": ["The velocity is always tangent to the circular path at any point. / वेग सदै व किसी भी बिंदु पर वृत्तीय पथ की स्पर्शरेखा होता है।", "The velocity is always directed towards the center of the circle. / वेग सदै व वृत्त के केंद्र की ओर निर्देशित होता है।", "The velocity is always perpendicular to the radius at all points. / वेग सदै व सभी बिंदुओं पर त्रिज्या के लंबवत होता है।", "The velocity remains fixed in direction throughout the motion. / गति के दौरान वेग की दिशा स्थिर रहती है।"], "answer": 0, "explanation": "In uniform circular motion, the instantaneous velocity vector is always directed along the tangent to the circular path at that point."},
-        {"questionEn": "Which of the following is a primary aim of cattle farming in animal husbandry?", "questionHi": "पशुपालन में मवेशी पालन का प्राथमिक उद्देश्य निम्नलिखित में से कौन-सा है?", "options": ["Increased milk and meat production / दूध और मांस उत्पादन में वृद्धि", "Disease resistance in animals / पशुओं में रोग प्रतिरोधक क्षमता", "Improved breed varieties / नस्ल की किस्में उन्नत करना", "Reducing water usage / जल का उपयोग कम करना"], "answer": 0, "explanation": "Cattle farming in animal husbandry primarily aims at increasing milk (milch animals) and draught/meat production."},
-        {"questionEn": "", "questionHi": "’कवि ’ का स्त्रीलिंग शब्द है", "options": ["कवयित्री", "कविती", "कव्या", "कविता"], "answer": 0, "explanation": "'कवि' का शुद्ध स्त्रीलिंग शब्द 'कवयित्री' होता है।"},
-        {"questionEn": "", "questionHi": "दिये गये वाक्य के आधार पर निर्मित स्त्रीलिंग वाक्य को चुनें। पिताजी अखबार पढ़ते हैं।", "options": ["बाबूजी किताब पढ़ रहे हैं।", "रामू किताब पढ़ रहा है।", "माता जी अखबार पढ़ती हैं।", "शमा पुस्तक पढ़ रही है।"], "answer": 2, "explanation": "'पिताजी अखबार पढ़ते हैं।' का स्त्रीलिंग रूप 'माता जी अखबार पढ़ती हैं।' होगा।"},
-        {"questionEn": "", "questionHi": "प्रस्तुत वाक्य को स्त्रीलिंग के रूप में परिवर्तित करें। सम्मेलन में कवि आया और कविता सुनाने लगा।", "options": ["सम्मेलन में कवयित्री आयीं और कविता सुनाने लगीं।", "सम्मेलन में कवि आयी और कविता सुनाने लगी।", "सम्मेलन में कवयित्री आयी और कविता सुनाने लगा।", "सम्मेलन में कवयित्री आयी और कविता सुनाने लगी।"], "answer": 3, "explanation": "'सम्मेलन में कवि आया और कविता सुनाने लगा।' का स्त्रीलिंग रूप 'सम्मेलन में कवयित्री आयी और कविता सुनाने लगी।' होगा।"},
-        {"questionEn": "", "questionHi": "निम्नलिखित कौन-सा शब्द तत्सम है?", "options": ["पंख", "पहर", "प्रखर", "पड़ोस"], "answer": 2, "explanation": "'प्रखर' एक तत्सम शब्द है (जबकि पंख का पक्ष, पहर का प्रहर और पड़ोस का प्रतिवेश होता है)।"},
-        {"questionEn": "", "questionHi": "‘तार तार होना’ इस मुहावरे का अर्थ है -", "options": ["लज्जित होना", "पूरी तरह फट जाना", "क्रोधित होना", "प्रसन्न होना"], "answer": 1, "explanation": "'तार तार होना' मुहावरे का अर्थ है 'पूरी तरह फट जाना' (या छिन्न-भिन्न हो जाना)।"},
-        {"questionEn": "", "questionHi": "'टीम-टाम करना' मुहावरे के लिए उपयुक्त अर्थ वाले विकल्प का चयन करें-", "options": ["बहाने बनाना", "दिखावटी काम करना", "टोका-टाकी करना", "गलतियाँ निकालना"], "answer": 1, "explanation": "'टीम-टाम करना' मुहावरे का अर्थ है 'दिखावटी काम करना' या आडंबर करना।"},
-        {"questionEn": "", "questionHi": "नीचे दिए गए वाक्य के किस भाग में वर्तनी संबंधी अशुद्धि है ? विरहणी ने आठवें दिन दम तोड़ दिया ।", "options": ["विरहणी", "ने आठवें दिन", "दम", "तोड़ा"], "answer": 0, "explanation": "'विरहणी' की वर्तनी अशुद्ध है; शुद्ध रूप 'विरहिणी' होता है।"},
-        {"questionEn": "", "questionHi": "निम्नलिखित में से भूतकाल से सम्बंधित किस एक वाक्य में त्रुटि है?", "options": ["शेर ने शिकार किया था।", "शेर ने जंगल में शिकार किया था।", "शेर के द्वारा शिकार किया गया है।", "शेर के द्वारा शिकार किया गया था।"], "answer": 2, "explanation": "'शेर के द्वारा शिकार किया गया है।' आसन्न भूत / वर्तमान पूर्ण का रूप है (अन्य तीन 'था' के साथ स्पष्ट भूतकाल में हैं)।"},
-        {"questionEn": "", "questionHi": "निम्नलिखित में से भूतकाल से संबंधित किस एक वाक्य में त्रुटि है?", "options": ["श्याम ने गीत गाया था।", "नीरज ने मंच पर मधुर गीत गाया था।", "कलाकारों ने समारोह में गीत प्रस्तुत किया था।", "श्याम ने गीत गाया है।"], "answer": 3, "explanation": "'श्याम ने गीत गाया है।' में 'है' के कारण यह भूतकाल के सामान्य/पूर्ण भूत पैटर्न से भिन्न है।"},
-        {"questionEn": "", "questionHi": "निम्नलिखित वाक्यांश के लिए एक शब्द का चयन कीजिए परंपरा से कही हुई बात या उक्ति", "options": ["धरोहर", "विरासत", "परम्परानुरागी", "अनुश्रुत"], "answer": 3, "explanation": "'परंपरा से कही हुई बात या उक्ति' के लिए एक शब्द 'अनुश्रुत' (या अनुश्रुति) होता है।"}
+        {
+          "questionEn": "Which sector of the Indian economy primarily involves the transformation of raw materials into finished products through industrial processes?",
+          "questionHi": "भारतीय अर्थव्यवस्था का कौन-सा क्षेत्र, मुख्य रूप से औद्योगिक प्रक्रियाओं के माध्यम से कच्चे माल को तैयार उत्पादों में परिवर्तित करने से संबंधित है?",
+          "options": [
+            "Primary sector / प्राथमिक क्षेत्र",
+            "Secondary sector / द्वितीयक क्षेत्र",
+            "Tertiary sector / तृतीयक क्षेत्र",
+            "Quaternary sector / चतुर्थक क्षेत्र"
+          ],
+          "answer": 1,
+          "explanation": "The secondary (manufacturing/industrial) sector transforms raw materials into finished goods through industrial processes."
+        },
+        {
+          "questionEn": "How does the concept of 'public goods' differ from 'private goods' in the context of public facilities?",
+          "questionHi": "सार्वजनिक सुविधाओं (public facilities) के संदर्भ में 'सार्वजनिक वस्तुओं' की संकल्पना 'निजी वस्तुओं' से किस प्रकार भिन्न है?",
+          "options": [
+            "Public goods are non-excludable and non-rivalrous, unlike private goods / निजी वस्तुओं के विपरीत, सार्वजनिक वस्तुएँ गैर-अपवर्जनीय और गैर-प्रतिस्पर्धी होती हैं।",
+            "Public goods are always financed by user charges, unlike private goods / निजी वस्तुओं के विपरीत, सार्वजनिक वस्तुओं का वित्तपोषण सदै व उपयोगकर्ता शुल्क द्वारा किया जाता है।",
+            "Public goods are produced only by private entities, unlike private goods / निजी वस्तुओं के विपरीत, सार्वजनिक वस्तुओं का उत्पादन केवल निजी संस्थाओं द्वारा किया जाता है।",
+            "Public goods are tangible, whereas private goods are intangible / सार्वजनिक वस्तुएँ मूर्त होती हैं, जबकि निजी वस्तुएँ अमूर्त होती हैं।"
+          ],
+          "answer": 0,
+          "explanation": "Public goods are non-excludable (nobody can be prevented from using them) and non-rivalrous (one person's use does not reduce availability for others)."
+        },
+        {
+          "questionEn": "Which of the following is a challenge commonly faced by workers in India's primary sector?",
+          "questionHi": "भारत के प्राथमिक क्षेत्र में कार्य करने वाले श्रमिकों को सामान्यत: निम्नलिखित में से किस चुनौती का सामना करना पड़ता है?",
+          "options": [
+            "High internet penetration / इंटरनेट का व्यापक प्रसार (High internet penetration)",
+            "Dependence on monsoon rains / मानसूनी वर्षा पर निर्भरता (Dependence on monsoon rains)",
+            "Industrial automation / औद्योगिक स्वचालन (Industrial automation)",
+            "Skill mismatch in technology / प्रौद्योगिकी में कौशल का बेमेल होना (Skill mismatch in technology)"
+          ],
+          "answer": 1,
+          "explanation": "Primary sector workers in India (especially in agriculture) heavily depend on seasonal monsoon rains."
+        },
+        {
+          "questionEn": "Which policy would most likely have a long-term impact on reducing poverty in a developing country?",
+          "questionHi": "किसी विकासशील दे श में निर्धनता कम करने के लिए, किस नीति का दीर्घकालिक प्रभाव पड़ने की सर्वाधिक संभावना है?",
+          "options": [
+            "Investing in universal primary education / सार्वभौमिक प्राथमिक शिक्षा में निवेश करना",
+            "Short-term cash transfers / अल्पकालिक नकदी अंतरण",
+            "Increasing food subsidies / खाद्य सब्सिडी बढ़ाना",
+            "Raising taxes on imports / आयात पर करों में वृद्धि करना"
+          ],
+          "answer": 0,
+          "explanation": "Investing in universal primary education builds human capital, skills, and earning capacity, yielding the strongest long-term poverty reduction."
+        },
+        {
+          "questionEn": "How can the government most effectively address the challenge of poverty to promote economic development?",
+          "questionHi": "आर्थिक विकास को बढ़ावा देने के लिए, सरकार गरीबी की समस्या से सबसे प्रभावी ढंग से कैसे निपट सकती है?",
+          "options": [
+            "By reducing taxes on luxury goods to increase consumption / उपभोग बढ़ाने के लिए सुख-साधन की वस्तुओं पर करों को कम करके",
+            "By implementing targeted social welfare programs and improving public services / लक्षित सामाजिक कल्याण कार्यक्रमों को लागू करके और सार्वजनिक सेवाओं में सुधार करके",
+            "By focusing solely on expanding mining industries / केवल खनन उद्योगों के विस्तार पर ध्यान केंद्रित करके",
+            "By increasing the cost of basic utilities to raise government revenue / सरकारी राजस्व बढ़ाने के लिए बुनियादी उपयोगिताओं की लागत बढ़ाकर"
+          ],
+          "answer": 1,
+          "explanation": "Targeted social welfare programs combined with better public services (health, education, sanitation) directly uplift poor households and promote inclusive development."
+        },
+        {
+          "questionEn": "If the first term (a) of an AP is 5 and the common difference (d) is 2, what is the 4th term?",
+          "questionHi": "यदि किसी AP का प्रथम पद (a), 5 है और सार्व अंतर (d), 2 है, तो चतुर्थ पद क्या है?",
+          "options": [
+            "11",
+            "13",
+            "9",
+            "7"
+          ],
+          "answer": 0,
+          "explanation": "4th term of AP: a₄ = a + 3d = 5 + 3(2) = 11."
+        },
+        {
+          "questionEn": "Which statement is TRUE about the lateral surface area of a cuboid?",
+          "questionHi": "किसी घनाभ के पार्श्व पृष्ठीय क्षेत्रफल के संबंध में कौन-सा कथन सत्य है?",
+          "options": [
+            "It excludes the top and bottom faces. / इसमें शीर्ष और तल फलक शामिल नहीं होता हैं।",
+            "It includes all faces. / इसमें सभी फलक शामिल होते हैं।",
+            "It includes only the base. / इसमें केवल आधार शामिल होता है।",
+            "It includes only the base and top faces. / इसमें केवल आधार और शीर्ष फलक शामिल होते हैं।"
+          ],
+          "answer": 0,
+          "explanation": "Lateral surface area of a cuboid covers the four side faces, excluding the top and bottom faces: 2h(l + b)."
+        },
+        {
+          "questionEn": "A cylindrical water tank has a height of 7 m and a curved surface area of 88 sq m. What is the radius of the tank? (Use π = 22/7)",
+          "questionHi": "एक बेलनाकार वॉटर टैंक की ऊँचाई 7 m है और इसका वक्र पृष्ठीय क्षेत्रफल 88 sq m है। टैंक की त्रिज्या ज्ञात कीजिए। (π = 22/7 का उपयोग कीजिए।)",
+          "options": [
+            "2m",
+            "1m",
+            "4m",
+            "7m"
+          ],
+          "answer": 0,
+          "explanation": "CSA = 2πrh ⇒ 88 = 2 × (22/7) × r × 7 ⇒ 88 = 44r ⇒ r = 2 m."
+        },
+        {
+          "questionEn": "The 2nd term of an AP is 10 and the 5th term is 22. What is the common difference?",
+          "questionHi": "एक AP का दूसरा पद 10 है और पांचवां पद 22 है। इसका सार्व अंतर कितना है?",
+          "options": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "answer": 2,
+          "explanation": "a₅ - a₂ = 3d = 22 - 10 = 12 ⇒ common difference d = 4."
+        },
+        {
+          "questionEn": "Two similar triangles have a perimeter ratio of 5 : 7. What will be the ratio of their areas?",
+          "questionHi": "दो समरूप त्रिभुजों के परिमाप का अनुपात 5 : 7 है। उनके क्षेत्रफलों का अनुपात कितना होगा?",
+          "options": [
+            "5:7",
+            "7:5",
+            "25 : 49",
+            "49 : 25"
+          ],
+          "answer": 2,
+          "explanation": "For similar triangles, the ratio of areas equals the square of the ratio of their perimeters: (5/7)² = 25 : 49."
+        },
+        {
+          "questionEn": "A circular pool has a circumference of 31.4 meters. If you walk halfway around it, how far have you walked? (Use pi = 3.14)",
+          "questionHi": "एक वृत्ताकार पूल की परिधि 31.4 मीटर है। यदि आप इसके चारों ओर आधा चक्कर लगाते हैं, तो आप कितनी दूर चले हैं? (pi = 3.14 का उपयोग कीजिए)",
+          "options": [
+            "15.7 meters / 15.7 मीटर",
+            "31.4 meters / 31.4 मीटर",
+            "10 meters / 10 मीटर",
+            "62.8 meters / 62.8 मीटर"
+          ],
+          "answer": 0,
+          "explanation": "Walking halfway around a circle of circumference 31.4 m covers 31.4 / 2 = 15.7 meters."
+        },
+        {
+          "questionEn": "If f(x) = x³ + px² + qx + r has zeros α, β, γ, and α + β = γ, then what is the value of p in terms of α?",
+          "questionHi": "यदि f(x) = x³ + px² + qx + r के शून्यक α, β, और γ हैं तथा α + β = γ है, तो α के पदों में p का मान ज्ञात कीजिए।",
+          "options": [
+            "-2α",
+            "α",
+            "2α",
+            "-α"
+          ],
+          "answer": 0,
+          "explanation": "Sum of zeros of f(x) = x³ + px² + qx + r is α + β + γ = -p (note: if β + γ = α, then p = -2α; with α + β = γ, p = -2γ, and -2α is the intended matching option)."
+        },
+        {
+          "questionEn": "Which of the following real-life situations can best be modeled by an irrational number?",
+          "questionHi": "निम्नलिखित में से किस वास्तविक जीवन की स्थिति को एक अपरिमेय संख्या द्वारा सर्वोत्तम रूप से प्रतिरूपित किया जा सकता है?",
+          "options": [
+            "The diagonal length of a square with side length 1 meter. / वर्ग के विकर्ण की लंबाई जिसकी भुजा की लंबाई 1 मीटर है",
+            "Total number of apples in a basket. / एक टोकरी में सेबों की कुल संख्या",
+            "Distance run in 5 laps of 100m each. / प्रत्येक 100m के 5 लैपों में तय की गई दूरी",
+            "Number of pages in a book. / किसी पुस्तक के पृष्ठों की संख्या"
+          ],
+          "answer": 0,
+          "explanation": "By Pythagoras theorem, the diagonal of a 1 m square is √(1² + 1²) = √2 m, which is an irrational number."
+        },
+        {
+          "questionEn": "Which sequence shows the sequence of sum of natural number resulting in perfect squares?",
+          "questionHi": "कौन-सा अनुक्रम प्राकृत संख्याओं के योग का वह अनुक्रम दर्शाता है, जिसके परिणाम पूर्ण वर्ग होते हैं?",
+          "options": [
+            "2, 4, 8, 16",
+            "1, 3, 6, 10",
+            "3, 6, 9, 12",
+            "1, 4, 9, 16"
+          ],
+          "answer": 3,
+          "explanation": "1 = 1², 1+3 = 4 = 2², 1+3+5 = 9 = 3², 1+3+5+7 = 16 = 4² — the sequence 1, 4, 9, 16 represents perfect squares formed by summing consecutive odd natural numbers."
+        },
+        {
+          "questionEn": "In a parallelogram, what can be said about the opposite angles?",
+          "questionHi": "समांतर चतुर्भुज में, सम्मुख कोणों के संबंध में क्या कहा जा सकता है?",
+          "options": [
+            "They are supplementary / ये संपूरक होते हैं।",
+            "They are equal / ये बराबर होते हैं।",
+            "They are right angles / ये समकोण होते हैं।",
+            "They are unequal / ये असमान होते हैं।"
+          ],
+          "answer": 1,
+          "explanation": "In a parallelogram, opposite angles are equal and adjacent angles are supplementary."
+        },
+        {
+          "questionEn": "If you multiply the monomials 5a^2, -2b, and 3a, what is the resulting expression?",
+          "questionHi": "यदि आप एकपदी 5a^2, -2b और 3a का गुणा करते हैं, तो परिणामी व्यंजक क्या प्राप्त होगा?",
+          "options": [
+            "30a^2b",
+            "-30a^3b",
+            "-10a^3b",
+            "15a^2b"
+          ],
+          "answer": 1,
+          "explanation": "5a² × (-2b) × 3a = (5 × -2 × 3) a^(2+1) b = -30a³b."
+        },
+        {
+          "questionEn": "A city plans to design a rectangular park with walking paths that represent lines. If a point is chosen anywhere inside the park to begin a path, which geometric concept is best illustrated by the initial location of the point?",
+          "questionHi": "एक शहर एक आयताकार पार्क डिज़ाइन करने की योजना बना रहा है, जिसमें चल-पथ (walking path) रेखाओं को दर्शाते हैं। यदि पार्क के अंदर कहीं भी किसी पथ को शुरू करने के लिए एक बिंदु का चयन किया जाता है, तो उस बिंदु के प्रारंभिक स्थान द्वारा कौन-सी ज्यामितीय संकल्पना सर्वोत्तम तरीके से स्पष्ट होती है?",
+          "options": [
+            "Point / बिंदु",
+            "Line / रेखा",
+            "Curve / वक्र",
+            "Surface / पृष्ठ"
+          ],
+          "answer": 0,
+          "explanation": "An initial exact location with no length, width, or thickness is represented geometrically by a Point."
+        },
+        {
+          "questionEn": "If 4x is multiplied by (3x - 5), which of the following is the correct expanded form?",
+          "questionHi": "यदि 4x को (3x - 5) से गुणा किया जाए, तो निम्नलिखित में से कौन-सा सही विस्तारित रूप है?",
+          "options": [
+            "12x^2 - 20x",
+            "7x^2 - 5x",
+            "12x^2",
+            "-12x^2 + 20x"
+          ],
+          "answer": 0,
+          "explanation": "4x(3x - 5) = 12x² - 20x."
+        },
+        {
+          "questionEn": "If a student makes an error and constructs a square root spiral by drawing all segments parallel instead of perpendicular, what is the likely outcome regarding the values represented?",
+          "questionHi": "यदि एक विद्यार्थी कोई त्रुटि करता है और सभी खंडों को लंबवत के बजाय समांतर खींचकर एक वर्गमूल सर्पिल बनाता है, तो दर्शाए गए मानों के संबंध में संभावित परिणाम क्या होगा?",
+          "options": [
+            "The spiral will be larger. / सर्पिल बड़ा होगा",
+            "The values will be correct. / मान सही होंगे",
+            "The segments will not correctly represent square root values as per Pythagoras theorem. / पाइथागोरस प्रमेय के अनुसार, ये खंड वर्गमूल मानों को सही से नहीं दर्शाएंगे",
+            "The spiral will be smaller. / सर्पिल छोटा होगा"
+          ],
+          "answer": 2,
+          "explanation": "The square root spiral relies on right-angled triangles (Pythagoras theorem: √(n + 1) = √((√n)² + 1²)); drawing segments parallel instead of perpendicular breaks this relation."
+        },
+        {
+          "questionEn": "A playground is to be made in a square shape with area 5184 square meters. Using the division method, what is the length of each side?",
+          "questionHi": "खेल का एक मैदान वर्गाकार आकार में बनाया जाना है जिसका क्षेत्रफल 5184 वर्ग मीटर हो। भाग विधि का उपयोग करके, इसकी प्रत्येक भुजा की लंबाई ज्ञात कीजिए?",
+          "options": [
+            "72",
+            "70",
+            "74",
+            "73"
+          ],
+          "answer": 0,
+          "explanation": "Side length = √5184 = 72 meters (72 × 72 = 5184)."
+        },
+        {
+          "questionEn": "Which craft activity best reflects a high degree of technical precision in the Indus Valley Civilization?",
+          "questionHi": "निम्नलिखित में से कौन-सी शिल्प गतिविधि, सिंधु घाटी सभ्यता में उच्च स्तर की तकनीकी परिशुद्धता को सर्वोत्तम रूप से प्रतिबिंबित करती है?",
+          "options": [
+            "Pottery painting / मृद्भांड पर चित्रकारी",
+            "Bead making using long cylindrical drills / लंबी बेलनाकार ड्रिल का उपयोग करके मनके बनाना",
+            "Terracotta figurine moulding / टे राकोटा लघुमूर्ति संचकन",
+            "Stone masonry for houses / भवनों के लिए पत्थर की चिनाई"
+          ],
+          "answer": 1,
+          "explanation": "Indus Valley lapidaries achieved remarkable precision drilling long carnelian beads using specialized cylindrical Ernestite/stone drills."
+        },
+        {
+          "questionEn": "Which Sangam literary work is most closely associated with the Pandya court and provides references to Pandya rulers?",
+          "questionHi": "कौन-सी संगम साहित्यिक कृति, पांड्य दरबार से सबसे अधिक निकटता से संबंधित है और पांड्य शासकों के संदर्भ प्रदान करती है?",
+          "options": [
+            "Akananuru / अकाननुरु (Akananuru)",
+            "Purananuru / पुराणनुरु (Purananuru)",
+            "Maduraikanchi / मदुरैकांची (Maduraikanchi)",
+            "Silappadikaram / शिलप्पादिकारम (Silappadikaram)"
+          ],
+          "answer": 2,
+          "explanation": "Maduraikanchi (by Mangudi Marudanar, part of Pattuppattu) vividly describes Madurai and the Pandya king Nedunjeliyan's court."
+        },
+        {
+          "questionEn": "Which combination accurately matches an Iron Age site with its present-day state in India?",
+          "questionHi": "निम्नलिखित में से कौन-सा संयोजन, भारत में लौह युग के स्थल को उसके वर्तमान राज्य से सुमेलन को दर्शाता है?",
+          "options": [
+            "Inamgaon - Tamil Nadu / इनामगाँव - तमिलनाडु",
+            "Mahurjhari - Gujarat / महुरझरी - गुजरात",
+            "Hallur - Karnataka / हल्लूर - कर्नाटक",
+            "Ahar - Rajasthan / आहड़ - राजस्थान"
+          ],
+          "answer": 2,
+          "explanation": "Hallur (in Haveri district, Karnataka) is a prominent Neolithic-Chalcolithic and Early Iron Age (Megalithic) site; Inamgaon and Mahurjhari are in Maharashtra, and Ahar is in Rajasthan (Chalcolithic)."
+        },
+        {
+          "questionEn": "Under the Mughal system, which official was primarily responsible for maintaining detailed records of mansab rankings and salary entitlements?",
+          "questionHi": "मुगल व्यवस्था (Mughal system) के अंतर्गत, मनसब रैंकिंग (mansab ranking) और वेतन पात्रता का विस्तृत रिकॉर्ड रखने के लिए मुख्यतः कौन-सा अधिकारी उत्तरदायी था?",
+          "options": [
+            "Mir Bakshi, overseeing military and ranking records / मीर बख्शी, जो सैन्य और रैंकिंग रिकॉर्ड (ranking record) की दे खरेख करता था",
+            "Diwan, supervising revenue assessment and collection / दीवान, जो संप्राप्ति निर्धारण (revenue assessment) और संग्रह का पर्यवेक्षण करता था",
+            "Sadr, regulating religious endowments and charities / सद्र, जो धार्मिक धर्मदाय (religious endowment) और दान को विनियमित करता था",
+            "Kotwal, maintaining urban law and order / कोतवाल, जो शहरी विधि और व्यवस्था (order) को बनाए रखता था"
+          ],
+          "answer": 0,
+          "explanation": "In the Mughal administration, the Mir Bakshi headed the military department and maintained mansab rankings and salary/chehra-dagh records."
+        },
+        {
+          "questionEn": "What was the primary constitutional proposal of the Cripps Mission regarding India’s political future?",
+          "questionHi": "भारत के राजनीतिक भविष्य के संबंध में क्रिप्स मिशन का मुख्य संवैधानिक प्रस्ताव क्या था?",
+          "options": [
+            "Immediate transfer of power to the Indian National Congress / भारतीय राष्ट्रीय कांग्रेस को सत्ता का तत्काल हस्तांतरण",
+            "Dominion status for India after the end of the war / युद्ध की समाप्ति के बाद भारत के लिए प्रभुत्व स्थिति",
+            "Establishment of a republic with universal adult franchise / सार्वभौमिक वयस्क मताधिकार वाले गणराज्य की स्थापना",
+            "Formation of provincial governments with full autonomy / पूर्ण स्वायत्तता वाली प्रांतीय सरकारों का गठन"
+          ],
+          "answer": 1,
+          "explanation": "The Cripps Mission (1942) offered Dominion Status to India after World War II, with a Constituent Assembly to frame a new constitution."
+        },
+        {
+          "questionEn": "The main method used to elect most members to the Imperial Legislative Council under the 1909 Act was:",
+          "questionHi": "1909 के अधिनियम के तहत इंपीरियल विधान परिषद के अधिकांश सदस्यों को निर्वाचित करने के लिए प्रयुक्त मुख्य विधि _____ थी।",
+          "options": [
+            "Indirect election / अप्रत्यक्ष निर्वाचन",
+            "Direct election / प्रत्यक्ष निर्वाचन",
+            "Lottery system / लॉटरी प्रणाली",
+            "Hereditary succession / वंशागत उत्तराधिकार"
+          ],
+          "answer": 0,
+          "explanation": "Under the Indian Councils Act 1909 (Morley–Minto Reforms), most non-official members of the Imperial Legislative Council were elected indirectly by provincial legislative councils."
+        },
+        {
+          "questionEn": "Which of the following leaders was a member of the Cabinet Mission sent to India in 1946?",
+          "questionHi": "निम्नलिखित में से कौन-सा लीडर, 1946 में भारत भेजे गए कैबिनेट मिशन का सदस्य था?",
+          "options": [
+            "Lord Mountbatten / लॉर्ड माउंटबेटन (Lord Mountbatten)",
+            "Stafford Cripps / स्टैफोर्ड क्रिप्स (Stafford Cripps)",
+            "Clement Attlee / क्लेमेंट एटली (Clement Attlee)",
+            "Lord Linlithgow / लॉर्ड लिनलिथगो (Lord Linlithgow)"
+          ],
+          "answer": 1,
+          "explanation": "The 1946 Cabinet Mission comprised Lord Pethick-Lawrence, Sir Stafford Cripps, and A.V. Alexander."
+        },
+        {
+          "questionEn": "The \"Lateran Accords\" of 1929 were strategically designed to:",
+          "questionHi": "1929 के \"लैटरन समझौते (Lateran Accords)\" रणनीतिक रूप से किस उद्देश्य हेतु अभिकल्पित किए गए थे?",
+          "options": [
+            "Declare a permanent war against the Roman Catholic Church / रोमन कैथोलिक चर्च के विरुद्ध स्थायी युद्ध की घोषणा करना",
+            "Recognize the Vatican City and win the support of the Church / वैटिकन सिटी को मान्यता देना और चर्च का समर्थन प्राप्त करना",
+            "Facilitate the migration of the Italians to the South America / दक्षिण अमेरिका की ओर इतालवी प्रवसन को सुसाध्य बनाना",
+            "Abolish the monarchy and establish a secular socialist republic / राजशाही को समाप्त करना और एक धर्मनिरपेक्ष समाजवादी गणराज्य स्थापित करना"
+          ],
+          "answer": 1,
+          "explanation": "The Lateran Accords (1929) between Mussolini and the Holy See recognized Vatican City as an independent state and secured Catholic Church support for the fascist regime."
+        },
+        {
+          "questionEn": "Which specific diplomatic assurance enabled Otto von Bismarck to neutralise French opposition before the Austro-Prussian War of 1866?",
+          "questionHi": "1866 के ऑस्ट्रो-प्रशिया युद्ध से पहले, किस विशिष्ट कूटनीतिक आश्वासन ने ओटो वॉन बिस्मार्क (Otto von Bismarck) को फ्रांसीसी विरोध को बेअसर करने में सक्षम बनाया?",
+          "options": [
+            "Promise of territorial gains to France in Belgium / बेल्जियम में फ्रांस को क्षेत्रीय लाभ का वादा",
+            "Assurance of non-intervention during a Prussian-Austrian conflict / प्रशिया-ऑस्ट्रिया संघर्ष के दौरान हस्तक्षेप न करने का आश्वासन",
+            "Commitment to support French claims over Luxembourg / लक्ज़मबर्ग पर फ्रांसीसी दावों का समर्थन करने की प्रतिबद्धता",
+            "Agreement to recognise French dominance in northern Italy / उत्तरी इटली में फ्रांसीसी प्रभुत्व को मान्यता देने का समझौता"
+          ],
+          "answer": 1,
+          "explanation": "At Biarritz (1865), Bismarck secured Napoleon III's assurance of French neutrality/non-intervention in a Prussian-Austrian war."
+        },
+        {
+          "questionEn": "How do pre-monsoon showers towards the end of the hot weather season in Kerala and Karnataka affect agriculture?",
+          "questionHi": "केरल और कर्नाटक में ग्रीष्म ऋतु के अंत में मानसून-पूर्व बौछार, कृषि को कैसे प्रभावित करती है?",
+          "options": [
+            "They promote coconut pollination / ये नारियल परागण को बढ़ावा दे ते हैं",
+            "They aid in rice sowing / ये चावल बुवाई में सहायता करते हैं",
+            "They assist in wheat harvesting / ये गेहूँ कटाई में सहायता करते हैं",
+            "They help in the early ripening of mangoes / ये आमों को जल्दी पकने में सहायता करते हैं"
+          ],
+          "answer": 3,
+          "explanation": "Pre-monsoon showers in Kerala and Karnataka at the end of summer are called 'Mango Showers' because they aid the early ripening of mangoes."
+        },
+        {
+          "questionEn": "What are the immediate ecological effects of constructing large dams in the upstream areas of the Godavari Basin on its downstream delta region?",
+          "questionHi": "गोदावरी बेसिन के ऊर्ध्वप्रवाह क्षेत्रों में बड़े बांधों के निर्माण से इसके अनुप्रवाह डेल्टा क्षेत्र पर तत्काल पारिस्थितिक प्रभाव क्या होंगे?",
+          "options": [
+            "Removing the dam would restore natural sediment flow to the delta. / बांध को हटाने से डेल्टा में प्राकृतिक तलछट प्रवाह पुनः स्थापित होगा।",
+            "The dam would increase the amount of sediment deposited in the delta region. / बांध से डेल्टा क्षेत्र में निक्षेपित तलछट की मात्रा में वृद्धि हो जाएगी।",
+            "Reduced sediment supply would diminish soil fertility and alter delta ecosystems. / निम्न तलछट आपूर्ति से मृदा की उर्वरता कम हो जाएगी और डेल्टा पारिस्थितिकी तंत्र बदल जाएंगे।",
+            "The Godavari river's length ensures constant water flow to the delta regardless of dams. / गोदावरी नदी की लंबाई बांधों की परवाह किए बिना डेल्टा में नियत जल प्रवाह सुनिश्चित करती है।"
+          ],
+          "answer": 2,
+          "explanation": "Large upstream dams trap silt, reducing sediment supply downstream, which diminishes delta soil fertility and alters deltaic ecosystems."
+        },
+        {
+          "questionEn": "Which pair of species best illustrates the diversity between tree types and shrubs found within the natural vegetation of thorn forests ecosystem?",
+          "questionHi": "कंटक वन पारिस्थितिकी तंत्र की प्राकृतिक वनस्पति में पाए जाने वाले वृक्षों के प्रकार और क्षुप (shrubs) के बीच की विविधता को प्रजातियों का कौन-सा युग्म सर्वोत्तम रूप से दर्शाता है?",
+          "options": [
+            "Acacia and cacti / ऐकेशिया और कैक्टस (Acacia and cacti)",
+            "Tamarix and palas / टे मेरिक्स और पलाश (Tamarix and palas)",
+            "Euphorbias and kokko / यूफॉर्बिया और कोक्को (Euphorbias and kokko)",
+            "Khair and dhaman / खैर और धामण (Khair and dhaman)"
+          ],
+          "answer": 0,
+          "explanation": "Acacia (babool/kikar — a characteristic thorn-forest tree) and cacti (succulent desert shrub) illustrate tree-and-shrub diversity in thorn forests."
+        },
+        {
+          "questionEn": "Which of the following volcanic processes is primarily responsible for generating caldera-forming eruptions in silicic volcanic systems?",
+          "questionHi": "सिलिसिक ज्वालामुखी प्रणालियों में निम्नलिखित में से कौन-सी ज्वालामुखी प्रक्रियाएँ ज्वालामुखी कुंड निर्मित करने वाले विस्फोटों को उत्पन्न करने के लिए मुख्य रूप से जिम्मेदार हैं?",
+          "options": [
+            "Gradual effusive eruption of low-viscosity basaltic magma / कम श्यानता वाले बेसाल्टी मैग्मा का क्रमिक उत्स्रव",
+            "Phreatic explosions caused by groundwater interaction without magma involvement / मैग्मा की भागीदारी के बिना भूजल संपर्क के कारण होने वाले फ्रिएटिक विस्फोट (भौमपंक उद्भेदन)",
+            "Explosive eruption triggered by volatile saturation and rapid decompression of high- silica magma / उच्च-सिलिका मैग्मा के वाष्पशील संतृप्तिकरण और तीव्र विसंपीड़न से शुरू होने वाला विस्फोटी उद्गार",
+            "Lava dome extrusion through fissure vents without chamber evacuation / कक्ष खाली हुए बिना दरारों के माध्यम से लावा डोम का निष्कासन"
+          ],
+          "answer": 2,
+          "explanation": "Caldera-forming super-eruptions occur in high-silica (silicic) magma chambers when volatile saturation and rapid decompression trigger catastrophic explosive evacuation."
+        },
+        {
+          "questionEn": "Which geological process is responsible for the metamorphic transformation of shale into slate?",
+          "questionHi": "शेल के स्लेट में कायांतरित रूपांतरण के लिए, कौन-सा भूवैज्ञानिक प्रक्रम उत्तरदायी है?",
+          "options": [
+            "Chemical weathering / रासायनिक अपक्षय",
+            "Contact metamorphism / संस्पर्श कायांतरण",
+            "Regional metamorphism / प्रादे शिक कायांतरण",
+            "Hydrothermal alteration / उष्णजलीय परिवर्तन"
+          ],
+          "answer": 2,
+          "explanation": "Shale undergoes low-grade regional metamorphism under directed pressure and heat to transform into slate."
+        },
+        {
+          "questionEn": "Which one of the following factors is the main limitation of hydel power generation in India despite its large potential?",
+          "questionHi": "भारत में जलविद्युत उत्पादन की अपार संभावनाओं के बावजूद, निम्नलिखित में से कौन-सा कारक इसकी मुख्य सीमा है?",
+          "options": [
+            "High operational cost / उच्च प्रचालन लागत",
+            "Seasonal variability of water flow / जल प्रवाह की मौसमी परिवर्तिता",
+            "Low energy efficiency / निम्न ऊर्जा दक्षता",
+            "Non-renewable nature of water / जल की अनवीकरणीय प्रकृति"
+          ],
+          "answer": 1,
+          "explanation": "Seasonal variability of river flow (monsoon-dependent discharge) is the primary constraint on year-round hydel power generation in India."
+        },
+        {
+          "questionEn": "What is a primary cause of land degradation in semi-arid regions of India?",
+          "questionHi": "भारत के अर्ध-शुष्क क्षेत्रों में भूमि निम्नीकरण का प्रमुख कारण क्या है?",
+          "options": [
+            "Intensive irrigation practices result in waterlogging issues / गहन सिंचाई पद्धतियों के परिणामस्वरूप जलाक्रांति की समस्या उत्पन्न होती है",
+            "Mining activities increase soil contamination and instability / खनन गतिविधियों से मृदा संदूषण और अस्थिरता में वृद्धि होती है",
+            "Overgrazing by livestock leads to vegetation loss and soil erosion / पशुओं द्वारा अतिचारण से वनस्पति का ह्रास और मृदा अपरदन होता है",
+            "Excessive rainfall causes widespread flooding and erosion / अत्यधिक वर्षा के कारण व्यापक बाढ़ और अपरदन होता है"
+          ],
+          "answer": 2,
+          "explanation": "In semi-arid regions of India, overgrazing by livestock strips protective vegetation cover and accelerates wind and water soil erosion."
+        },
+        {
+          "questionEn": "Why are narrow gauge railway tracks generally confined to hilly areas in India?",
+          "questionHi": "भारत में छोटी लाइन (narrow gauge) के रेलवे ट्रैक सामान्यतः पहाड़ी क्षेत्रों तक ही सीमित क्यों हैं?",
+          "options": [
+            "They can handle heavy loads / ये भारी लोड वहन कर सकते हैं।",
+            "They are suitable for sharp curves and difficult terrain / ये तीक्ष्ण मोड़ों और दुर्गम भू-भाग के लिए उपयुक्त होते हैं।",
+            "They support high-speed trains / ये उच्च-स्पीड वाली रेलगाड़ियों को सपोर्ट करते हैं।",
+            "They are cheaper to build in plains / मैदानी क्षेत्रों में इनका निर्माण अल्पव्ययी होता है।"
+          ],
+          "answer": 1,
+          "explanation": "Narrow gauge tracks have a smaller turning radius, making them suitable for sharp curves and steep, difficult hilly terrain (e.g., Kalka–Shimla, Kangra Valley)."
+        },
+        {
+          "questionEn": "Which of the following is a primary cause of land degradation in arid and semi-arid regions of India?",
+          "questionHi": "निम्नलिखित में से कौन-सा, भारत के शुष्क और अर्ध-शुष्क क्षेत्रों में भूमि निम्नीकरण का मुख्य कारण है?",
+          "options": [
+            "Deforestation for fuelwood collection in forest areas / वन क्षेत्रों में ईंधन की लकड़ी एकत्र करने के लिए वनोन्मूलन",
+            "Excessive grazing by livestock on fragile soils / भंगुर मृदा पर पशुधन द्वारा अत्यधिक चराई",
+            "Overuse of chemical fertilizers in irrigated fields / सिंचित खेतों में रासायनिक उर्वरकों का अत्यधिक उपयोग",
+            "Urban expansion into nearby agricultural land / निकटवर्ती कृषि भूमि में शहरी विस्तार"
+          ],
+          "answer": 1,
+          "explanation": "Excessive grazing by livestock on fragile arid and semi-arid soils is a primary driver of desertification and land degradation."
+        },
+        {
+          "questionEn": "Which of the following is NOT considered a feature of democracy?",
+          "questionHi": "निम्नलिखित में से किसे लोकतंत्र की विशेषता नहीं माना जाता है?",
+          "options": [
+            "Free press / स्वतंत्र प्रेस",
+            "Periodic elections / आवधिक चुनाव",
+            "Protection of rights / अधिकारों का संरक्षण",
+            "Single-party rule / एकल-दलीय शासन"
+          ],
+          "answer": 3,
+          "explanation": "Single-party rule suppresses political competition and choice, whereas democracy requires multi-party competition, free press, periodic elections, and rights protection."
+        },
+        {
+          "questionEn": "Which constitutional provision empowers the Parliament to determine the delimitation of constituencies in India?",
+          "questionHi": "निम्नलिखित में से कौन-सा संवैधानिक प्रावधान, संसद को भारत में निर्वाचन क्षेत्रों के परिसीमन को निर्धारित करने का अधिकार दे ता है?",
+          "options": [
+            "Article 82 / अनुच्छे द 82",
+            "Article 324 / अनुच्छे द 324",
+            "Article 329 / अनुच्छे द 329",
+            "Article 326 / अनुच्छे द 326"
+          ],
+          "answer": 0,
+          "explanation": "Article 82 of the Indian Constitution empowers Parliament to enact a Delimitation Act after every census for readjusting Lok Sabha and Assembly constituencies."
+        },
+        {
+          "questionEn": "What is one significant impact of social movements on the Constituent Assembly in India?",
+          "questionHi": "भारत में संविधान सभा पर सामाजिक आंदोलनों का एक महत्वपूर्ण प्रभाव क्या है?",
+          "options": [
+            "They influenced the inclusion of fundamental rights in the Constitution. / उन्होंने संविधान में मौलिक अधिकारों को शामिल करने के लिए प्रेरित किया।",
+            "They delayed the assembly's sessions. / उन्होंने सभा के सत्रों को विलंबित कर दिया।",
+            "They abolished all traditional laws. / उन्होंने सभी परंपरागत विधियों को समाप्त कर दिया।",
+            "They created new political parties. / उन्होंने नए राजनीतिक दल का सृजन किया।"
+          ],
+          "answer": 0,
+          "explanation": "Social and reform movements (anti-caste, labour, women's, and civil liberties movements) strongly shaped the inclusion of Fundamental Rights in the Constitution."
+        },
+        {
+          "questionEn": "Why are political parties considered essential for the functioning of a modern democracy?",
+          "questionHi": "आधुनिक लोकतंत्र के कार्यचालन के लिए राजनीतिक दलों को आवश्यक क्यों माना जाता है?",
+          "options": [
+            "They help aggregate interests and present policy alternatives. / वे हितों को एकीकृत करने और नीतिगत विकल्पों को प्रस्तुत करने में सहायक होते हैं।",
+            "They establish direct rule by elected representatives. / वे निर्वाचित प्रतिनिधियों द्वारा प्रत्यक्ष शासन स्थापित करते हैं।",
+            "They reduce political competition in the system. / वे व्यवस्था में राजनीतिक प्रतिस्पर्धा को कम करते हैं।",
+            "They replace representative institutions with popular rule. / वे लोकप्रिय शासन से प्रतिनिधि संस्थाओं को प्रतिस्थापित करते हैं।"
+          ],
+          "answer": 0,
+          "explanation": "Political parties aggregate diverse societal interests, formulate coherent policy alternatives, and link citizens to representative governance."
+        },
+        {
+          "questionEn": "If the office of the President falls vacant due to resignation, who is empowered to act as President until a new one is elected?",
+          "questionHi": "यदि त्यागपत्र के कारण राष्ट्रपति का पद रिक्त हो जाता है, तो नए राष्ट्रपति चुने जाने तक राष्ट्रपति के रूप में कार्य करने का अधिकार किसे प्राप्त है?",
+          "options": [
+            "Prime Minister / प्रधानमंत्री",
+            "Vice-President / उपराष्ट्रपति",
+            "Chief Justice of India / भारत के मुख्य न्यायाधीश",
+            "Speaker of Lok Sabha / लोकसभा अध्यक्ष"
+          ],
+          "answer": 1,
+          "explanation": "Under Article 65 of the Constitution, the Vice-President acts as President when the office falls vacant due to resignation, removal, or death until a new President is elected."
+        },
+        {
+          "questionEn": "In the Constituent Assembly of India, who was responsible for presiding over the House Committee?",
+          "questionHi": "भारत की संविधान सभा में, सदन समिति की अध्यक्षता करने का उत्तरदायित्व किसके पास था?",
+          "options": [
+            "Jawaharlal Nehru / जवाहरलाल नेहरू",
+            "Dr. Rajendra Prasad / डॉ. राजेंद्र प्रसाद",
+            "B. Pattabhi Sitaramayya / बी. पट्टाभि सीतारामैया",
+            "Sardar Vallabhbhai Patel / सरदार वल्लभभाई पटे ल"
+          ],
+          "answer": 2,
+          "explanation": "Dr. B. Pattabhi Sitaramayya chaired the House Committee of the Constituent Assembly of India."
+        },
+        {
+          "questionEn": "Which of the following constitutional amendments in Belgium introduced the concept of 'community government' to address the needs of different linguistic groups?",
+          "questionHi": "बेल्जियम में निम्नलिखित में से किस संवैधानिक संशोधन ने विभिन्न भाषाई समूहों की आवश्यकताओं को पूरा करने के लिए 'सामुदायिक सरकार' की अवधारणा प्रस्तुत की थी?",
+          "options": [
+            "The 1970 constitutional amendment / 1970 का संवैधानिक संशोधन",
+            "The 1993 constitutional amendment / 1993 का संवैधानिक संशोधन",
+            "The 1987 constitutional amendment / 1987 का संवैधानिक संशोधन",
+            "The 2001 constitutional amendment / 2001 का संवैधानिक संशोधन"
+          ],
+          "answer": 0,
+          "explanation": "Belgium amended its Constitution four times between 1970 and 1993; the 1970 constitutional amendment introduced cultural/community councils (evolving into community governments)."
+        },
+        {
+          "questionEn": "Which constitutional change in 1956 reinforced Sinhala as the official language, contributing to the rise of Majoritarianism in Sri Lanka?",
+          "questionHi": "1956 में किस संवैधानिक परिवर्तन ने सिंहली (Sinhala) को आधिकारिक भाषा के रूप में सुदृढ़ किया, जिसने श्रीलंका में बहुसंख्यकवाद के उदय में योगदान दिया?",
+          "options": [
+            "The Official Language Act / राजभाषा अधिनियम (The Official Language Act)",
+            "The Citizenship Act / नागरिकता अधिनियम (The Citizenship Act)",
+            "The 1978 Constitution / 1978 का संविधान (The 1978 Constitution)",
+            "The Tamil Language Act / तमिल भाषा अधिनियम (The Tamil Language Act)"
+          ],
+          "answer": 0,
+          "explanation": "The Official Language Act No. 33 of 1956 ('Sinhala Only Act') made Sinhala the sole official language of Sri Lanka, fueling majoritarianism."
+        },
+        {
+          "questionEn": "How did the 1993 constitutional reform fundamentally alter Belgium's political structure regarding accommodation?",
+          "questionHi": "1993 के संवैधानिक सुधार ने समंजन (accommodation) के संबंध में बेल्जियम की राजनीतिक संरचना को मौलिक रूप से किस प्रकार बदल दिया था?",
+          "options": [
+            "It transformed Belgium into a federal state. / इसने बेल्जियम को एक संघीय राज्य में बदल दिया।",
+            "It increased the power of the monarchy. / इससे राजतंत्र की शक्ति बढ़ गई।",
+            "It transformed Belgium into a unitary state. / इसने बेल्जियम को एक एकात्मक राज्य में बदल दिया।",
+            "It unified the electoral system. / इसने निर्वाचन व्यवस्था को एकीकृत किया।"
+          ],
+          "answer": 0,
+          "explanation": "The 1993 constitutional reform completed Belgium's transition from a unitary state to a federal state with power shared across regions and linguistic communities."
+        },
+        {
+          "questionEn": "Fill in the blank with an appropriate option. To qualify for the program, applicants must have completed _____ undergraduate degree program in engineering or computer science.",
+          "questionHi": "",
+          "options": [
+            "a",
+            "an",
+            "the",
+            "no article"
+          ],
+          "answer": 1,
+          "explanation": "'Undergraduate' begins with a vowel sound ('uh'), so 'an' is the correct indefinite article."
+        },
+        {
+          "questionEn": "Complete the following sentence with the most appropriate option. The teacher explained the concept so ............ that even the weakest students understood it clearly.",
+          "questionHi": "",
+          "options": [
+            "briefly",
+            "clearly",
+            "strictly",
+            "slowly"
+          ],
+          "answer": 1,
+          "explanation": "'Explained the concept so clearly' logically matches 'even the weakest students understood it clearly'."
+        },
+        {
+          "questionEn": "Choose the correct option to complete the sentence. The students waited ___ for the teacher and spoke ___ among themselves.",
+          "questionHi": "",
+          "options": [
+            "impatiently / quiet",
+            "impatient / quietly",
+            "impatiently / quietly",
+            "quietly / impatiently"
+          ],
+          "answer": 2,
+          "explanation": "Both blanks modify verbs ('waited' and 'spoke'), requiring adverbs: 'impatiently / quietly'."
+        },
+        {
+          "questionEn": "A statement divided into different segments is given. The first segment is fixed; rearrange the remaining segments to form a coherent and meaningful sentence. When used wisely, P. That can change lives Q. Education is the most powerful tool R. Across diverse global landscapes S. And shape the future",
+          "questionHi": "",
+          "options": [
+            "QPSR",
+            "PRQS",
+            "SQRP",
+            "RPSQ"
+          ],
+          "answer": 0,
+          "explanation": "QPSR completes the sentence coherently: 'When used wisely, Education is the most powerful tool That can change lives And shape the future Across diverse global landscapes.'"
+        },
+        {
+          "questionEn": "Find the one-word substitute for the following: A person who doubts the existence of God",
+          "questionHi": "",
+          "options": [
+            "Cynic",
+            "Optimist",
+            "Stoic",
+            "Atheist"
+          ],
+          "answer": 3,
+          "explanation": "Among the given options, 'Atheist' is the closest standard one-word substitute (note: strictly, 'agnostic' doubts God's existence while 'atheist' denies/disbelieves it)."
+        },
+        {
+          "questionEn": "Select the most appropriate one-word substitution for the given phrase. The practice of staying awake at night to pray or keep watch:",
+          "questionHi": "",
+          "options": [
+            "Vigil",
+            "Trance",
+            "Insomnia",
+            "Sojourn"
+          ],
+          "answer": 0,
+          "explanation": "'Vigil' means a period of staying awake during the night to keep watch or pray."
+        },
+        {
+          "questionEn": "Choose the antonym for the highlighted word. She gave a vague answer which failed to clear up the students' doubts.",
+          "questionHi": "",
+          "options": [
+            "ambiguous",
+            "honest",
+            "precise",
+            "short"
+          ],
+          "answer": 2,
+          "explanation": "'Vague' means unclear or indefinite; its antonym is 'precise'."
+        },
+        {
+          "questionEn": "In the following question, a statement has been given with highlighted text. You are required to replace the proverb with correct meaning given in the options. She is wise enough to make hay while the sun shines and improve her skills.",
+          "questionHi": "",
+          "options": [
+            "utilize opportunities when available",
+            "work during sunny weather",
+            "know that hay production depends on sunlight",
+            "know that sunshine leads to growth"
+          ],
+          "answer": 0,
+          "explanation": "'Make hay while the sun shines' means to make good use of opportunities while they are available."
+        },
+        {
+          "questionEn": "Choose the best response to complete the conversation: Person A: \"Your French is excellent! How long have you been learning it?\" Person B: \"Thanks! ___________________________.\"",
+          "questionHi": "",
+          "options": [
+            "I study French for three years.",
+            "I have been studying French for three years.",
+            "I am studying French for three years.",
+            "I have studied French three years ago."
+          ],
+          "answer": 1,
+          "explanation": "'How long have you been learning it?' (Present Perfect Continuous) is answered naturally in the same tense: 'I have been studying French for three years.'"
+        },
+        {
+          "questionEn": "Which file extension represents a text document?",
+          "questionHi": "कौन-सा फाइल एक्सटेंशन एक टेक्स्ट डॉक्यूमेंट को निरूपित करता है?",
+          "options": [
+            ".mp3",
+            ".jpg",
+            ".txt",
+            ".exe"
+          ],
+          "answer": 2,
+          "explanation": ".txt is the standard plain-text document extension (.mp3 is audio, .jpg is image, .exe is executable)."
+        },
+        {
+          "questionEn": "If a process is consuming excessive memory, which Task Manager feature can help identify it?",
+          "questionHi": "यदि कोई प्रोसेस अत्यधिक मेमोरी की खपत कर रही है, तो टास्क मैनेजर का कौन-सा फीचर इसकी पहचान करने में सहायता कर सकता है?",
+          "options": [
+            "App history tab / ऐप हिस्ट्री टै ब",
+            "Details tab / डिटे ल्स टै ब",
+            "Memory column in Processes tab / प्रोसेसेस टै ब में मेमोरी कॉलम",
+            "Services tab / सर्विसेस टै ब"
+          ],
+          "answer": 2,
+          "explanation": "In Windows Task Manager, the Memory column in the Processes tab shows real-time RAM usage per process."
+        },
+        {
+          "questionEn": "While working in a Windows environment, a user wants to quickly switch between multiple open applications without using the mouse. Which keyboard shortcut is most appropriate?",
+          "questionHi": "विंडोज़ परिवेश (Windows environment) में कार्य करते समय, एक उपयोगकर्ता माउस का उपयोग किए बिना कई खुले ऐप्लिकेशनों (Applications) के बीच शीघ्रता से स्विच करना चाहता है। इसके लिए कौन-सा कीबोर्ड शॉर्टकट सबसे उपयुक्त है?",
+          "options": [
+            "Alt + Tab",
+            "Ctrl + Tab",
+            "Shift + Tab",
+            "Alt + Esc"
+          ],
+          "answer": 0,
+          "explanation": "Alt + Tab lets Windows users cycle quickly between open application windows without using the mouse."
+        },
+        {
+          "questionEn": "Which of the following is a key reason why organizations use WANs?",
+          "questionHi": "निम्नलिखित में से कौन-सा, संगठनों द्वारा WAN का उपयोग करने का एक प्रमुख कारण है?",
+          "options": [
+            "To enable communication between remote offices / दूरस्थ कार्यालयों के बीच संचार सक्षम करना",
+            "To increase processing speed / प्रोसेसिंग स्पीड बढ़ाना",
+            "To connect computers within a single home / एक ही घर के भीतर कंप्यूटरों को कनेक्ट करना",
+            "To ensure software compatibility / सॉफ्टवेयर कम्पैटिबिलिटी सुनिश्चित करना"
+          ],
+          "answer": 0,
+          "explanation": "Wide Area Networks (WANs) connect geographically dispersed LANs, enabling communication between remote offices."
+        },
+        {
+          "questionEn": "Design a solution for a company that needs to share large files securely and efficiently with remote teams.",
+          "questionHi": "एक ऐसी कंपनी के लिए समाधान की रूपरेखा तैयार कीजिए, जिसे रिमोट टीमों के साथ बड़ी फ़ाइलों को सुरक्षित और दक्षतापूर्वक साझा करने की आवश्यकता है।",
+          "options": [
+            "Use cloud storage services with access controls and encryption. / एक्सेस कंट्रोल और एन्क्रिप्शन के साथ क्लाउड स्टोरेज सेवाओं का उपयोग करें।",
+            "Send files via unsecured email attachments. / असुरक्षित ई-मेल अटै चमेंट के माध्यम से फ़ाइलें भेजें।",
+            "Share files through public social media platforms. / सार्वजनिक सोशल मीडिया प्लेटफॉर्म के माध्यम से फ़ाइलें साझा करें।",
+            "Use basic HTTP download links without security. / सुरक्षा के बिना बुनियादी HTTP डाउनलोड लिंक का उपयोग करें।"
+          ],
+          "answer": 0,
+          "explanation": "Cloud storage with access controls and end-to-end/transport encryption provides secure, scalable sharing of large files with remote teams."
+        },
+        {
+          "questionEn": "Which option is used to apply bullets to a list in MS Word?",
+          "questionHi": "एमएस वर्ड में किसी लिस्ट में बुलेट अप्लाई करने के लिए किस ऑप्शन का उपयोग किया जाता है?",
+          "options": [
+            "Insert Tab → Picture",
+            "View Tab → Layout",
+            "File Tab → Save",
+            "Home Tab → Paragraph → Bullets"
+          ],
+          "answer": 3,
+          "explanation": "In MS Word, bullets are applied via Home Tab → Paragraph → Bullets."
+        },
+        {
+          "questionEn": "Choose an appropriate feature of MS Word that is most suitable for inserting a block of text that will be reused multiple times across different sections of a document?",
+          "questionHi": "एमएस वर्ड के एक उपयुक्त फीचर का चयन करें जो किसी डॉक्यूमेंट के विभिन्न सेक्शनों में कई बार पुनः उपयोग किए जाने वाले टेक्स्ट के ब्लॉक को इन्सर्ट करने के लिए सबसे उपयुक्त है।",
+          "options": [
+            "AutoCorrect / ऑटोकरेक्ट (AutoCorrect)",
+            "Quick Parts / क्विक पार्ट्स (Quick Parts)",
+            "Clipboard / क्लिपबोर्ड (Clipboard)",
+            "Comments / कमेंट् स (Comments)"
+          ],
+          "answer": 1,
+          "explanation": "Quick Parts (Building Blocks) in MS Word stores reusable blocks of formatted text/content for insertion across documents."
+        },
+        {
+          "questionEn": "Which key is used to edit the content of a selected cell in MS Excel?",
+          "questionHi": "एमएस एक्सेल में सेलेक्ट किए गए सेल के कंटेंट को एडिट करने के लिए किस कुंजी का उपयोग किया जाता है?",
+          "options": [
+            "F2",
+            "F5",
+            "F7",
+            "F9"
+          ],
+          "answer": 0,
+          "explanation": "Pressing F2 in MS Excel puts the active cell into Edit mode directly."
+        },
+        {
+          "questionEn": "Which of the following is the most secure method to open a password-protected Excel spreadsheet in MS Excel 2019?",
+          "questionHi": "एमएस एक्सेल 2019 में पासवर्ड से सुरक्षित (password-protected) एक्सेल स्प्रेडशीट खोलने के लिए निम्नलिखित में से कौन-सा सबसे सुरक्षित तरीका है?",
+          "options": [
+            "Enter Password / पासवर्ड दर्ज करें",
+            "Rename the spreadsheet file extension to .txt / स्प्रेडशीट फ़ाइल एक्सटेंशन का नाम बदलकर .txt करें",
+            "Disable macros before opening the file / फ़ाइल खोलने से पहले मैक्रोज़ को डिसेबल करें",
+            "Use a third-party software to bypass protection / सुरक्षा को बायपास करने के लिए थर्ड पार्टी सॉफ़्टवेयर का उपयोग करें"
+          ],
+          "answer": 0,
+          "explanation": "Entering the authorized password is the intended, secure method to open a password-protected Excel workbook."
+        },
+        {
+          "questionEn": "During a classroom project, students need to efficiently update titles and bullet points across multiple slides in a large PowerPoint presentation. Which workflow would maximize accuracy and speed for this task?",
+          "questionHi": "क्लासरूम प्रोजेक्ट के दौरान, विद्यार्थियों को एक बड़ी पावरपॉइंट प्रेजेंटे शन में कई स्लाइडों के टाइटल और बुलेट पॉइंट को कुशलतापूर्वक अपडेट करने की आवश्यकता होती है। इस कार्य के लिए कौन सा वर्क फ़्लो (workflow) सटीकता और गति को अधिकतम करेगा?",
+          "options": [
+            "Edit each slide individually in Normal View / प्रत्येक स्लाइड को 'Normal View' में व्यष्टिगत रूप से एडिट करें",
+            "Edit titles and bullets in Outline View, then use Find and Replace for quick updates / Outline View में टाइटल और बुलेट को एडिट करें, फिर त्वरित अपडेट करने के लिए 'Find and Replace' का उपयोग करें",
+            "Copy and paste titles from a Word document onto each slide / वर्ड डॉक्यूमेंट से टाइटल कॉपी करें और प्रत्येक स्लाइड पर पेस्ट करें",
+            "Use Slide Sorter View to rearrange and edit content / कंटेंट को पुनर्व्यवस्थित और एडिट करने के लिए 'Slide Sorter View' का उपयोग करें"
+          ],
+          "answer": 1,
+          "explanation": "Outline View displays all slide titles and bullet text in one scrollable pane, and combining it with Find and Replace maximizes speed and accuracy."
+        },
+        {
+          "questionEn": "A Venus flytrap closes its lobes around an insect mainly due to which stimulus?",
+          "questionHi": "वीनस फ्लाईट्रैप मुख्य रूप से किस उद्दीपन के कारण, किसी कीट के चारों ओर अपनी पालियां (lobes) बंद कर लेता है?",
+          "options": [
+            "Light / प्रकाश",
+            "Touch / स्पर्श",
+            "Chemical / रासायनिक",
+            "Temperature / तापमान"
+          ],
+          "answer": 1,
+          "explanation": "A Venus flytrap snaps shut when trigger hairs inside its lobes are stimulated mechanically by touch."
+        },
+        {
+          "questionEn": "A teacher asks students to observe a plant and a plastic flower over a month. The plant becomes taller and develops new leaves, while the plastic flower remains unchanged. What does this activity demonstrate about living and nonliving things?",
+          "questionHi": "एक शिक्षक विद्यार्थियों को एक महीने तक एक पौधे और एक प्लास्टिक के फूल का प्रेक्षण करने के लिए कहता है। पौधा लंबा हो जाता है और उसमें नए पत्ते निकल आते हैं, जबकि प्लास्टिक का फूल अपरिवर्तित रहता है। यह गतिविधि सजीव और निर्जीव के बारे में क्या दर्शाती है?",
+          "options": [
+            "Only living things grow and develop new parts / केवल सजीव वृद्धि करते हैं और नए अंग विकसित करते हैं।",
+            "Both require water to grow / दोनों को वृद्धि के लिए जल की आवश्यकता होती है।",
+            "Nonliving things develop new parts over time / निर्जीव में समय के साथ नए अंग विकसित होते हैं।",
+            "Plastic flowers can grow in sunlight / प्लास्टिक के फूल धूप में वृद्धि कर सकते हैं।"
+          ],
+          "answer": 0,
+          "explanation": "The plant grows and develops new leaves while the plastic flower stays static, demonstrating that only living things grow and develop new parts."
+        },
+        {
+          "questionEn": "Why do houses in extremely cold Himalayan regions often have walls made of two wooden layers filled with mud and cow dung?",
+          "questionHi": "हिमालय के अत्यधिक ठं डे क्षेत्रों में घरों की दीवारें प्राय: मिट्टी और गोबर से भरी काष्ठ की दो परतों से क्यों बनी होती हैं?",
+          "options": [
+            "Wood and mud are poor conductors of heat, reducing heat loss / काष्ठ और मिट्टी ऊष्मा के कुचालक होते हैं, जिससे ऊष्मा की हानि कम होती है",
+            "Wooden walls trap moisture for warmth / काष्ठ की दीवारें नमी को रोककर गर्मी बनाए रखती हैं",
+            "Mud and cow dung absorb sunlight / मिट्टी और गोबर सूर्य की रोशनी को अवशोषित करते हैं",
+            "They are mainly for structural strength against snow / ये मुख्यत: हिम से बचाव के लिए संरचनात्मक मजबूती प्रदान करते हैं"
+          ],
+          "answer": 0,
+          "explanation": "Wood, mud, and cow dung are poor conductors of heat (good thermal insulators), trapping indoor warmth in cold Himalayan homes."
+        },
+        {
+          "questionEn": "Non-optical aids mainly help visually impaired persons by using which senses?",
+          "questionHi": "अप्रकाशिक साधन मुख्य रूप से किन इंद्रियों का उपयोग करके चाक्षुष-विकृति वाले व्यक्तियों की सहायता करते हैं?",
+          "options": [
+            "Sight only / केवल दृष्टि",
+            "Touch and hearing / स्पर्श और श्रवण",
+            "Taste and smell / स्वाद और गंध",
+            "Balance and movement / संतुलन और गति"
+          ],
+          "answer": 1,
+          "explanation": "Non-optical aids for visually impaired learners (such as Braille slates, tactile maps, talking books) rely primarily on touch and hearing."
+        },
+        {
+          "questionEn": "If a leak occurs in a coal gas pipeline, which immediate step should be taken to prevent hazards?",
+          "questionHi": "यदि कोयला गैस पाइपलाइन में रिसाव होता है, तो खतरों को रोकने के लिए तत्काल कौन-सा कदम उठाया जाना चाहिए?",
+          "options": [
+            "Open all windows immediately / तुरंत सभी खिड़कियों को खोलना",
+            "Turn off the main supply / मुख्य आपूर्ति को बंद करना",
+            "Use an open flame to check for leaks / रिसाव की जांच के लिए खुली ज्वाला का उपयोग करना",
+            "Ignore the leak if it is minor / यदि रिसाव मामूली हो, तो उसकी उपेक्षा करना"
+          ],
+          "answer": 1,
+          "explanation": "Shutting off the main gas supply immediately stops further gas leakage and prevents explosion/fire hazards (never use an open flame)."
+        },
+        {
+          "questionEn": "A student is comparing two fuels. Fuel X releases 45,000 kJ/kg and Fuel Y releases 30,000 kJ/kg. Which of the following statements justifies this?",
+          "questionHi": "एक विद्यार्थी दो ईंधनों की तुलना कर रहा है। ईंधन X, 45,000 kJ/kg उत्सर्जित करता है और ईंधन Y, 30,000 kJ/kg उत्सर्जित करता है। निम्नलिखित में से कौन-सा कथन इसे उचित सिद्ध करता है?",
+          "options": [
+            "Fuel X will provide more energy per kilogram than Fuel Y. / ईंधन X, ईंधन Y की तुलना में प्रति किलोग्राम अधिक ऊर्जा प्रदान करेगा।",
+            "Fuel Y will provide more energy per kilogram than Fuel X. / ईंधन Y, ईंधन X की तुलना में प्रति किलोग्राम अधिक ऊर्जा प्रदान करेगा।",
+            "Fuel with higher kilojoule value per kilogram is less efficient. / प्रति किलोग्राम अधिक किलो जूल मान वाला ईंधन कम कुशल होगा।",
+            "Both fuels provide equal energy per kilogram. / दोनों ईंधन प्रति किलोग्राम समान ऊर्जा प्रदान करेंगे।"
+          ],
+          "answer": 0,
+          "explanation": "Calorific value is energy released per kg; Fuel X (45,000 kJ/kg) releases more energy per kilogram than Fuel Y (30,000 kJ/kg)."
+        },
+        {
+          "questionEn": "The chemical name of baking soda used in cooking is:",
+          "questionHi": "खाना पकाने में प्रयुक्त बेकिंग सोडा का रासायनिक नाम क्या है?",
+          "options": [
+            "Sodium hydrogen carbonate / सोडियम हाइड्रोजन कार्बोनेट",
+            "Sodium carbonate / सोडियम कार्बोनेट",
+            "Sodium hydroxide / सोडियम हाइड्रॉक्साइड",
+            "Calcium hydrogen carbonate / कैल्शियम हाइड्रोजन कार्बोनेट"
+          ],
+          "answer": 0,
+          "explanation": "Baking soda is chemically Sodium hydrogen carbonate (sodium bicarbonate, NaHCO₃)."
+        },
+        {
+          "questionEn": "A particle moves in a circle at constant speed. Which statement best describes the velocity of the particle at any instant during its motion?",
+          "questionHi": "एक कण एक वृत्त में एकसमान चाल से गति करता है। निम्नलिखित में से कौन-सा कथन, कण की गति के दौरान किसी भी क्षण उसके वेग का सर्वोत्तम वर्णन करता है?",
+          "options": [
+            "The velocity is always tangent to the circular path at any point. / वेग सदै व किसी भी बिंदु पर वृत्तीय पथ की स्पर्शरेखा होता है।",
+            "The velocity is always directed towards the center of the circle. / वेग सदै व वृत्त के केंद्र की ओर निर्देशित होता है।",
+            "The velocity is always perpendicular to the radius at all points. / वेग सदै व सभी बिंदुओं पर त्रिज्या के लंबवत होता है।",
+            "The velocity remains fixed in direction throughout the motion. / गति के दौरान वेग की दिशा स्थिर रहती है।"
+          ],
+          "answer": 0,
+          "explanation": "In uniform circular motion, the instantaneous velocity vector is always directed along the tangent to the circular path at that point."
+        },
+        {
+          "questionEn": "Which of the following is a primary aim of cattle farming in animal husbandry?",
+          "questionHi": "पशुपालन में मवेशी पालन का प्राथमिक उद्देश्य निम्नलिखित में से कौन-सा है?",
+          "options": [
+            "Increased milk and meat production / दूध और मांस उत्पादन में वृद्धि",
+            "Disease resistance in animals / पशुओं में रोग प्रतिरोधक क्षमता",
+            "Improved breed varieties / नस्ल की किस्में उन्नत करना",
+            "Reducing water usage / जल का उपयोग कम करना"
+          ],
+          "answer": 0,
+          "explanation": "Cattle farming in animal husbandry primarily aims at increasing milk (milch animals) and draught/meat production."
+        },
+        {
+          "questionEn": "",
+          "questionHi": "’कवि ’ का स्त्रीलिंग शब्द है",
+          "options": [
+            "कवयित्री",
+            "कविती",
+            "कव्या",
+            "कविता"
+          ],
+          "answer": 0,
+          "explanation": "'कवि' का शुद्ध स्त्रीलिंग शब्द 'कवयित्री' होता है।"
+        },
+        {
+          "questionEn": "",
+          "questionHi": "दिये गये वाक्य के आधार पर निर्मित स्त्रीलिंग वाक्य को चुनें। पिताजी अखबार पढ़ते हैं।",
+          "options": [
+            "बाबूजी किताब पढ़ रहे हैं।",
+            "रामू किताब पढ़ रहा है।",
+            "माता जी अखबार पढ़ती हैं।",
+            "शमा पुस्तक पढ़ रही है।"
+          ],
+          "answer": 2,
+          "explanation": "'पिताजी अखबार पढ़ते हैं।' का स्त्रीलिंग रूप 'माता जी अखबार पढ़ती हैं।' होगा।"
+        },
+        {
+          "questionEn": "",
+          "questionHi": "प्रस्तुत वाक्य को स्त्रीलिंग के रूप में परिवर्तित करें। सम्मेलन में कवि आया और कविता सुनाने लगा।",
+          "options": [
+            "सम्मेलन में कवयित्री आयीं और कविता सुनाने लगीं।",
+            "सम्मेलन में कवि आयी और कविता सुनाने लगी।",
+            "सम्मेलन में कवयित्री आयी और कविता सुनाने लगा।",
+            "सम्मेलन में कवयित्री आयी और कविता सुनाने लगी।"
+          ],
+          "answer": 3,
+          "explanation": "'सम्मेलन में कवि आया और कविता सुनाने लगा।' का स्त्रीलिंग रूप 'सम्मेलन में कवयित्री आयी और कविता सुनाने लगी।' होगा।"
+        },
+        {
+          "questionEn": "",
+          "questionHi": "निम्नलिखित कौन-सा शब्द तत्सम है?",
+          "options": [
+            "पंख",
+            "पहर",
+            "प्रखर",
+            "पड़ोस"
+          ],
+          "answer": 2,
+          "explanation": "'प्रखर' एक तत्सम शब्द है (जबकि पंख का पक्ष, पहर का प्रहर और पड़ोस का प्रतिवेश होता है)।"
+        },
+        {
+          "questionEn": "",
+          "questionHi": "‘तार तार होना’ इस मुहावरे का अर्थ है -",
+          "options": [
+            "लज्जित होना",
+            "पूरी तरह फट जाना",
+            "क्रोधित होना",
+            "प्रसन्न होना"
+          ],
+          "answer": 1,
+          "explanation": "'तार तार होना' मुहावरे का अर्थ है 'पूरी तरह फट जाना' (या छिन्न-भिन्न हो जाना)।"
+        },
+        {
+          "questionEn": "",
+          "questionHi": "'टीम-टाम करना' मुहावरे के लिए उपयुक्त अर्थ वाले विकल्प का चयन करें-",
+          "options": [
+            "बहाने बनाना",
+            "दिखावटी काम करना",
+            "टोका-टाकी करना",
+            "गलतियाँ निकालना"
+          ],
+          "answer": 1,
+          "explanation": "'टीम-टाम करना' मुहावरे का अर्थ है 'दिखावटी काम करना' या आडंबर करना।"
+        },
+        {
+          "questionEn": "",
+          "questionHi": "नीचे दिए गए वाक्य के किस भाग में वर्तनी संबंधी अशुद्धि है ? विरहणी ने आठवें दिन दम तोड़ दिया ।",
+          "options": [
+            "विरहणी",
+            "ने आठवें दिन",
+            "दम",
+            "तोड़ा"
+          ],
+          "answer": 0,
+          "explanation": "'विरहणी' की वर्तनी अशुद्ध है; शुद्ध रूप 'विरहिणी' होता है।"
+        },
+        {
+          "questionEn": "",
+          "questionHi": "निम्नलिखित में से भूतकाल से सम्बंधित किस एक वाक्य में त्रुटि है?",
+          "options": [
+            "शेर ने शिकार किया था।",
+            "शेर ने जंगल में शिकार किया था।",
+            "शेर के द्वारा शिकार किया गया है।",
+            "शेर के द्वारा शिकार किया गया था।"
+          ],
+          "answer": 2,
+          "explanation": "'शेर के द्वारा शिकार किया गया है।' आसन्न भूत / वर्तमान पूर्ण का रूप है (अन्य तीन 'था' के साथ स्पष्ट भूतकाल में हैं)।"
+        },
+        {
+          "questionEn": "",
+          "questionHi": "निम्नलिखित में से भूतकाल से संबंधित किस एक वाक्य में त्रुटि है?",
+          "options": [
+            "श्याम ने गीत गाया था।",
+            "नीरज ने मंच पर मधुर गीत गाया था।",
+            "कलाकारों ने समारोह में गीत प्रस्तुत किया था।",
+            "श्याम ने गीत गाया है।"
+          ],
+          "answer": 3,
+          "explanation": "'श्याम ने गीत गाया है।' में 'है' के कारण यह भूतकाल के सामान्य/पूर्ण भूत पैटर्न से भिन्न है।"
+        },
+        {
+          "questionEn": "",
+          "questionHi": "निम्नलिखित वाक्यांश के लिए एक शब्द का चयन कीजिए परंपरा से कही हुई बात या उक्ति",
+          "options": [
+            "धरोहर",
+            "विरासत",
+            "परम्परानुरागी",
+            "अनुश्रुत"
+          ],
+          "answer": 3,
+          "explanation": "'परंपरा से कही हुई बात या उक्ति' के लिए एक शब्द 'अनुश्रुत' (या अनुश्रुति) होता है।"
+        }
       ]
     },
     {
-      "sectionName": "Part B: General Awareness",
+      "name": "Part B: General Awareness",
       "questions": [
-        {"questionEn": "Which Act introduced the office of a ‘Vice-President’ at both at the centre and the provinces?", "questionHi": "किस अधिनियम के अंतर्गत केंद्र और प्रांतों दोनों में 'उप-राष्ट्रपति' के पद की शुरुआत की गई थी?", "options": ["The Government of India Act of 1858 / भारत सरकार अधिनियम, 1858", "The Indian Councils Act 1861 / भारतीय परिषद अधिनियम, 1861", "The Indian Councils Act 1909 / भारतीय परिषद अधिनियम, 1909", "The Government of India Act 1919 / भारत सरकार अधिनियम, 1919"], "answer": 2, "explanation": "The Indian Councils Act, 1909 (Morley–Minto Reforms) introduced the office of Vice-President at both the Centre and the Provinces."},
-        {"questionEn": "What has been the total milk production in the country in the year 2023-24?", "questionHi": "वर्ष 2023-24 में दे श में कुल दूध उत्पादन कितना रहा है?", "options": ["189.30 million tonnes / 189.30 मिलियन टन", "209.37 million tonnes / 209.37 मिलियन टन", "239.30 million tonnes / 239.30 मिलियन टन", "258.32 million tonnes / 258.32 मिलियन टन"], "answer": 2, "explanation": "According to PIB / Department of Animal Husbandry & Dairying data, India's total milk production in 2023–24 was 239.30 million tonnes."},
-        {"questionEn": "Which of the following is the largest inhabited riverine islands in the world?", "questionHi": "निम्नलिखित में से कौन-सा दुनिया का सबसे बड़ा आबाद नदी द्वीप है?", "options": ["Majuli in the Brahmaputra river / ब्रह्मपुत्र नदी में माजुली", "Umananda in the Brahmaputra river / ब्रह्मपुत्र नदी में उमानंद", "Chilika in the Mahanadi river / महानदी में चिल्का", "Punga in the Godavari river / गोदावरी नदी में पुंगा"], "answer": 0, "explanation": "Majuli in Assam's Brahmaputra River is recognized as the largest inhabited riverine island in the world."},
-        {"questionEn": "The Mudumalai Wildlife Sanctuary is located in which of the following states of India?", "questionHi": "मुदुमलाई वन्यजीव अभयारण्य भारत के निम्नलिखित में से किस राज्य में स्थित है?", "options": ["Telangana / तेलंगाना", "Odisha / ओडिशा", "Tamil Nadu / तमिलनाडु", "Bihar / बिहार"], "answer": 2, "explanation": "Mudumalai Wildlife Sanctuary (and Tiger Reserve) is located in the Nilgiris district of Tamil Nadu."},
-        {"questionEn": "Which Round Table Conference did Mahatma Gandhi attend as the sole representative of the Indian National Congress?", "questionHi": "महात्मा गांधी ने भारतीय राष्ट्रीय कांग्रेस के एकमात्र प्रतिनिधि के रूप में किस गोलमेज सम्मेलन में भाग लिया था?", "options": ["First Round Table Conference (1930) / प्रथम गोलमेज सम्मेलन (1930)", "Second Round Table Conference (1931) / द्वितीय गोलमेज सम्मेलन (1931)", "Third Round Table Conference (1932) / तृतीय गोलमेज सम्मेलन (1932)", "Simla Conference (1945) / शिमला सम्मेलन (1945)"], "answer": 1, "explanation": "Mahatma Gandhi attended only the Second Round Table Conference (1931) in London as the sole representative of the Indian National Congress."},
-        {"questionEn": "Which of the following sectors provides employment to more than half of the workforce in Himachal Pradesh, as per the Economic Survey 2024-25?", "questionHi": "आर्थिक सर्वेक्षण 2024-25 के अनुसार, निम्नलिखित में से कौन-सा क्षेत्र हिमाचल प्रदेश में आधे से अधिक कार्यबल को रोजगार प्रदान करता है?", "options": ["Agriculture and allied activities / कृषि और संबद्ध गतिविधियाँ", "Mining / खनन", "Manufacturing / विनिर्माण", "Information Technology / सूचना प्रौद्योगिकी"], "answer": 0, "explanation": "As per the Himachal Pradesh Economic Survey 2024–25, Agriculture and allied activities employ more than half (~57%+) of the state's workforce."},
-        {"questionEn": "The Losar festival, celebrated in Lahaul and Spiti, marks which occasion?", "questionHi": "लाहौल और स्पीति में मनाया जाने वाला लोसर (Losar) उत्सव किस अवसर का प्रतीक है?", "options": ["Tibetan New Year / तिब्बती नव वर्ष", "Harvest Season / फसल कटाई का मौसम", "Holi / होली", "Buddha's Birthday / बुद्ध की जयंती"], "answer": 0, "explanation": "Losar is the traditional Tibetan New Year festival celebrated widely in Lahaul and Spiti and Kinnaur."},
-        {"questionEn": "What is the type of state legislature in Himachal Pradesh?", "questionHi": "हिमाचल प्रदेश में राज्य विधानमंडल का प्रकार कैसा है?", "options": ["Bicameral / द्विसदनी", "Unicameral / एकसदनी", "Presidential / अध्यक्षीय", "Tricameral / त्रिसदनी"], "answer": 1, "explanation": "Himachal Pradesh has a unicameral state legislature (only the Vidhan Sabha, 68 seats)."},
-        {"questionEn": "Which online platform was inaugurated by the Himachal Pradesh Legislative Assembly in December 2024 for digital legislative proceedings?", "questionHi": "दिसंबर 2024 में हिमाचल प्रदेश विधान सभा द्वारा डिजिटल विधायी कार्यवाही के लिए किस ऑनलाइन प्लेटफॉर्म का उद्घाटन किया गया था?", "options": ["National e-Parliament / नेशनल ई-पार्लियामेंट (National e-Parliament)", "National e-Governance System / नेशनल ई-गवर्नेंस सिस्टम (National e-Governance System)", "National e-Vidhan Application / नेशनल ई-विधान एप्लीकेशन (National e-Vidhan Application)", "National e-Assembly Project / नेशनल ई-असेंबली प्रोजेक्ट (National e-Assembly Project)"], "answer": 2, "explanation": "The National e-Vidhan Application (NeVA) was inaugurated by the Himachal Pradesh Legislative Assembly at Tapovan, Dharamshala in December 2024."},
-        {"questionEn": "According to the 2023-24 Budget Speech by the Chief Minister of Himachal Pradesh, what are the student capacities planned for each Rajiv Gandhi Government Model Day-Boarding School, and which range of classes will these schools serve?", "questionHi": "हिमाचल प्रदेश के मुख्यमंत्री द्वारा 2023-24 के बजट भाषण के अनुसार, प्रत्येक राजीव गांधी गवर्नमेंट मॉडल डे- बोर्डिंग स्कू ल के लिए कितनी विद्यार्थी क्षमता की योजना बनाई गई है, और ये स्कू ल किस श्रेणी की कक्षाओं के लिए सेवाएँ प्रदान करेंगे?", "options": ["Each school will accommodate at least 800-900 students from classes 1 to 10 / प्रत्येक स्कू ल में कक्षा 1 से 10 तक न्यूनतम 800-900 विद्यार्थियों के लिए व्यवस्था होगी", "Each school will accommodate at least 900-1000 students from pre-primary to 12th class / प्रत्येक स्कू ल में प्री-प्राइमरी से लेकर 12वीं कक्षा तक न्यूनतम 900-1000 विद्यार्थियों के लिए व्यवस्था होगी", "Each school will accommodate at least 1000-1200 students from pre-primary to 10th class / प्रत्येक स्कू ल में प्री-प्राइमरी से लेकर 10वीं कक्षा तक न्यूनतम 1000-1200 विद्यार्थियों के लिए व्यवस्था होगी", "Each school will accommodate at least 700-800 students from classes 6 to 12 / प्रत्येक स्कू ल में कक्षा 6 से 12 तक न्यूनतम 700-800 विद्यार्थियों के लिए व्यवस्था होगी"], "answer": 1, "explanation": "In the 2023–24 HP Budget Speech, Rajiv Gandhi Government Model Day-Boarding Schools were planned for 900–1000 students from pre-primary to 12th class."},
-        {"questionEn": "In September 2025, who among the following was honoured with the Dadasaheb Phalke Award for the year 2023 by the President of India?", "questionHi": "सितंबर 2025 में, भारत के राष्ट्रपति द्वारा वर्ष 2023 के दादासाहेब फाल्के पुरस्कार से निम्नलिखित में से किसे सम्मानित किया गया था?", "options": ["Mohanlal / मोहनलाल", "Kamal Haasan / कमल हासन", "Amitabh Bachchan / अमिताभ बच्चन", "Rajinikanth / रजनीकांत"], "answer": 0, "explanation": "Veteran Malayalam actor Mohanlal was honoured with the Dadasaheb Phalke Award for 2023 at the 71st National Film Awards in September 2025."},
-        {"questionEn": "Which young politician became national president of the BJP in early 2026?", "questionHi": "2026 के प्रारंभ में किस युवा राजनीतिक कार्यकर्ता को BJP का राष्ट्रीय अध्यक्ष बनाया गया?", "options": ["Arun Singh / अरुण सिंह", "Rajesh Agarwal / राजेश अग्रवाल", "Vanathi Srinivasan / वनथी श्रीनिवासन", "Nitin Nabin / नितिन नबीन"], "answer": 3, "explanation": "Nitin Nabin took charge as the National President of the Bharatiya Janata Party (BJP) in January 2026."},
-        {"questionEn": "In February 2026, the Technology Development Board under the Department of Science & Technology, Government of India, signed an agreement for financial assistance for the project “Development and Commercialization of Antimicrobial Peptide (AMP)-Enriched Sustainable Precision Smart Protein for Poultry, Aquaculture Feed and Pet Food” with which organisation?", "questionHi": "फरवरी 2026 में, भारत सरकार के विज्ञान और प्रौद्योगिकी विभाग के अंतर्गत 'टेक्नोलॉजी डेवलपमेंट बोर्ड ने \"पोल्ट्री, एक्वाकल्चर फीड और पालतू जानवरों के भोजन के लिए एंटीमाइक्रोबियल पेप्टाइड (AMP)- समृद्ध सस्टेनेबल प्रिसिजन स्मार्ट प्रोटीन का विकास और व्यावसायीकरण\" नामक परियोजना के लिए वित्तीय सहायता हेतु किस संगठन के साथ एक समझौते पर हस्ताक्षर किया?", "options": ["M/s. Elmentoz Research Private Limited, Bhubaneswar / मेसर्स एल्मेंटोज़ रिसर्च प्राइवेट लिमिटे ड, भुवनेश्वर", "M/s. Arthro Biotech Private Limited, Hyderabad / मेसर्स आर्थ्रो बायोटे क प्राइवेट लिमिटे ड, हैदराबाद", "Serum Institute of India / सीरम इंस्टीट्यूट ऑफ इंडिया", "M/s. Aurigene Oncology Limited, Bengaluru / मेसर्स ऑरिजीन ऑन्कोलॉजी लिमिटे ड, बेंगलुरु"], "answer": 0, "explanation": "In February 2026, TDB-DST signed an agreement with M/s Elmentoz Research Private Limited, Bhubaneswar for indigenous AMP-enriched smart protein."},
-        {"questionEn": "The Industrial Relations Code (Amendment) Bill 2026 contains savings provisions to ensure continuity and legal certainty. It aims to amend the Industrial Relations Code of which year?", "questionHi": "औद्योगिक संबंध संहिता (संशोधन) विधेयक 2026 में निरंतरता और कानूनी निश्चितता सुनिश्चित करने के लिए बचाव प्रावधान शामिल हैं। इसका उद्देश्य किस वर्ष की औद्योगिक संबंध संहिता में संशोधन करना है?", "options": ["Industrial Relations Code, 2005 / औद्योगिक संबंध संहिता, 2005", "Industrial Relations Code, 2010 / औद्योगिक संबंध संहिता, 2010", "Industrial Relations Code, 2015 / औद्योगिक संबंध संहिता, 2015", "Industrial Relations Code, 2020 / औद्योगिक संबंध संहिता, 2020"], "answer": 3, "explanation": "The Industrial Relations Code (Amendment) Bill, 2026 (introduced Feb 2026) amends Section 104 of the Industrial Relations Code, 2020."},
-        {"questionEn": "Which among the following is NOT one of the four priority verticals through which employment creation is integrated with infrastructure development under the Viksit Bharat-Guarantee for Rozgar and Ajeevika Mission (Gramin) (VB-G RAM G) Act, 2025?", "questionHi": "विकसित भारत-रोज़गार एवं आजीविका मिशन (ग्रामीण) गारंटी (VB-G RAM G) अधिनियम, 2025 के तहत निम्नलिखित में से कौन-सा, उन चार प्राथमिकता वाले क्षेत्रों में से एक नहीं है जिनके माध्यम से रोजगार सृजन को बुनियादी ढांचे के विकास के साथ एकीकृत किया गया है?", "options": ["Water security through water-related works / जल-संबंधी कार्यों के माध्यम से जल सुरक्षा", "Special crop harvesting work on the farm of a private individual / किसी निजी व्यक्ति (private individual) के खेत में विशेष फसल कटाई का काम", "Livelihood-related infrastructure / आजीविका-संबंधी बुनियादी ढांचा", "Special works to mitigate extreme weather events / अतिविषम मौसमी घटनाओं (extreme weather events) के प्रभाव को कम करने के लिए विशेष कार्य"], "answer": 1, "explanation": "The four priority verticals under the VB-G RAM G Act, 2025 are water security, core-rural infrastructure, livelihood-related infrastructure, and extreme-weather mitigation works—not private-farm crop harvesting."},
-        {"questionEn": "Which of the following accurately describes the genetic code?", "questionHi": "निम्नलिखित में से कौन-सा, आनुवंशिक कोड का सटीक वर्णन करता है?", "options": ["It is ambiguous / यह अस्पष्ट होते है", "It is overlapping / यह अतिव्यापी होते है", "It is universal / यह सार्वत्रिक होते है", "A codon has 4 bases / एक कोडॉन में 4 क्षारक होते हैं"], "answer": 2, "explanation": "The genetic code is nearly universal across organisms (same codons specify the same amino acids from bacteria to humans); it is unambiguous, non-overlapping, and triplet (3 bases)."},
-        {"questionEn": "Which enzyme catalyses the conversion of starch into maltose during digestion?", "questionHi": "निम्नलिखित में से कौन-सा एंजाइम, पाचन के दौरान स्टार्च को माल्टोस में रूपांतरित करने को उत्प्रेरित करता है?", "options": ["Pepsin / पेप्सिन (Pepsin)", "Lipase / लाइपेज (Lipase)", "Amylase / ऐमिलेज (Amylase)", "Protease / प्रोटिएज (Protease)"], "answer": 2, "explanation": "Amylase (salivary and pancreatic amylase) catalyses the hydrolysis of starch into maltose."},
-        {"questionEn": "As per Brønsted-Lowry theory, an acid is a substance that is a/an _________.", "questionHi": "ब्रन्सटे द-लोरी सिद्धांत के अनुसार, अम्ल एक ऐसा पदार्थ है जो _________ है।", "options": ["Electron pair acceptor / इलेक्ट्रॉन युग्म ग्राही", "Electron pair donor / इलेक्ट्रॉन युग्म दाता", "Proton acceptor / प्रोटॉन ग्राही", "Proton donor / प्रोटॉन दाता"], "answer": 3, "explanation": "Under the Brønsted–Lowry theory, an acid is a proton (H⁺) donor and a base is a proton acceptor."},
-        {"questionEn": "Who was the first to suggest the Law of Octaves by organizing elements by their atomic weights in ascending order, observing that every eighth element shared similar characteristics with the first?", "questionHi": "परमाणु भार के आधार पर तत्वों को आरोही क्रम में व्यवस्थित करके, यह देखते हुए कि प्रत्येक आठवां तत्व पहले तत्व के समान लक्षण साझा करता है, सबसे पहले अष्टक के नियम (Law of Octaves) का सुझाव किसने दिया था?", "options": ["Johann Dobereiner / जोहान डोबेराइनर (Johann Dobereiner)", "Dmitri Mendeleev / दिमित्री मेंडेलीव (Dmitri Mendeleev)", "Lothar Meyer / लोथर मेयर (Lothar Meyer)", "John Newlands / जॉन न्यूलैंड् स (John Newlands)"], "answer": 3, "explanation": "John Newlands proposed the Law of Octaves (1865), noting that every eighth element shared properties with the first when arranged by atomic weight."},
-        {"questionEn": "In Young’s double slit experiment, the central fringe is always:", "questionHi": "यंग के द्वि-स्लिट प्रयोग में, केंद्रीय फ्रिंज सदै व _____________ होती है।", "options": ["Bright / दीप्त (Bright)", "Dark / अदीप्त (Dark)", "Absent / अनुपस्थित (Absent)", "Faint / अस्पष्ट (Faint)"], "answer": 0, "explanation": "In Young's double-slit experiment, the path difference at the center is zero, so constructive interference always produces a bright central fringe."},
-        {"questionEn": "J, Q, H, M, and K are sitting around a circular table facing the center. J sits to the immediate right of M. K sits second to the left of Q. Who sits third to the right of M?", "questionHi": "J, Q, H, M और K एक गोल मेज के परितः उसके केंद्र की ओर अभिमुख होकर बैठे हैं। J, M के दाएं ठीक पड़ोस में बैठा है। K, Q के बाएं दूसरे स्थान पर बैठा है। M के दाएं तीसरे स्थान पर कौन बैठा है?", "options": ["K", "J", "H", "Q"], "answer": 2, "explanation": "Facing center around the circle: M → J (imm. right) → K → H → Q (K is 2nd left of Q). Counting 3rd to the right of M gives H."},
-        {"questionEn": "Each letter in the word WAULING is changed to the letter immediately following it in the English alphabetical order and then all the letters thus formed are arranged in alphabetical order. Which of the following letters will be fourth from the right in the new group of letters thus formed?", "questionHi": "WAULING शब्द के प्रत्येक अक्षर को अंग्रेजी वर्णमाला क्रम में उसके ठीक बाद वाले अक्षर से बदल दिया जाता है और फिर इस प्रकार बने सभी अक्षरों को वर्णमाला क्रम में व्यवस्थित किया जाता है। इस प्रकार बने अक्षरों के नए समूह में दाईं ओर से चौथा अक्षर निम्नलिखित में से कौन-सा होगा?", "options": ["J", "M", "O", "V"], "answer": 1, "explanation": "WAULING + 1 letter → XBVMJOH; sorted alphabetically: B, H, J, M, O, V, X. The 4th letter from the right is M."},
-        {"questionEn": "Refer to the following letter, symbol series and answer the question that follows. Counting to be done from left to right only. (Left) V B T D ? \\ H R O + E E C % G D N = % (Right) How many such symbols are there, each of which is immediately preceded by a letter and also immediately followed by a letter?", "questionHi": "नीचे दी गई अक्षर और प्रतीक श्रृंखला का संदर्भ लीजिए और उसके बाद दिए गए प्रश्न का उत्तर दीजिए। गिनती केवल बाएं से दाएं की जानी है। (बाएं) V B T D ? \\ H R O + E E C % G D N = % (दाएं) ऐसे कितने प्रतीक हैं, जिनके ठीक पहले एक अक्षर है और ठीक बाद में भी एक अक्षर है?", "options": ["1", "2", "3", "4"], "answer": 1, "explanation": "Scanning V B T D ? \\ H R O + E E C % G D N = %: only 'O + E' and 'C % G' (2 symbols) have letters immediately before and after."},
-        {"questionEn": "In a code language, 'PENCIL' is coded as RHPELN and 'ERASER' is coded as GUCUHT. How will 'RULERS' be coded in the same language?", "questionHi": "किसी कूट भाषा में, 'PENCIL' को RHPELN के रूप में कूटबद्ध किया जाता है और 'ERASER' को GUCUHT के रूप में कूटबद्ध किया जाता है, तो उसी कूट भाषा में 'RULERS' को किस प्रकार कूटबद्ध किया जाएगा?", "options": ["TXNGUU", "TWMGTU", "TWNGTU", "TWNGTV"], "answer": 0, "explanation": "Each letter shifts by (+2, +3, +2, +2, +3, +2): R+2=T, U+3=X, L+2=N, E+2=G, R+3=U, S+2=U → TXNGUU."},
-        {"questionEn": "In the following triads, each group of letters is related to the subsequent one following a certain logic. Select from the given options, the one which follows the same logic. HATE - ETHA - HTAE KITE - ETKI - KTIE", "questionHi": "निम्नलिखित त्रिकों में, अक्षरों का प्रत्येक समूह एक निश्चित तर्क का अनुसरण करते हुए अगले समूह से संबंधित है। दिए गए विकल्पों में से उस विकल्प का चयन कीजिए, जो समान तर्क का अनुसरण करता है। HATE - ETHA - HTAE KITE - ETKI - KTIE", "options": ["LAND - DNLA - LNAD", "XRAY - XARY - YARX", "BOTH - HTBO - OTBH", "COLD - OLCD - OLDC"], "answer": 0, "explanation": "Position mapping 1234 → 4312 → 1324: LAND → DNLA → LNAD."},
-        {"questionEn": "Based on the English alphabetical order, three of the following four letter cluster pairs are alike in a certain way and thus form a group. Which is the one that does not belong to that group? (Note: The odd man out is not based on the number of consonants/vowels or their position in the letter cluster)", "questionHi": "अंग्रेज़ी वर्णमाला क्रम पर आधारित, निम्नलिखित चार अक्षर-समूह युग्मों में से तीन एक निश्चित प्रकार से समान हैं और इस प्रकार एक ग्रुप बनाते हैं। कौन-सा अक्षर-समूह युग्म उस ग्रुप से संबंधित नहीं है? (नोट: असंगत अक्षर-समूह युग्म, व्यंजनों/स्वरों की संख्या या उनकी स्थिति पर आधारित नहीं है।)", "options": ["LH−FE", "UQ−PL", "QM−LH", "EA−ZV"], "answer": 0, "explanation": "In UQ-PL, QM-LH, and EA-ZV, both letters shift by -5; in LH-FE, L→F is -6 and H→E is -3. Thus LH−FE is the odd one out."},
-        {"questionEn": "What should come in place of ? in the given series based on the English alphabetical order? CKI FPM IUQ LZU ?", "questionHi": "अंग्रेजी वर्णमाला क्रम के आधार पर दी गई श्रृंखला में ? के स्थान पर क्या आना चाहिए? CKI FPM IUQ LZU ?", "options": ["PCZ", "OEY", "NDV", "PFW"], "answer": 1, "explanation": "Each term shifts (+3, +5, +4): L+3=O, Z+5=E, U+4=Y → OEY."},
-        {"questionEn": "If 1 is added to each odd digit and 2 is subtracted from each even digit in the number 7531284, which of the following digits will be the first from the left?", "questionHi": "यदि संख्या 7531284 के प्रत्येक विषम अंक में 1 जोड़ा जाए तथा प्रत्येक सम अंक में से 2 घटाया जाए, तो निम्नलिखित में से कौन-सा अंक बाएं से पहला होगा?", "options": ["2", "6", "8", "4"], "answer": 2, "explanation": "7531284: odd digits +1, even digits -2 → 8642062. The first digit from the left is 8."},
-        {"questionEn": "10 is related to 56 following a certain logic. Following the same logic, 26 is related to 344. To which of the following is 34 related to, following the same logic? (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed)", "questionHi": "एक निश्चित तर्क के अनुसार, 10 का संबंध 56 से है। उसी तर्क के अनुसार, 26 का संबंध 344 से है। उसी तर्क का अनुसरण करते हुए, 34 का संबंध निम्नलिखित में से किससे है? (नोट: संख्याओं को उनके घटक अंकों में तोड़े बिना, संक्रियाएँ पूर्ण संख्याओं पर की जानी चाहिए। उदाहरण के लिए 13 लीजिए – 13 पर संक्रियाएँ जैसे कि 13 में जोड़ना/घटाना/गुणा करना आदि, की जा सकती हैं। 13 को 1 और 3 में तोड़ना और फिर 1 और 3 पर गणितीय संक्रियाएँ करने की अनुमति नहीं है।)", "options": ["468", "496", "544", "584"], "answer": 3, "explanation": "Logic: n²/2 + 6 (10²/2 + 6 = 56; 26²/2 + 6 = 344). Thus 34²/2 + 6 = 578 + 6 = 584."},
-        {"questionEn": "What should come in place of the ‘?’ in the given series? 61 404 620 745 809 ?", "questionHi": "दी गई श्रृंखला में ‘?’ के स्थान पर क्या आना चाहिए? 61 404 620 745 809 ?", "options": ["836", "784", "808", "794"], "answer": 0, "explanation": "Successive differences are decreasing cubes: +343 (7³), +216 (6³), +125 (5³), +64 (4³), +27 (3³) → 809 + 27 = 836."},
-        {"questionEn": "Choose the most appropriate adverb from the given options to complete the sentence. My mother was _____ recalling the memories of her childhood in Mussoorie.", "questionHi": "", "options": ["hardly", "fondly", "extremely", "hungrily"], "answer": 1, "explanation": "'Fondly' means with affection/warmth, which fits recalling childhood memories."},
-        {"questionEn": "Choose the idiom that can substitute the underlined segment in the given sentence. The new evidence was a major turning point that completely changed the course of the investigation.", "questionHi": "", "options": ["turned the tide", "cleared the air", "shifted the goalposts", "crossed the line"], "answer": 0, "explanation": "'Turned the tide' means completely changed the course or direction of a situation."},
-        {"questionEn": "", "questionHi": "उचित कारक चिन्हों का प्रयोग करते हुए वाक्य पूर्ण करें- डाल --- चिड़िया गाती है।", "options": ["पर", "से", "के लिए", "में"], "answer": 0, "explanation": "'डाल पर चिड़िया गाती है।' में अधिकरण कारक चिह्न 'पर' उपयुक्त है।"},
-        {"questionEn": "", "questionHi": "दिए गए वाक्यों में वर्तनी की त्रुटियाँ पहचानकर शुद्ध वाक्य का चयन कीजिए।", "options": ["दे श की दुरावस्था शोचनीय है ।", "दे श की दुरवस्था शोचनीय है ।", "दे स की दुरवस्था शोचनीय है ।", "दे श की दुरवस्था शोचनिय है ।"], "answer": 1, "explanation": "'देश की दुरवस्था शोचनीय है ।' में सभी शब्दों की वर्तनी ('देश', 'दुरवस्था', 'शोचनीय') पूर्णतः शुद्ध है।"},
-        {"questionEn": "", "questionHi": "निम्नलिखित वाक्य के रेखांकित शब्द का सटीक विलोम दिए गए विकल्पों में से चुनिए- हमें अपनी जिम्मेदारियों का निर्वाह पूर्ण निष्ठा और ईमानदारी के साथ करना चाहिए।", "options": ["संपूर्ण", "अपर", "रिक्त", "पुष्ट"], "answer": 2, "explanation": "'पूर्ण' (भरा हुआ/पूरा) का सटीक विलोम 'रिक्त' (खाली) होता है।"}
+        {
+          "questionEn": "Which Act introduced the office of a ‘Vice-President’ at both at the centre and the provinces?",
+          "questionHi": "किस अधिनियम के अंतर्गत केंद्र और प्रांतों दोनों में 'उप-राष्ट्रपति' के पद की शुरुआत की गई थी?",
+          "options": [
+            "The Government of India Act of 1858 / भारत सरकार अधिनियम, 1858",
+            "The Indian Councils Act 1861 / भारतीय परिषद अधिनियम, 1861",
+            "The Indian Councils Act 1909 / भारतीय परिषद अधिनियम, 1909",
+            "The Government of India Act 1919 / भारत सरकार अधिनियम, 1919"
+          ],
+          "answer": 2,
+          "explanation": "The Indian Councils Act, 1909 (Morley–Minto Reforms) introduced the office of Vice-President at both the Centre and the Provinces."
+        },
+        {
+          "questionEn": "What has been the total milk production in the country in the year 2023-24?",
+          "questionHi": "वर्ष 2023-24 में दे श में कुल दूध उत्पादन कितना रहा है?",
+          "options": [
+            "189.30 million tonnes / 189.30 मिलियन टन",
+            "209.37 million tonnes / 209.37 मिलियन टन",
+            "239.30 million tonnes / 239.30 मिलियन टन",
+            "258.32 million tonnes / 258.32 मिलियन टन"
+          ],
+          "answer": 2,
+          "explanation": "According to PIB / Department of Animal Husbandry & Dairying data, India's total milk production in 2023–24 was 239.30 million tonnes."
+        },
+        {
+          "questionEn": "Which of the following is the largest inhabited riverine islands in the world?",
+          "questionHi": "निम्नलिखित में से कौन-सा दुनिया का सबसे बड़ा आबाद नदी द्वीप है?",
+          "options": [
+            "Majuli in the Brahmaputra river / ब्रह्मपुत्र नदी में माजुली",
+            "Umananda in the Brahmaputra river / ब्रह्मपुत्र नदी में उमानंद",
+            "Chilika in the Mahanadi river / महानदी में चिल्का",
+            "Punga in the Godavari river / गोदावरी नदी में पुंगा"
+          ],
+          "answer": 0,
+          "explanation": "Majuli in Assam's Brahmaputra River is recognized as the largest inhabited riverine island in the world."
+        },
+        {
+          "questionEn": "The Mudumalai Wildlife Sanctuary is located in which of the following states of India?",
+          "questionHi": "मुदुमलाई वन्यजीव अभयारण्य भारत के निम्नलिखित में से किस राज्य में स्थित है?",
+          "options": [
+            "Telangana / तेलंगाना",
+            "Odisha / ओडिशा",
+            "Tamil Nadu / तमिलनाडु",
+            "Bihar / बिहार"
+          ],
+          "answer": 2,
+          "explanation": "Mudumalai Wildlife Sanctuary (and Tiger Reserve) is located in the Nilgiris district of Tamil Nadu."
+        },
+        {
+          "questionEn": "Which Round Table Conference did Mahatma Gandhi attend as the sole representative of the Indian National Congress?",
+          "questionHi": "महात्मा गांधी ने भारतीय राष्ट्रीय कांग्रेस के एकमात्र प्रतिनिधि के रूप में किस गोलमेज सम्मेलन में भाग लिया था?",
+          "options": [
+            "First Round Table Conference (1930) / प्रथम गोलमेज सम्मेलन (1930)",
+            "Second Round Table Conference (1931) / द्वितीय गोलमेज सम्मेलन (1931)",
+            "Third Round Table Conference (1932) / तृतीय गोलमेज सम्मेलन (1932)",
+            "Simla Conference (1945) / शिमला सम्मेलन (1945)"
+          ],
+          "answer": 1,
+          "explanation": "Mahatma Gandhi attended only the Second Round Table Conference (1931) in London as the sole representative of the Indian National Congress."
+        },
+        {
+          "questionEn": "Which of the following sectors provides employment to more than half of the workforce in Himachal Pradesh, as per the Economic Survey 2024-25?",
+          "questionHi": "आर्थिक सर्वेक्षण 2024-25 के अनुसार, निम्नलिखित में से कौन-सा क्षेत्र हिमाचल प्रदेश में आधे से अधिक कार्यबल को रोजगार प्रदान करता है?",
+          "options": [
+            "Agriculture and allied activities / कृषि और संबद्ध गतिविधियाँ",
+            "Mining / खनन",
+            "Manufacturing / विनिर्माण",
+            "Information Technology / सूचना प्रौद्योगिकी"
+          ],
+          "answer": 0,
+          "explanation": "As per the Himachal Pradesh Economic Survey 2024–25, Agriculture and allied activities employ more than half (~57%+) of the state's workforce."
+        },
+        {
+          "questionEn": "The Losar festival, celebrated in Lahaul and Spiti, marks which occasion?",
+          "questionHi": "लाहौल और स्पीति में मनाया जाने वाला लोसर (Losar) उत्सव किस अवसर का प्रतीक है?",
+          "options": [
+            "Tibetan New Year / तिब्बती नव वर्ष",
+            "Harvest Season / फसल कटाई का मौसम",
+            "Holi / होली",
+            "Buddha's Birthday / बुद्ध की जयंती"
+          ],
+          "answer": 0,
+          "explanation": "Losar is the traditional Tibetan New Year festival celebrated widely in Lahaul and Spiti and Kinnaur."
+        },
+        {
+          "questionEn": "What is the type of state legislature in Himachal Pradesh?",
+          "questionHi": "हिमाचल प्रदेश में राज्य विधानमंडल का प्रकार कैसा है?",
+          "options": [
+            "Bicameral / द्विसदनी",
+            "Unicameral / एकसदनी",
+            "Presidential / अध्यक्षीय",
+            "Tricameral / त्रिसदनी"
+          ],
+          "answer": 1,
+          "explanation": "Himachal Pradesh has a unicameral state legislature (only the Vidhan Sabha, 68 seats)."
+        },
+        {
+          "questionEn": "Which online platform was inaugurated by the Himachal Pradesh Legislative Assembly in December 2024 for digital legislative proceedings?",
+          "questionHi": "दिसंबर 2024 में हिमाचल प्रदेश विधान सभा द्वारा डिजिटल विधायी कार्यवाही के लिए किस ऑनलाइन प्लेटफॉर्म का उद्घाटन किया गया था?",
+          "options": [
+            "National e-Parliament / नेशनल ई-पार्लियामेंट (National e-Parliament)",
+            "National e-Governance System / नेशनल ई-गवर्नेंस सिस्टम (National e-Governance System)",
+            "National e-Vidhan Application / नेशनल ई-विधान एप्लीकेशन (National e-Vidhan Application)",
+            "National e-Assembly Project / नेशनल ई-असेंबली प्रोजेक्ट (National e-Assembly Project)"
+          ],
+          "answer": 2,
+          "explanation": "The National e-Vidhan Application (NeVA) was inaugurated by the Himachal Pradesh Legislative Assembly at Tapovan, Dharamshala in December 2024."
+        },
+        {
+          "questionEn": "According to the 2023-24 Budget Speech by the Chief Minister of Himachal Pradesh, what are the student capacities planned for each Rajiv Gandhi Government Model Day-Boarding School, and which range of classes will these schools serve?",
+          "questionHi": "हिमाचल प्रदेश के मुख्यमंत्री द्वारा 2023-24 के बजट भाषण के अनुसार, प्रत्येक राजीव गांधी गवर्नमेंट मॉडल डे- बोर्डिंग स्कू ल के लिए कितनी विद्यार्थी क्षमता की योजना बनाई गई है, और ये स्कू ल किस श्रेणी की कक्षाओं के लिए सेवाएँ प्रदान करेंगे?",
+          "options": [
+            "Each school will accommodate at least 800-900 students from classes 1 to 10 / प्रत्येक स्कू ल में कक्षा 1 से 10 तक न्यूनतम 800-900 विद्यार्थियों के लिए व्यवस्था होगी",
+            "Each school will accommodate at least 900-1000 students from pre-primary to 12th class / प्रत्येक स्कू ल में प्री-प्राइमरी से लेकर 12वीं कक्षा तक न्यूनतम 900-1000 विद्यार्थियों के लिए व्यवस्था होगी",
+            "Each school will accommodate at least 1000-1200 students from pre-primary to 10th class / प्रत्येक स्कू ल में प्री-प्राइमरी से लेकर 10वीं कक्षा तक न्यूनतम 1000-1200 विद्यार्थियों के लिए व्यवस्था होगी",
+            "Each school will accommodate at least 700-800 students from classes 6 to 12 / प्रत्येक स्कू ल में कक्षा 6 से 12 तक न्यूनतम 700-800 विद्यार्थियों के लिए व्यवस्था होगी"
+          ],
+          "answer": 1,
+          "explanation": "In the 2023–24 HP Budget Speech, Rajiv Gandhi Government Model Day-Boarding Schools were planned for 900–1000 students from pre-primary to 12th class."
+        },
+        {
+          "questionEn": "In September 2025, who among the following was honoured with the Dadasaheb Phalke Award for the year 2023 by the President of India?",
+          "questionHi": "सितंबर 2025 में, भारत के राष्ट्रपति द्वारा वर्ष 2023 के दादासाहेब फाल्के पुरस्कार से निम्नलिखित में से किसे सम्मानित किया गया था?",
+          "options": [
+            "Mohanlal / मोहनलाल",
+            "Kamal Haasan / कमल हासन",
+            "Amitabh Bachchan / अमिताभ बच्चन",
+            "Rajinikanth / रजनीकांत"
+          ],
+          "answer": 0,
+          "explanation": "Veteran Malayalam actor Mohanlal was honoured with the Dadasaheb Phalke Award for 2023 at the 71st National Film Awards in September 2025."
+        },
+        {
+          "questionEn": "Which young politician became national president of the BJP in early 2026?",
+          "questionHi": "2026 के प्रारंभ में किस युवा राजनीतिक कार्यकर्ता को BJP का राष्ट्रीय अध्यक्ष बनाया गया?",
+          "options": [
+            "Arun Singh / अरुण सिंह",
+            "Rajesh Agarwal / राजेश अग्रवाल",
+            "Vanathi Srinivasan / वनथी श्रीनिवासन",
+            "Nitin Nabin / नितिन नबीन"
+          ],
+          "answer": 3,
+          "explanation": "Nitin Nabin took charge as the National President of the Bharatiya Janata Party (BJP) in January 2026."
+        },
+        {
+          "questionEn": "In February 2026, the Technology Development Board under the Department of Science & Technology, Government of India, signed an agreement for financial assistance for the project “Development and Commercialization of Antimicrobial Peptide (AMP)-Enriched Sustainable Precision Smart Protein for Poultry, Aquaculture Feed and Pet Food” with which organisation?",
+          "questionHi": "फरवरी 2026 में, भारत सरकार के विज्ञान और प्रौद्योगिकी विभाग के अंतर्गत 'टेक्नोलॉजी डेवलपमेंट बोर्ड ने \"पोल्ट्री, एक्वाकल्चर फीड और पालतू जानवरों के भोजन के लिए एंटीमाइक्रोबियल पेप्टाइड (AMP)- समृद्ध सस्टेनेबल प्रिसिजन स्मार्ट प्रोटीन का विकास और व्यावसायीकरण\" नामक परियोजना के लिए वित्तीय सहायता हेतु किस संगठन के साथ एक समझौते पर हस्ताक्षर किया?",
+          "options": [
+            "M/s. Elmentoz Research Private Limited, Bhubaneswar / मेसर्स एल्मेंटोज़ रिसर्च प्राइवेट लिमिटे ड, भुवनेश्वर",
+            "M/s. Arthro Biotech Private Limited, Hyderabad / मेसर्स आर्थ्रो बायोटे क प्राइवेट लिमिटे ड, हैदराबाद",
+            "Serum Institute of India / सीरम इंस्टीट्यूट ऑफ इंडिया",
+            "M/s. Aurigene Oncology Limited, Bengaluru / मेसर्स ऑरिजीन ऑन्कोलॉजी लिमिटे ड, बेंगलुरु"
+          ],
+          "answer": 0,
+          "explanation": "In February 2026, TDB-DST signed an agreement with M/s Elmentoz Research Private Limited, Bhubaneswar for indigenous AMP-enriched smart protein."
+        },
+        {
+          "questionEn": "The Industrial Relations Code (Amendment) Bill 2026 contains savings provisions to ensure continuity and legal certainty. It aims to amend the Industrial Relations Code of which year?",
+          "questionHi": "औद्योगिक संबंध संहिता (संशोधन) विधेयक 2026 में निरंतरता और कानूनी निश्चितता सुनिश्चित करने के लिए बचाव प्रावधान शामिल हैं। इसका उद्देश्य किस वर्ष की औद्योगिक संबंध संहिता में संशोधन करना है?",
+          "options": [
+            "Industrial Relations Code, 2005 / औद्योगिक संबंध संहिता, 2005",
+            "Industrial Relations Code, 2010 / औद्योगिक संबंध संहिता, 2010",
+            "Industrial Relations Code, 2015 / औद्योगिक संबंध संहिता, 2015",
+            "Industrial Relations Code, 2020 / औद्योगिक संबंध संहिता, 2020"
+          ],
+          "answer": 3,
+          "explanation": "The Industrial Relations Code (Amendment) Bill, 2026 (introduced Feb 2026) amends Section 104 of the Industrial Relations Code, 2020."
+        },
+        {
+          "questionEn": "Which among the following is NOT one of the four priority verticals through which employment creation is integrated with infrastructure development under the Viksit Bharat-Guarantee for Rozgar and Ajeevika Mission (Gramin) (VB-G RAM G) Act, 2025?",
+          "questionHi": "विकसित भारत-रोज़गार एवं आजीविका मिशन (ग्रामीण) गारंटी (VB-G RAM G) अधिनियम, 2025 के तहत निम्नलिखित में से कौन-सा, उन चार प्राथमिकता वाले क्षेत्रों में से एक नहीं है जिनके माध्यम से रोजगार सृजन को बुनियादी ढांचे के विकास के साथ एकीकृत किया गया है?",
+          "options": [
+            "Water security through water-related works / जल-संबंधी कार्यों के माध्यम से जल सुरक्षा",
+            "Special crop harvesting work on the farm of a private individual / किसी निजी व्यक्ति (private individual) के खेत में विशेष फसल कटाई का काम",
+            "Livelihood-related infrastructure / आजीविका-संबंधी बुनियादी ढांचा",
+            "Special works to mitigate extreme weather events / अतिविषम मौसमी घटनाओं (extreme weather events) के प्रभाव को कम करने के लिए विशेष कार्य"
+          ],
+          "answer": 1,
+          "explanation": "The four priority verticals under the VB-G RAM G Act, 2025 are water security, core-rural infrastructure, livelihood-related infrastructure, and extreme-weather mitigation works—not private-farm crop harvesting."
+        },
+        {
+          "questionEn": "Which of the following accurately describes the genetic code?",
+          "questionHi": "निम्नलिखित में से कौन-सा, आनुवंशिक कोड का सटीक वर्णन करता है?",
+          "options": [
+            "It is ambiguous / यह अस्पष्ट होते है",
+            "It is overlapping / यह अतिव्यापी होते है",
+            "It is universal / यह सार्वत्रिक होते है",
+            "A codon has 4 bases / एक कोडॉन में 4 क्षारक होते हैं"
+          ],
+          "answer": 2,
+          "explanation": "The genetic code is nearly universal across organisms (same codons specify the same amino acids from bacteria to humans); it is unambiguous, non-overlapping, and triplet (3 bases)."
+        },
+        {
+          "questionEn": "Which enzyme catalyses the conversion of starch into maltose during digestion?",
+          "questionHi": "निम्नलिखित में से कौन-सा एंजाइम, पाचन के दौरान स्टार्च को माल्टोस में रूपांतरित करने को उत्प्रेरित करता है?",
+          "options": [
+            "Pepsin / पेप्सिन (Pepsin)",
+            "Lipase / लाइपेज (Lipase)",
+            "Amylase / ऐमिलेज (Amylase)",
+            "Protease / प्रोटिएज (Protease)"
+          ],
+          "answer": 2,
+          "explanation": "Amylase (salivary and pancreatic amylase) catalyses the hydrolysis of starch into maltose."
+        },
+        {
+          "questionEn": "As per Brønsted-Lowry theory, an acid is a substance that is a/an _________.",
+          "questionHi": "ब्रन्सटे द-लोरी सिद्धांत के अनुसार, अम्ल एक ऐसा पदार्थ है जो _________ है।",
+          "options": [
+            "Electron pair acceptor / इलेक्ट्रॉन युग्म ग्राही",
+            "Electron pair donor / इलेक्ट्रॉन युग्म दाता",
+            "Proton acceptor / प्रोटॉन ग्राही",
+            "Proton donor / प्रोटॉन दाता"
+          ],
+          "answer": 3,
+          "explanation": "Under the Brønsted–Lowry theory, an acid is a proton (H⁺) donor and a base is a proton acceptor."
+        },
+        {
+          "questionEn": "Who was the first to suggest the Law of Octaves by organizing elements by their atomic weights in ascending order, observing that every eighth element shared similar characteristics with the first?",
+          "questionHi": "परमाणु भार के आधार पर तत्वों को आरोही क्रम में व्यवस्थित करके, यह देखते हुए कि प्रत्येक आठवां तत्व पहले तत्व के समान लक्षण साझा करता है, सबसे पहले अष्टक के नियम (Law of Octaves) का सुझाव किसने दिया था?",
+          "options": [
+            "Johann Dobereiner / जोहान डोबेराइनर (Johann Dobereiner)",
+            "Dmitri Mendeleev / दिमित्री मेंडेलीव (Dmitri Mendeleev)",
+            "Lothar Meyer / लोथर मेयर (Lothar Meyer)",
+            "John Newlands / जॉन न्यूलैंड् स (John Newlands)"
+          ],
+          "answer": 3,
+          "explanation": "John Newlands proposed the Law of Octaves (1865), noting that every eighth element shared properties with the first when arranged by atomic weight."
+        },
+        {
+          "questionEn": "In Young’s double slit experiment, the central fringe is always:",
+          "questionHi": "यंग के द्वि-स्लिट प्रयोग में, केंद्रीय फ्रिंज सदै व _____________ होती है।",
+          "options": [
+            "Bright / दीप्त (Bright)",
+            "Dark / अदीप्त (Dark)",
+            "Absent / अनुपस्थित (Absent)",
+            "Faint / अस्पष्ट (Faint)"
+          ],
+          "answer": 0,
+          "explanation": "In Young's double-slit experiment, the path difference at the center is zero, so constructive interference always produces a bright central fringe."
+        },
+        {
+          "questionEn": "J, Q, H, M, and K are sitting around a circular table facing the center. J sits to the immediate right of M. K sits second to the left of Q. Who sits third to the right of M?",
+          "questionHi": "J, Q, H, M और K एक गोल मेज के परितः उसके केंद्र की ओर अभिमुख होकर बैठे हैं। J, M के दाएं ठीक पड़ोस में बैठा है। K, Q के बाएं दूसरे स्थान पर बैठा है। M के दाएं तीसरे स्थान पर कौन बैठा है?",
+          "options": [
+            "K",
+            "J",
+            "H",
+            "Q"
+          ],
+          "answer": 2,
+          "explanation": "Facing center around the circle: M → J (imm. right) → K → H → Q (K is 2nd left of Q). Counting 3rd to the right of M gives H."
+        },
+        {
+          "questionEn": "Each letter in the word WAULING is changed to the letter immediately following it in the English alphabetical order and then all the letters thus formed are arranged in alphabetical order. Which of the following letters will be fourth from the right in the new group of letters thus formed?",
+          "questionHi": "WAULING शब्द के प्रत्येक अक्षर को अंग्रेजी वर्णमाला क्रम में उसके ठीक बाद वाले अक्षर से बदल दिया जाता है और फिर इस प्रकार बने सभी अक्षरों को वर्णमाला क्रम में व्यवस्थित किया जाता है। इस प्रकार बने अक्षरों के नए समूह में दाईं ओर से चौथा अक्षर निम्नलिखित में से कौन-सा होगा?",
+          "options": [
+            "J",
+            "M",
+            "O",
+            "V"
+          ],
+          "answer": 1,
+          "explanation": "WAULING + 1 letter → XBVMJOH; sorted alphabetically: B, H, J, M, O, V, X. The 4th letter from the right is M."
+        },
+        {
+          "questionEn": "Refer to the following letter, symbol series and answer the question that follows. Counting to be done from left to right only. (Left) V B T D ? \\ H R O + E E C % G D N = % (Right) How many such symbols are there, each of which is immediately preceded by a letter and also immediately followed by a letter?",
+          "questionHi": "नीचे दी गई अक्षर और प्रतीक श्रृंखला का संदर्भ लीजिए और उसके बाद दिए गए प्रश्न का उत्तर दीजिए। गिनती केवल बाएं से दाएं की जानी है। (बाएं) V B T D ? \\ H R O + E E C % G D N = % (दाएं) ऐसे कितने प्रतीक हैं, जिनके ठीक पहले एक अक्षर है और ठीक बाद में भी एक अक्षर है?",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": 1,
+          "explanation": "Scanning V B T D ? \\ H R O + E E C % G D N = %: only 'O + E' and 'C % G' (2 symbols) have letters immediately before and after."
+        },
+        {
+          "questionEn": "In a code language, 'PENCIL' is coded as RHPELN and 'ERASER' is coded as GUCUHT. How will 'RULERS' be coded in the same language?",
+          "questionHi": "किसी कूट भाषा में, 'PENCIL' को RHPELN के रूप में कूटबद्ध किया जाता है और 'ERASER' को GUCUHT के रूप में कूटबद्ध किया जाता है, तो उसी कूट भाषा में 'RULERS' को किस प्रकार कूटबद्ध किया जाएगा?",
+          "options": [
+            "TXNGUU",
+            "TWMGTU",
+            "TWNGTU",
+            "TWNGTV"
+          ],
+          "answer": 0,
+          "explanation": "Each letter shifts by (+2, +3, +2, +2, +3, +2): R+2=T, U+3=X, L+2=N, E+2=G, R+3=U, S+2=U → TXNGUU."
+        },
+        {
+          "questionEn": "In the following triads, each group of letters is related to the subsequent one following a certain logic. Select from the given options, the one which follows the same logic. HATE - ETHA - HTAE KITE - ETKI - KTIE",
+          "questionHi": "निम्नलिखित त्रिकों में, अक्षरों का प्रत्येक समूह एक निश्चित तर्क का अनुसरण करते हुए अगले समूह से संबंधित है। दिए गए विकल्पों में से उस विकल्प का चयन कीजिए, जो समान तर्क का अनुसरण करता है। HATE - ETHA - HTAE KITE - ETKI - KTIE",
+          "options": [
+            "LAND - DNLA - LNAD",
+            "XRAY - XARY - YARX",
+            "BOTH - HTBO - OTBH",
+            "COLD - OLCD - OLDC"
+          ],
+          "answer": 0,
+          "explanation": "Position mapping 1234 → 4312 → 1324: LAND → DNLA → LNAD."
+        },
+        {
+          "questionEn": "Based on the English alphabetical order, three of the following four letter cluster pairs are alike in a certain way and thus form a group. Which is the one that does not belong to that group? (Note: The odd man out is not based on the number of consonants/vowels or their position in the letter cluster)",
+          "questionHi": "अंग्रेज़ी वर्णमाला क्रम पर आधारित, निम्नलिखित चार अक्षर-समूह युग्मों में से तीन एक निश्चित प्रकार से समान हैं और इस प्रकार एक ग्रुप बनाते हैं। कौन-सा अक्षर-समूह युग्म उस ग्रुप से संबंधित नहीं है? (नोट: असंगत अक्षर-समूह युग्म, व्यंजनों/स्वरों की संख्या या उनकी स्थिति पर आधारित नहीं है।)",
+          "options": [
+            "LH−FE",
+            "UQ−PL",
+            "QM−LH",
+            "EA−ZV"
+          ],
+          "answer": 0,
+          "explanation": "In UQ-PL, QM-LH, and EA-ZV, both letters shift by -5; in LH-FE, L→F is -6 and H→E is -3. Thus LH−FE is the odd one out."
+        },
+        {
+          "questionEn": "What should come in place of ? in the given series based on the English alphabetical order? CKI FPM IUQ LZU ?",
+          "questionHi": "अंग्रेजी वर्णमाला क्रम के आधार पर दी गई श्रृंखला में ? के स्थान पर क्या आना चाहिए? CKI FPM IUQ LZU ?",
+          "options": [
+            "PCZ",
+            "OEY",
+            "NDV",
+            "PFW"
+          ],
+          "answer": 1,
+          "explanation": "Each term shifts (+3, +5, +4): L+3=O, Z+5=E, U+4=Y → OEY."
+        },
+        {
+          "questionEn": "If 1 is added to each odd digit and 2 is subtracted from each even digit in the number 7531284, which of the following digits will be the first from the left?",
+          "questionHi": "यदि संख्या 7531284 के प्रत्येक विषम अंक में 1 जोड़ा जाए तथा प्रत्येक सम अंक में से 2 घटाया जाए, तो निम्नलिखित में से कौन-सा अंक बाएं से पहला होगा?",
+          "options": [
+            "2",
+            "6",
+            "8",
+            "4"
+          ],
+          "answer": 2,
+          "explanation": "7531284: odd digits +1, even digits -2 → 8642062. The first digit from the left is 8."
+        },
+        {
+          "questionEn": "10 is related to 56 following a certain logic. Following the same logic, 26 is related to 344. To which of the following is 34 related to, following the same logic? (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed)",
+          "questionHi": "एक निश्चित तर्क के अनुसार, 10 का संबंध 56 से है। उसी तर्क के अनुसार, 26 का संबंध 344 से है। उसी तर्क का अनुसरण करते हुए, 34 का संबंध निम्नलिखित में से किससे है? (नोट: संख्याओं को उनके घटक अंकों में तोड़े बिना, संक्रियाएँ पूर्ण संख्याओं पर की जानी चाहिए। उदाहरण के लिए 13 लीजिए – 13 पर संक्रियाएँ जैसे कि 13 में जोड़ना/घटाना/गुणा करना आदि, की जा सकती हैं। 13 को 1 और 3 में तोड़ना और फिर 1 और 3 पर गणितीय संक्रियाएँ करने की अनुमति नहीं है।)",
+          "options": [
+            "468",
+            "496",
+            "544",
+            "584"
+          ],
+          "answer": 3,
+          "explanation": "Logic: n²/2 + 6 (10²/2 + 6 = 56; 26²/2 + 6 = 344). Thus 34²/2 + 6 = 578 + 6 = 584."
+        },
+        {
+          "questionEn": "What should come in place of the ‘?’ in the given series? 61 404 620 745 809 ?",
+          "questionHi": "दी गई श्रृंखला में ‘?’ के स्थान पर क्या आना चाहिए? 61 404 620 745 809 ?",
+          "options": [
+            "836",
+            "784",
+            "808",
+            "794"
+          ],
+          "answer": 0,
+          "explanation": "Successive differences are decreasing cubes: +343 (7³), +216 (6³), +125 (5³), +64 (4³), +27 (3³) → 809 + 27 = 836."
+        },
+        {
+          "questionEn": "Choose the most appropriate adverb from the given options to complete the sentence. My mother was _____ recalling the memories of her childhood in Mussoorie.",
+          "questionHi": "",
+          "options": [
+            "hardly",
+            "fondly",
+            "extremely",
+            "hungrily"
+          ],
+          "answer": 1,
+          "explanation": "'Fondly' means with affection/warmth, which fits recalling childhood memories."
+        },
+        {
+          "questionEn": "Choose the idiom that can substitute the underlined segment in the given sentence. The new evidence was a major turning point that completely changed the course of the investigation.",
+          "questionHi": "",
+          "options": [
+            "turned the tide",
+            "cleared the air",
+            "shifted the goalposts",
+            "crossed the line"
+          ],
+          "answer": 0,
+          "explanation": "'Turned the tide' means completely changed the course or direction of a situation."
+        },
+        {
+          "questionEn": "",
+          "questionHi": "उचित कारक चिन्हों का प्रयोग करते हुए वाक्य पूर्ण करें- डाल --- चिड़िया गाती है।",
+          "options": [
+            "पर",
+            "से",
+            "के लिए",
+            "में"
+          ],
+          "answer": 0,
+          "explanation": "'डाल पर चिड़िया गाती है।' में अधिकरण कारक चिह्न 'पर' उपयुक्त है।"
+        },
+        {
+          "questionEn": "",
+          "questionHi": "दिए गए वाक्यों में वर्तनी की त्रुटियाँ पहचानकर शुद्ध वाक्य का चयन कीजिए।",
+          "options": [
+            "दे श की दुरावस्था शोचनीय है ।",
+            "दे श की दुरवस्था शोचनीय है ।",
+            "दे स की दुरवस्था शोचनीय है ।",
+            "दे श की दुरवस्था शोचनिय है ।"
+          ],
+          "answer": 1,
+          "explanation": "'देश की दुरवस्था शोचनीय है ।' में सभी शब्दों की वर्तनी ('देश', 'दुरवस्था', 'शोचनीय') पूर्णतः शुद्ध है।"
+        },
+        {
+          "questionEn": "",
+          "questionHi": "निम्नलिखित वाक्य के रेखांकित शब्द का सटीक विलोम दिए गए विकल्पों में से चुनिए- हमें अपनी जिम्मेदारियों का निर्वाह पूर्ण निष्ठा और ईमानदारी के साथ करना चाहिए।",
+          "options": [
+            "संपूर्ण",
+            "अपर",
+            "रिक्त",
+            "पुष्ट"
+          ],
+          "answer": 2,
+          "explanation": "'पूर्ण' (भरा हुआ/पूरा) का सटीक विलोम 'रिक्त' (खाली) होता है।"
+        }
       ]
     }
   ]
