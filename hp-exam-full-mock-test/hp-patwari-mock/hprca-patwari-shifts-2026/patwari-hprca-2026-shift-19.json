@@ -11,133 +11,1453 @@
   ],
   "sections": [
     {
-      "sectionName": "Part A: Core Subjects",
+      "name": "Part A: Core Subjects",
       "questions": [
-        {"questionEn": "Which indicator is most suitable for comparing the economic well-being of citizens across different countries?", "questionHi": "विभिन्न दे शों के नागरिकों के आर्थिक कल्याण की तुलना करने के लिए कौन-सा संकेतक सबसे उपयुक्त है?", "options": ["Per capita income / प्रति व्यक्ति आय", "Total national income / कुल राष्ट्रीय आय", "Aggregate consumption / समग्र उपभोग", "Total exports / कुल निर्यात"], "answer": 0, "explanation": "Per capita income (average income per person) is the standard indicator for comparing economic well-being across countries."},
-        {"questionEn": "In the context of introducing development, which approach most effectively integrates both human welfare and economic progress?", "questionHi": "विकास की शुरुआत के संदर्भ में, निम्नलिखित में से कौन-सा उपागम, मानव कल्याण और आर्थिक प्रगति, दोनों को सबसे प्रभावी ढं ग से एकीकृत करता है?", "options": ["An approach that focuses only on GDP growth / एक ऐसा उपागम जो केवल GDP वृद्धि पर कें द्रित हो", "An approach that relies exclusively on market-driven strategies / एक ऐसा उपागम जो पूर्ण रूप से बाज़ार-संचालित रणनीतियों पर निर्भर हो", "An approach that combines social equity with economic advancement / एक ऐसा उपागम जो सामाजिक समानता को आर्थिक उन्नति के साथ जोड़ता हो", "An approach that emphasizes population control as the main factor / एक ऐसा उपागम जो जनसंख्या नियंत्रण को मुख्य कारक के रूप में महत्व दे ता हो"], "answer": 2, "explanation": "Combining social equity with economic advancement integrates both human welfare and economic progress."},
-        {"questionEn": "Which of the following best explains the difference between organized and unorganized sectors in the Indian context?", "questionHi": "निम्नलिखित में से कौन-सा विकल्प, भारतीय संदर्भ में संगठित और असंगठित क्षेत्रों के बीच के अंतर का सर्वोत्तम ढं ग से वर्णन करता है?", "options": ["Organized sectors follow formal rules and regulations, while unorganized sectors operate with little or no formal structure. / संगठित क्षेत्र औपचारिक नियमों और विनियमों का पालन करते हैं, जबकि असंगठित क्षेत्र बहुत कम या बिना औपचारिक संरचना के कार्य करते हैं।", "Organized sectors only include agricultural activities, while unorganized sectors include all non-agricultural activities. / संगठित क्षेत्रों में केवल कृषि गतिविधियां शामिल होती हैं, जबकि असंगठित क्षेत्रों में सभी गैर-कृषि गतिविधियाँ शामिल होती हैं।", "Organized sectors are limited to urban areas, while unorganized sectors are found only in rural areas. / संगठित क्षेत्र शहरी क्षेत्रों तक सीमित हैं, जबकि असंगठित क्षेत्र केवल ग्रामीण क्षेत्रों में पाए जाते हैं।", "Organized sectors are managed by individuals, while unorganized sectors are managed by the government. / संगठित क्षेत्रों का प्रबंधन व्यक्ति करते हैं, जबकि असंगठित क्षेत्रों का प्रबंधन सरकार द्वारा किया जाता है।"], "answer": 0, "explanation": "The organized sector follows formal rules, registration, and regulations, while the unorganized sector operates largely outside formal regulation."},
-        {"questionEn": "Which of the following best explains why production is spread across countries in the modern global economy?", "questionHi": "निम्नलिखित में से कौन-सा सर्वोत्तम रूप से यह वर्णन करता है कि आधुनिक वैश्विक अर्थव्यवस्था में उत्पादन विभिन्न दे शों में क्यों फैला हुआ है?", "options": ["Because countries aim to eliminate all imports and become fully self-sufficient / क्योंकि दे शों का लक्ष्य संपूर्ण आयातों को समाप्त करना और पूर्ण रूप से आत्मनिर्भर बनना है।", "Because MNCs locate production stages in different countries to cut costs and access resources. / क्योंकि MNCs, लागत में कटौती करने और संसाधनों तक पहुँच के लिए उत्पादन चरणों को विभिन्न दे शों में स्थापित करती हैं।", "Because governments mandate that all products be manufactured within their own borders / क्योंकि सरकारें यह अनिवार्य करती हैं कि सभी उत्पाद उनकी सीमाओं के भीतर ही विनिर्मित हों।", "Because global trade agreements ban multinational enterprise operations / क्योंकि वैश्विक व्यापार समझौते बहुराष्ट्रीय उद्यमों के संचालन पर प्रतिबंध लगाते हैं।"], "answer": 1, "explanation": "MNCs spread production across countries to reduce production costs and gain access to resources and markets."},
-        {"questionEn": "Which situation best illustrates how modern forms of money strengthen the formal credit system?", "questionHi": "निम्नलिखित में से कौन-सी स्थिति सर्वोत्तम तरीके से यह निरूपित करती है कि मुद्रा के आधुनिक रूप, औपचारिक ऋण प्रणाली (formal credit system) को किस प्रकार सुदृढ़ बनाते हैं?", "options": ["A bank uses digital transaction records to assess a borrower’s repayment capacity / उधारकर्ता की पुनर्भुगतान क्षमता का आकलन करने के लिए बैंक डिजिटल लेनदे न रिकॉर्ड का उपयोग करता है", "A consumer withdraws cash from an ATM for routine household expenses / कोई उपभोक्ता दै निक घरेलू खर्चों के लिए ATM से नकद निकालता है", "A customer stores surplus money in a mobile wallet for future use / कोई ग्राहक भविष्य में उपयोग के लिए अपनी अधिशेष धनराशि को मोबाइल वॉलेट में जमा करता है", "A trader accepts currency notes for immediate payment of goods / कोई व्यापारी माल के तत्काल भुगतान के लिए मुद्रा नोट स्वीकार करता है"], "answer": 0, "explanation": "Digital transaction records create a verifiable financial trail that banks use to assess a borrower's repayment capacity."},
-        {"questionEn": "Which of the following sets of side lengths forms a triangle with the maximum possible area, using only whole numbers less than 15?", "questionHi": "भुजा लंबाईयों का निम्नलिखित में से कौन-सा सेट, केवल 15 से कम पूर्ण संख्याओं का उपयोग करके अधिकतम संभव क्षेत्रफल वाला त्रिभुज बनाता है?", "options": ["7 cm, 8 cm, 9 cm", "5 cm, 12 cm, 13 cm", "6 cm, 8 cm, 10 cm", "4 cm, 9 cm, 10 cm"], "answer": 1, "explanation": "Areas: (7,8,9) ≈ 26.83 cm²; (5,12,13) right triangle = ½×5×12 = 30 cm²; (6,8,10) = 24 cm²; (4,9,10) ≈ 17.98 cm². Maximum is 5 cm, 12 cm, 13 cm."},
-        {"questionEn": "Which property of real numbers is illustrated by the equation 7 + (3 + 2) = (7 + 3) + 2?", "questionHi": "वास्तविक संख्याओं का कौन-सा गुणधर्म समीकरण 7 + (3 + 2) = (7 + 3) + 2 द्वारा दर्शाया गया है?", "options": ["Associative property of addition / योग का साहचर्य गुणधर्म", "Commutative property of addition / योग का क्रमविनिमेय गुणधर्म", "Distributive property / बंटनात्मक गुणधर्म", "Identity property of multiplication / गुणन का तत्समक गुणधर्म"], "answer": 0, "explanation": "7 + (3 + 2) = (7 + 3) + 2 illustrates the associative property of addition: a + (b + c) = (a + b) + c."},
-        {"questionEn": "A quadratic polynomial has zeros whose sum is 4 and product is 1. Which of the following could be its equation?", "questionHi": "एक द्विघात बहुपद के शून्यकों का योग 4 और गुणनफल 1 है। निम्नलिखित में से कौन-सा इसका समीकरण हो सकता है?", "options": ["x² − 4x + 1 = 0", "x² + 4x + 1 = 0", "x² − x + 4 = 0", "x² + x − 4 = 0"], "answer": 0, "explanation": "For a quadratic polynomial with sum of zeros α+β = 4 and product αβ = 1, the equation is x² − (α+β)x + αβ = 0 → x² − 4x + 1 = 0."},
-        {"questionEn": "Triangle ABC is similar to triangle DEF. If AB = 6 cm, DE = 9 cm, and area of ABC is 54 cm², what is the area of DEF?", "questionHi": "त्रिभुज ABC, त्रिभुज DEF के समरूप है। यदि AB = 6 cm, DE = 9 cm है, और ABC का क्षेत्रफल 54 cm² है, तो DEF का क्षेत्रफल ज्ञात कीजिए।", "options": ["81 cm²", "90 cm²", "108 cm²", "121.5 cm²"], "answer": 3, "explanation": "For similar triangles, Area(DEF)/Area(ABC) = (DE/AB)² = (9/6)² = 2.25. Thus Area(DEF) = 54 × 2.25 = 121.5 cm²."},
-        {"questionEn": "Why is the curved surface area of a cylinder considered a 'lateral surface'?", "questionHi": "बेलन के वक्र पृष्ठीय क्षेत्रफल को 'पार्श्व पृष्ठीय क्षेत्रफल' क्यों माना जाता है?", "options": ["It excludes the top and bottom bases / इसमें ऊपर और नीचे के आधार शामिल नहीं होते हैं।", "It does not cover the curved shape / यह वक्र आकृति को कवर नहीं करता है।", "It refers to the area inside the cylinder / यह बेलन के आंतरिक क्षेत्रफल को संदर्भित करता है।", "It is the same as the base area / यह आधार क्षेत्रफल के बराबर होता है।"], "answer": 0, "explanation": "The curved surface area of a cylinder is called the lateral surface area because it covers only the side and excludes the top and bottom circular bases."},
-        {"questionEn": "Which property is used to justify that the product of two non-zero real numbers is never zero?", "questionHi": "निम्नलिखित में से किस गुणधर्म का उपयोग करके यह सिद्ध किया जाता है, कि दो शून्येतर वास्तविक संख्याओं का गुणनफल कभी भी शून्य नहीं होता है?", "options": ["Zero Product Property / शून्य गुणनफल गुणधर्म (Zero Product Property)", "Closure Property / संवरक गुणधर्म (Closure Property)", "Associative Property / साहचर्य गुणधर्म (Associative Property)", "Commutative Property / क्रमचयी गुणधर्म (Commutative Property)"], "answer": 0, "explanation": "The Zero Product Property states that ab = 0 if and only if a = 0 or b = 0, so the product of two non-zero real numbers is never zero."},
-        {"questionEn": "A cuboid has a lateral surface area of 200 cm² and a height of 10 cm. If its breadth is 5 cm, what is the length?", "questionHi": "एक घनाभ का पार्श्व पृष्ठीय क्षेत्रफल 200 cm² और ऊँचाई 10 cm है। यदि इसकी चौड़ाई 5 cm है, तो इसकी लंबाई कितनी होगी?", "options": ["5 cm", "10 cm", "15 cm", "20 cm"], "answer": 0, "explanation": "Lateral surface area of cuboid = 2(l + b)h = 200 → 2(l + 5)(10) = 200 → l + 5 = 10 → l = 5 cm."},
-        {"questionEn": "A student finds that the solution to the system 2x + 5y = 20 and 4x - 3y = 14 is (x, y). What is the value of y?", "questionHi": "एक विद्यार्थी को समीकरण निकाय 2x + 5y = 20 और 4x - 3y = 14 का हल (x, y) प्राप्त होता है। y का मान ज्ञात कीजिए।", "options": ["2", "3", "1", "4"], "answer": 0, "explanation": "Multiply 2x + 5y = 20 by 2: 4x + 10y = 40. Subtract 4x − 3y = 14: 13y = 26 → y = 2."},
-        {"questionEn": "Triangle ABC has sides AB = 7 cm, BC = 5 cm, and AC = 6 cm. Triangle DEF has sides DE = 7 cm, EF = 5 cm, and DF = 6 cm. Which conclusion can be made about the triangles using the SSS Congruence Rule?", "questionHi": "त्रिभुज ABC की भुजाएँ AB = 7 cm, BC = 5 cm, और AC = 6 cm हैं। त्रिभुज DEF की भुजाएँ DE = 7 cm, EF = 5 cm, और DF = 6 cm हैं। SSS सर्वांगसमता नियम का उपयोग करके इन त्रिभुजों के संबंध में क्या निष्कर्ष निकाला जा सकता है?", "options": ["Triangles ABC and DEF are congruent by SSS. / त्रिभुज ABC और त्रिभुज DEF, SSS नियम के अनुसार सर्वांगसम हैं।", "Triangles ABC and DEF are not congruent. / त्रिभुज ABC और त्रिभुज DEF सर्वांगसम नहीं हैं।", "Triangles ABC and DEF are similar but not congruent. / त्रिभुज ABC और त्रिभुज DEF समरूप हैं, लेकिन सर्वांगसम नहीं हैं।", "Triangles ABC and DEF have equal areas but are not congruent. / त्रिभुज ABC और त्रिभुज DEF का क्षेत्रफल बराबर है, लेकिन वे सर्वांगसम नहीं हैं।"], "answer": 0, "explanation": "Since AB = DE = 7 cm, BC = EF = 5 cm, and AC = DF = 6 cm, △ABC ≅ △DEF by the SSS congruence rule."},
-        {"questionEn": "In a classroom, students use chalk to draw straight and curved paths on a board. If one student draws a perfectly straight path and another draws a wavy path, which geometric concepts do their drawings best represent?", "questionHi": "कक्षा में विद्यार्थी चॉक का उपयोग करके बोर्ड पर सीधे और वक्रित पथ बनाते हैं। यदि एक विद्यार्थी पूर्णतया सीधा पथ बनाता है और दूसरा तरंगित पथ बनाता है, तो उनके चित्र किस ज्यामितीय अवधारणा को सर्वोत्तम रूप से दर्शाते हैं?", "options": ["Point and Surface / बिंदु और पृष्ठ", "Line and Curve / रेखा और वक्र", "Surface and Line / पृष्ठ और रेखा", "Curve and Point / वक्र और बिंदु"], "answer": 1, "explanation": "A perfectly straight path represents a line, while a wavy path represents a curve."},
-        {"questionEn": "If a number has 3 as its cube root, which of the following best describes that number?", "questionHi": "यदि किसी संख्या का घनमूल 3 है, तो वह संख्या निम्नलिखित में से कौन-सी है?", "options": ["9", "18", "27", "81"], "answer": 2, "explanation": "If the cube root of a number is 3, then the number is 3³ = 27."},
-        {"questionEn": "Calculate the square of 27 using direct multiplication.", "questionHi": "प्रत्यक्ष गुणा विधि का उपयोग करके 27 का वर्ग ज्ञात कीजिए।", "options": ["729", "270", "672", "449"], "answer": 0, "explanation": "27 × 27 = 729."},
-        {"questionEn": "A student needs to divide (x² + 2xy + y²) by (x + y) for an algebraic simplification. Which real-life scenario best illustrates the application of this special factorisation?", "questionHi": "एक विद्यार्थी को बीजीय सरलीकरण के लिए (x² + 2xy + y²) को (x + y) से विभाजित करना है। कौन-सा रियल-लाइफ परिदृश्य इस विशेष गुणनखंडन के अनुप्रयोग को सर्वोत्तम रूप से दर्शाता है?", "options": ["Calculating area of a square given the side length as (x + y) and finding the side from its area formula. / किसी वर्ग के क्षेत्रफल की गणना करना, जिसकी भुजा की लंबाई (x + y) दी गई हो, तथा उसके क्षेत्रफल सूत्र से भुजा ज्ञात करना।", "Simplifying a difference of squares for physics calculations. / भौतिकी गणनाओं के लिए वर्गों के अंतर को सरल बनाना।", "Finding roots of a cubic equation for engineering. / इंजीनियरिंग के लिए त्रिघात समीकरण के मूल ज्ञात करना।", "Factoring a trinomial with no geometric interpretation. / बिना किसी ज्यामितीय निर्वचन के एक त्रिपद का गुणनखंडन करना।"], "answer": 0, "explanation": "Area of a square with side (x + y) is (x + y)² = x² + 2xy + y²; dividing area by side (x + y) gives the side length."},
-        {"questionEn": "If you multiply the monomials 3x² and 4x³, which of the following represents the correct product?", "questionHi": "यदि आप एकपदी 3x² और 4x³ को गुणा करते हैं, तो निम्नलिखित में से कौन-सा सही गुणनफल को निरूपित करता है?", "options": ["7x²", "12x⁵", "12x⁶", "7x⁵"], "answer": 1, "explanation": "3x² × 4x³ = (3 × 4) × x²⁺³ = 12x⁵."},
-        {"questionEn": "A ladder leans against a wall making an angle of 28 degrees with the ground. What is the angle between the ladder and the wall, assuming these two angles are complementary?", "questionHi": "एक सीढ़ी धरातल के साथ 28 डिग्री का कोण बनाते हुए एक दीवार के सहारे खड़ी है। यह मानते हुए कि ये दोनों कोण पूरक हैं, सीढ़ी और दीवार के बीच का कोण ज्ञात कीजिए।", "options": ["72 degrees / 72 डिग्री", "62 degrees / 62 डिग्री", "58 degrees / 58 डिग्री", "82 degrees / 82 डिग्री"], "answer": 1, "explanation": "Complementary angles sum to 90°, so the angle between the ladder and wall is 90° − 28° = 62°."},
-        {"questionEn": "Which metal alloy is most characteristically associated with the Bronze Age in ancient India?", "questionHi": "ं त मिश्र धातु (metal alloy) कौन-सी है? प्राचीन भारत में 'कांस्य युग' से सर्वाधिक विशिष्ट रूप से संबधि", "options": ["Copper mixed with tin / टिन के साथ मिश्रित कॉपर", "Copper mixed with zinc / जिंक के साथ मिश्रित कॉपर", "Iron mixed with carbon / कार्बन के साथ मिश्रित आयरन", "Gold mixed with silver / चांदी के साथ मिश्रित स्वर्ण"], "answer": 0, "explanation": "Bronze is an alloy of copper and tin, characteristic of the Bronze Age (Harappan civilization) in ancient India."},
-        {"questionEn": "Which feature of Harappan seals highlights both artistic skill and administrative utility?", "questionHi": "हड़प्पा की मुहरों की कौन-सी विशेषता, कलात्मक कौशल और प्रशासनिक उपयोगिता दोनों को रेखांकित करती है?", "options": ["Large size and weight / बड़ा आकार और भार", "Use of precious stones only / केवल बहुमूल्य पत्थरों का उपयोग", "Fine engraving combined with animal motifs / पशु रूपांकनों वाली बारीक नक्काशी", "Presence of human portraits / मानव चित्रों की उपस्थिति"], "answer": 2, "explanation": "Harappan seals (mostly steatite) feature fine engraving with animal motifs (like the unicorn bull) and script, serving both artistic and administrative/trade purposes."},
-        {"questionEn": "Which official, mentioned in Arthashastra-related accounts, was responsible for supervising urban markets?", "questionHi": "अर्थशास्त्र-संबंधी लेखों में उल्लिखित कौन-सा अधिकारी, शहरी बाजारों की दे खरेख के लिए उत्तरदायी था?", "options": ["Samaharta / समाहर्ता (Samaharta)", "Sannidhata / सन्निधाता (Sannidhata)", "Nagaradhyaksha / नगराध्यक्ष (Nagaradhyaksha)", "Antapala / अंतपाल (Antapala)"], "answer": 2, "explanation": "In Kautilya's Arthashastra, the Nagaradhyaksha (or Nagarika) supervised urban administration and markets."},
-        {"questionEn": "The \"Jagirdari Crisis\" in the late 17th century was fundamentally caused by:", "questionHi": "17वीं शताब्दी के उत्तरार्ध में उत्पन्न 'जागीरदारी संकट' का मूल कारण क्या था?", "options": ["The sudden lack of fertile land in the northern provinces. / उत्तरी प्रांतों में उपजाऊ भूमि का आकस्मिक अभाव", "The shortage of good lands and the increase in mansabs. / अच्छी भूमि की कमी और मनसबों की संख्या में वृद्धि", "The total refusal of the peasants to pay the land taxes. / काश्तकारों द्वारा भूमि कर का भुगतान करने से पूर्ण रूप से इनकार करना", "The shift of the imperial capital from Agra to Delhi. / शाही राजधानी का आगरा से दिल्ली स्थानांतरित होना"], "answer": 1, "explanation": "The late 17th-century Mughal Jagirdari Crisis was caused by an increase in the number of mansabdars without a corresponding increase in fertile jagir lands."},
-        {"questionEn": "The Government of India Act, 1935 was enacted following the deliberations of which of the following?", "questionHi": "भारत सरकार अधिनियम, 1935 निम्नलिखित में से किसके विचार-विमर्श (deliberation) के बाद अधिनियमित किया गया था?", "options": ["Simon Commission / साइमन आयोग", "Nehru Committee / नेहरू समिति", "Round Table Conferences / गोलमेज सम्मेलन", "Cabinet Mission / कैबिनेट मिशन"], "answer": 2, "explanation": "The Government of India Act, 1935 was enacted following the deliberations of the three Round Table Conferences (1930–1932) and the subsequent White Paper."},
-        {"questionEn": "Which session of the National Congress decided to boycott the Simon Commission?", "questionHi": "राष्ट्रीय कांग्रेस के किस अधिवेशन में साइमन आयोग का बहिष्कार करने का निर्णय लिया गया था?", "options": ["Madras Session in 1927 / 1927 में मद्रास अधिवेशन", "Bombay Session in 1926 / 1926 में बॉम्बे अधिवेशन", "Calcutta Session in 1928 / 1928 में कलकत्ता अधिवेशन", "Delhi Session in 1927 / 1927 में दिल्ली अधिवेशन"], "answer": 0, "explanation": "The Indian National Congress at its Madras Session in December 1927 (presided over by M.A. Ansari) decided to boycott the Simon Commission."},
-        {"questionEn": "Under the Indian Councils Act 1892, non-official members recommended by various bodies were formally inducted into the Central Legislative Council through which process?", "questionHi": "भारतीय परिषद अधिनियम 1892 के अंतर्गत, निम्नलिखित में से किस प्रक्रिया के माध्यम से विभिन्न निकायों द्वारा अनुशंसित गैर-सरकारी सदस्यों को औपचारिक रूप से कें द्रीय विधान परिषद में शामिल किया गया था?", "options": ["They were nominated by the Viceroy of India / भारत के वायसराय द्वारा नामित करके", "They were elected directly by Indian citizens / प्रत्यक्ष रूप से भारतीय नागरिकों द्वारा निर्वाचित करके", "They were appointed by the British Parliament / ब्रिटिश संसद द्वारा नियुक्त करके", "They were selected by the Governors General / गर्वनर जनरल द्वारा चयन करके"], "answer": 0, "explanation": "Under the Indian Councils Act 1892, non-official members recommended by provincial councils, universities, and municipalities were formally nominated by the Viceroy."},
-        {"questionEn": "The League of Nations was formally established in which year?", "questionHi": "लीग ऑफ नेशंस की स्थापना औपचारिक रूप से किस वर्ष हुई थी?", "options": ["1920", "1925", "1919", "1918"], "answer": 0, "explanation": "The League of Nations was formally established on 10 January 1920 following the Paris Peace Conference."},
-        {"questionEn": "Which group of countries formed the Axis Powers during the Second World War?", "questionHi": "द्वितीय विश्व युद्ध के दौरान दे शों के किस समूह ने धुरी राष्ट्र (Axis Powers) का गठन किया था?", "options": ["Britain, France, Russia / ब्रिटे न, फ्रांस, रूस", "Germany, Italy, Japan / जर्मनी, इटली, जापान", "USA, USSR, Britain / USA, USSR, ब्रिटे न", "France, China, USA / फ्रांस, चीन, USA"], "answer": 1, "explanation": "The Axis Powers in World War II were led by Germany, Italy, and Japan."},
-        {"questionEn": "Which statement most accurately explains the geomorphological characteristics of the Godavari delta below Rajamundry?", "questionHi": "कौन-सा कथन, राजमुंदरी के नीचे स्थित गोदावरी डेल्टा की भू-आकृति संबंधी विशेषताओं को सबसे सटीक रूप से स्पष्ट करता है?", "options": ["It has a narrow delta with only rocky outcrops. / इसमें केवल शैलीय दृश्यांश वाला एक संकीर्ण डेल्टा है।", "It has a large symmetrical delta with palaeo-channels and mangroves associated with lagoons. / इसमें लैगून से संबधि ं त प्राचीन जलमार्गों और मैंग्रोव से युक्त एक विशाल सममित डेल्टा है।", "It forms a delta with extensive sand dunes and no mangroves. / इसमें विस्तृत रेत के टिब्बे वाला डेल्टा है जिसमें मैंग्रोव नहीं हैं।", "It has a delta with only distributaries and no palaeo-channels. / इसमें केवल वितरिकाएँ हैं और कोई प्राचीन जलमार्ग नहीं हैं।"], "answer": 1, "explanation": "Below Rajahmundry, the Godavari forms a large symmetrical lobate delta characterized by palaeo-channels, lagoons, and mangrove ecosystems."},
-        {"questionEn": "What was the effect on India’s trade routes when Pakistan was created in 1947?", "questionHi": "1947 में जब पाकिस्तान का निर्माण हुआ, तब भारत के व्यापार मार्गों पर क्या प्रभाव पड़ा था?", "options": ["Facilitated easier movement of goods to Central Asia / मध्य एशिया में माल की आसान आवाजाही सुगम बन गयी थी", "Increased importance of maritime trade through Indian ports / भारतीय बंदरगाहों के माध्यम से समुद्री व्यापार के महत्व में वृद्धि हुई थी", "Heightened diplomatic tensions due to border disputes / सीमा विवादों के कारण राजनयिक तनाव में वृद्धि हुई थी", "India lost direct access to land routes to Afghanistan and Central Asia / भारत की अफगानिस्तान और मध्य एशिया के भूमि मार्गों तक प्रत्यक्ष पहुंच समाप्त हो गई थी"], "answer": 3, "explanation": "The creation of Pakistan in 1947 cut off India's direct overland trade routes to Afghanistan and Central Asia."},
-        {"questionEn": "Which combination of atmospheric phenomena directly contributes to the development of the south-west monsoon over India during June?", "questionHi": "वायुमंडलीय घटनाओं का कौन-सा संयोजन, जून के दौरान भारत में दक्षिण-पश्चिम मानसून के विकास में प्रत्यक्ष रूप से योगदान दे ता है?", "options": ["Western disturbances and cold Siberian winds / पश्चिमी विक्षोभ और साइबेरियाई शीत पवनें", "Thermal heating of Tibet and intensification of Indian Ocean high pressure / तिब्बत का ऊष्मीय तापन और हिंद महासागर के उच्च दाब की तीव्रता", "Retreating monsoon and Bay of Bengal cyclones / पश्चगामी मानसून और बंगाल की खाड़ी में चक्रवात", "Himalayan snow melt and Arabian Sea upwelling / हिमालय की बर्फ का पिघलना और अरब सागर में उत्स्रवण"], "answer": 1, "explanation": "Intense thermal heating of the Tibetan Plateau (creating low pressure) and intensification of the Mascarene High over the southern Indian Ocean drive the south-west monsoon in June."},
-        {"questionEn": "Which process leads to the formation of sedimentary rocks even in the absence of compaction?", "questionHi": "निम्नलिखित में से कौन-सी प्रक्रिया, संहनन (compaction) की अनुपस्थिति में भी अवसादी शैलों के निर्माण का कारण बनती है?", "options": ["Fusion of mineral grains / खनिज कणों का संलयन", "Precipitation from solution / विलयन से अवक्षेप", "Cooling of magma / मैग्मा का शीतलन", "Deposition by turbidity currents / आविल धाराओं द्वारा निक्षेपण"], "answer": 1, "explanation": "Chemical sedimentary rocks (such as evaporites and rock salt) form directly through precipitation of minerals from aqueous solution without compaction."},
-        {"questionEn": "Which group of igneous rocks is characterized by crystals so large that they may be several metres?", "questionHi": "आग्नेय शैलों के किस समूह की विशेषता ऐसे क्रिस्टल हैं जो इतने विशाल होते हैं कि वे कई मीटर तक के हो सकते हैं?", "options": ["Pegmatitic igneous rocks / पेग्मेटाइटिक आग्नेय शैल (Pegmatitic igneous rocks)", "Phaneritic igneous rocks / फेनेराइटिक आग्नेय शैल (Phaneritic igneous rocks)", "Aphanitic igneous rocks / अफैनाइटिक आग्नेय शैल (Aphanitic igneous rocks)", "Glassy igneous rocks / ग्लासी आग्नेय शैल (Glassy igneous rocks)"], "answer": 0, "explanation": "Pegmatitic igneous rocks form from late-stage volatile-rich magma, producing exceptionally large crystals that can reach several metres."},
-        {"questionEn": "The mechanisation of food-crop farming is heavily dependent on which mineral group?", "questionHi": "खाद्य-फसल कृषि का मशीनीकरण अधिकांश रूप से किस खनिज समूह पर निर्भर है?", "options": ["Precious minerals / बहुमूल्य खनिज", "Non-metallic minerals / गैर-धात्विक खनिज", "Ferrous minerals / लौह खनिज", "Energy minerals / ऊर्जा खनिज"], "answer": 2, "explanation": "Agricultural mechanisation (tractors, harvesters, implements) depends heavily on ferrous minerals (iron ore, steel)."},
-        {"questionEn": "How did external factors impact the achievement of industrial targets during the Second Five-Year Plan (1956-61) ?", "questionHi": "द्वितीय पंचवर्षीय योजना (1956-61) के दौरान, औद्योगिक लक्ष्यों की प्राप्ति पर बाह्य कारकों का क्या प्रभाव पड़ा?", "options": ["Shortage of skilled labour / कुशल श्रमिकों की कमी", "War with China and failure of monsoon affected targets / चीन के साथ युद्ध और मानसून की विफलता से लक्षित क्षेत्रों पर असर पड़ा", "Lack of foreign investment / विदे शी निवेश का अभाव", "Political instability / राजनीतिक अस्थिरता"], "answer": 1, "explanation": "External shocks—war with China and monsoon failure—disrupted resource allocation and achievement of industrial targets (per exam key)."},
-        {"questionEn": "A developing country aims to achieve affordable and clean energy as outlined in SDG 7. Which combination of energy policies would most effectively support this goal?", "questionHi": "एक विकासशील दे श SDG 7 में उल्लिखित किफायती और स्वच्छ ऊर्जा प्राप्त करना चाहता है। ऊर्जा नीतियों का कौन-सा संयोजन, इस लक्ष्य का सबसे प्रभावी ढं ग से सपोर्ट करेगा?", "options": ["Increasing subsidies for gasoline and diesel to lower transportation costs / परिवहन लागत कम करने के लिए गैसोलीन और डीजल पर सब्सिडी बढ़ाना", "Expanding large-scale coal-fired power plants and reducing tariffs on coal imports / बड़े पैमाने पर कोयला आधारित बिजली संयंत्रों का विस्तार करना और कोयले के आयात पर शुल्क कम करना", "Centralizing all energy production and restricting small-scale producers / सभी ऊर्जा उत्पादन का कें द्रीकरण करना और छोटे पैमाने के उत्पादकों पर प्रतिबंध लगाना", "Investing in decentralized renewable energy systems and providing subsidies for solar panels / विकें द्रीकृत नवीकरणीय ऊर्जा प्रणालियों में निवेश करना और सौर पैनलों के लिए सब्सिडी प्रदान करना"], "answer": 3, "explanation": "SDG 7 (Affordable and Clean Energy) is directly supported by investing in decentralized renewable energy systems and subsidizing solar panels."},
-        {"questionEn": "Which two crops were primarily invested in by the Spanish and Americans in the Philippines?", "questionHi": "फिलीपींस में स्पेनिश और अमेरिकियों द्वारा मुख्य रूप से किन दो फसलों का निवेश किया गया था?", "options": ["Coconut and sugarcane / नारियल और गन्ना", "Rice and corn / चावल और मक्का", "Bananas and pineapples / केले और अनानास", "Tobacco and coffee / तंबाकू और कॉफी"], "answer": 0, "explanation": "In the Philippines, the Spanish and Americans invested heavily in coconut and sugarcane plantations."},
-        {"questionEn": "Why is the right to life and personal liberty considered central to all other democratic rights?", "questionHi": "जीवन और व्यक्तिगत स्वतंत्रता के अधिकार को अन्य सभी लोकतांत्रिक अधिकारों के लिए प्रमुख-कें द्र क्यों माना जाता है?", "options": ["It is granted by the government / यह सरकार द्वारा प्रदान किया जाता है।", "It allows unrestricted freedom / यह अप्रतिबंधित स्वतंत्रता प्रदान करता है।", "Other rights become meaningless without it / इसके बिना अन्य अधिकार अर्थहीन हो जाते हैं।", "It applies only during emergencies / यह केवल आपातकालीन स्थितियों में लागू होता है।"], "answer": 2, "explanation": "Without the right to life and personal liberty (Article 21), no other democratic right can be meaningfully exercised."},
-        {"questionEn": "Which situation best illustrates a “life without rights” in a non-democratic system?", "questionHi": "गैर-लोकतांत्रिक व्यवस्था में कौन-सी स्थिति \"अधिकारों के बिना जीवन\" को सर्वोत्तम रूप से दर्शाती है?", "options": ["Citizens freely criticizing government policies / नागरिकों द्वारा स्वतंत्र रूप से सरकारी नीतियों की आलोचना करना", "Individuals being detained without trial or legal remedy / व्यक्तियों को बिना मुकदमे या कानूनी उपचार के हिरासत में लेना", "Courts reviewing executive actions / न्यायालयों द्वारा कार्यकारी कार्यों की समीक्षा करना", "Media reporting independently on public issues / मीडिया द्वारा सार्वजनिक मुद्दों पर स्वतंत्र रूप से रिपोर्टिंग करना"], "answer": 1, "explanation": "Detaining individuals without trial or legal remedy exemplifies a 'life without rights' in a non-democratic system."},
-        {"questionEn": "According to the provisions made by the Constituent Assembly, who appoints the President of India?", "questionHi": "संविधान सभा द्वारा बनाए गए प्रावधानों के अनुसार, भारत के राष्ट्रपति की नियुक्ति कौन करता है?", "options": ["Elected members of both Houses of Parliament and the Legislative Assemblies of States and UT of Delhi / संसद के दोनों सदनों और राज्यों तथा कें द्र शासित प्रदे श दिल्ली की विधानसभाओं के निर्वाचित सदस्य", "Elected members of Parliament of India / भारत की संसद के निर्वाचित सदस्य", "Elected members of both Houses of Parliament and the Legislative Councils of States / संसद के दोनों सदनों और राज्यों की विधान परिषदों के निर्वाचित सदस्य", "Elected members of Parliament and the Legislative Assemblies of States, and UT of Delhi and Pudducherry / संसद के निर्वाचित सदस्य और राज्यों तथा दिल्ली एवं पुडुचेरी कें द्र शासित प्रदे श की विधानसभाओं के निर्वाचित सदस्य"], "answer": 3, "explanation": "Under Article 54 of the Constitution (as amended by the 70th Amendment Act, 1992), the President is elected by elected members of Parliament and Legislative Assemblies of States and UTs of Delhi and Puducherry."},
-        {"questionEn": "How does patriarchal politics typically affect women's representation in government?", "questionHi": "पितृसत्तात्मक राजनीति विशिष्ट रूप से सरकार में महिलाओं के प्रतिनिधित्व को कैसे प्रभावित करती है?", "options": ["It leads to underrepresentation of women in political offices / इससे राजनीतिक पदों पर महिलाओं का अल्प-प्रतिनिधित्व होता है।", "It guarantees equal representation for women / यह महिलाओं के लिए समान प्रतिनिधित्व की गारंटी दे ती है।", "It ensures women are always in leadership roles / यह सुनिश्चित करती है कि महिलाएँ सदै व नेतृत्व की भूमिकाओं में रहें।", "It has no impact on women's political representation / इसका महिलाओं के राजनीतिक प्रतिनिधित्व पर कोई प्रभाव नहीं पड़ता है।"], "answer": 0, "explanation": "Patriarchal politics restricts women's access to political power, leading to their underrepresentation in government offices."},
-        {"questionEn": "Which of the following accurately describes a key function of the Vice-President of India as outlined by the Constituent Assembly?", "questionHi": "निम्नलिखित में से कौन-सा विकल्प संविधान सभा द्वारा निर्धारित भारत के उपराष्ट्रपति के प्रमुख कार्य का यथार्थ वर्णन करता है?", "options": ["Acting as the ex officio Chairman of the Rajya Sabha / राज्यसभा के पदे न सभापति के रूप में कार्य करना", "Administering the oath of office to the President / राष्ट्रपति को पद की शपथ दिलाना", "Dissolving the Lok Sabha after government resignation / सरकार के त्यागपत्र के पश्चात लोकसभा भंग करना", "Introducing money bills in the Lok Sabha / लोकसभा में धन विधेयक पेश करना"], "answer": 0, "explanation": "Under Article 64, the Vice-President of India acts as the ex officio Chairman of the Rajya Sabha."},
-        {"questionEn": "The Central Bureau of Investigation (CBI) was formally established by the Government of India in:", "questionHi": "भारत सरकार द्वारा कें द्रीय जांच ब्यूरो (CBI) की औपचारिक रूप से स्थापना किस वर्ष की गई थी?", "options": ["1945", "1946", "1963", "1971"], "answer": 2, "explanation": "The Central Bureau of Investigation (CBI) was formally established on 1 April 1963 by a resolution of the Ministry of Home Affairs."},
-        {"questionEn": "Which political party had the highest number of women Members of Parliament in the 18th Lok Sabha (2024)?", "questionHi": "18वीं लोकसभा (2024) में किस राजनीतिक दल की महिला संसद सदस्यों की संख्या सबसे अधिक थी?", "options": ["Indian National Congress / भारतीय राष्ट्रीय कांग्रेस", "Trinamool Congress / तृणमूल कांग्रेस", "Bharatiya Janata Party / भारतीय जनता पार्टी", "Dravida Munnetra Kazhagam / द्रविड़ मुनेत्र कड़गम"], "answer": 2, "explanation": "In the 18th Lok Sabha (2024), the Bharatiya Janata Party (BJP) had the highest number of women MPs (31), followed by INC (13) and AITC (11)."},
-        {"questionEn": "In what way did the practice of majoritarian democracy in Sri Lanka differ from consociational models?", "questionHi": "श्रीलंका में बहुसंख्यकवाद लोकंतत्र की प्रथा, सहभागी मॉडलों (consociational models) से किस प्रकार भिन्न थी?", "options": ["It relied on group autonomy and minority protection / यह समूह की स्वायत्तता और अल्पसंख्यक संरक्षण पर निर्भर था।", "It prioritized majority rule without power-sharing / इसने शक्ति-सहभाजन के बिना बहुसंख्यक शासन को प्राथमिकता दी।", "It established a rotating presidency among groups / इसने समूहों के बीच एक आवर्ती राष्ट्रपति पद (rotating presidency) की स्थापना की।", "It promoted cross-community elite coalitions / इसने अंतर-सामुदायिक अभिजात गठबंधनों को बढ़ावा दिया"], "answer": 1, "explanation": "Sri Lanka's majoritarian model prioritized Sinhala majority rule without power-sharing, unlike consociational models that protect minorities."},
-        {"questionEn": "Which of the following bodies is a result of decentralization and primarily responsible for rural local governance in India?", "questionHi": "निम्नलिखित में से कौन-सा निकाय विकें द्रीकरण का परिणाम है और भारत में ग्रामीण स्थानीय शासन के लिए मुख्य रूप से उत्तरदायी है?", "options": ["Gram Panchayat / ग्राम पंचायत", "Nagar Palika / नगर पालिका", "Vidhan Sabha / विधानसभा", "Gram Sabha / ग्राम सभा"], "answer": 0, "explanation": "Gram Panchayat is the constitutionally mandated rural local self-governance body resulting from decentralization (73rd Amendment)."},
-        {"questionEn": "Choose the word that best completes the sentence. I took a taxi to____ bus stand.", "questionHi": "", "options": ["a", "an", "the", "no article"], "answer": 2, "explanation": "'the' is used before a specific/known destination: 'I took a taxi to the bus stand.'"},
-        {"questionEn": "Choose the most appropriate option to complete the sentence. Sangita had _________ to her mother about her marks in Mathematics.", "questionHi": "", "options": ["lay", "lies", "lied", "laid"], "answer": 2, "explanation": "With 'had' (past perfect), the past participle of 'lie' (to tell an untruth) is 'lied'."},
-        {"questionEn": "Identify the option that rectifies the given sentence to make it grammatically correct. The meeting will commence at next week.", "questionHi": "", "options": ["The meeting will commence in next week.", "The meeting will commence next week.", "The meeting will commence on next week.", "The meeting will commence for next week."], "answer": 1, "explanation": "'next week' is an adverbial time phrase that does not take 'at', 'in', 'on', or 'for'."},
-        {"questionEn": "Rearrange the following segments (A, B, C, and D) in the correct order to form a coherent sentence. A: by supporting local businesses B: the community can boost C: economic growth D: and create more jobs", "questionHi": "", "options": ["BCDA", "CBDA", "ADBC", "DACB"], "answer": 0, "explanation": "BCDA forms the coherent sentence: 'The community can boost (B) economic growth (C) and create more jobs (D) by supporting local businesses (A).'"},
-        {"questionEn": "Find the one-word substitution for the sentence below. A speech made without preparation", "questionHi": "", "options": ["Extempore", "Manuscript", "Monologue", "Dialogue"], "answer": 0, "explanation": "'Extempore' means a speech or performance delivered without prior preparation."},
-        {"questionEn": "Select the option that can be used as a one-word substitute for the underlined phrase in the given sentence. The city's elite lived in a/an society governed by the wealthy, where only those with high net worth could influence local legislation.", "questionHi": "", "options": ["Democracy", "Aristocracy", "Plutocracy", "Bureaucracy"], "answer": 2, "explanation": "'Plutocracy' means a society or government ruled by the wealthy."},
-        {"questionEn": "Which word is the antonym of the highlighted word in the following sentence? While the narrative was initially celebrated for its candour and unfiltered honesty, subsequent revisions rendered it increasingly \"disingenuous\" and contrived.", "questionHi": "", "options": ["deceitful", "honest", "evasive", "artful"], "answer": 1, "explanation": "'Disingenuous' means insincere or deceitful; its antonym in the options is 'honest'."},
-        {"questionEn": "Select the most appropriate meaning of the underlined idiom. Despite his nervousness, he broke the ice at the meeting.", "questionHi": "", "options": ["ended the discussion", "left the room", "ignored everyone", "started a conversation"], "answer": 3, "explanation": "'Broke the ice' means initiated a conversation to ease awkwardness or nervousness."},
-        {"questionEn": "Choose the sentence that uses the correct form of the present perfect continuous tense from the options given below.", "questionHi": "", "options": ["She was completing her assignment on time every week this semester.", "She completing her assignment on time every week this semester.", "She has been completing her assignment on time every week this semester", "She had been completing her assignment on time every week this semester."], "answer": 2, "explanation": "Present perfect continuous tense uses 'has/have + been + V-ing': 'She has been completing...'"},
-        {"questionEn": "What does the abbreviation 'CD' stand for in the context of technology?", "questionHi": "प्रौद्योगिकी के संदर्भ में, 'CD' का पूर्ण रूप क्या है?", "options": ["Compact Disc / Compact Disc (कॉम्पैक्ट डिस्क)", "Central Data / Central Data (सेंट्रल डेटा)", "Computer Device / Computer Device (कंप्यूटर डिवाइस)", "Control Display / Control Display (कंट्रोल डिस्प्ले)"], "answer": 0, "explanation": "'CD' stands for Compact Disc."},
-        {"questionEn": "What is the function of the Alt+F8 shortcut key on the Windows sign-in screen?", "questionHi": "विंडोज साइन-इन स्क्रीन पर Alt+F8 शॉर्टकट कुंजी का क्या कार्य होता है?", "options": ["Open accessibility options / एक्सेसिबिलिटी (accessibility) विकल्प खोलना", "Reveals the password entered / दर्ज किए गए पासवर्ड को दिखाना", "Switch to the user account screen / यूज़र अकाउंट स्क्रीन पर जाना", "Open the command prompt window / कमांड (command) प्रॉम्प्ट विंडो खोलना"], "answer": 1, "explanation": "On the Windows sign-in screen, pressing Alt+F8 reveals the characters of the password entered in the password box."},
-        {"questionEn": "Which of the following was the first commercially available computer?", "questionHi": "निम्नलिखित से कौन-सा कंप्यूटर, व्यावसायिक रूप से सबसे पहले उपलब्ध होने वाला कंप्यूटर था?", "options": ["UNIVAC I", "ENIAC", "Apple I", "IBM PC"], "answer": 0, "explanation": "UNIVAC I (Universal Automatic Computer I, 1951) was the first commercially available electronic computer."},
-        {"questionEn": "Which device is essential for connecting computers to the Internet?", "questionHi": "कंप्यूटर को इंटरनेट से कनेक्ट करने के लिए कौन-सा डिवाइस आवश्यक है?", "options": ["Modem / मॉडेम (Modem)", "Printer / प्रिंटर (Printer)", "Scanner / स्कै नर (Scanner)", "Keyboard / कीबोर्ड (Keyboard)"], "answer": 0, "explanation": "A Modem (Modulator-Demodulator) is essential for connecting a computer to the Internet over communication lines."},
-        {"questionEn": "Which of the following best describes the role of DNS in Internet communication?", "questionHi": "निम्नलिखित में से कौन-सा विकल्प, इंटरनेट संचार में DNS की भूमिका का सर्वोत्तम वर्णन करता है?", "options": ["It encrypts data between client and server. / यह क्लाइंट और सर्वर के बीच डेटा को एन्क्रिप्ट करता है।", "It translates domain names into IP addresses for routing data. / यह डेटा रूटिंग के लिए डोमेन नेम को IP एड्रेस में ट्रांसलेट करता है।", "It stores website files for public access. / यह पब्लिक एक्सेस के लिए वेबसाइट फ़ाइलें स्टोर करता है।", "It manages user authentication. / यह उपयोगकर्ता प्रमाणीकरण (user authentication) को प्रबंधित करता है।"], "answer": 1, "explanation": "DNS (Domain Name System) translates human-readable domain names into IP addresses for routing data."},
-        {"questionEn": "What is the default paper size in MS Word?", "questionHi": "एमएस वर्ड में डिफ़ॉल्ट पेपर साइज क्या होता है?", "options": ["Letter (US) / A4 (International) / लेटर (US) / A4 (इंटरनेशनल)", "Executive / एग्जीक्यूटिव (Executive)", "Legal / लीगल (Legal)", "A3"], "answer": 0, "explanation": "In MS Word, the default paper size is Letter (8.5\" × 11\") in the US and A4 in international/Indian locales."},
-        {"questionEn": "While editing a report in MS Word, you notice inconsistent font sizes across sections. How should you use Copying, Moving, and Formatting tools to standardize the appearance throughout the document?", "questionHi": "एमएस वर्ड में रिपोर्ट एडिट करते समय, आप दे खते हैं कि सभी सेक्शन में फ़ॉन्ट साइज़ असंगत हैं। पूरे डॉक्यूमेंट में स्वरूप को स्टैंडर्ड बनाने के लिए आपको कॉपी करने, मूव करने और फ़ॉर्मेट करने वाले टू ल का उपयोग कैसे करना चाहिए?", "options": ["Use Format Painter to copy and apply formatting to other sections / Format Painter का उपयोग करके अन्य सेक्शनों में फ़ॉर्मेटिंग कॉपी करें और अप्लाई करें", "Use Copy and Paste to duplicate sections / सेक्शनों को डु प्लिकेट करने के लिए Copy और Paste का उपयोग करें", "Use Cut and Paste to move inconsistent sections / असंगत सेक्शनों को मूव करने के लिए Cut और Paste का उपयोग करें", "Use Undo to revert inconsistent changes / असंगत परिवर्तनों को पूर्ववत करने के लिए अनडू (Undo) का उपयोग करें"], "answer": 0, "explanation": "Format Painter copies formatting (font, size, style) from one selection and applies it to other sections."},
-        {"questionEn": "Which of the following features in MS Excel 2019, helps you quickly fill a series of data, such as days of the week, into adjacent cells?", "questionHi": "एमएस एक्सेल 2019 में निम्नलिखित में से कौन-सा फ़ीचर, डेटा की कोई शृंखला, जैसे सप्ताह के दिनों को त्वरित रूप से आसन्न सेलों (adjacent cells) में प्रविष्ट करने में सहायता करता है?", "options": ["AutoFill / AutoFill (ऑटोफिल)", "Find and Replace / Find and Replace (फाइंड एंड रिप्लेस)", "Sort / Sort (सॉर्ट)", "Paste Special / Paste Special (पेस्ट स्पेशल)"], "answer": 0, "explanation": "AutoFill in MS Excel automatically fills a series of data (like days of the week or numbers) into adjacent cells."},
-        {"questionEn": "A team is preparing a report and needs all rows in section A to be the same height for uniform appearance, even though some cells contain more text than others. Which Excel function should they use?", "questionHi": "एक टीम एक रिपोर्ट तैयार कर रही है और चाहती है कि सेक्शन A की सभी पंक्तियों (rows) की ऊंचाई समान हो, ताकि वे दे खने में एकसमान हों, यद्यपि कुछ सेल में दूसरों की तुलना में अधिक टे क्स्ट हो। उन्हें किस एक्सेल फ़ं क्शन का उपयोग करना चाहिए?", "options": ["AutoFit Row Height / ऑटोफिट रो हाइट (AutoFit Row Height)", "Set row height to a fixed value / पंक्ति की ऊँचाई को एक निश्चित मान पर सेट करें (Set row height to a fixed value)", "Wrap Text / रैप टे क्स्ट (Wrap Text)", "Merge Cells / मर्ज सेल्स (Merge Cells)"], "answer": 1, "explanation": "To give all rows the exact same height regardless of text length, set row height to a fixed value."},
-        {"questionEn": "Which menu in PowerPoint is primarily used to change the template of an existing presentation?", "questionHi": "PowerPoint में कौन-सा मेनू मुख्य रूप से किसी मौजूदा प्रेजेंटे शन के टे म्पलेट को बदलने के लिए उपयोग किया जाता है?", "options": ["Insert / Insert (इन्सर्ट)", "Design / Design (डिज़ाइन)", "Animations / Animations (एनिमेशन)", "Slide Show / Slide Show (स्लाइड शो)"], "answer": 1, "explanation": "The 'Design' tab/menu in PowerPoint is used to change themes and templates of a presentation."},
-        {"questionEn": "Which process occurs when you exhale after taking a deep breath, and how does it affect the chest cavity pressure?", "questionHi": "जब आप एक गहरी श्वास लेने के बाद उच्छ्वसन (exhalation) करते हैं, तो कौन-सी प्रक्रिया होती है और यह वक्ष- गुहा के दाब को कैसे प्रभावित करती है?", "options": ["The diaphragm contracts, chest cavity volume increases, and pressure decreases. / डायाफ्राम संकुचित होता है, वक्ष-गुहा का आयतन बढ़ता है और दाब कम हो जाता है।", "The diaphragm relaxes, chest cavity volume decreases, and pressure increases. / डायाफ्राम शिथिल होता है, वक्ष-गुहा का आयतन घटता है और दाब बढ़ जाता है।", "The diaphragm relaxes, chest cavity volume increases, and pressure decreases. / डायाफ्राम शिथिल होता है, वक्ष-गुहा का आयतन बढ़ता है और दाब कम हो जाता है।", "The diaphragm contracts, chest cavity volume decreases, and pressure decreases. / डायाफ्राम संकुचित होता है, वक्ष-गुहा का आयतन घटता है और दाब कम हो जाता है।"], "answer": 1, "explanation": "During exhalation, the diaphragm relaxes (moves upward), chest cavity volume decreases, and intrapulmonary pressure increases, forcing air out."},
-        {"questionEn": "A government plans to reduce deforestation and its negative impacts on river ecosystems. According to the information provided, which combined approach would be most effective?", "questionHi": "एक सरकार, नदी पारिस्थितिक तंत्रों पर वनोन्मूलन और इसके नकारात्मक प्रभावों को कम करने की योजना बनाती है। दी गई जानकारी के अनुसार, कौन-सा संयुक्त उपागम सबसे प्रभावी होगा?", "options": ["Expanding farming and building dams / कृषि का विस्तार करना और बांधों का निर्माण करना", "Introducing invasive species and planting crops / आक्रामक प्रजातियों को लाना और फसलें उगाना", "Preventing overuse of resources and controlling pollution / संसाधनों के अत्यधिक उपयोग को रोकना और प्रदूषण को नियंत्रित करना", "Increasing recreational activities and fishing / मनोरंजनात्मक गतिविधियों और मत्स्यन को बढ़ावा दे ना"], "answer": 2, "explanation": "Preventing overuse of resources and controlling pollution directly mitigates deforestation and protects river ecosystems."},
-        {"questionEn": "If a person tries to lift a bag without holding it or using any tool, what can be concluded?", "questionHi": "यदि कोई व्यक्ति बिना पकड़े या किसी उपकरण का उपयोग किए बिना बैग उठाने का प्रयास करता है, तो इससे क्या निष्कर्ष निकाला जा सकता है?", "options": ["No force can be applied to lift the bag. / बैग को उठाने के लिए कोई बल नहीं लगाया जा सकता है।", "Muscular force acts automatically. / मांसपेशीय बल स्वतः क्रियाशील होता है।", "The bag will move due to air. / बैग हवा के कारण हिल जाएगा।", "The bag can be lifted by wishing. / बैग को इच्छा से उठाया जा सकता है।"], "answer": 0, "explanation": "Lifting a bag requires direct physical contact (muscular or mechanical force); without holding or using a tool, no lifting force can be applied."},
-        {"questionEn": "A fixed object or point used to describe the position of another object is called a _______.", "questionHi": "किसी अन्य वस्तु की स्थिति का वर्णन करने के लिए उपयोग की जाने वाली एक स्थिर वस्तु या बिंदु को _______ कहा जाता है।", "options": ["Reference point / निर्देश बिंदु", "Destination / गंतव्य", "Measuring scale / मापक स्के ल", "Path / पथ"], "answer": 0, "explanation": "A fixed object or point used to describe the position or motion of another object is called a reference point."},
-        {"questionEn": "A student mixes soap solution with water and tests it with turmeric paper. The paper turns red-brown. What property of the soap solution does this show?", "questionHi": "एक विद्यार्थी साबुन के विलयन को जल में मिलाता है और हल्दी के कागज (turmeric paper) से उसका परीक्षण करता है। कागज लाल-भूरा हो जाता है। इससे साबुन के विलयन का कौन-सा गुणधर्म प्रदर्शित होता है?", "options": ["Soap solution is acidic, causing turmeric to turn red-brown. / साबुन का विलयन अम्लीय है, जिससे हल्दी, लाल-भूरे रंग में बदल जाती है।", "Soap solution is basic, causing turmeric to turn red-brown. / साबुन का विलयन क्षारीय है, जिससे हल्दी, लाल-भूरे रंग में बदल जाती है।", "Soap solution is neutral, so turmeric remains yellow. / साबुन का विलयन उदासीन है, इसलिए हल्दी, पीली बनी रहती है।", "Soap solution is acidic, so turmeric remains yellow. / साबुन का विलयन अम्लीय है, इसलिए हल्दी, पीली बनी रहती है।"], "answer": 1, "explanation": "Turmeric is a natural acid-base indicator that remains yellow in acidic/neutral solutions and turns red-brown in basic (alkaline) solutions like soap."},
-        {"questionEn": "A fuel is considered ideal for domestic use, if it has which of the following characteristics related to calorific value?", "questionHi": "किसी ईंधन में कैलोरी मान से संबंधित निम्नलिखित में से किस विशेषता के होने पर, उसे घरेलू उपयोग के लिए आदर्श माना जाता है?", "options": ["Low calorific value and high smoke production / निम्न कैलोरी मान और उच्च धुआँ उत्पादन", "High calorific value with minimal smoke production / न्यूनतम धुआँ उत्पादन के साथ उच्च कैलोरी मान", "High calorific value and high smoke production / उच्च कैलोरी मान और उच्च धुआँ उत्पादन", "Low calorific value with minimal smoke production / निम्न कैलोरी मान और न्यूनतम धुआँ उत्पादन"], "answer": 1, "explanation": "An ideal domestic fuel has a high calorific value and produces minimal smoke and residue."},
-        {"questionEn": "Which of the given pairs has the SAME formula unit mass?", "questionHi": "दिए गए युग्मों में से किसका सूत्र इकाई द्रव्यमान समान है?", "options": ["CO₂ and N₂O / CO₂ और N₂O", "NaCl and KCl / NaCl और KCl", "MgO and CaO / MgO और CaO", "CO and NH₃ / CO और NH₃"], "answer": 0, "explanation": "Formula unit/molecular mass: CO₂ = 12 + 2(16) = 44 u; N₂O = 2(14) + 16 = 44 u. Both have the same mass (44 u)."},
-        {"questionEn": "A 2-kg stone is weighed at the equator and then at the poles. The weight is found to be slightly more at the poles. What is the scientific explanation for this difference?", "questionHi": "एक 2-kg के पत्थर को पहले विषुवत वृत (equator) पर और फिर ध्रुवों पर तोला जाता है। यह पाया गया कि ध्रुवों पर भार थोड़ा अधिक है। इस अंतर का वैज्ञानिक स्पष्टीकरण क्या है?", "options": ["Mass increases at the poles / ध्रुवों पर द्रव्यमान बढ़ जाता है।", "Gravitational acceleration is slightly higher at the poles than at the equator / गुरुत्वीय त्वरण का मान विषुवत वृत्त की अपेक्षा ध्रुवों पर थोड़ा अधिक होता है।", "Weight remains constant everywhere on Earth / पृथ्वी पर सभी स्थानों पर भार नियत रहता है।", "Atmospheric pressure at the poles increases weight / ध्रुवों पर वायुमंडलीय दाब भार को बढ़ा दे ता है।"], "answer": 1, "explanation": "Weight W = mg. Because Earth is flattened at the poles, gravitational acceleration g is slightly higher at the poles than at the equator."},
-        {"questionEn": "What is blood pressure a measure of, in animals?", "questionHi": "जंतुओं में रुधिर-दाब किसका माप होता है?", "options": ["The force exerted by blood against the walls of blood vessels / रुधिर वाहिकाओं की भित्तियों के विरुद्ध रुधिर द्वारा लगाया गया बल", "The speed at which blood moves through veins / रुधिर के शिराओं में संचलन करने की स्पीड", "The amount of blood present in the heart / हृदय में उपस्थित रुधिर की मात्रा", "The number of red blood cells in the body / बॉडी में लाल रुधिर कोशिकाओं की संख्या"], "answer": 0, "explanation": "Blood pressure is the force exerted by circulating blood against the walls of blood vessels (arteries)."},
-        {"questionEn": "", "questionHi": "त्रुटियाँ पहचानें-सही उपसर्ग वाला उत्तर चुनें। आप मेरा मान नहीं कर सकते।", "options": ["आप मेरा अपमान नहीं कर सकते", "आप मेरा अवमान नहीं कर सकते", "आप मेरा उपमान नहीं कर सकते", "आप मेरा अभिमान नहीं कर सकते"], "answer": 0, "explanation": "'मान' में 'अप-' उपसर्ग लगाने से सही वाक्य बनता है: 'आप मेरा अपमान नहीं कर सकते।'"},
-        {"questionEn": "", "questionHi": "नीचे दिए गए वाक्य को ध्यानपूर्वक पढ़िए और रिक्त स्थान की पूर्ति उचित विशेषण से करें । ‘’ताजमहल एक _ इमारत है।‘’", "options": ["दौड़", "तेज", "आराम", "भव्य"], "answer": 3, "explanation": "'इमारत' संज्ञा की विशेषता बताने के लिए उचित गुणवाचक विशेषण 'भव्य' है।"},
-        {"questionEn": "", "questionHi": "निम्नांकित विकल्पों में से उचित कारक चिन्ह का चयन करके वाक्य पूर्ण करें- पिता ............. वचन पूरा करने के लिए राम ने वन जाना स्वीकार किया।", "options": ["ने", "का", "को", "से"], "answer": 1, "explanation": "संबंध कारक चिह्न 'का' का प्रयोग उचित है: 'पिता का वचन पूरा करने के लिए राम ने वन जाना स्वीकार किया।'"},
-        {"questionEn": "", "questionHi": "मुहावरा 'घर घाट एक करना' का उचित अर्थ क्या होगा?", "options": ["कठिन परिश्रम करना", "घाट और घर के चक्कर लगाना", "बार बार घाट पर जाना", "बार बार घर पर जाना"], "answer": 0, "explanation": "'घर घाट एक करना' मुहावरे का अर्थ है—अत्यधिक या कठिन परिश्रम करना।"},
-        {"questionEn": "", "questionHi": "निम्नलिखित वाक्य में किस शब्द की वर्तनी अशुद्ध है ? 'एक भिच्छु भिक्षा लेने रोज आता है।'", "options": ["भिच्छु", "भिक्षा", "रोज", "आता"], "answer": 0, "explanation": "'भिच्छु' की वर्तनी अशुद्ध है; शुद्ध शब्द 'भिक्षु' होता है।"},
-        {"questionEn": "", "questionHi": "‘’मैं तो आपका दर्शन करने आया हूँ।‘’ वाक्य का शुद्ध रूप है –", "options": ["मैं तो आपका दर्शन करने आया हूँ।", "मैं तो आप दर्शन करने आया हूँ।", "मैं तो आपके दर्शन करने आया हूँ।", "मैं तो आप का दर्शन आया हूँ।"], "answer": 2, "explanation": "'दर्शन' सदैव बहुवचन में प्रयुक्त होता है, अतः शुद्ध वाक्य 'मैं तो आपके दर्शन करने आया हूँ।' होगा।"},
-        {"questionEn": "", "questionHi": "जब कोई व्यक्ति अपने जीवन में आत्मनिर्भर बन जाता है, तो उसके लिए कौन-सा मुहावरा प्रयोग किया जाता है?", "options": ["हवा में उड़ना", "आसमान से बातें करना", "अपने पैरों पर खड़ा होना", "तेवर दिखाना"], "answer": 2, "explanation": "आत्मनिर्भर बनने के लिए 'अपने पैरों पर खड़ा होना' मुहावरा प्रयोग किया जाता है।"},
-        {"questionEn": "", "questionHi": "निम्नलिखित में से भूतकाल से सम्बंधित किस एक वाक्य में त्रुटि है?", "options": ["सुरेश गीत गा रहा था।", "सुरेश कल मंच पर गीत गा रहा था।", "सुरेश ने समारोह में गीत गाया था।", "सुरेश गीत गा रहा है।"], "answer": 3, "explanation": "'सुरेश गीत गा रहा है।' अपूर्ण वर्तमान काल का वाक्य है, भूतकाल का नहीं।"},
-        {"questionEn": "", "questionHi": "‘संदिग्ध भूतकाल’ से सम्बंधित शुद्ध वाक्य का चयन कीजिए-", "options": ["वह खायेगा|", "मैं लिखूँगा |", "निखिल गया है|", "तुमने लिखा होगा|"], "answer": 3, "explanation": "'तुमने लिखा होगा।' में भूतकाल की क्रिया के होने में संदेह प्रकट हो रहा है, अतः यह संदिग्ध भूतकाल है।"},
-        {"questionEn": "", "questionHi": "‘जिसके नख सूप के समान हो’ उपरोक्त वाक्यांश के लिए एक सार्थक शब्द चुनें –", "options": ["षोडशी", "शूर्पणखा", "विकृत", "शाक्त"], "answer": 1, "explanation": "'जिसके नख सूप के समान हों' वाक्यांश के लिए एक शब्द 'शूर्पणखा' है।"}
+        {
+          "questionEn": "Which indicator is most suitable for comparing the economic well-being of citizens across different countries?",
+          "questionHi": "विभिन्न दे शों के नागरिकों के आर्थिक कल्याण की तुलना करने के लिए कौन-सा संकेतक सबसे उपयुक्त है?",
+          "options": [
+            "Per capita income / प्रति व्यक्ति आय",
+            "Total national income / कुल राष्ट्रीय आय",
+            "Aggregate consumption / समग्र उपभोग",
+            "Total exports / कुल निर्यात"
+          ],
+          "answer": 0,
+          "explanation": "Per capita income (average income per person) is the standard indicator for comparing economic well-being across countries."
+        },
+        {
+          "questionEn": "In the context of introducing development, which approach most effectively integrates both human welfare and economic progress?",
+          "questionHi": "विकास की शुरुआत के संदर्भ में, निम्नलिखित में से कौन-सा उपागम, मानव कल्याण और आर्थिक प्रगति, दोनों को सबसे प्रभावी ढं ग से एकीकृत करता है?",
+          "options": [
+            "An approach that focuses only on GDP growth / एक ऐसा उपागम जो केवल GDP वृद्धि पर कें द्रित हो",
+            "An approach that relies exclusively on market-driven strategies / एक ऐसा उपागम जो पूर्ण रूप से बाज़ार-संचालित रणनीतियों पर निर्भर हो",
+            "An approach that combines social equity with economic advancement / एक ऐसा उपागम जो सामाजिक समानता को आर्थिक उन्नति के साथ जोड़ता हो",
+            "An approach that emphasizes population control as the main factor / एक ऐसा उपागम जो जनसंख्या नियंत्रण को मुख्य कारक के रूप में महत्व दे ता हो"
+          ],
+          "answer": 2,
+          "explanation": "Combining social equity with economic advancement integrates both human welfare and economic progress."
+        },
+        {
+          "questionEn": "Which of the following best explains the difference between organized and unorganized sectors in the Indian context?",
+          "questionHi": "निम्नलिखित में से कौन-सा विकल्प, भारतीय संदर्भ में संगठित और असंगठित क्षेत्रों के बीच के अंतर का सर्वोत्तम ढं ग से वर्णन करता है?",
+          "options": [
+            "Organized sectors follow formal rules and regulations, while unorganized sectors operate with little or no formal structure. / संगठित क्षेत्र औपचारिक नियमों और विनियमों का पालन करते हैं, जबकि असंगठित क्षेत्र बहुत कम या बिना औपचारिक संरचना के कार्य करते हैं।",
+            "Organized sectors only include agricultural activities, while unorganized sectors include all non-agricultural activities. / संगठित क्षेत्रों में केवल कृषि गतिविधियां शामिल होती हैं, जबकि असंगठित क्षेत्रों में सभी गैर-कृषि गतिविधियाँ शामिल होती हैं।",
+            "Organized sectors are limited to urban areas, while unorganized sectors are found only in rural areas. / संगठित क्षेत्र शहरी क्षेत्रों तक सीमित हैं, जबकि असंगठित क्षेत्र केवल ग्रामीण क्षेत्रों में पाए जाते हैं।",
+            "Organized sectors are managed by individuals, while unorganized sectors are managed by the government. / संगठित क्षेत्रों का प्रबंधन व्यक्ति करते हैं, जबकि असंगठित क्षेत्रों का प्रबंधन सरकार द्वारा किया जाता है।"
+          ],
+          "answer": 0,
+          "explanation": "The organized sector follows formal rules, registration, and regulations, while the unorganized sector operates largely outside formal regulation."
+        },
+        {
+          "questionEn": "Which of the following best explains why production is spread across countries in the modern global economy?",
+          "questionHi": "निम्नलिखित में से कौन-सा सर्वोत्तम रूप से यह वर्णन करता है कि आधुनिक वैश्विक अर्थव्यवस्था में उत्पादन विभिन्न दे शों में क्यों फैला हुआ है?",
+          "options": [
+            "Because countries aim to eliminate all imports and become fully self-sufficient / क्योंकि दे शों का लक्ष्य संपूर्ण आयातों को समाप्त करना और पूर्ण रूप से आत्मनिर्भर बनना है।",
+            "Because MNCs locate production stages in different countries to cut costs and access resources. / क्योंकि MNCs, लागत में कटौती करने और संसाधनों तक पहुँच के लिए उत्पादन चरणों को विभिन्न दे शों में स्थापित करती हैं।",
+            "Because governments mandate that all products be manufactured within their own borders / क्योंकि सरकारें यह अनिवार्य करती हैं कि सभी उत्पाद उनकी सीमाओं के भीतर ही विनिर्मित हों।",
+            "Because global trade agreements ban multinational enterprise operations / क्योंकि वैश्विक व्यापार समझौते बहुराष्ट्रीय उद्यमों के संचालन पर प्रतिबंध लगाते हैं।"
+          ],
+          "answer": 1,
+          "explanation": "MNCs spread production across countries to reduce production costs and gain access to resources and markets."
+        },
+        {
+          "questionEn": "Which situation best illustrates how modern forms of money strengthen the formal credit system?",
+          "questionHi": "निम्नलिखित में से कौन-सी स्थिति सर्वोत्तम तरीके से यह निरूपित करती है कि मुद्रा के आधुनिक रूप, औपचारिक ऋण प्रणाली (formal credit system) को किस प्रकार सुदृढ़ बनाते हैं?",
+          "options": [
+            "A bank uses digital transaction records to assess a borrower’s repayment capacity / उधारकर्ता की पुनर्भुगतान क्षमता का आकलन करने के लिए बैंक डिजिटल लेनदे न रिकॉर्ड का उपयोग करता है",
+            "A consumer withdraws cash from an ATM for routine household expenses / कोई उपभोक्ता दै निक घरेलू खर्चों के लिए ATM से नकद निकालता है",
+            "A customer stores surplus money in a mobile wallet for future use / कोई ग्राहक भविष्य में उपयोग के लिए अपनी अधिशेष धनराशि को मोबाइल वॉलेट में जमा करता है",
+            "A trader accepts currency notes for immediate payment of goods / कोई व्यापारी माल के तत्काल भुगतान के लिए मुद्रा नोट स्वीकार करता है"
+          ],
+          "answer": 0,
+          "explanation": "Digital transaction records create a verifiable financial trail that banks use to assess a borrower's repayment capacity."
+        },
+        {
+          "questionEn": "Which of the following sets of side lengths forms a triangle with the maximum possible area, using only whole numbers less than 15?",
+          "questionHi": "भुजा लंबाईयों का निम्नलिखित में से कौन-सा सेट, केवल 15 से कम पूर्ण संख्याओं का उपयोग करके अधिकतम संभव क्षेत्रफल वाला त्रिभुज बनाता है?",
+          "options": [
+            "7 cm, 8 cm, 9 cm",
+            "5 cm, 12 cm, 13 cm",
+            "6 cm, 8 cm, 10 cm",
+            "4 cm, 9 cm, 10 cm"
+          ],
+          "answer": 1,
+          "explanation": "Areas: (7,8,9) ≈ 26.83 cm²; (5,12,13) right triangle = ½×5×12 = 30 cm²; (6,8,10) = 24 cm²; (4,9,10) ≈ 17.98 cm². Maximum is 5 cm, 12 cm, 13 cm."
+        },
+        {
+          "questionEn": "Which property of real numbers is illustrated by the equation 7 + (3 + 2) = (7 + 3) + 2?",
+          "questionHi": "वास्तविक संख्याओं का कौन-सा गुणधर्म समीकरण 7 + (3 + 2) = (7 + 3) + 2 द्वारा दर्शाया गया है?",
+          "options": [
+            "Associative property of addition / योग का साहचर्य गुणधर्म",
+            "Commutative property of addition / योग का क्रमविनिमेय गुणधर्म",
+            "Distributive property / बंटनात्मक गुणधर्म",
+            "Identity property of multiplication / गुणन का तत्समक गुणधर्म"
+          ],
+          "answer": 0,
+          "explanation": "7 + (3 + 2) = (7 + 3) + 2 illustrates the associative property of addition: a + (b + c) = (a + b) + c."
+        },
+        {
+          "questionEn": "A quadratic polynomial has zeros whose sum is 4 and product is 1. Which of the following could be its equation?",
+          "questionHi": "एक द्विघात बहुपद के शून्यकों का योग 4 और गुणनफल 1 है। निम्नलिखित में से कौन-सा इसका समीकरण हो सकता है?",
+          "options": [
+            "x² − 4x + 1 = 0",
+            "x² + 4x + 1 = 0",
+            "x² − x + 4 = 0",
+            "x² + x − 4 = 0"
+          ],
+          "answer": 0,
+          "explanation": "For a quadratic polynomial with sum of zeros α+β = 4 and product αβ = 1, the equation is x² − (α+β)x + αβ = 0 → x² − 4x + 1 = 0."
+        },
+        {
+          "questionEn": "Triangle ABC is similar to triangle DEF. If AB = 6 cm, DE = 9 cm, and area of ABC is 54 cm², what is the area of DEF?",
+          "questionHi": "त्रिभुज ABC, त्रिभुज DEF के समरूप है। यदि AB = 6 cm, DE = 9 cm है, और ABC का क्षेत्रफल 54 cm² है, तो DEF का क्षेत्रफल ज्ञात कीजिए।",
+          "options": [
+            "81 cm²",
+            "90 cm²",
+            "108 cm²",
+            "121.5 cm²"
+          ],
+          "answer": 3,
+          "explanation": "For similar triangles, Area(DEF)/Area(ABC) = (DE/AB)² = (9/6)² = 2.25. Thus Area(DEF) = 54 × 2.25 = 121.5 cm²."
+        },
+        {
+          "questionEn": "Why is the curved surface area of a cylinder considered a 'lateral surface'?",
+          "questionHi": "बेलन के वक्र पृष्ठीय क्षेत्रफल को 'पार्श्व पृष्ठीय क्षेत्रफल' क्यों माना जाता है?",
+          "options": [
+            "It excludes the top and bottom bases / इसमें ऊपर और नीचे के आधार शामिल नहीं होते हैं।",
+            "It does not cover the curved shape / यह वक्र आकृति को कवर नहीं करता है।",
+            "It refers to the area inside the cylinder / यह बेलन के आंतरिक क्षेत्रफल को संदर्भित करता है।",
+            "It is the same as the base area / यह आधार क्षेत्रफल के बराबर होता है।"
+          ],
+          "answer": 0,
+          "explanation": "The curved surface area of a cylinder is called the lateral surface area because it covers only the side and excludes the top and bottom circular bases."
+        },
+        {
+          "questionEn": "Which property is used to justify that the product of two non-zero real numbers is never zero?",
+          "questionHi": "निम्नलिखित में से किस गुणधर्म का उपयोग करके यह सिद्ध किया जाता है, कि दो शून्येतर वास्तविक संख्याओं का गुणनफल कभी भी शून्य नहीं होता है?",
+          "options": [
+            "Zero Product Property / शून्य गुणनफल गुणधर्म (Zero Product Property)",
+            "Closure Property / संवरक गुणधर्म (Closure Property)",
+            "Associative Property / साहचर्य गुणधर्म (Associative Property)",
+            "Commutative Property / क्रमचयी गुणधर्म (Commutative Property)"
+          ],
+          "answer": 0,
+          "explanation": "The Zero Product Property states that ab = 0 if and only if a = 0 or b = 0, so the product of two non-zero real numbers is never zero."
+        },
+        {
+          "questionEn": "A cuboid has a lateral surface area of 200 cm² and a height of 10 cm. If its breadth is 5 cm, what is the length?",
+          "questionHi": "एक घनाभ का पार्श्व पृष्ठीय क्षेत्रफल 200 cm² और ऊँचाई 10 cm है। यदि इसकी चौड़ाई 5 cm है, तो इसकी लंबाई कितनी होगी?",
+          "options": [
+            "5 cm",
+            "10 cm",
+            "15 cm",
+            "20 cm"
+          ],
+          "answer": 0,
+          "explanation": "Lateral surface area of cuboid = 2(l + b)h = 200 → 2(l + 5)(10) = 200 → l + 5 = 10 → l = 5 cm."
+        },
+        {
+          "questionEn": "A student finds that the solution to the system 2x + 5y = 20 and 4x - 3y = 14 is (x, y). What is the value of y?",
+          "questionHi": "एक विद्यार्थी को समीकरण निकाय 2x + 5y = 20 और 4x - 3y = 14 का हल (x, y) प्राप्त होता है। y का मान ज्ञात कीजिए।",
+          "options": [
+            "2",
+            "3",
+            "1",
+            "4"
+          ],
+          "answer": 0,
+          "explanation": "Multiply 2x + 5y = 20 by 2: 4x + 10y = 40. Subtract 4x − 3y = 14: 13y = 26 → y = 2."
+        },
+        {
+          "questionEn": "Triangle ABC has sides AB = 7 cm, BC = 5 cm, and AC = 6 cm. Triangle DEF has sides DE = 7 cm, EF = 5 cm, and DF = 6 cm. Which conclusion can be made about the triangles using the SSS Congruence Rule?",
+          "questionHi": "त्रिभुज ABC की भुजाएँ AB = 7 cm, BC = 5 cm, और AC = 6 cm हैं। त्रिभुज DEF की भुजाएँ DE = 7 cm, EF = 5 cm, और DF = 6 cm हैं। SSS सर्वांगसमता नियम का उपयोग करके इन त्रिभुजों के संबंध में क्या निष्कर्ष निकाला जा सकता है?",
+          "options": [
+            "Triangles ABC and DEF are congruent by SSS. / त्रिभुज ABC और त्रिभुज DEF, SSS नियम के अनुसार सर्वांगसम हैं।",
+            "Triangles ABC and DEF are not congruent. / त्रिभुज ABC और त्रिभुज DEF सर्वांगसम नहीं हैं।",
+            "Triangles ABC and DEF are similar but not congruent. / त्रिभुज ABC और त्रिभुज DEF समरूप हैं, लेकिन सर्वांगसम नहीं हैं।",
+            "Triangles ABC and DEF have equal areas but are not congruent. / त्रिभुज ABC और त्रिभुज DEF का क्षेत्रफल बराबर है, लेकिन वे सर्वांगसम नहीं हैं।"
+          ],
+          "answer": 0,
+          "explanation": "Since AB = DE = 7 cm, BC = EF = 5 cm, and AC = DF = 6 cm, △ABC ≅ △DEF by the SSS congruence rule."
+        },
+        {
+          "questionEn": "In a classroom, students use chalk to draw straight and curved paths on a board. If one student draws a perfectly straight path and another draws a wavy path, which geometric concepts do their drawings best represent?",
+          "questionHi": "कक्षा में विद्यार्थी चॉक का उपयोग करके बोर्ड पर सीधे और वक्रित पथ बनाते हैं। यदि एक विद्यार्थी पूर्णतया सीधा पथ बनाता है और दूसरा तरंगित पथ बनाता है, तो उनके चित्र किस ज्यामितीय अवधारणा को सर्वोत्तम रूप से दर्शाते हैं?",
+          "options": [
+            "Point and Surface / बिंदु और पृष्ठ",
+            "Line and Curve / रेखा और वक्र",
+            "Surface and Line / पृष्ठ और रेखा",
+            "Curve and Point / वक्र और बिंदु"
+          ],
+          "answer": 1,
+          "explanation": "A perfectly straight path represents a line, while a wavy path represents a curve."
+        },
+        {
+          "questionEn": "If a number has 3 as its cube root, which of the following best describes that number?",
+          "questionHi": "यदि किसी संख्या का घनमूल 3 है, तो वह संख्या निम्नलिखित में से कौन-सी है?",
+          "options": [
+            "9",
+            "18",
+            "27",
+            "81"
+          ],
+          "answer": 2,
+          "explanation": "If the cube root of a number is 3, then the number is 3³ = 27."
+        },
+        {
+          "questionEn": "Calculate the square of 27 using direct multiplication.",
+          "questionHi": "प्रत्यक्ष गुणा विधि का उपयोग करके 27 का वर्ग ज्ञात कीजिए।",
+          "options": [
+            "729",
+            "270",
+            "672",
+            "449"
+          ],
+          "answer": 0,
+          "explanation": "27 × 27 = 729."
+        },
+        {
+          "questionEn": "A student needs to divide (x² + 2xy + y²) by (x + y) for an algebraic simplification. Which real-life scenario best illustrates the application of this special factorisation?",
+          "questionHi": "एक विद्यार्थी को बीजीय सरलीकरण के लिए (x² + 2xy + y²) को (x + y) से विभाजित करना है। कौन-सा रियल-लाइफ परिदृश्य इस विशेष गुणनखंडन के अनुप्रयोग को सर्वोत्तम रूप से दर्शाता है?",
+          "options": [
+            "Calculating area of a square given the side length as (x + y) and finding the side from its area formula. / किसी वर्ग के क्षेत्रफल की गणना करना, जिसकी भुजा की लंबाई (x + y) दी गई हो, तथा उसके क्षेत्रफल सूत्र से भुजा ज्ञात करना।",
+            "Simplifying a difference of squares for physics calculations. / भौतिकी गणनाओं के लिए वर्गों के अंतर को सरल बनाना।",
+            "Finding roots of a cubic equation for engineering. / इंजीनियरिंग के लिए त्रिघात समीकरण के मूल ज्ञात करना।",
+            "Factoring a trinomial with no geometric interpretation. / बिना किसी ज्यामितीय निर्वचन के एक त्रिपद का गुणनखंडन करना।"
+          ],
+          "answer": 0,
+          "explanation": "Area of a square with side (x + y) is (x + y)² = x² + 2xy + y²; dividing area by side (x + y) gives the side length."
+        },
+        {
+          "questionEn": "If you multiply the monomials 3x² and 4x³, which of the following represents the correct product?",
+          "questionHi": "यदि आप एकपदी 3x² और 4x³ को गुणा करते हैं, तो निम्नलिखित में से कौन-सा सही गुणनफल को निरूपित करता है?",
+          "options": [
+            "7x²",
+            "12x⁵",
+            "12x⁶",
+            "7x⁵"
+          ],
+          "answer": 1,
+          "explanation": "3x² × 4x³ = (3 × 4) × x²⁺³ = 12x⁵."
+        },
+        {
+          "questionEn": "A ladder leans against a wall making an angle of 28 degrees with the ground. What is the angle between the ladder and the wall, assuming these two angles are complementary?",
+          "questionHi": "एक सीढ़ी धरातल के साथ 28 डिग्री का कोण बनाते हुए एक दीवार के सहारे खड़ी है। यह मानते हुए कि ये दोनों कोण पूरक हैं, सीढ़ी और दीवार के बीच का कोण ज्ञात कीजिए।",
+          "options": [
+            "72 degrees / 72 डिग्री",
+            "62 degrees / 62 डिग्री",
+            "58 degrees / 58 डिग्री",
+            "82 degrees / 82 डिग्री"
+          ],
+          "answer": 1,
+          "explanation": "Complementary angles sum to 90°, so the angle between the ladder and wall is 90° − 28° = 62°."
+        },
+        {
+          "questionEn": "Which metal alloy is most characteristically associated with the Bronze Age in ancient India?",
+          "questionHi": "ं त मिश्र धातु (metal alloy) कौन-सी है? प्राचीन भारत में 'कांस्य युग' से सर्वाधिक विशिष्ट रूप से संबधि",
+          "options": [
+            "Copper mixed with tin / टिन के साथ मिश्रित कॉपर",
+            "Copper mixed with zinc / जिंक के साथ मिश्रित कॉपर",
+            "Iron mixed with carbon / कार्बन के साथ मिश्रित आयरन",
+            "Gold mixed with silver / चांदी के साथ मिश्रित स्वर्ण"
+          ],
+          "answer": 0,
+          "explanation": "Bronze is an alloy of copper and tin, characteristic of the Bronze Age (Harappan civilization) in ancient India."
+        },
+        {
+          "questionEn": "Which feature of Harappan seals highlights both artistic skill and administrative utility?",
+          "questionHi": "हड़प्पा की मुहरों की कौन-सी विशेषता, कलात्मक कौशल और प्रशासनिक उपयोगिता दोनों को रेखांकित करती है?",
+          "options": [
+            "Large size and weight / बड़ा आकार और भार",
+            "Use of precious stones only / केवल बहुमूल्य पत्थरों का उपयोग",
+            "Fine engraving combined with animal motifs / पशु रूपांकनों वाली बारीक नक्काशी",
+            "Presence of human portraits / मानव चित्रों की उपस्थिति"
+          ],
+          "answer": 2,
+          "explanation": "Harappan seals (mostly steatite) feature fine engraving with animal motifs (like the unicorn bull) and script, serving both artistic and administrative/trade purposes."
+        },
+        {
+          "questionEn": "Which official, mentioned in Arthashastra-related accounts, was responsible for supervising urban markets?",
+          "questionHi": "अर्थशास्त्र-संबंधी लेखों में उल्लिखित कौन-सा अधिकारी, शहरी बाजारों की दे खरेख के लिए उत्तरदायी था?",
+          "options": [
+            "Samaharta / समाहर्ता (Samaharta)",
+            "Sannidhata / सन्निधाता (Sannidhata)",
+            "Nagaradhyaksha / नगराध्यक्ष (Nagaradhyaksha)",
+            "Antapala / अंतपाल (Antapala)"
+          ],
+          "answer": 2,
+          "explanation": "In Kautilya's Arthashastra, the Nagaradhyaksha (or Nagarika) supervised urban administration and markets."
+        },
+        {
+          "questionEn": "The \"Jagirdari Crisis\" in the late 17th century was fundamentally caused by:",
+          "questionHi": "17वीं शताब्दी के उत्तरार्ध में उत्पन्न 'जागीरदारी संकट' का मूल कारण क्या था?",
+          "options": [
+            "The sudden lack of fertile land in the northern provinces. / उत्तरी प्रांतों में उपजाऊ भूमि का आकस्मिक अभाव",
+            "The shortage of good lands and the increase in mansabs. / अच्छी भूमि की कमी और मनसबों की संख्या में वृद्धि",
+            "The total refusal of the peasants to pay the land taxes. / काश्तकारों द्वारा भूमि कर का भुगतान करने से पूर्ण रूप से इनकार करना",
+            "The shift of the imperial capital from Agra to Delhi. / शाही राजधानी का आगरा से दिल्ली स्थानांतरित होना"
+          ],
+          "answer": 1,
+          "explanation": "The late 17th-century Mughal Jagirdari Crisis was caused by an increase in the number of mansabdars without a corresponding increase in fertile jagir lands."
+        },
+        {
+          "questionEn": "The Government of India Act, 1935 was enacted following the deliberations of which of the following?",
+          "questionHi": "भारत सरकार अधिनियम, 1935 निम्नलिखित में से किसके विचार-विमर्श (deliberation) के बाद अधिनियमित किया गया था?",
+          "options": [
+            "Simon Commission / साइमन आयोग",
+            "Nehru Committee / नेहरू समिति",
+            "Round Table Conferences / गोलमेज सम्मेलन",
+            "Cabinet Mission / कैबिनेट मिशन"
+          ],
+          "answer": 2,
+          "explanation": "The Government of India Act, 1935 was enacted following the deliberations of the three Round Table Conferences (1930–1932) and the subsequent White Paper."
+        },
+        {
+          "questionEn": "Which session of the National Congress decided to boycott the Simon Commission?",
+          "questionHi": "राष्ट्रीय कांग्रेस के किस अधिवेशन में साइमन आयोग का बहिष्कार करने का निर्णय लिया गया था?",
+          "options": [
+            "Madras Session in 1927 / 1927 में मद्रास अधिवेशन",
+            "Bombay Session in 1926 / 1926 में बॉम्बे अधिवेशन",
+            "Calcutta Session in 1928 / 1928 में कलकत्ता अधिवेशन",
+            "Delhi Session in 1927 / 1927 में दिल्ली अधिवेशन"
+          ],
+          "answer": 0,
+          "explanation": "The Indian National Congress at its Madras Session in December 1927 (presided over by M.A. Ansari) decided to boycott the Simon Commission."
+        },
+        {
+          "questionEn": "Under the Indian Councils Act 1892, non-official members recommended by various bodies were formally inducted into the Central Legislative Council through which process?",
+          "questionHi": "भारतीय परिषद अधिनियम 1892 के अंतर्गत, निम्नलिखित में से किस प्रक्रिया के माध्यम से विभिन्न निकायों द्वारा अनुशंसित गैर-सरकारी सदस्यों को औपचारिक रूप से कें द्रीय विधान परिषद में शामिल किया गया था?",
+          "options": [
+            "They were nominated by the Viceroy of India / भारत के वायसराय द्वारा नामित करके",
+            "They were elected directly by Indian citizens / प्रत्यक्ष रूप से भारतीय नागरिकों द्वारा निर्वाचित करके",
+            "They were appointed by the British Parliament / ब्रिटिश संसद द्वारा नियुक्त करके",
+            "They were selected by the Governors General / गर्वनर जनरल द्वारा चयन करके"
+          ],
+          "answer": 0,
+          "explanation": "Under the Indian Councils Act 1892, non-official members recommended by provincial councils, universities, and municipalities were formally nominated by the Viceroy."
+        },
+        {
+          "questionEn": "The League of Nations was formally established in which year?",
+          "questionHi": "लीग ऑफ नेशंस की स्थापना औपचारिक रूप से किस वर्ष हुई थी?",
+          "options": [
+            "1920",
+            "1925",
+            "1919",
+            "1918"
+          ],
+          "answer": 0,
+          "explanation": "The League of Nations was formally established on 10 January 1920 following the Paris Peace Conference."
+        },
+        {
+          "questionEn": "Which group of countries formed the Axis Powers during the Second World War?",
+          "questionHi": "द्वितीय विश्व युद्ध के दौरान दे शों के किस समूह ने धुरी राष्ट्र (Axis Powers) का गठन किया था?",
+          "options": [
+            "Britain, France, Russia / ब्रिटे न, फ्रांस, रूस",
+            "Germany, Italy, Japan / जर्मनी, इटली, जापान",
+            "USA, USSR, Britain / USA, USSR, ब्रिटे न",
+            "France, China, USA / फ्रांस, चीन, USA"
+          ],
+          "answer": 1,
+          "explanation": "The Axis Powers in World War II were led by Germany, Italy, and Japan."
+        },
+        {
+          "questionEn": "Which statement most accurately explains the geomorphological characteristics of the Godavari delta below Rajamundry?",
+          "questionHi": "कौन-सा कथन, राजमुंदरी के नीचे स्थित गोदावरी डेल्टा की भू-आकृति संबंधी विशेषताओं को सबसे सटीक रूप से स्पष्ट करता है?",
+          "options": [
+            "It has a narrow delta with only rocky outcrops. / इसमें केवल शैलीय दृश्यांश वाला एक संकीर्ण डेल्टा है।",
+            "It has a large symmetrical delta with palaeo-channels and mangroves associated with lagoons. / इसमें लैगून से संबधि ं त प्राचीन जलमार्गों और मैंग्रोव से युक्त एक विशाल सममित डेल्टा है।",
+            "It forms a delta with extensive sand dunes and no mangroves. / इसमें विस्तृत रेत के टिब्बे वाला डेल्टा है जिसमें मैंग्रोव नहीं हैं।",
+            "It has a delta with only distributaries and no palaeo-channels. / इसमें केवल वितरिकाएँ हैं और कोई प्राचीन जलमार्ग नहीं हैं।"
+          ],
+          "answer": 1,
+          "explanation": "Below Rajahmundry, the Godavari forms a large symmetrical lobate delta characterized by palaeo-channels, lagoons, and mangrove ecosystems."
+        },
+        {
+          "questionEn": "What was the effect on India’s trade routes when Pakistan was created in 1947?",
+          "questionHi": "1947 में जब पाकिस्तान का निर्माण हुआ, तब भारत के व्यापार मार्गों पर क्या प्रभाव पड़ा था?",
+          "options": [
+            "Facilitated easier movement of goods to Central Asia / मध्य एशिया में माल की आसान आवाजाही सुगम बन गयी थी",
+            "Increased importance of maritime trade through Indian ports / भारतीय बंदरगाहों के माध्यम से समुद्री व्यापार के महत्व में वृद्धि हुई थी",
+            "Heightened diplomatic tensions due to border disputes / सीमा विवादों के कारण राजनयिक तनाव में वृद्धि हुई थी",
+            "India lost direct access to land routes to Afghanistan and Central Asia / भारत की अफगानिस्तान और मध्य एशिया के भूमि मार्गों तक प्रत्यक्ष पहुंच समाप्त हो गई थी"
+          ],
+          "answer": 3,
+          "explanation": "The creation of Pakistan in 1947 cut off India's direct overland trade routes to Afghanistan and Central Asia."
+        },
+        {
+          "questionEn": "Which combination of atmospheric phenomena directly contributes to the development of the south-west monsoon over India during June?",
+          "questionHi": "वायुमंडलीय घटनाओं का कौन-सा संयोजन, जून के दौरान भारत में दक्षिण-पश्चिम मानसून के विकास में प्रत्यक्ष रूप से योगदान दे ता है?",
+          "options": [
+            "Western disturbances and cold Siberian winds / पश्चिमी विक्षोभ और साइबेरियाई शीत पवनें",
+            "Thermal heating of Tibet and intensification of Indian Ocean high pressure / तिब्बत का ऊष्मीय तापन और हिंद महासागर के उच्च दाब की तीव्रता",
+            "Retreating monsoon and Bay of Bengal cyclones / पश्चगामी मानसून और बंगाल की खाड़ी में चक्रवात",
+            "Himalayan snow melt and Arabian Sea upwelling / हिमालय की बर्फ का पिघलना और अरब सागर में उत्स्रवण"
+          ],
+          "answer": 1,
+          "explanation": "Intense thermal heating of the Tibetan Plateau (creating low pressure) and intensification of the Mascarene High over the southern Indian Ocean drive the south-west monsoon in June."
+        },
+        {
+          "questionEn": "Which process leads to the formation of sedimentary rocks even in the absence of compaction?",
+          "questionHi": "निम्नलिखित में से कौन-सी प्रक्रिया, संहनन (compaction) की अनुपस्थिति में भी अवसादी शैलों के निर्माण का कारण बनती है?",
+          "options": [
+            "Fusion of mineral grains / खनिज कणों का संलयन",
+            "Precipitation from solution / विलयन से अवक्षेप",
+            "Cooling of magma / मैग्मा का शीतलन",
+            "Deposition by turbidity currents / आविल धाराओं द्वारा निक्षेपण"
+          ],
+          "answer": 1,
+          "explanation": "Chemical sedimentary rocks (such as evaporites and rock salt) form directly through precipitation of minerals from aqueous solution without compaction."
+        },
+        {
+          "questionEn": "Which group of igneous rocks is characterized by crystals so large that they may be several metres?",
+          "questionHi": "आग्नेय शैलों के किस समूह की विशेषता ऐसे क्रिस्टल हैं जो इतने विशाल होते हैं कि वे कई मीटर तक के हो सकते हैं?",
+          "options": [
+            "Pegmatitic igneous rocks / पेग्मेटाइटिक आग्नेय शैल (Pegmatitic igneous rocks)",
+            "Phaneritic igneous rocks / फेनेराइटिक आग्नेय शैल (Phaneritic igneous rocks)",
+            "Aphanitic igneous rocks / अफैनाइटिक आग्नेय शैल (Aphanitic igneous rocks)",
+            "Glassy igneous rocks / ग्लासी आग्नेय शैल (Glassy igneous rocks)"
+          ],
+          "answer": 0,
+          "explanation": "Pegmatitic igneous rocks form from late-stage volatile-rich magma, producing exceptionally large crystals that can reach several metres."
+        },
+        {
+          "questionEn": "The mechanisation of food-crop farming is heavily dependent on which mineral group?",
+          "questionHi": "खाद्य-फसल कृषि का मशीनीकरण अधिकांश रूप से किस खनिज समूह पर निर्भर है?",
+          "options": [
+            "Precious minerals / बहुमूल्य खनिज",
+            "Non-metallic minerals / गैर-धात्विक खनिज",
+            "Ferrous minerals / लौह खनिज",
+            "Energy minerals / ऊर्जा खनिज"
+          ],
+          "answer": 2,
+          "explanation": "Agricultural mechanisation (tractors, harvesters, implements) depends heavily on ferrous minerals (iron ore, steel)."
+        },
+        {
+          "questionEn": "How did external factors impact the achievement of industrial targets during the Second Five-Year Plan (1956-61) ?",
+          "questionHi": "द्वितीय पंचवर्षीय योजना (1956-61) के दौरान, औद्योगिक लक्ष्यों की प्राप्ति पर बाह्य कारकों का क्या प्रभाव पड़ा?",
+          "options": [
+            "Shortage of skilled labour / कुशल श्रमिकों की कमी",
+            "War with China and failure of monsoon affected targets / चीन के साथ युद्ध और मानसून की विफलता से लक्षित क्षेत्रों पर असर पड़ा",
+            "Lack of foreign investment / विदे शी निवेश का अभाव",
+            "Political instability / राजनीतिक अस्थिरता"
+          ],
+          "answer": 1,
+          "explanation": "External shocks—war with China and monsoon failure—disrupted resource allocation and achievement of industrial targets (per exam key)."
+        },
+        {
+          "questionEn": "A developing country aims to achieve affordable and clean energy as outlined in SDG 7. Which combination of energy policies would most effectively support this goal?",
+          "questionHi": "एक विकासशील दे श SDG 7 में उल्लिखित किफायती और स्वच्छ ऊर्जा प्राप्त करना चाहता है। ऊर्जा नीतियों का कौन-सा संयोजन, इस लक्ष्य का सबसे प्रभावी ढं ग से सपोर्ट करेगा?",
+          "options": [
+            "Increasing subsidies for gasoline and diesel to lower transportation costs / परिवहन लागत कम करने के लिए गैसोलीन और डीजल पर सब्सिडी बढ़ाना",
+            "Expanding large-scale coal-fired power plants and reducing tariffs on coal imports / बड़े पैमाने पर कोयला आधारित बिजली संयंत्रों का विस्तार करना और कोयले के आयात पर शुल्क कम करना",
+            "Centralizing all energy production and restricting small-scale producers / सभी ऊर्जा उत्पादन का कें द्रीकरण करना और छोटे पैमाने के उत्पादकों पर प्रतिबंध लगाना",
+            "Investing in decentralized renewable energy systems and providing subsidies for solar panels / विकें द्रीकृत नवीकरणीय ऊर्जा प्रणालियों में निवेश करना और सौर पैनलों के लिए सब्सिडी प्रदान करना"
+          ],
+          "answer": 3,
+          "explanation": "SDG 7 (Affordable and Clean Energy) is directly supported by investing in decentralized renewable energy systems and subsidizing solar panels."
+        },
+        {
+          "questionEn": "Which two crops were primarily invested in by the Spanish and Americans in the Philippines?",
+          "questionHi": "फिलीपींस में स्पेनिश और अमेरिकियों द्वारा मुख्य रूप से किन दो फसलों का निवेश किया गया था?",
+          "options": [
+            "Coconut and sugarcane / नारियल और गन्ना",
+            "Rice and corn / चावल और मक्का",
+            "Bananas and pineapples / केले और अनानास",
+            "Tobacco and coffee / तंबाकू और कॉफी"
+          ],
+          "answer": 0,
+          "explanation": "In the Philippines, the Spanish and Americans invested heavily in coconut and sugarcane plantations."
+        },
+        {
+          "questionEn": "Why is the right to life and personal liberty considered central to all other democratic rights?",
+          "questionHi": "जीवन और व्यक्तिगत स्वतंत्रता के अधिकार को अन्य सभी लोकतांत्रिक अधिकारों के लिए प्रमुख-कें द्र क्यों माना जाता है?",
+          "options": [
+            "It is granted by the government / यह सरकार द्वारा प्रदान किया जाता है।",
+            "It allows unrestricted freedom / यह अप्रतिबंधित स्वतंत्रता प्रदान करता है।",
+            "Other rights become meaningless without it / इसके बिना अन्य अधिकार अर्थहीन हो जाते हैं।",
+            "It applies only during emergencies / यह केवल आपातकालीन स्थितियों में लागू होता है।"
+          ],
+          "answer": 2,
+          "explanation": "Without the right to life and personal liberty (Article 21), no other democratic right can be meaningfully exercised."
+        },
+        {
+          "questionEn": "Which situation best illustrates a “life without rights” in a non-democratic system?",
+          "questionHi": "गैर-लोकतांत्रिक व्यवस्था में कौन-सी स्थिति \"अधिकारों के बिना जीवन\" को सर्वोत्तम रूप से दर्शाती है?",
+          "options": [
+            "Citizens freely criticizing government policies / नागरिकों द्वारा स्वतंत्र रूप से सरकारी नीतियों की आलोचना करना",
+            "Individuals being detained without trial or legal remedy / व्यक्तियों को बिना मुकदमे या कानूनी उपचार के हिरासत में लेना",
+            "Courts reviewing executive actions / न्यायालयों द्वारा कार्यकारी कार्यों की समीक्षा करना",
+            "Media reporting independently on public issues / मीडिया द्वारा सार्वजनिक मुद्दों पर स्वतंत्र रूप से रिपोर्टिंग करना"
+          ],
+          "answer": 1,
+          "explanation": "Detaining individuals without trial or legal remedy exemplifies a 'life without rights' in a non-democratic system."
+        },
+        {
+          "questionEn": "According to the provisions made by the Constituent Assembly, who appoints the President of India?",
+          "questionHi": "संविधान सभा द्वारा बनाए गए प्रावधानों के अनुसार, भारत के राष्ट्रपति की नियुक्ति कौन करता है?",
+          "options": [
+            "Elected members of both Houses of Parliament and the Legislative Assemblies of States and UT of Delhi / संसद के दोनों सदनों और राज्यों तथा कें द्र शासित प्रदे श दिल्ली की विधानसभाओं के निर्वाचित सदस्य",
+            "Elected members of Parliament of India / भारत की संसद के निर्वाचित सदस्य",
+            "Elected members of both Houses of Parliament and the Legislative Councils of States / संसद के दोनों सदनों और राज्यों की विधान परिषदों के निर्वाचित सदस्य",
+            "Elected members of Parliament and the Legislative Assemblies of States, and UT of Delhi and Pudducherry / संसद के निर्वाचित सदस्य और राज्यों तथा दिल्ली एवं पुडुचेरी कें द्र शासित प्रदे श की विधानसभाओं के निर्वाचित सदस्य"
+          ],
+          "answer": 3,
+          "explanation": "Under Article 54 of the Constitution (as amended by the 70th Amendment Act, 1992), the President is elected by elected members of Parliament and Legislative Assemblies of States and UTs of Delhi and Puducherry."
+        },
+        {
+          "questionEn": "How does patriarchal politics typically affect women's representation in government?",
+          "questionHi": "पितृसत्तात्मक राजनीति विशिष्ट रूप से सरकार में महिलाओं के प्रतिनिधित्व को कैसे प्रभावित करती है?",
+          "options": [
+            "It leads to underrepresentation of women in political offices / इससे राजनीतिक पदों पर महिलाओं का अल्प-प्रतिनिधित्व होता है।",
+            "It guarantees equal representation for women / यह महिलाओं के लिए समान प्रतिनिधित्व की गारंटी दे ती है।",
+            "It ensures women are always in leadership roles / यह सुनिश्चित करती है कि महिलाएँ सदै व नेतृत्व की भूमिकाओं में रहें।",
+            "It has no impact on women's political representation / इसका महिलाओं के राजनीतिक प्रतिनिधित्व पर कोई प्रभाव नहीं पड़ता है।"
+          ],
+          "answer": 0,
+          "explanation": "Patriarchal politics restricts women's access to political power, leading to their underrepresentation in government offices."
+        },
+        {
+          "questionEn": "Which of the following accurately describes a key function of the Vice-President of India as outlined by the Constituent Assembly?",
+          "questionHi": "निम्नलिखित में से कौन-सा विकल्प संविधान सभा द्वारा निर्धारित भारत के उपराष्ट्रपति के प्रमुख कार्य का यथार्थ वर्णन करता है?",
+          "options": [
+            "Acting as the ex officio Chairman of the Rajya Sabha / राज्यसभा के पदे न सभापति के रूप में कार्य करना",
+            "Administering the oath of office to the President / राष्ट्रपति को पद की शपथ दिलाना",
+            "Dissolving the Lok Sabha after government resignation / सरकार के त्यागपत्र के पश्चात लोकसभा भंग करना",
+            "Introducing money bills in the Lok Sabha / लोकसभा में धन विधेयक पेश करना"
+          ],
+          "answer": 0,
+          "explanation": "Under Article 64, the Vice-President of India acts as the ex officio Chairman of the Rajya Sabha."
+        },
+        {
+          "questionEn": "The Central Bureau of Investigation (CBI) was formally established by the Government of India in:",
+          "questionHi": "भारत सरकार द्वारा कें द्रीय जांच ब्यूरो (CBI) की औपचारिक रूप से स्थापना किस वर्ष की गई थी?",
+          "options": [
+            "1945",
+            "1946",
+            "1963",
+            "1971"
+          ],
+          "answer": 2,
+          "explanation": "The Central Bureau of Investigation (CBI) was formally established on 1 April 1963 by a resolution of the Ministry of Home Affairs."
+        },
+        {
+          "questionEn": "Which political party had the highest number of women Members of Parliament in the 18th Lok Sabha (2024)?",
+          "questionHi": "18वीं लोकसभा (2024) में किस राजनीतिक दल की महिला संसद सदस्यों की संख्या सबसे अधिक थी?",
+          "options": [
+            "Indian National Congress / भारतीय राष्ट्रीय कांग्रेस",
+            "Trinamool Congress / तृणमूल कांग्रेस",
+            "Bharatiya Janata Party / भारतीय जनता पार्टी",
+            "Dravida Munnetra Kazhagam / द्रविड़ मुनेत्र कड़गम"
+          ],
+          "answer": 2,
+          "explanation": "In the 18th Lok Sabha (2024), the Bharatiya Janata Party (BJP) had the highest number of women MPs (31), followed by INC (13) and AITC (11)."
+        },
+        {
+          "questionEn": "In what way did the practice of majoritarian democracy in Sri Lanka differ from consociational models?",
+          "questionHi": "श्रीलंका में बहुसंख्यकवाद लोकंतत्र की प्रथा, सहभागी मॉडलों (consociational models) से किस प्रकार भिन्न थी?",
+          "options": [
+            "It relied on group autonomy and minority protection / यह समूह की स्वायत्तता और अल्पसंख्यक संरक्षण पर निर्भर था।",
+            "It prioritized majority rule without power-sharing / इसने शक्ति-सहभाजन के बिना बहुसंख्यक शासन को प्राथमिकता दी।",
+            "It established a rotating presidency among groups / इसने समूहों के बीच एक आवर्ती राष्ट्रपति पद (rotating presidency) की स्थापना की।",
+            "It promoted cross-community elite coalitions / इसने अंतर-सामुदायिक अभिजात गठबंधनों को बढ़ावा दिया"
+          ],
+          "answer": 1,
+          "explanation": "Sri Lanka's majoritarian model prioritized Sinhala majority rule without power-sharing, unlike consociational models that protect minorities."
+        },
+        {
+          "questionEn": "Which of the following bodies is a result of decentralization and primarily responsible for rural local governance in India?",
+          "questionHi": "निम्नलिखित में से कौन-सा निकाय विकें द्रीकरण का परिणाम है और भारत में ग्रामीण स्थानीय शासन के लिए मुख्य रूप से उत्तरदायी है?",
+          "options": [
+            "Gram Panchayat / ग्राम पंचायत",
+            "Nagar Palika / नगर पालिका",
+            "Vidhan Sabha / विधानसभा",
+            "Gram Sabha / ग्राम सभा"
+          ],
+          "answer": 0,
+          "explanation": "Gram Panchayat is the constitutionally mandated rural local self-governance body resulting from decentralization (73rd Amendment)."
+        },
+        {
+          "questionEn": "Choose the word that best completes the sentence. I took a taxi to____ bus stand.",
+          "questionHi": "",
+          "options": [
+            "a",
+            "an",
+            "the",
+            "no article"
+          ],
+          "answer": 2,
+          "explanation": "'the' is used before a specific/known destination: 'I took a taxi to the bus stand.'"
+        },
+        {
+          "questionEn": "Choose the most appropriate option to complete the sentence. Sangita had _________ to her mother about her marks in Mathematics.",
+          "questionHi": "",
+          "options": [
+            "lay",
+            "lies",
+            "lied",
+            "laid"
+          ],
+          "answer": 2,
+          "explanation": "With 'had' (past perfect), the past participle of 'lie' (to tell an untruth) is 'lied'."
+        },
+        {
+          "questionEn": "Identify the option that rectifies the given sentence to make it grammatically correct. The meeting will commence at next week.",
+          "questionHi": "",
+          "options": [
+            "The meeting will commence in next week.",
+            "The meeting will commence next week.",
+            "The meeting will commence on next week.",
+            "The meeting will commence for next week."
+          ],
+          "answer": 1,
+          "explanation": "'next week' is an adverbial time phrase that does not take 'at', 'in', 'on', or 'for'."
+        },
+        {
+          "questionEn": "Rearrange the following segments (A, B, C, and D) in the correct order to form a coherent sentence. A: by supporting local businesses B: the community can boost C: economic growth D: and create more jobs",
+          "questionHi": "",
+          "options": [
+            "BCDA",
+            "CBDA",
+            "ADBC",
+            "DACB"
+          ],
+          "answer": 0,
+          "explanation": "BCDA forms the coherent sentence: 'The community can boost (B) economic growth (C) and create more jobs (D) by supporting local businesses (A).'"
+        },
+        {
+          "questionEn": "Find the one-word substitution for the sentence below. A speech made without preparation",
+          "questionHi": "",
+          "options": [
+            "Extempore",
+            "Manuscript",
+            "Monologue",
+            "Dialogue"
+          ],
+          "answer": 0,
+          "explanation": "'Extempore' means a speech or performance delivered without prior preparation."
+        },
+        {
+          "questionEn": "Select the option that can be used as a one-word substitute for the underlined phrase in the given sentence. The city's elite lived in a/an society governed by the wealthy, where only those with high net worth could influence local legislation.",
+          "questionHi": "",
+          "options": [
+            "Democracy",
+            "Aristocracy",
+            "Plutocracy",
+            "Bureaucracy"
+          ],
+          "answer": 2,
+          "explanation": "'Plutocracy' means a society or government ruled by the wealthy."
+        },
+        {
+          "questionEn": "Which word is the antonym of the highlighted word in the following sentence? While the narrative was initially celebrated for its candour and unfiltered honesty, subsequent revisions rendered it increasingly \"disingenuous\" and contrived.",
+          "questionHi": "",
+          "options": [
+            "deceitful",
+            "honest",
+            "evasive",
+            "artful"
+          ],
+          "answer": 1,
+          "explanation": "'Disingenuous' means insincere or deceitful; its antonym in the options is 'honest'."
+        },
+        {
+          "questionEn": "Select the most appropriate meaning of the underlined idiom. Despite his nervousness, he broke the ice at the meeting.",
+          "questionHi": "",
+          "options": [
+            "ended the discussion",
+            "left the room",
+            "ignored everyone",
+            "started a conversation"
+          ],
+          "answer": 3,
+          "explanation": "'Broke the ice' means initiated a conversation to ease awkwardness or nervousness."
+        },
+        {
+          "questionEn": "Choose the sentence that uses the correct form of the present perfect continuous tense from the options given below.",
+          "questionHi": "",
+          "options": [
+            "She was completing her assignment on time every week this semester.",
+            "She completing her assignment on time every week this semester.",
+            "She has been completing her assignment on time every week this semester",
+            "She had been completing her assignment on time every week this semester."
+          ],
+          "answer": 2,
+          "explanation": "Present perfect continuous tense uses 'has/have + been + V-ing': 'She has been completing...'"
+        },
+        {
+          "questionEn": "What does the abbreviation 'CD' stand for in the context of technology?",
+          "questionHi": "प्रौद्योगिकी के संदर्भ में, 'CD' का पूर्ण रूप क्या है?",
+          "options": [
+            "Compact Disc / Compact Disc (कॉम्पैक्ट डिस्क)",
+            "Central Data / Central Data (सेंट्रल डेटा)",
+            "Computer Device / Computer Device (कंप्यूटर डिवाइस)",
+            "Control Display / Control Display (कंट्रोल डिस्प्ले)"
+          ],
+          "answer": 0,
+          "explanation": "'CD' stands for Compact Disc."
+        },
+        {
+          "questionEn": "What is the function of the Alt+F8 shortcut key on the Windows sign-in screen?",
+          "questionHi": "विंडोज साइन-इन स्क्रीन पर Alt+F8 शॉर्टकट कुंजी का क्या कार्य होता है?",
+          "options": [
+            "Open accessibility options / एक्सेसिबिलिटी (accessibility) विकल्प खोलना",
+            "Reveals the password entered / दर्ज किए गए पासवर्ड को दिखाना",
+            "Switch to the user account screen / यूज़र अकाउंट स्क्रीन पर जाना",
+            "Open the command prompt window / कमांड (command) प्रॉम्प्ट विंडो खोलना"
+          ],
+          "answer": 1,
+          "explanation": "On the Windows sign-in screen, pressing Alt+F8 reveals the characters of the password entered in the password box."
+        },
+        {
+          "questionEn": "Which of the following was the first commercially available computer?",
+          "questionHi": "निम्नलिखित से कौन-सा कंप्यूटर, व्यावसायिक रूप से सबसे पहले उपलब्ध होने वाला कंप्यूटर था?",
+          "options": [
+            "UNIVAC I",
+            "ENIAC",
+            "Apple I",
+            "IBM PC"
+          ],
+          "answer": 0,
+          "explanation": "UNIVAC I (Universal Automatic Computer I, 1951) was the first commercially available electronic computer."
+        },
+        {
+          "questionEn": "Which device is essential for connecting computers to the Internet?",
+          "questionHi": "कंप्यूटर को इंटरनेट से कनेक्ट करने के लिए कौन-सा डिवाइस आवश्यक है?",
+          "options": [
+            "Modem / मॉडेम (Modem)",
+            "Printer / प्रिंटर (Printer)",
+            "Scanner / स्कै नर (Scanner)",
+            "Keyboard / कीबोर्ड (Keyboard)"
+          ],
+          "answer": 0,
+          "explanation": "A Modem (Modulator-Demodulator) is essential for connecting a computer to the Internet over communication lines."
+        },
+        {
+          "questionEn": "Which of the following best describes the role of DNS in Internet communication?",
+          "questionHi": "निम्नलिखित में से कौन-सा विकल्प, इंटरनेट संचार में DNS की भूमिका का सर्वोत्तम वर्णन करता है?",
+          "options": [
+            "It encrypts data between client and server. / यह क्लाइंट और सर्वर के बीच डेटा को एन्क्रिप्ट करता है।",
+            "It translates domain names into IP addresses for routing data. / यह डेटा रूटिंग के लिए डोमेन नेम को IP एड्रेस में ट्रांसलेट करता है।",
+            "It stores website files for public access. / यह पब्लिक एक्सेस के लिए वेबसाइट फ़ाइलें स्टोर करता है।",
+            "It manages user authentication. / यह उपयोगकर्ता प्रमाणीकरण (user authentication) को प्रबंधित करता है।"
+          ],
+          "answer": 1,
+          "explanation": "DNS (Domain Name System) translates human-readable domain names into IP addresses for routing data."
+        },
+        {
+          "questionEn": "What is the default paper size in MS Word?",
+          "questionHi": "एमएस वर्ड में डिफ़ॉल्ट पेपर साइज क्या होता है?",
+          "options": [
+            "Letter (US) / A4 (International) / लेटर (US) / A4 (इंटरनेशनल)",
+            "Executive / एग्जीक्यूटिव (Executive)",
+            "Legal / लीगल (Legal)",
+            "A3"
+          ],
+          "answer": 0,
+          "explanation": "In MS Word, the default paper size is Letter (8.5\" × 11\") in the US and A4 in international/Indian locales."
+        },
+        {
+          "questionEn": "While editing a report in MS Word, you notice inconsistent font sizes across sections. How should you use Copying, Moving, and Formatting tools to standardize the appearance throughout the document?",
+          "questionHi": "एमएस वर्ड में रिपोर्ट एडिट करते समय, आप दे खते हैं कि सभी सेक्शन में फ़ॉन्ट साइज़ असंगत हैं। पूरे डॉक्यूमेंट में स्वरूप को स्टैंडर्ड बनाने के लिए आपको कॉपी करने, मूव करने और फ़ॉर्मेट करने वाले टू ल का उपयोग कैसे करना चाहिए?",
+          "options": [
+            "Use Format Painter to copy and apply formatting to other sections / Format Painter का उपयोग करके अन्य सेक्शनों में फ़ॉर्मेटिंग कॉपी करें और अप्लाई करें",
+            "Use Copy and Paste to duplicate sections / सेक्शनों को डु प्लिकेट करने के लिए Copy और Paste का उपयोग करें",
+            "Use Cut and Paste to move inconsistent sections / असंगत सेक्शनों को मूव करने के लिए Cut और Paste का उपयोग करें",
+            "Use Undo to revert inconsistent changes / असंगत परिवर्तनों को पूर्ववत करने के लिए अनडू (Undo) का उपयोग करें"
+          ],
+          "answer": 0,
+          "explanation": "Format Painter copies formatting (font, size, style) from one selection and applies it to other sections."
+        },
+        {
+          "questionEn": "Which of the following features in MS Excel 2019, helps you quickly fill a series of data, such as days of the week, into adjacent cells?",
+          "questionHi": "एमएस एक्सेल 2019 में निम्नलिखित में से कौन-सा फ़ीचर, डेटा की कोई शृंखला, जैसे सप्ताह के दिनों को त्वरित रूप से आसन्न सेलों (adjacent cells) में प्रविष्ट करने में सहायता करता है?",
+          "options": [
+            "AutoFill / AutoFill (ऑटोफिल)",
+            "Find and Replace / Find and Replace (फाइंड एंड रिप्लेस)",
+            "Sort / Sort (सॉर्ट)",
+            "Paste Special / Paste Special (पेस्ट स्पेशल)"
+          ],
+          "answer": 0,
+          "explanation": "AutoFill in MS Excel automatically fills a series of data (like days of the week or numbers) into adjacent cells."
+        },
+        {
+          "questionEn": "A team is preparing a report and needs all rows in section A to be the same height for uniform appearance, even though some cells contain more text than others. Which Excel function should they use?",
+          "questionHi": "एक टीम एक रिपोर्ट तैयार कर रही है और चाहती है कि सेक्शन A की सभी पंक्तियों (rows) की ऊंचाई समान हो, ताकि वे दे खने में एकसमान हों, यद्यपि कुछ सेल में दूसरों की तुलना में अधिक टे क्स्ट हो। उन्हें किस एक्सेल फ़ं क्शन का उपयोग करना चाहिए?",
+          "options": [
+            "AutoFit Row Height / ऑटोफिट रो हाइट (AutoFit Row Height)",
+            "Set row height to a fixed value / पंक्ति की ऊँचाई को एक निश्चित मान पर सेट करें (Set row height to a fixed value)",
+            "Wrap Text / रैप टे क्स्ट (Wrap Text)",
+            "Merge Cells / मर्ज सेल्स (Merge Cells)"
+          ],
+          "answer": 1,
+          "explanation": "To give all rows the exact same height regardless of text length, set row height to a fixed value."
+        },
+        {
+          "questionEn": "Which menu in PowerPoint is primarily used to change the template of an existing presentation?",
+          "questionHi": "PowerPoint में कौन-सा मेनू मुख्य रूप से किसी मौजूदा प्रेजेंटे शन के टे म्पलेट को बदलने के लिए उपयोग किया जाता है?",
+          "options": [
+            "Insert / Insert (इन्सर्ट)",
+            "Design / Design (डिज़ाइन)",
+            "Animations / Animations (एनिमेशन)",
+            "Slide Show / Slide Show (स्लाइड शो)"
+          ],
+          "answer": 1,
+          "explanation": "The 'Design' tab/menu in PowerPoint is used to change themes and templates of a presentation."
+        },
+        {
+          "questionEn": "Which process occurs when you exhale after taking a deep breath, and how does it affect the chest cavity pressure?",
+          "questionHi": "जब आप एक गहरी श्वास लेने के बाद उच्छ्वसन (exhalation) करते हैं, तो कौन-सी प्रक्रिया होती है और यह वक्ष- गुहा के दाब को कैसे प्रभावित करती है?",
+          "options": [
+            "The diaphragm contracts, chest cavity volume increases, and pressure decreases. / डायाफ्राम संकुचित होता है, वक्ष-गुहा का आयतन बढ़ता है और दाब कम हो जाता है।",
+            "The diaphragm relaxes, chest cavity volume decreases, and pressure increases. / डायाफ्राम शिथिल होता है, वक्ष-गुहा का आयतन घटता है और दाब बढ़ जाता है।",
+            "The diaphragm relaxes, chest cavity volume increases, and pressure decreases. / डायाफ्राम शिथिल होता है, वक्ष-गुहा का आयतन बढ़ता है और दाब कम हो जाता है।",
+            "The diaphragm contracts, chest cavity volume decreases, and pressure decreases. / डायाफ्राम संकुचित होता है, वक्ष-गुहा का आयतन घटता है और दाब कम हो जाता है।"
+          ],
+          "answer": 1,
+          "explanation": "During exhalation, the diaphragm relaxes (moves upward), chest cavity volume decreases, and intrapulmonary pressure increases, forcing air out."
+        },
+        {
+          "questionEn": "A government plans to reduce deforestation and its negative impacts on river ecosystems. According to the information provided, which combined approach would be most effective?",
+          "questionHi": "एक सरकार, नदी पारिस्थितिक तंत्रों पर वनोन्मूलन और इसके नकारात्मक प्रभावों को कम करने की योजना बनाती है। दी गई जानकारी के अनुसार, कौन-सा संयुक्त उपागम सबसे प्रभावी होगा?",
+          "options": [
+            "Expanding farming and building dams / कृषि का विस्तार करना और बांधों का निर्माण करना",
+            "Introducing invasive species and planting crops / आक्रामक प्रजातियों को लाना और फसलें उगाना",
+            "Preventing overuse of resources and controlling pollution / संसाधनों के अत्यधिक उपयोग को रोकना और प्रदूषण को नियंत्रित करना",
+            "Increasing recreational activities and fishing / मनोरंजनात्मक गतिविधियों और मत्स्यन को बढ़ावा दे ना"
+          ],
+          "answer": 2,
+          "explanation": "Preventing overuse of resources and controlling pollution directly mitigates deforestation and protects river ecosystems."
+        },
+        {
+          "questionEn": "If a person tries to lift a bag without holding it or using any tool, what can be concluded?",
+          "questionHi": "यदि कोई व्यक्ति बिना पकड़े या किसी उपकरण का उपयोग किए बिना बैग उठाने का प्रयास करता है, तो इससे क्या निष्कर्ष निकाला जा सकता है?",
+          "options": [
+            "No force can be applied to lift the bag. / बैग को उठाने के लिए कोई बल नहीं लगाया जा सकता है।",
+            "Muscular force acts automatically. / मांसपेशीय बल स्वतः क्रियाशील होता है।",
+            "The bag will move due to air. / बैग हवा के कारण हिल जाएगा।",
+            "The bag can be lifted by wishing. / बैग को इच्छा से उठाया जा सकता है।"
+          ],
+          "answer": 0,
+          "explanation": "Lifting a bag requires direct physical contact (muscular or mechanical force); without holding or using a tool, no lifting force can be applied."
+        },
+        {
+          "questionEn": "A fixed object or point used to describe the position of another object is called a _______.",
+          "questionHi": "किसी अन्य वस्तु की स्थिति का वर्णन करने के लिए उपयोग की जाने वाली एक स्थिर वस्तु या बिंदु को _______ कहा जाता है।",
+          "options": [
+            "Reference point / निर्देश बिंदु",
+            "Destination / गंतव्य",
+            "Measuring scale / मापक स्के ल",
+            "Path / पथ"
+          ],
+          "answer": 0,
+          "explanation": "A fixed object or point used to describe the position or motion of another object is called a reference point."
+        },
+        {
+          "questionEn": "A student mixes soap solution with water and tests it with turmeric paper. The paper turns red-brown. What property of the soap solution does this show?",
+          "questionHi": "एक विद्यार्थी साबुन के विलयन को जल में मिलाता है और हल्दी के कागज (turmeric paper) से उसका परीक्षण करता है। कागज लाल-भूरा हो जाता है। इससे साबुन के विलयन का कौन-सा गुणधर्म प्रदर्शित होता है?",
+          "options": [
+            "Soap solution is acidic, causing turmeric to turn red-brown. / साबुन का विलयन अम्लीय है, जिससे हल्दी, लाल-भूरे रंग में बदल जाती है।",
+            "Soap solution is basic, causing turmeric to turn red-brown. / साबुन का विलयन क्षारीय है, जिससे हल्दी, लाल-भूरे रंग में बदल जाती है।",
+            "Soap solution is neutral, so turmeric remains yellow. / साबुन का विलयन उदासीन है, इसलिए हल्दी, पीली बनी रहती है।",
+            "Soap solution is acidic, so turmeric remains yellow. / साबुन का विलयन अम्लीय है, इसलिए हल्दी, पीली बनी रहती है।"
+          ],
+          "answer": 1,
+          "explanation": "Turmeric is a natural acid-base indicator that remains yellow in acidic/neutral solutions and turns red-brown in basic (alkaline) solutions like soap."
+        },
+        {
+          "questionEn": "A fuel is considered ideal for domestic use, if it has which of the following characteristics related to calorific value?",
+          "questionHi": "किसी ईंधन में कैलोरी मान से संबंधित निम्नलिखित में से किस विशेषता के होने पर, उसे घरेलू उपयोग के लिए आदर्श माना जाता है?",
+          "options": [
+            "Low calorific value and high smoke production / निम्न कैलोरी मान और उच्च धुआँ उत्पादन",
+            "High calorific value with minimal smoke production / न्यूनतम धुआँ उत्पादन के साथ उच्च कैलोरी मान",
+            "High calorific value and high smoke production / उच्च कैलोरी मान और उच्च धुआँ उत्पादन",
+            "Low calorific value with minimal smoke production / निम्न कैलोरी मान और न्यूनतम धुआँ उत्पादन"
+          ],
+          "answer": 1,
+          "explanation": "An ideal domestic fuel has a high calorific value and produces minimal smoke and residue."
+        },
+        {
+          "questionEn": "Which of the given pairs has the SAME formula unit mass?",
+          "questionHi": "दिए गए युग्मों में से किसका सूत्र इकाई द्रव्यमान समान है?",
+          "options": [
+            "CO₂ and N₂O / CO₂ और N₂O",
+            "NaCl and KCl / NaCl और KCl",
+            "MgO and CaO / MgO और CaO",
+            "CO and NH₃ / CO और NH₃"
+          ],
+          "answer": 0,
+          "explanation": "Formula unit/molecular mass: CO₂ = 12 + 2(16) = 44 u; N₂O = 2(14) + 16 = 44 u. Both have the same mass (44 u)."
+        },
+        {
+          "questionEn": "A 2-kg stone is weighed at the equator and then at the poles. The weight is found to be slightly more at the poles. What is the scientific explanation for this difference?",
+          "questionHi": "एक 2-kg के पत्थर को पहले विषुवत वृत (equator) पर और फिर ध्रुवों पर तोला जाता है। यह पाया गया कि ध्रुवों पर भार थोड़ा अधिक है। इस अंतर का वैज्ञानिक स्पष्टीकरण क्या है?",
+          "options": [
+            "Mass increases at the poles / ध्रुवों पर द्रव्यमान बढ़ जाता है।",
+            "Gravitational acceleration is slightly higher at the poles than at the equator / गुरुत्वीय त्वरण का मान विषुवत वृत्त की अपेक्षा ध्रुवों पर थोड़ा अधिक होता है।",
+            "Weight remains constant everywhere on Earth / पृथ्वी पर सभी स्थानों पर भार नियत रहता है।",
+            "Atmospheric pressure at the poles increases weight / ध्रुवों पर वायुमंडलीय दाब भार को बढ़ा दे ता है।"
+          ],
+          "answer": 1,
+          "explanation": "Weight W = mg. Because Earth is flattened at the poles, gravitational acceleration g is slightly higher at the poles than at the equator."
+        },
+        {
+          "questionEn": "What is blood pressure a measure of, in animals?",
+          "questionHi": "जंतुओं में रुधिर-दाब किसका माप होता है?",
+          "options": [
+            "The force exerted by blood against the walls of blood vessels / रुधिर वाहिकाओं की भित्तियों के विरुद्ध रुधिर द्वारा लगाया गया बल",
+            "The speed at which blood moves through veins / रुधिर के शिराओं में संचलन करने की स्पीड",
+            "The amount of blood present in the heart / हृदय में उपस्थित रुधिर की मात्रा",
+            "The number of red blood cells in the body / बॉडी में लाल रुधिर कोशिकाओं की संख्या"
+          ],
+          "answer": 0,
+          "explanation": "Blood pressure is the force exerted by circulating blood against the walls of blood vessels (arteries)."
+        },
+        {
+          "questionEn": "",
+          "questionHi": "त्रुटियाँ पहचानें-सही उपसर्ग वाला उत्तर चुनें। आप मेरा मान नहीं कर सकते।",
+          "options": [
+            "आप मेरा अपमान नहीं कर सकते",
+            "आप मेरा अवमान नहीं कर सकते",
+            "आप मेरा उपमान नहीं कर सकते",
+            "आप मेरा अभिमान नहीं कर सकते"
+          ],
+          "answer": 0,
+          "explanation": "'मान' में 'अप-' उपसर्ग लगाने से सही वाक्य बनता है: 'आप मेरा अपमान नहीं कर सकते।'"
+        },
+        {
+          "questionEn": "",
+          "questionHi": "नीचे दिए गए वाक्य को ध्यानपूर्वक पढ़िए और रिक्त स्थान की पूर्ति उचित विशेषण से करें । ‘’ताजमहल एक _ इमारत है।‘’",
+          "options": [
+            "दौड़",
+            "तेज",
+            "आराम",
+            "भव्य"
+          ],
+          "answer": 3,
+          "explanation": "'इमारत' संज्ञा की विशेषता बताने के लिए उचित गुणवाचक विशेषण 'भव्य' है।"
+        },
+        {
+          "questionEn": "",
+          "questionHi": "निम्नांकित विकल्पों में से उचित कारक चिन्ह का चयन करके वाक्य पूर्ण करें- पिता ............. वचन पूरा करने के लिए राम ने वन जाना स्वीकार किया।",
+          "options": [
+            "ने",
+            "का",
+            "को",
+            "से"
+          ],
+          "answer": 1,
+          "explanation": "संबंध कारक चिह्न 'का' का प्रयोग उचित है: 'पिता का वचन पूरा करने के लिए राम ने वन जाना स्वीकार किया।'"
+        },
+        {
+          "questionEn": "",
+          "questionHi": "मुहावरा 'घर घाट एक करना' का उचित अर्थ क्या होगा?",
+          "options": [
+            "कठिन परिश्रम करना",
+            "घाट और घर के चक्कर लगाना",
+            "बार बार घाट पर जाना",
+            "बार बार घर पर जाना"
+          ],
+          "answer": 0,
+          "explanation": "'घर घाट एक करना' मुहावरे का अर्थ है—अत्यधिक या कठिन परिश्रम करना।"
+        },
+        {
+          "questionEn": "",
+          "questionHi": "निम्नलिखित वाक्य में किस शब्द की वर्तनी अशुद्ध है ? 'एक भिच्छु भिक्षा लेने रोज आता है।'",
+          "options": [
+            "भिच्छु",
+            "भिक्षा",
+            "रोज",
+            "आता"
+          ],
+          "answer": 0,
+          "explanation": "'भिच्छु' की वर्तनी अशुद्ध है; शुद्ध शब्द 'भिक्षु' होता है।"
+        },
+        {
+          "questionEn": "",
+          "questionHi": "‘’मैं तो आपका दर्शन करने आया हूँ।‘’ वाक्य का शुद्ध रूप है –",
+          "options": [
+            "मैं तो आपका दर्शन करने आया हूँ।",
+            "मैं तो आप दर्शन करने आया हूँ।",
+            "मैं तो आपके दर्शन करने आया हूँ।",
+            "मैं तो आप का दर्शन आया हूँ।"
+          ],
+          "answer": 2,
+          "explanation": "'दर्शन' सदैव बहुवचन में प्रयुक्त होता है, अतः शुद्ध वाक्य 'मैं तो आपके दर्शन करने आया हूँ।' होगा।"
+        },
+        {
+          "questionEn": "",
+          "questionHi": "जब कोई व्यक्ति अपने जीवन में आत्मनिर्भर बन जाता है, तो उसके लिए कौन-सा मुहावरा प्रयोग किया जाता है?",
+          "options": [
+            "हवा में उड़ना",
+            "आसमान से बातें करना",
+            "अपने पैरों पर खड़ा होना",
+            "तेवर दिखाना"
+          ],
+          "answer": 2,
+          "explanation": "आत्मनिर्भर बनने के लिए 'अपने पैरों पर खड़ा होना' मुहावरा प्रयोग किया जाता है।"
+        },
+        {
+          "questionEn": "",
+          "questionHi": "निम्नलिखित में से भूतकाल से सम्बंधित किस एक वाक्य में त्रुटि है?",
+          "options": [
+            "सुरेश गीत गा रहा था।",
+            "सुरेश कल मंच पर गीत गा रहा था।",
+            "सुरेश ने समारोह में गीत गाया था।",
+            "सुरेश गीत गा रहा है।"
+          ],
+          "answer": 3,
+          "explanation": "'सुरेश गीत गा रहा है।' अपूर्ण वर्तमान काल का वाक्य है, भूतकाल का नहीं।"
+        },
+        {
+          "questionEn": "",
+          "questionHi": "‘संदिग्ध भूतकाल’ से सम्बंधित शुद्ध वाक्य का चयन कीजिए-",
+          "options": [
+            "वह खायेगा|",
+            "मैं लिखूँगा |",
+            "निखिल गया है|",
+            "तुमने लिखा होगा|"
+          ],
+          "answer": 3,
+          "explanation": "'तुमने लिखा होगा।' में भूतकाल की क्रिया के होने में संदेह प्रकट हो रहा है, अतः यह संदिग्ध भूतकाल है।"
+        },
+        {
+          "questionEn": "",
+          "questionHi": "‘जिसके नख सूप के समान हो’ उपरोक्त वाक्यांश के लिए एक सार्थक शब्द चुनें –",
+          "options": [
+            "षोडशी",
+            "शूर्पणखा",
+            "विकृत",
+            "शाक्त"
+          ],
+          "answer": 1,
+          "explanation": "'जिसके नख सूप के समान हों' वाक्यांश के लिए एक शब्द 'शूर्पणखा' है।"
+        }
       ]
     },
     {
-      "sectionName": "Part B: General Awareness",
+      "name": "Part B: General Awareness",
       "questions": [
-        {"questionEn": "Which Article of the Indian Constitution directs the State to organize village panchayats and empower them as units of self-government?", "questionHi": "भारतीय संविधान का कौन-सा अनुच्छे द राज्य को ग्राम पंचायतों का संगठन करने और उन्हें स्वायत्त शासन की इकाइयों के रूप में शक्ति प्रदान करने का निर्देश दे ता है?", "options": ["Article 39 / अनुच्छे द 39", "Article 40 / अनुच्छे द 40", "Article 41 / अनुच्छे द 41", "Article 42 / अनुच्छे द 42"], "answer": 1, "explanation": "Article 40 (Directive Principles of State Policy) directs the State to organize village panchayats as units of self-government."},
-        {"questionEn": "Various Green Waterway Initiative were inaugurated on 23 February 2024 in which city?", "questionHi": "23 फरवरी 2024 को किस शहर में विभिन्न हरित जलमार्ग पहल (Various Green Waterway Initiative) का उद्घाटन किया गया?", "options": ["Ayodhya / अयोध्या", "Varanasi / वाराणसी", "Pilibhit / पीलीभीत", "Haridwar / हरिद्वार"], "answer": 1, "explanation": "On 23 February 2024, PM Narendra Modi inaugurated various Green Waterway Initiatives in Varanasi, Uttar Pradesh."},
-        {"questionEn": "Which of the following characteristics best distinguishes the Great Indian Desert from other physiographic divisions of India?", "questionHi": "निम्नलिखित में से कौन-सी विशेषता, विशाल भारतीय मरुस्थल को भारत के अन्य भूआकृतिक विभाजनों से सर्वोत्तम रूप से अलग करती है?", "options": ["Presence of extensive sand dunes and arid climate / विस्तृत बालू-टिब्बे (sand dunes) और शुष्क जलवायु की उपस्थिति", "High annual rainfall and lush vegetation / उच्च वार्षिक वर्षा और प्रभूत (lush) वनस्पति", "High mountains with snow cover / बर्फ से आच्छादित उच्च पर्वत", "Large river deltas with fertile soil / उपजाऊ मृदा वाले बड़े नदी-डेल्टा"], "answer": 0, "explanation": "The Great Indian Desert (Thar Desert) is distinguished by extensive sand dunes, low rainfall, and an arid climate."},
-        {"questionEn": "Which of the following factors best explains why Mumbai experiences an equable climate, while Delhi experiences an extreme climate?", "questionHi": "निम्नलिखित में से कौन-सा कारक सर्वोत्तम रूप से यह व्याख्या करता है कि क्यों मुंबई में सम जलवायु (equable climate) है, जबकि दिल्ली में अतिविषम जलवायु (extreme climate) है?", "options": ["Difference in elevation between the two cities / दोनों शहरों के बीच उन्नयन (elevation) का अंतर", "Distance from the sea and degree of maritime influence / समुद्र से दूरी और समुद्री प्रभाव की कोटि", "Variation in latitudinal position / अक्षांशीय स्थिति में भिन्नता", "Influence of the Himalayan Mountain system / हिमालय पर्वत तंत्र का प्रभाव"], "answer": 1, "explanation": "Mumbai lies on the coast and experiences moderating maritime influence (equable climate), whereas Delhi is far inland (continental/extreme climate)."},
-        {"questionEn": "What led to the rebellion of the peasants in Rangpur and Dinajpur in 1783?", "questionHi": "1783 में रंगपुर और दिनाजपुर में कृषकों के विद्रोह का कारण क्या था?", "options": ["High export duties / उच्च निर्यात शुल्क", "Oppression by revenue contractors / राजस्व संविदाकारों द्वारा अत्याचार", "Religious persecution / धार्मिक उत्पीड़न", "Land given to zamindars / जमींदारों को दी गई भूमि"], "answer": 1, "explanation": "The Rangpur Dhing peasant rebellion of 1783 in Bengal (Rangpur and Dinajpur) was triggered by severe oppression and illegal exactions by revenue contractors (ijaradars like Debi Singh)."},
-        {"questionEn": "Which of the following phenomena is primarily responsible for heavy snowfall in the upper reaches of Himachal Pradesh in winter?", "questionHi": "निम्नलिखित में से कौन-सी परिघटना, शीतकाल में हिमाचल प्रदे श के ऊपरी भागों में भारी हिमपात के लिए प्राथमिक रूप से उत्तरदायी होती है?", "options": ["Western Disturbances / पश्चिमी विक्षोभ", "Southwest Monsoon / दक्षिण-पश्चिम मानसून", "El Niño / अल नीनो", "Cyclones / चक्रवात"], "answer": 0, "explanation": "Western Disturbances (extratropical storms from the Mediterranean region) cause heavy winter snowfall in the upper reaches of Himachal Pradesh."},
-        {"questionEn": "Who is the main deity worshipped during Kullu Dussehra festival in Himachal Pradesh?", "questionHi": "हिमाचल प्रदे श के कुल्लू दशहरा उत्सव के दौरान मुख्यत: किस दे वता की पूजा की जाती है?", "options": ["Lord Raghunath / भगवान रघुनाथ", "Lord Shiva / भगवान शिव", "Lord Krishna / भगवान कृष्ण", "Goddess Durga / दे वी दुर्गा"], "answer": 0, "explanation": "Lord Raghunath is the principal presiding deity worshipped during the international Kullu Dussehra festival."},
-        {"questionEn": "Which of the following fish is officially recognized as the State Fish of Himachal Pradesh?", "questionHi": "निम्नलिखित में से किस मछली को आधिकारिक रूप से हिमाचल प्रदे श की \"राज्य मछली\" के रूप में मान्यता प्राप्त है?", "options": ["Golden Mahaseer / गोल्डन महाशीर (Golden Mahaseer)", "Golden Trout / गोल्डन ट्राउट (Golden Trout)", "Silver Rohu / सिल्वर रोहू (Silver Rohu)", "Labeo Catla / लाबियो कतला (Labeo Catla)"], "answer": 0, "explanation": "Golden Mahaseer (Tor putitora) is officially recognized as the State Fish of Himachal Pradesh."},
-        {"questionEn": "Which districts in Himachal Pradesh were selected for the pilot study of the District Level Good Governance Index (DGGI) in September 2017?", "questionHi": "सितंबर 2017 में जिला सुशासन सूचकांक (DGGI) के मार्गदर्शी अध्ययन के लिए हिमाचल प्रदे श के किन जिलों का चयन किया गया था?", "options": ["Kangra and Shimla / कांगड़ा और शिमला", "Mandi and Solan / मंडी और सोलन", "Una and Bilaspur / ऊना और बिलासपुर", "Chamba and Hamirpur / चंबा और हमीरपुर"], "answer": 0, "explanation": "Kangra and Shimla districts were selected for the pilot study of Himachal Pradesh's District Level Good Governance Index (DGGI) in September 2017."},
-        {"questionEn": "As highlighted in the 2024-25 Economic Survey of Himachal Pradesh, which among the following groups experienced the highest unemployment rate in the state in terms of usual status (ps+ss) based on the Periodic Labour Force Survey (PLFS) 2023- 24 of the Ministry of Statistics and Programme Implementation (MoSPI)?", "questionHi": "हिमाचल प्रदे श के आर्थिक सर्वेक्षण 2024-25 में रेखांकित किए गए तथ्यों के अनुसार, सांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय (MoSPI) के आवधिक श्रम बल सर्वेक्षण (PLFS) 2023-24 के आधार पर, सामान्य स्थिति (ps+ss) के संदर्भ में राज्य में किस समूह ने उच्चतम बेरोजगारी दर का अनुभव किया?", "options": ["Rural females / ग्रामीण महिलाएँ", "Rural males / ग्रामीण पुरुष", "Urban males / शहरी पुरुष", "Urban females / शहरी महिलाएँ"], "answer": 3, "explanation": "Per the Himachal Pradesh Economic Survey 2024–25 (PLFS 2023–24, usual status ps+ss), urban females recorded the highest unemployment rate at 18.2% (vs rural females 7.0%, urban males 4.8%, rural males 3.2%)."},
-        {"questionEn": "Who among the following has taken over as the new Director General of Naval Armament (DGONA) at Naval Headquarters, Ministry of Defence, in March 2026?", "questionHi": "मार्च 2026 में, रक्षा मंत्रालय के नौसेना मुख्यालय में, निम्नलिखित में से किसने नौसेना आयुध महानिदे शक (DGONA) के रूप में पदभार ग्रहण किया?", "options": ["Divakar Jayant / दिवाकर जयंत", "P Upadhyay / पी. उपाध्याय", "B.P. Singh / बी.पी. सिंह", "Uday Kotak / उदय कोटक"], "answer": 2, "explanation": "Shri B.P. Singh (1994-batch INAS officer) assumed charge as Director General of Naval Armament (DGONA) on 1 March 2026."},
-        {"questionEn": "Which of the following personalities, in February 2026, inaugurated the centenary celebrations of the Ol Chiki script?", "questionHi": "फरवरी 2026 में, निम्नलिखित में से किस व्यक्तित्व ने ओल चिकी लिपि (Ol Chiki script) के शताब्दी समारोह का उद्घाटन किया?", "options": ["Vice President of India / भारत के उपराष्ट्रपति", "Prime Minister of India / भारत के प्रधानमंत्री", "President of India / भारत के राष्ट्रपति", "Culture Minister of India / भारत के संस्कृ ति मंत्री"], "answer": 2, "explanation": "President of India Smt. Droupadi Murmu inaugurated the centenary celebrations of the Ol Chiki script on 16 February 2026 in New Delhi."},
-        {"questionEn": "In January 2026, scientists from which of the following premier institutions reported achieving an unprecedented 3.4 V—surpassing the conventional 3.0 V limitation of supercapacitors—along with significantly improved energy storage by using dual- functional PGCN electrodes?", "questionHi": "जनवरी 2026 में, निम्नलिखित में से किस प्रमुख संस्थान के वैज्ञानिकों ने 'डु अल-फंक्शनल PGCN इलेक्ट्रोड' का उपयोग करके 3.4 V का अभूतपूर्व स्तर हासिल करने की सूचना दी—जो सुपरकैपेसिटर की पारंपरिक 3.0 V की सीमा से अधिक है—और साथ ही ऊर्जा भंडारण क्षमता में भी उल्लेखनीय सुधार किया?", "options": ["International Advanced Research Centre for Powder Metallurgy and New Materials, Hyderabad / इंटरनेशनल एडवांस्ड रिसर्च सेंटर फॉर पाउडर मेटलर्जी एंड न्यू मैटीरियल्स, हैदराबाद", "Indian Institute of Science Education and Research (IISER), Pune / इंडियन इंस्टीट्यूट ऑफ साइंस एजुकेशन एंड रिसर्च (IISER), पुणे", "Jawaharlal Nehru Centre for Advanced Scientific Research (JNCASR), Bengaluru / जवाहरलाल नेहरू सेंटर फॉर एडवांस्ड साइंटिफिक रिसर्च (JNCASR), बेंगलुरु", "Centre for Nano and Soft Matter Sciences (CeNS), Bengaluru / सेंटर फॉर नैनो एंड सॉफ्ट मैटर साइंसेज (CeNS), बेंगलुरु"], "answer": 0, "explanation": "Scientists at ARCI (International Advanced Research Centre for Powder Metallurgy and New Materials), Hyderabad achieved 3.4 V supercapacitors using dual-functional PGCN electrodes in January 2026."},
-        {"questionEn": "In January 2026, what event was held in Bengaluru that focused on defence technology and electronic warfare?", "questionHi": "जनवरी 2026 में बेंगलुरु में रक्षा प्रौद्योगिकी और इलेक्ट्रॉनिक युद्ध पर कें द्रित कौन-सा कार्यक्रम आयोजित किया गया था?", "options": ["Aero India 2026 / एयरो इंडिया 2026", "International Defence Expo / अंतरराष्ट्रीय रक्षा एक्सपो", "The Seventh International Electronic Warfare Conference 2026 / सातवाँ अंतरराष्ट्रीय इलेक्ट्रॉनिक युद्ध सम्मेलन 2026", "DRDO Technology Summit 2026 / DRDO प्रौद्योगिकी शिखर सम्मेलन 2026"], "answer": 2, "explanation": "The Seventh International Electronic Warfare Conference-India (EWCI 2026) was held in Bengaluru in January 2026."},
-        {"questionEn": "The notification of the DPDP Rules, 2025 marks the full operationalisation of which Act?", "questionHi": "DPDP नियम, 2025 की अधिसूचना किस अधिनियम के पूर्ण परिचालन का प्रतीक है?", "options": ["Information Technology Act, 2000 / सूचना प्रौद्योगिकी अधिनियम, 2000", "Digital India Act, 2024 / डिजिटल इंडिया अधिनियम, 2024", "Digital Personal Data Protection Act, 2023 / डिजिटल व्यक्तिगत डेटा संरक्षण अधिनियम, 2023", "Cyber Security Act, 2022 / साइबर सुरक्षा अधिनियम, 2022"], "answer": 2, "explanation": "The DPDP Rules, 2025 operationalise the Digital Personal Data Protection Act, 2023."},
-        {"questionEn": "What is the vector of dengue fever?", "questionHi": "निम्नलिखित में से कौन-सा, डेंगू ज्वर का रोगवाहक है?", "options": ["Culex mosquito / क्यूलेक्स मच्छर", "Anopheles mosquito / ऐनोफेलीज मच्छर", "Mansonia mosquito / मैनसोनिया मच्छर", "Aedes mosquito / एडीज मच्छर"], "answer": 3, "explanation": "Dengue fever is transmitted by the female Aedes aegypti mosquito."},
-        {"questionEn": "Which organ in the human body is responsible for secreting bile?", "questionHi": "मानव शरीर का कौन-सा अंग पित्त (bile) स्रावित करने के लिए उत्तरदायी है?", "options": ["Liver / यकृत", "Pancreas / अग्न्याशय", "Gallbladder / पित्ताशय", "Stomach / आमाशय"], "answer": 0, "explanation": "The liver secretes bile, which is stored and concentrated in the gallbladder."},
-        {"questionEn": "Which of the following has the lowest pKa value?", "questionHi": "निम्नलिखित में से किसका pKa मान निम्नतम होता है?", "options": ["HCl", "HF", "CH₃COOH", "H₂CO₃"], "answer": 0, "explanation": "Stronger acids have lower pKa values. HCl is a strong mineral acid (pKa ≈ −6.3), much lower than HF, CH₃COOH, and H₂CO₃."},
-        {"questionEn": "A process in which an element in a particular oxidation state undergoes both oxidation and reduction simultaneously is referred to as a _________.", "questionHi": "वह प्रक्रिया, जिसमें किसी विशेष ऑक्सीकरण अवस्था में एक तत्व एक साथ ऑक्सीकरण और अपचयन दोनों से गुजरता है, उसे _______________ कहते हैं।", "options": ["Combination reaction / संयोजन अभिक्रिया", "Decomposition reaction / अपघटन अभिक्रिया", "Disproportionation reaction / असमानुपातन अभिक्रिया", "Displacement reaction / विस्थापन अभिक्रिया"], "answer": 2, "explanation": "A disproportionation reaction is one in which the same element in a particular oxidation state is simultaneously oxidized and reduced."},
-        {"questionEn": "A wave in a string has a frequency of 60 Hz and wavelength of 2.5 m. Its speed is _________.", "questionHi": "एक स्ट्रिंग में तरंग की आवृत्ति 60 Hz है और तरंगदै र्ध्य 2.5 m है। इसकी चाल ज्ञात कीजिए।", "options": ["24 m/s", "120 m/s", "150 m/s", "30 m/s"], "answer": 2, "explanation": "Wave speed v = frequency × wavelength = 60 Hz × 2.5 m = 150 m/s."},
-        {"questionEn": "Seven people, B, C, O, P, Q, V and W are sitting in a row, facing north. Only two people sit between W and B. Only C sits to the right of P. Only one person sits between B and P. Q sits at some place to the right of V but at some place to the left of O. How many people sit to the right of O?", "questionHi": "सात व्यक्ति, B, C, O, P, Q, V और W, उत्तर की ओर अभिमुख होकर एक पंक्ति में बैठे हैं। W और B के बीच केवल दो व्यक्ति बैठे हैं। P के दाएं केवल C बैठा है। B और P के बीच केवल एक व्यक्ति बैठा है। Q, V के दाएं किसी स्थान पर और O के बाएं किसी स्थान पर बैठा है। O के दाएं कितने व्यक्ति बैठे हैं?", "options": ["1", "2", "3", "4"], "answer": 1, "explanation": "Arrangement from left to right: W, V, Q, B, O, P, C. There are 2 people (P and C) sitting to the right of O."},
-        {"questionEn": "Refer to the following letter series and answer the question. Counting to be done from left to right. (Left) O M A E F L G A Q G E A J W B C E F Y I Q M (Right) How many such vowel are there each of which is immediately preceded by a consonant and also immediately followed by a consonant?", "questionHi": "निम्नलिखित अक्षर श्रृंखला का संदर्भ लीजिए और दिए गए प्रश्न का उत्तर दीजिए। गिनती केवल बाएं से दाएं की जानी है। (बाएं) O M A E F L G A Q G E A J W B C E F Y I Q M (दाएं) ऐसे कितने स्वर हैं, जिनमें से प्रत्येक के ठीक पहले एक व्यंजन और ठीक बाद भी एक व्यंजन है?", "options": ["3", "4", "2", "5"], "answer": 0, "explanation": "Checking [Consonant][Vowel][Consonant] in OMAEFLGAQGEAJWBCEFYIQM: GAQ, CEF, and YIQ → 3 such vowels."},
-        {"questionEn": "Refer to the following letter series and answer the question. (Counting to be done from left to right only.) (Left) P U K U E C H R E R I L J A V L B H O D W (Right) How many such vowels are there, each of which is immediately preceded by a vowel and also immediately followed by a consonant?", "questionHi": "दी गई अक्षर शृंखला को संदर्भ लें और प्रश्न का उत्तर दें। (गिनती केवल बाएं से दाएं की जानी है।) (बाएं) P U K U E C H R E R I L J A V L B H O D W (दाएं) ऐसे कितने स्वर हैं, जिनमें से प्रत्येक के ठीक पहले एक स्वर और ठीक बाद में एक व्यंजन है?", "options": ["None / एक भी नहीं", "One / एक", "Two / दो", "Three / तीन"], "answer": 1, "explanation": "Checking [Vowel][Vowel][Consonant] in PUKUECHRERILJAVLBHODW: only 'UEC' (E preceded by U and followed by C) → One."},
-        {"questionEn": "In a code language, 'HIT' is coded as 111 and 'GRAB' is coded as 112. How will 'MODE' be coded in the same language?", "questionHi": "एक कूट भाषा में, 'HIT' को 111 के रूप में और 'GRAB' को 112 के रूप में कूटबद्ध किया जाता है। उसी भाषा में 'MODE' को कैसे कूटबद्ध किया जाएगा?", "options": ["108", "128", "111", "148"], "answer": 3, "explanation": "Pattern: (sum of alphabetical positions) × (number of letters). HIT = (8+9+20)×3 = 111; GRAB = (7+18+1+2)×4 = 112; MODE = (13+15+4+5)×4 = 37×4 = 148."},
-        {"questionEn": "INFL is related to UZRX in a certain way based on the English alphabetical order. In the same way, EJBH is related to QVNT. To which of the following options is OTLR related, following the same logic?", "questionHi": "अंग्रेजी वर्णमाला क्रम पर आधारित, एक निश्चित तरीके से INFL का संबंध UZRX से है। उसी प्रकार, EJBH का संबंध QVNT से है। उसी तर्क का अनुसरण करते हुए, OTLR का संबंध निम्नलिखित में से किस विकल्प से है?", "options": ["AFXS", "AFXD", "ADSW", "AFTY"], "answer": 1, "explanation": "Each letter shifts +12 in alphabetical order (I+12=U, N+12=Z, F+12=R, L+12=X). Applying +12 to OTLR: O→A, T→F, L→X, R→D → AFXD."},
-        {"questionEn": "Based on the English alphabetical order, three of the following four letter cluster pairs are alike in a certain way and thus form a group. Which is the one that does not belong to that group? (Note: The odd man out is not based on the number of consonants/vowels or their position in the letter cluster)", "questionHi": "अंग्रेजी वर्णानुक्रम के आधार पर, निम्नलिखित चार अक्षर-समूह युग्मों में से तीन किसी निश्चित तरीके से एकसमान हैं और इस प्रकार एक ग्रुप बनाते हैं। कौन-सा अक्षर-समूह युग्म, उस ग्रुप से संबधि ं त नहीं है? (नोटः असंगत अक्षर-समूह युग्म, व्यंजनों/स्वरों की संख्या या उनकी स्थिति पर आधारित नहीं है।)", "options": ["UT−RT", "PO−NM", "AZ−YX", "VU−TS"], "answer": 0, "explanation": "PO−NM, AZ−YX, and VU−TS all have (−2, −2) shifts between corresponding letters, whereas UT−RT has (−3, 0). Thus UT−RT is the odd one out."},
-        {"questionEn": "Which of the following letter-number clusters will replace the question mark (?) in the given series to make it logically complete? IGC25 , OMI48 , USO71 , AYU94 , ?", "questionHi": "निम्नलिखित में से कौन-सा अक्षर-संख्या समूह, दी गई श्रृंखला को तार्किक रूप से पूर्ण बनाने के लिए प्रश्न-चिह्न (?) के स्थान पर आएगा? IGC25 , OMI48 , USO71 , AYU94 , ?", "options": ["GEA117", "GCA117", "GEB117", "HEA117"], "answer": 0, "explanation": "Each letter shifts +6 (A+6=G, Y+6=E, U+6=A) and numbers increase by +23 (94+23=117) → GEA117."},
-        {"questionEn": "If 2 is subtracted from each even digit and 1 is added to each odd digit in the number 6842537, which digit will be fourth from the left in the new number thus formed?", "questionHi": "यदि संख्या 6842537 के प्रत्येक सम अंक से 2 घटाया जाए और प्रत्येक विषम अंक में 1 जोड़ा जाए, तो इस प्रकार बनी नई संख्या में बाईं ओर से चौथा अंक कौन-सा होगा?", "options": ["2", "0", "6", "4"], "answer": 1, "explanation": "6842537 → subtract 2 from even digits, add 1 to odd digits → 4620648. The 4th digit from the left is 0."},
-        {"questionEn": "45 is related to 92 following a certain logic. Following the same logic, 24 is related to 50. To which of the following is 18 related to, following the same logic? (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed)", "questionHi": "एक निश्चित तर्क का अनुसरण करते हुए, 45 का संबंध 92 से है। उसी तर्क का अनुसरण करते हुए, 24 का संबंध 50 से है। समान तर्क का अनुसरण करते हुए, 18 का संबंध निम्नलिखित में से किससे है? (नोट: संख्याओं को उनके घटक अंकों में तोड़े बिना संक्रियाएं पूर्ण संख्याओं पर की जानी चाहिए। उदाहरण के लिए, 13 को लीजिए - 13 पर संक्रियाएं जैसे 13 में जोड़ना/घटाना/गुणा करना आदि 13 पर ही की जा सकती हैं। 13 को 1 और 3 में तोड़ने तथा फिर 1 और 3 पर गणितीय संक्रियाएं करने की अनुमति नहीं है।)", "options": ["38", "36", "40", "32"], "answer": 0, "explanation": "Pattern: (n × 2) + 2. 45×2+2=92; 24×2+2=50; 18×2+2 = 38."},
-        {"questionEn": "What should come in place of ‘?’ in the given series? 25, 24, 22, 19, 15, 10, ?", "questionHi": "दी गई शृंखला में '?' के स्थान पर क्या आना चाहिए? 25, 24, 22, 19, 15, 10, ?", "options": ["7", "5", "6", "4"], "answer": 3, "explanation": "Differences are −1, −2, −3, −4, −5, −6: 10 − 6 = 4."},
-        {"questionEn": "Fill in the blank with the correct adverb: He ______ forgets to lock the door, so we just check it for him before we go to bed.", "questionHi": "", "options": ["always", "ever", "never", "seldom"], "answer": 0, "explanation": "'so we just check it for him before we go to bed' indicates a regular habit, so 'always' fits best."},
-        {"questionEn": "Identify the ANTONYM of the word 'obvious' from the given sentence. A mysterious, flickering light emerged from the narrower part of the dilapidated cave entrance.", "questionHi": "", "options": ["flickering", "narrower", "mysterious", "dilapidated"], "answer": 2, "explanation": "'Mysterious' (hard to understand/hidden) is the antonym of 'obvious' (clear/easily perceived)."},
-        {"questionEn": "", "questionHi": "निम्नलिखित वाक्य के रिक्त स्थान में उचित क्रिया-विशेषण की पूर्ति कीजिए- ‘लड़कियाँ ____________ बैठी थीं ।’", "options": ["कब", "इधर", "जब", "जैसे"], "answer": 1, "explanation": "स्थानवाचक क्रिया-विशेषण 'इधर' वाक्य को सार्थक बनाता है: 'लड़कियाँ इधर बैठी थीं।'"},
-        {"questionEn": "", "questionHi": "‘नाक का बाल होना’ मुहावरे का अर्थ होगा-", "options": ["इज़्ज़त का कारण", "चुभने वाली वस्तु", "बहुत प्यारा होना", "कष्ट दे ने वाला"], "answer": 2, "explanation": "'नाक का बाल होना' मुहावरे का अर्थ है—अत्यधिक प्रिय या बहुत प्यारा होना।"},
-        {"questionEn": "", "questionHi": "उधार खाना – मुहावरे का अर्थ है -", "options": ["कर्ज पर गुजर करना।", "कर्ज पर ब्याज करना।", "उधार लेकर खुश।", "किसी को आया का खर्चा।"], "answer": 0, "explanation": "'उधार खाना' मुहावरे का अर्थ है—कर्ज लेकर या कर्ज पर गुजर करना।"}
+        {
+          "questionEn": "Which Article of the Indian Constitution directs the State to organize village panchayats and empower them as units of self-government?",
+          "questionHi": "भारतीय संविधान का कौन-सा अनुच्छे द राज्य को ग्राम पंचायतों का संगठन करने और उन्हें स्वायत्त शासन की इकाइयों के रूप में शक्ति प्रदान करने का निर्देश दे ता है?",
+          "options": [
+            "Article 39 / अनुच्छे द 39",
+            "Article 40 / अनुच्छे द 40",
+            "Article 41 / अनुच्छे द 41",
+            "Article 42 / अनुच्छे द 42"
+          ],
+          "answer": 1,
+          "explanation": "Article 40 (Directive Principles of State Policy) directs the State to organize village panchayats as units of self-government."
+        },
+        {
+          "questionEn": "Various Green Waterway Initiative were inaugurated on 23 February 2024 in which city?",
+          "questionHi": "23 फरवरी 2024 को किस शहर में विभिन्न हरित जलमार्ग पहल (Various Green Waterway Initiative) का उद्घाटन किया गया?",
+          "options": [
+            "Ayodhya / अयोध्या",
+            "Varanasi / वाराणसी",
+            "Pilibhit / पीलीभीत",
+            "Haridwar / हरिद्वार"
+          ],
+          "answer": 1,
+          "explanation": "On 23 February 2024, PM Narendra Modi inaugurated various Green Waterway Initiatives in Varanasi, Uttar Pradesh."
+        },
+        {
+          "questionEn": "Which of the following characteristics best distinguishes the Great Indian Desert from other physiographic divisions of India?",
+          "questionHi": "निम्नलिखित में से कौन-सी विशेषता, विशाल भारतीय मरुस्थल को भारत के अन्य भूआकृतिक विभाजनों से सर्वोत्तम रूप से अलग करती है?",
+          "options": [
+            "Presence of extensive sand dunes and arid climate / विस्तृत बालू-टिब्बे (sand dunes) और शुष्क जलवायु की उपस्थिति",
+            "High annual rainfall and lush vegetation / उच्च वार्षिक वर्षा और प्रभूत (lush) वनस्पति",
+            "High mountains with snow cover / बर्फ से आच्छादित उच्च पर्वत",
+            "Large river deltas with fertile soil / उपजाऊ मृदा वाले बड़े नदी-डेल्टा"
+          ],
+          "answer": 0,
+          "explanation": "The Great Indian Desert (Thar Desert) is distinguished by extensive sand dunes, low rainfall, and an arid climate."
+        },
+        {
+          "questionEn": "Which of the following factors best explains why Mumbai experiences an equable climate, while Delhi experiences an extreme climate?",
+          "questionHi": "निम्नलिखित में से कौन-सा कारक सर्वोत्तम रूप से यह व्याख्या करता है कि क्यों मुंबई में सम जलवायु (equable climate) है, जबकि दिल्ली में अतिविषम जलवायु (extreme climate) है?",
+          "options": [
+            "Difference in elevation between the two cities / दोनों शहरों के बीच उन्नयन (elevation) का अंतर",
+            "Distance from the sea and degree of maritime influence / समुद्र से दूरी और समुद्री प्रभाव की कोटि",
+            "Variation in latitudinal position / अक्षांशीय स्थिति में भिन्नता",
+            "Influence of the Himalayan Mountain system / हिमालय पर्वत तंत्र का प्रभाव"
+          ],
+          "answer": 1,
+          "explanation": "Mumbai lies on the coast and experiences moderating maritime influence (equable climate), whereas Delhi is far inland (continental/extreme climate)."
+        },
+        {
+          "questionEn": "What led to the rebellion of the peasants in Rangpur and Dinajpur in 1783?",
+          "questionHi": "1783 में रंगपुर और दिनाजपुर में कृषकों के विद्रोह का कारण क्या था?",
+          "options": [
+            "High export duties / उच्च निर्यात शुल्क",
+            "Oppression by revenue contractors / राजस्व संविदाकारों द्वारा अत्याचार",
+            "Religious persecution / धार्मिक उत्पीड़न",
+            "Land given to zamindars / जमींदारों को दी गई भूमि"
+          ],
+          "answer": 1,
+          "explanation": "The Rangpur Dhing peasant rebellion of 1783 in Bengal (Rangpur and Dinajpur) was triggered by severe oppression and illegal exactions by revenue contractors (ijaradars like Debi Singh)."
+        },
+        {
+          "questionEn": "Which of the following phenomena is primarily responsible for heavy snowfall in the upper reaches of Himachal Pradesh in winter?",
+          "questionHi": "निम्नलिखित में से कौन-सी परिघटना, शीतकाल में हिमाचल प्रदे श के ऊपरी भागों में भारी हिमपात के लिए प्राथमिक रूप से उत्तरदायी होती है?",
+          "options": [
+            "Western Disturbances / पश्चिमी विक्षोभ",
+            "Southwest Monsoon / दक्षिण-पश्चिम मानसून",
+            "El Niño / अल नीनो",
+            "Cyclones / चक्रवात"
+          ],
+          "answer": 0,
+          "explanation": "Western Disturbances (extratropical storms from the Mediterranean region) cause heavy winter snowfall in the upper reaches of Himachal Pradesh."
+        },
+        {
+          "questionEn": "Who is the main deity worshipped during Kullu Dussehra festival in Himachal Pradesh?",
+          "questionHi": "हिमाचल प्रदे श के कुल्लू दशहरा उत्सव के दौरान मुख्यत: किस दे वता की पूजा की जाती है?",
+          "options": [
+            "Lord Raghunath / भगवान रघुनाथ",
+            "Lord Shiva / भगवान शिव",
+            "Lord Krishna / भगवान कृष्ण",
+            "Goddess Durga / दे वी दुर्गा"
+          ],
+          "answer": 0,
+          "explanation": "Lord Raghunath is the principal presiding deity worshipped during the international Kullu Dussehra festival."
+        },
+        {
+          "questionEn": "Which of the following fish is officially recognized as the State Fish of Himachal Pradesh?",
+          "questionHi": "निम्नलिखित में से किस मछली को आधिकारिक रूप से हिमाचल प्रदे श की \"राज्य मछली\" के रूप में मान्यता प्राप्त है?",
+          "options": [
+            "Golden Mahaseer / गोल्डन महाशीर (Golden Mahaseer)",
+            "Golden Trout / गोल्डन ट्राउट (Golden Trout)",
+            "Silver Rohu / सिल्वर रोहू (Silver Rohu)",
+            "Labeo Catla / लाबियो कतला (Labeo Catla)"
+          ],
+          "answer": 0,
+          "explanation": "Golden Mahaseer (Tor putitora) is officially recognized as the State Fish of Himachal Pradesh."
+        },
+        {
+          "questionEn": "Which districts in Himachal Pradesh were selected for the pilot study of the District Level Good Governance Index (DGGI) in September 2017?",
+          "questionHi": "सितंबर 2017 में जिला सुशासन सूचकांक (DGGI) के मार्गदर्शी अध्ययन के लिए हिमाचल प्रदे श के किन जिलों का चयन किया गया था?",
+          "options": [
+            "Kangra and Shimla / कांगड़ा और शिमला",
+            "Mandi and Solan / मंडी और सोलन",
+            "Una and Bilaspur / ऊना और बिलासपुर",
+            "Chamba and Hamirpur / चंबा और हमीरपुर"
+          ],
+          "answer": 0,
+          "explanation": "Kangra and Shimla districts were selected for the pilot study of Himachal Pradesh's District Level Good Governance Index (DGGI) in September 2017."
+        },
+        {
+          "questionEn": "As highlighted in the 2024-25 Economic Survey of Himachal Pradesh, which among the following groups experienced the highest unemployment rate in the state in terms of usual status (ps+ss) based on the Periodic Labour Force Survey (PLFS) 2023- 24 of the Ministry of Statistics and Programme Implementation (MoSPI)?",
+          "questionHi": "हिमाचल प्रदे श के आर्थिक सर्वेक्षण 2024-25 में रेखांकित किए गए तथ्यों के अनुसार, सांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय (MoSPI) के आवधिक श्रम बल सर्वेक्षण (PLFS) 2023-24 के आधार पर, सामान्य स्थिति (ps+ss) के संदर्भ में राज्य में किस समूह ने उच्चतम बेरोजगारी दर का अनुभव किया?",
+          "options": [
+            "Rural females / ग्रामीण महिलाएँ",
+            "Rural males / ग्रामीण पुरुष",
+            "Urban males / शहरी पुरुष",
+            "Urban females / शहरी महिलाएँ"
+          ],
+          "answer": 3,
+          "explanation": "Per the Himachal Pradesh Economic Survey 2024–25 (PLFS 2023–24, usual status ps+ss), urban females recorded the highest unemployment rate at 18.2% (vs rural females 7.0%, urban males 4.8%, rural males 3.2%)."
+        },
+        {
+          "questionEn": "Who among the following has taken over as the new Director General of Naval Armament (DGONA) at Naval Headquarters, Ministry of Defence, in March 2026?",
+          "questionHi": "मार्च 2026 में, रक्षा मंत्रालय के नौसेना मुख्यालय में, निम्नलिखित में से किसने नौसेना आयुध महानिदे शक (DGONA) के रूप में पदभार ग्रहण किया?",
+          "options": [
+            "Divakar Jayant / दिवाकर जयंत",
+            "P Upadhyay / पी. उपाध्याय",
+            "B.P. Singh / बी.पी. सिंह",
+            "Uday Kotak / उदय कोटक"
+          ],
+          "answer": 2,
+          "explanation": "Shri B.P. Singh (1994-batch INAS officer) assumed charge as Director General of Naval Armament (DGONA) on 1 March 2026."
+        },
+        {
+          "questionEn": "Which of the following personalities, in February 2026, inaugurated the centenary celebrations of the Ol Chiki script?",
+          "questionHi": "फरवरी 2026 में, निम्नलिखित में से किस व्यक्तित्व ने ओल चिकी लिपि (Ol Chiki script) के शताब्दी समारोह का उद्घाटन किया?",
+          "options": [
+            "Vice President of India / भारत के उपराष्ट्रपति",
+            "Prime Minister of India / भारत के प्रधानमंत्री",
+            "President of India / भारत के राष्ट्रपति",
+            "Culture Minister of India / भारत के संस्कृ ति मंत्री"
+          ],
+          "answer": 2,
+          "explanation": "President of India Smt. Droupadi Murmu inaugurated the centenary celebrations of the Ol Chiki script on 16 February 2026 in New Delhi."
+        },
+        {
+          "questionEn": "In January 2026, scientists from which of the following premier institutions reported achieving an unprecedented 3.4 V—surpassing the conventional 3.0 V limitation of supercapacitors—along with significantly improved energy storage by using dual- functional PGCN electrodes?",
+          "questionHi": "जनवरी 2026 में, निम्नलिखित में से किस प्रमुख संस्थान के वैज्ञानिकों ने 'डु अल-फंक्शनल PGCN इलेक्ट्रोड' का उपयोग करके 3.4 V का अभूतपूर्व स्तर हासिल करने की सूचना दी—जो सुपरकैपेसिटर की पारंपरिक 3.0 V की सीमा से अधिक है—और साथ ही ऊर्जा भंडारण क्षमता में भी उल्लेखनीय सुधार किया?",
+          "options": [
+            "International Advanced Research Centre for Powder Metallurgy and New Materials, Hyderabad / इंटरनेशनल एडवांस्ड रिसर्च सेंटर फॉर पाउडर मेटलर्जी एंड न्यू मैटीरियल्स, हैदराबाद",
+            "Indian Institute of Science Education and Research (IISER), Pune / इंडियन इंस्टीट्यूट ऑफ साइंस एजुकेशन एंड रिसर्च (IISER), पुणे",
+            "Jawaharlal Nehru Centre for Advanced Scientific Research (JNCASR), Bengaluru / जवाहरलाल नेहरू सेंटर फॉर एडवांस्ड साइंटिफिक रिसर्च (JNCASR), बेंगलुरु",
+            "Centre for Nano and Soft Matter Sciences (CeNS), Bengaluru / सेंटर फॉर नैनो एंड सॉफ्ट मैटर साइंसेज (CeNS), बेंगलुरु"
+          ],
+          "answer": 0,
+          "explanation": "Scientists at ARCI (International Advanced Research Centre for Powder Metallurgy and New Materials), Hyderabad achieved 3.4 V supercapacitors using dual-functional PGCN electrodes in January 2026."
+        },
+        {
+          "questionEn": "In January 2026, what event was held in Bengaluru that focused on defence technology and electronic warfare?",
+          "questionHi": "जनवरी 2026 में बेंगलुरु में रक्षा प्रौद्योगिकी और इलेक्ट्रॉनिक युद्ध पर कें द्रित कौन-सा कार्यक्रम आयोजित किया गया था?",
+          "options": [
+            "Aero India 2026 / एयरो इंडिया 2026",
+            "International Defence Expo / अंतरराष्ट्रीय रक्षा एक्सपो",
+            "The Seventh International Electronic Warfare Conference 2026 / सातवाँ अंतरराष्ट्रीय इलेक्ट्रॉनिक युद्ध सम्मेलन 2026",
+            "DRDO Technology Summit 2026 / DRDO प्रौद्योगिकी शिखर सम्मेलन 2026"
+          ],
+          "answer": 2,
+          "explanation": "The Seventh International Electronic Warfare Conference-India (EWCI 2026) was held in Bengaluru in January 2026."
+        },
+        {
+          "questionEn": "The notification of the DPDP Rules, 2025 marks the full operationalisation of which Act?",
+          "questionHi": "DPDP नियम, 2025 की अधिसूचना किस अधिनियम के पूर्ण परिचालन का प्रतीक है?",
+          "options": [
+            "Information Technology Act, 2000 / सूचना प्रौद्योगिकी अधिनियम, 2000",
+            "Digital India Act, 2024 / डिजिटल इंडिया अधिनियम, 2024",
+            "Digital Personal Data Protection Act, 2023 / डिजिटल व्यक्तिगत डेटा संरक्षण अधिनियम, 2023",
+            "Cyber Security Act, 2022 / साइबर सुरक्षा अधिनियम, 2022"
+          ],
+          "answer": 2,
+          "explanation": "The DPDP Rules, 2025 operationalise the Digital Personal Data Protection Act, 2023."
+        },
+        {
+          "questionEn": "What is the vector of dengue fever?",
+          "questionHi": "निम्नलिखित में से कौन-सा, डेंगू ज्वर का रोगवाहक है?",
+          "options": [
+            "Culex mosquito / क्यूलेक्स मच्छर",
+            "Anopheles mosquito / ऐनोफेलीज मच्छर",
+            "Mansonia mosquito / मैनसोनिया मच्छर",
+            "Aedes mosquito / एडीज मच्छर"
+          ],
+          "answer": 3,
+          "explanation": "Dengue fever is transmitted by the female Aedes aegypti mosquito."
+        },
+        {
+          "questionEn": "Which organ in the human body is responsible for secreting bile?",
+          "questionHi": "मानव शरीर का कौन-सा अंग पित्त (bile) स्रावित करने के लिए उत्तरदायी है?",
+          "options": [
+            "Liver / यकृत",
+            "Pancreas / अग्न्याशय",
+            "Gallbladder / पित्ताशय",
+            "Stomach / आमाशय"
+          ],
+          "answer": 0,
+          "explanation": "The liver secretes bile, which is stored and concentrated in the gallbladder."
+        },
+        {
+          "questionEn": "Which of the following has the lowest pKa value?",
+          "questionHi": "निम्नलिखित में से किसका pKa मान निम्नतम होता है?",
+          "options": [
+            "HCl",
+            "HF",
+            "CH₃COOH",
+            "H₂CO₃"
+          ],
+          "answer": 0,
+          "explanation": "Stronger acids have lower pKa values. HCl is a strong mineral acid (pKa ≈ −6.3), much lower than HF, CH₃COOH, and H₂CO₃."
+        },
+        {
+          "questionEn": "A process in which an element in a particular oxidation state undergoes both oxidation and reduction simultaneously is referred to as a _________.",
+          "questionHi": "वह प्रक्रिया, जिसमें किसी विशेष ऑक्सीकरण अवस्था में एक तत्व एक साथ ऑक्सीकरण और अपचयन दोनों से गुजरता है, उसे _______________ कहते हैं।",
+          "options": [
+            "Combination reaction / संयोजन अभिक्रिया",
+            "Decomposition reaction / अपघटन अभिक्रिया",
+            "Disproportionation reaction / असमानुपातन अभिक्रिया",
+            "Displacement reaction / विस्थापन अभिक्रिया"
+          ],
+          "answer": 2,
+          "explanation": "A disproportionation reaction is one in which the same element in a particular oxidation state is simultaneously oxidized and reduced."
+        },
+        {
+          "questionEn": "A wave in a string has a frequency of 60 Hz and wavelength of 2.5 m. Its speed is _________.",
+          "questionHi": "एक स्ट्रिंग में तरंग की आवृत्ति 60 Hz है और तरंगदै र्ध्य 2.5 m है। इसकी चाल ज्ञात कीजिए।",
+          "options": [
+            "24 m/s",
+            "120 m/s",
+            "150 m/s",
+            "30 m/s"
+          ],
+          "answer": 2,
+          "explanation": "Wave speed v = frequency × wavelength = 60 Hz × 2.5 m = 150 m/s."
+        },
+        {
+          "questionEn": "Seven people, B, C, O, P, Q, V and W are sitting in a row, facing north. Only two people sit between W and B. Only C sits to the right of P. Only one person sits between B and P. Q sits at some place to the right of V but at some place to the left of O. How many people sit to the right of O?",
+          "questionHi": "सात व्यक्ति, B, C, O, P, Q, V और W, उत्तर की ओर अभिमुख होकर एक पंक्ति में बैठे हैं। W और B के बीच केवल दो व्यक्ति बैठे हैं। P के दाएं केवल C बैठा है। B और P के बीच केवल एक व्यक्ति बैठा है। Q, V के दाएं किसी स्थान पर और O के बाएं किसी स्थान पर बैठा है। O के दाएं कितने व्यक्ति बैठे हैं?",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": 1,
+          "explanation": "Arrangement from left to right: W, V, Q, B, O, P, C. There are 2 people (P and C) sitting to the right of O."
+        },
+        {
+          "questionEn": "Refer to the following letter series and answer the question. Counting to be done from left to right. (Left) O M A E F L G A Q G E A J W B C E F Y I Q M (Right) How many such vowel are there each of which is immediately preceded by a consonant and also immediately followed by a consonant?",
+          "questionHi": "निम्नलिखित अक्षर श्रृंखला का संदर्भ लीजिए और दिए गए प्रश्न का उत्तर दीजिए। गिनती केवल बाएं से दाएं की जानी है। (बाएं) O M A E F L G A Q G E A J W B C E F Y I Q M (दाएं) ऐसे कितने स्वर हैं, जिनमें से प्रत्येक के ठीक पहले एक व्यंजन और ठीक बाद भी एक व्यंजन है?",
+          "options": [
+            "3",
+            "4",
+            "2",
+            "5"
+          ],
+          "answer": 0,
+          "explanation": "Checking [Consonant][Vowel][Consonant] in OMAEFLGAQGEAJWBCEFYIQM: GAQ, CEF, and YIQ → 3 such vowels."
+        },
+        {
+          "questionEn": "Refer to the following letter series and answer the question. (Counting to be done from left to right only.) (Left) P U K U E C H R E R I L J A V L B H O D W (Right) How many such vowels are there, each of which is immediately preceded by a vowel and also immediately followed by a consonant?",
+          "questionHi": "दी गई अक्षर शृंखला को संदर्भ लें और प्रश्न का उत्तर दें। (गिनती केवल बाएं से दाएं की जानी है।) (बाएं) P U K U E C H R E R I L J A V L B H O D W (दाएं) ऐसे कितने स्वर हैं, जिनमें से प्रत्येक के ठीक पहले एक स्वर और ठीक बाद में एक व्यंजन है?",
+          "options": [
+            "None / एक भी नहीं",
+            "One / एक",
+            "Two / दो",
+            "Three / तीन"
+          ],
+          "answer": 1,
+          "explanation": "Checking [Vowel][Vowel][Consonant] in PUKUECHRERILJAVLBHODW: only 'UEC' (E preceded by U and followed by C) → One."
+        },
+        {
+          "questionEn": "In a code language, 'HIT' is coded as 111 and 'GRAB' is coded as 112. How will 'MODE' be coded in the same language?",
+          "questionHi": "एक कूट भाषा में, 'HIT' को 111 के रूप में और 'GRAB' को 112 के रूप में कूटबद्ध किया जाता है। उसी भाषा में 'MODE' को कैसे कूटबद्ध किया जाएगा?",
+          "options": [
+            "108",
+            "128",
+            "111",
+            "148"
+          ],
+          "answer": 3,
+          "explanation": "Pattern: (sum of alphabetical positions) × (number of letters). HIT = (8+9+20)×3 = 111; GRAB = (7+18+1+2)×4 = 112; MODE = (13+15+4+5)×4 = 37×4 = 148."
+        },
+        {
+          "questionEn": "INFL is related to UZRX in a certain way based on the English alphabetical order. In the same way, EJBH is related to QVNT. To which of the following options is OTLR related, following the same logic?",
+          "questionHi": "अंग्रेजी वर्णमाला क्रम पर आधारित, एक निश्चित तरीके से INFL का संबंध UZRX से है। उसी प्रकार, EJBH का संबंध QVNT से है। उसी तर्क का अनुसरण करते हुए, OTLR का संबंध निम्नलिखित में से किस विकल्प से है?",
+          "options": [
+            "AFXS",
+            "AFXD",
+            "ADSW",
+            "AFTY"
+          ],
+          "answer": 1,
+          "explanation": "Each letter shifts +12 in alphabetical order (I+12=U, N+12=Z, F+12=R, L+12=X). Applying +12 to OTLR: O→A, T→F, L→X, R→D → AFXD."
+        },
+        {
+          "questionEn": "Based on the English alphabetical order, three of the following four letter cluster pairs are alike in a certain way and thus form a group. Which is the one that does not belong to that group? (Note: The odd man out is not based on the number of consonants/vowels or their position in the letter cluster)",
+          "questionHi": "अंग्रेजी वर्णानुक्रम के आधार पर, निम्नलिखित चार अक्षर-समूह युग्मों में से तीन किसी निश्चित तरीके से एकसमान हैं और इस प्रकार एक ग्रुप बनाते हैं। कौन-सा अक्षर-समूह युग्म, उस ग्रुप से संबधि ं त नहीं है? (नोटः असंगत अक्षर-समूह युग्म, व्यंजनों/स्वरों की संख्या या उनकी स्थिति पर आधारित नहीं है।)",
+          "options": [
+            "UT−RT",
+            "PO−NM",
+            "AZ−YX",
+            "VU−TS"
+          ],
+          "answer": 0,
+          "explanation": "PO−NM, AZ−YX, and VU−TS all have (−2, −2) shifts between corresponding letters, whereas UT−RT has (−3, 0). Thus UT−RT is the odd one out."
+        },
+        {
+          "questionEn": "Which of the following letter-number clusters will replace the question mark (?) in the given series to make it logically complete? IGC25 , OMI48 , USO71 , AYU94 , ?",
+          "questionHi": "निम्नलिखित में से कौन-सा अक्षर-संख्या समूह, दी गई श्रृंखला को तार्किक रूप से पूर्ण बनाने के लिए प्रश्न-चिह्न (?) के स्थान पर आएगा? IGC25 , OMI48 , USO71 , AYU94 , ?",
+          "options": [
+            "GEA117",
+            "GCA117",
+            "GEB117",
+            "HEA117"
+          ],
+          "answer": 0,
+          "explanation": "Each letter shifts +6 (A+6=G, Y+6=E, U+6=A) and numbers increase by +23 (94+23=117) → GEA117."
+        },
+        {
+          "questionEn": "If 2 is subtracted from each even digit and 1 is added to each odd digit in the number 6842537, which digit will be fourth from the left in the new number thus formed?",
+          "questionHi": "यदि संख्या 6842537 के प्रत्येक सम अंक से 2 घटाया जाए और प्रत्येक विषम अंक में 1 जोड़ा जाए, तो इस प्रकार बनी नई संख्या में बाईं ओर से चौथा अंक कौन-सा होगा?",
+          "options": [
+            "2",
+            "0",
+            "6",
+            "4"
+          ],
+          "answer": 1,
+          "explanation": "6842537 → subtract 2 from even digits, add 1 to odd digits → 4620648. The 4th digit from the left is 0."
+        },
+        {
+          "questionEn": "45 is related to 92 following a certain logic. Following the same logic, 24 is related to 50. To which of the following is 18 related to, following the same logic? (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed)",
+          "questionHi": "एक निश्चित तर्क का अनुसरण करते हुए, 45 का संबंध 92 से है। उसी तर्क का अनुसरण करते हुए, 24 का संबंध 50 से है। समान तर्क का अनुसरण करते हुए, 18 का संबंध निम्नलिखित में से किससे है? (नोट: संख्याओं को उनके घटक अंकों में तोड़े बिना संक्रियाएं पूर्ण संख्याओं पर की जानी चाहिए। उदाहरण के लिए, 13 को लीजिए - 13 पर संक्रियाएं जैसे 13 में जोड़ना/घटाना/गुणा करना आदि 13 पर ही की जा सकती हैं। 13 को 1 और 3 में तोड़ने तथा फिर 1 और 3 पर गणितीय संक्रियाएं करने की अनुमति नहीं है।)",
+          "options": [
+            "38",
+            "36",
+            "40",
+            "32"
+          ],
+          "answer": 0,
+          "explanation": "Pattern: (n × 2) + 2. 45×2+2=92; 24×2+2=50; 18×2+2 = 38."
+        },
+        {
+          "questionEn": "What should come in place of ‘?’ in the given series? 25, 24, 22, 19, 15, 10, ?",
+          "questionHi": "दी गई शृंखला में '?' के स्थान पर क्या आना चाहिए? 25, 24, 22, 19, 15, 10, ?",
+          "options": [
+            "7",
+            "5",
+            "6",
+            "4"
+          ],
+          "answer": 3,
+          "explanation": "Differences are −1, −2, −3, −4, −5, −6: 10 − 6 = 4."
+        },
+        {
+          "questionEn": "Fill in the blank with the correct adverb: He ______ forgets to lock the door, so we just check it for him before we go to bed.",
+          "questionHi": "",
+          "options": [
+            "always",
+            "ever",
+            "never",
+            "seldom"
+          ],
+          "answer": 0,
+          "explanation": "'so we just check it for him before we go to bed' indicates a regular habit, so 'always' fits best."
+        },
+        {
+          "questionEn": "Identify the ANTONYM of the word 'obvious' from the given sentence. A mysterious, flickering light emerged from the narrower part of the dilapidated cave entrance.",
+          "questionHi": "",
+          "options": [
+            "flickering",
+            "narrower",
+            "mysterious",
+            "dilapidated"
+          ],
+          "answer": 2,
+          "explanation": "'Mysterious' (hard to understand/hidden) is the antonym of 'obvious' (clear/easily perceived)."
+        },
+        {
+          "questionEn": "",
+          "questionHi": "निम्नलिखित वाक्य के रिक्त स्थान में उचित क्रिया-विशेषण की पूर्ति कीजिए- ‘लड़कियाँ ____________ बैठी थीं ।’",
+          "options": [
+            "कब",
+            "इधर",
+            "जब",
+            "जैसे"
+          ],
+          "answer": 1,
+          "explanation": "स्थानवाचक क्रिया-विशेषण 'इधर' वाक्य को सार्थक बनाता है: 'लड़कियाँ इधर बैठी थीं।'"
+        },
+        {
+          "questionEn": "",
+          "questionHi": "‘नाक का बाल होना’ मुहावरे का अर्थ होगा-",
+          "options": [
+            "इज़्ज़त का कारण",
+            "चुभने वाली वस्तु",
+            "बहुत प्यारा होना",
+            "कष्ट दे ने वाला"
+          ],
+          "answer": 2,
+          "explanation": "'नाक का बाल होना' मुहावरे का अर्थ है—अत्यधिक प्रिय या बहुत प्यारा होना।"
+        },
+        {
+          "questionEn": "",
+          "questionHi": "उधार खाना – मुहावरे का अर्थ है -",
+          "options": [
+            "कर्ज पर गुजर करना।",
+            "कर्ज पर ब्याज करना।",
+            "उधार लेकर खुश।",
+            "किसी को आया का खर्चा।"
+          ],
+          "answer": 0,
+          "explanation": "'उधार खाना' मुहावरे का अर्थ है—कर्ज लेकर या कर्ज पर गुजर करना।"
+        }
       ]
     }
   ]
