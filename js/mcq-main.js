@@ -609,9 +609,10 @@
         const q = window.quizData.find(item => item.id == qId);
         if (!q) return;
         const link = `${window.location.origin}${window.location.pathname}?id=${qId}`;
-        const msg = `Can you solve this HPGK question?\n\nQ: ${q.questionEn}\n\nAttempt here: ${link}`;
+        const brandName = (window.SiteConfig && window.SiteConfig.brandName) ? window.SiteConfig.brandName : 'HimCrack';
+        const msg = `Can you solve this ${brandName} question?\n\nQ: ${q.questionEn}\n\nAttempt here: ${link}`;
         if (navigator.share) {
-            try { await navigator.share({ title: 'HPGK Challenge', text: msg, url: link }); } catch (err) {}
+            try { await navigator.share({ title: `${brandName} Challenge`, text: msg, url: link }); } catch (err) {}
         } else {
             try {
                 await navigator.clipboard.writeText(msg);
