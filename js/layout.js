@@ -1,21 +1,54 @@
 /**
  * --------------------------------------------------------------------------
- * Layout Manager for HPGK
- * Handles global Header, Footer, Theme logic, Back to Top, Google Auth,
- * Mobile Menu, Glassmorphism Exit-Intent Countdown Modal & Paywall UI System.
+ * Layout Manager for HimCrack (https://himcrack.com)
+ * Slogan: "One Mission, Crack it."
+ * Handles global SiteConfig, Header, Footer, Theme logic, Back to Top,
+ * Google Auth, Accessible Mobile Menu, Glassmorphism Countdown & Paywall UI.
  * --------------------------------------------------------------------------
  */
 
 const SiteConfig = {
-    root: 'https://hpgk.toolblaster.com'
+    brandName: 'HimCrack',
+    domain: 'himcrack.com',
+    slogan: 'One Mission, Crack it.',
+    root: 'https://himcrack.com',
+    adminEmail: 'amanrana7350@gmail.com',
+    routes: {
+        home: '/',
+        mocks: '/hp-exam-full-mock-test/',
+        gkSeries: '/himachal-pradesh-gk/',
+        studyNotes: '/study-notes/',
+        agriculture: '/subject-quiz/general-agriculture/',
+        oneLiners: '/study-notes/hpgk-one-liners/',
+        revenueLawsQuiz: '/study-notes/hp-revenue-and-land-laws/quiz/',
+        dashboard: '/user/dashboard.html',
+        upgrade: '/user/upgrade.html',
+        admin: '/user/admin.html',
+        about: '/user/legal/about.html',
+        privacy: '/user/legal/privacy.html',
+        terms: '/user/legal/terms.html'
+    },
+    url(path = '/') {
+        if (!path) return `${this.root}/`;
+        if (/^https?:\/\//i.test(path)) return path;
+        const cleanPath = path.startsWith('/') ? path : `/${path}`;
+        return `${this.root}${cleanPath}`;
+    }
 };
+
+// Expose SiteConfig globally for future pages and modular scripts
+window.SiteConfig = SiteConfig;
 
 // Global variable to store rootPath for auth UI
 let currentRootPath = '.';
 let countdownInterval = null;
 
-// Initialize HPGK_Layout namespace
+// Initialize HPGK_Layout (backwards-compatible) & HimCrack namespaces
 window.HPGK_Layout = window.HPGK_Layout || {};
+window.HimCrack = window.HimCrack || {
+    config: SiteConfig,
+    layout: window.HPGK_Layout
+};
 
 // =========================================================================
 // PREMIUM MOBILE HAMBURGER MENU (Slide-out Navigation)
@@ -24,20 +57,21 @@ function initMobileMenu() {
     if (document.getElementById('mobileSideMenu')) return;
 
     const menuHTML = `
-        <div id="mobileMenuOverlay" class="mobile-menu-overlay" onclick="toggleMobileMenu()"></div>
-        <nav id="mobileSideMenu" class="mobile-side-menu">
+        <div id="mobileMenuOverlay" class="mobile-menu-overlay" onclick="closeSideMenu()" aria-hidden="true"></div>
+        <nav id="mobileSideMenu" class="mobile-side-menu" role="dialog" aria-modal="true" aria-label="Main Navigation" aria-hidden="true">
             <div class="side-menu-header">
-                <a href="${SiteConfig.root}/" class="brand" style="text-decoration:none; display:flex; align-items:center; gap:6px;">
-                    <i class="fa-solid fa-mountain-sun brand-icon" style="color:var(--primary); font-size:1.2rem; margin:0;"></i>
-                    <div class="brand-name" style="color:var(--text-main); font-weight:800; font-size:1rem; line-height:1.1; letter-spacing:-0.5px;">
-                        HPGK Quiz<br><span style="font-size:0.6rem; color:var(--text-sec); font-weight:600; letter-spacing:0;">by toolblaster.com</span>
+                <a href="${SiteConfig.url(SiteConfig.routes.home)}" class="brand" style="text-decoration:none; display:flex; align-items:center; gap:8px;">
+                    <i class="fa-solid fa-mountain-sun brand-icon" style="color:var(--primary); font-size:1.25rem; margin:0;"></i>
+                    <div class="brand-name" style="color:var(--text-main); font-weight:800; font-size:1.05rem; line-height:1.15; letter-spacing:-0.4px; display:block;">
+                        <span style="display:inline-flex; align-items:baseline; white-space:nowrap; color:inherit;">${SiteConfig.brandName}<span style="font-size:0.78em; font-weight:700; color:inherit;">.com</span></span>
+                        <span class="brand-sub" style="display:block; font-size:0.62rem; color:var(--text-sec); font-weight:600; letter-spacing:0; margin-top:2px;">${SiteConfig.slogan}</span>
                     </div>
                 </a>
-                <div style="display:flex; align-items:center; gap:12px;">
+                <div style="display:flex; align-items:center; gap:10px;">
                     <button class="theme-icon-btn" id="mobileThemeBtn" onclick="toggleTheme()" title="Toggle Theme" aria-label="Toggle Theme">
                         <i class="fa-solid fa-moon"></i>
                     </button>
-                    <button class="close-menu-btn" onclick="toggleMobileMenu()" aria-label="Close Menu">
+                    <button class="close-menu-btn" onclick="closeSideMenu()" aria-label="Close Menu">
                         <i class="fa-solid fa-xmark"></i>
                     </button>
                 </div>
@@ -45,32 +79,32 @@ function initMobileMenu() {
             
             <div class="side-menu-content">
                 <div class="menu-section">
-                    <div class="menu-label">Main Menu</div>
-                    <a href="${SiteConfig.root}/" class="menu-link">
+                    <div class="menu-label">Explore ${SiteConfig.brandName}</div>
+                    <a href="${SiteConfig.url(SiteConfig.routes.home)}" class="menu-link">
                         <div class="menu-icon icon-primary"><i class="fa-solid fa-house"></i></div>
                         <span>Home</span>
                     </a>
-                    <a href="${SiteConfig.root}/hp-exam-full-mock-test/" class="menu-link">
+                    <a href="${SiteConfig.url(SiteConfig.routes.mocks)}" class="menu-link">
                         <div class="menu-icon" style="color: #3b82f6;"><i class="fa-solid fa-file-signature"></i></div>
                         <span>HP Mock Tests</span>
                     </a>
-                    <a href="${SiteConfig.root}/himachal-pradesh-gk/" class="menu-link">
+                    <a href="${SiteConfig.url(SiteConfig.routes.gkSeries)}" class="menu-link">
                         <div class="menu-icon"><i class="fa-solid fa-layer-group"></i></div>
                         <span>HP GK Series</span>
                     </a>
-                    <a href="${SiteConfig.root}/study-notes/" class="menu-link">
+                    <a href="${SiteConfig.url(SiteConfig.routes.studyNotes)}" class="menu-link">
                         <div class="menu-icon"><i class="fa-solid fa-book-open"></i></div>
                         <span>HP Study Notes</span>
                     </a>
-                    <a href="${SiteConfig.root}/subject-quiz/general-agriculture/" class="menu-link">
+                    <a href="${SiteConfig.url(SiteConfig.routes.agriculture)}" class="menu-link">
                         <div class="menu-icon icon-green"><i class="fa-solid fa-seedling"></i></div>
                         <span>General Agriculture</span>
                     </a>
-                    <a href="${SiteConfig.root}/study-notes/hpgk-one-liners/" class="menu-link">
+                    <a href="${SiteConfig.url(SiteConfig.routes.oneLiners)}" class="menu-link">
                         <div class="menu-icon" style="color: #d97706;"><i class="fa-solid fa-bolt"></i></div>
                         <span>2250+ One-Liners</span>
                     </a>
-                    <a href="${SiteConfig.root}/study-notes/hp-revenue-and-land-laws/quiz/" class="menu-link">
+                    <a href="${SiteConfig.url(SiteConfig.routes.revenueLawsQuiz)}" class="menu-link">
                         <div class="menu-icon" style="color: #0d9488;"><i class="fa-solid fa-gavel"></i></div>
                         <span>Revenue Laws Quiz</span>
                     </a>
@@ -78,15 +112,15 @@ function initMobileMenu() {
 
                 <div class="menu-section">
                     <div class="menu-label">My Account</div>
-                    <a href="${SiteConfig.root}/user/dashboard.html" class="menu-link">
+                    <a href="${SiteConfig.url(SiteConfig.routes.dashboard)}" class="menu-link">
                         <div class="menu-icon icon-purple"><i class="fa-solid fa-circle-user"></i></div>
                         <span>My Dashboard</span>
                     </a>
-                    <a href="${SiteConfig.root}/user/upgrade.html" class="menu-link">
+                    <a href="${SiteConfig.url(SiteConfig.routes.upgrade)}" class="menu-link">
                         <div class="menu-icon" style="color: #ef4444;"><i class="fa-solid fa-crown"></i></div>
                         <span>Mock Master Plans</span>
                     </a>
-                    <a href="${SiteConfig.root}/user/admin.html" id="sideMenuAdminLink" class="menu-link" style="display: none;">
+                    <a href="${SiteConfig.url(SiteConfig.routes.admin)}" id="sideMenuAdminLink" class="menu-link" style="display: none;">
                         <div class="menu-icon" style="color: #3b82f6;"><i class="fa-solid fa-server"></i></div>
                         <span>Admin Control Room</span>
                     </a>
@@ -94,7 +128,7 @@ function initMobileMenu() {
             </div>
             
             <div class="side-menu-footer">
-                &copy; ${new Date().getFullYear()} ToolBlaster EdTech.
+                &copy; ${new Date().getFullYear()} ${SiteConfig.brandName} &bull; ${SiteConfig.domain}
             </div>
         </nav>
     `;
@@ -148,7 +182,7 @@ function initMobileMenu() {
             
             .menu-link {
                 display: flex; align-items: center; gap: 8px;
-                padding: 5px 8px; border-radius: 8px; 
+                padding: 6px 8px; border-radius: 8px; 
                 color: var(--text-main); text-decoration: none;
                 font-size: 13px; font-weight: 700; 
                 transition: background-color 0.18s ease, color 0.18s ease; margin-bottom: 2px;
@@ -176,7 +210,7 @@ function initMobileMenu() {
 
             .side-menu-footer {
                 padding: 12px 15px; border-top: 1px solid var(--card-border);
-                font-size: 0.7rem; color: var(--text-sec); text-align: center; font-weight: 600;
+                font-size: 0.72rem; color: var(--text-sec); text-align: center; font-weight: 600;
             }
         </style>
     `;
@@ -190,10 +224,11 @@ function initMobileMenu() {
     }
 
     // Highlight active page link in side menu
-    const currentPath = window.location.pathname.replace(/\/index\.html$/, '/');
+    const normalizePath = (p) => (p || '/').replace(/\/index\.html$/, '/').replace(/\/+$/, '') || '/';
+    const currentPath = normalizePath(window.location.pathname);
     document.querySelectorAll('#mobileSideMenu .menu-link').forEach(link => {
         try {
-            const linkPath = new URL(link.href).pathname.replace(/\/index\.html$/, '/');
+            const linkPath = normalizePath(new URL(link.href).pathname);
             if (linkPath === currentPath) {
                 link.classList.add('active');
             }
@@ -202,24 +237,37 @@ function initMobileMenu() {
 
     // Show Admin Control Room link if already signed in as admin
     const adminLink = document.getElementById('sideMenuAdminLink');
-    if (adminLink && window.HPGK_User && window.HPGK_User.email === 'amanrana7350@gmail.com') {
+    if (adminLink && window.HPGK_User && window.HPGK_User.email === SiteConfig.adminEmail) {
         adminLink.style.display = 'flex';
     }
 }
 
-window.toggleMobileMenu = function() {
+function setSideMenuState(isOpen) {
     const menu = document.getElementById('mobileSideMenu');
     const overlay = document.getElementById('mobileMenuOverlay');
-    if (menu && overlay) {
-        menu.classList.toggle('open');
-        overlay.classList.toggle('show');
-        
-        if (menu.classList.contains('open')) {
-            document.body.style.overflow = 'hidden';
-        } else {
-            document.body.style.overflow = '';
-        }
-    }
+    const hamburger = document.querySelector('.hamburger-btn');
+    if (!menu || !overlay) return;
+
+    menu.classList.toggle('open', isOpen);
+    overlay.classList.toggle('show', isOpen);
+    menu.setAttribute('aria-hidden', String(!isOpen));
+    overlay.setAttribute('aria-hidden', String(!isOpen));
+    if (hamburger) hamburger.setAttribute('aria-expanded', String(isOpen));
+    document.body.style.overflow = isOpen ? 'hidden' : '';
+}
+
+window.openSideMenu = function() {
+    setSideMenuState(true);
+};
+
+window.closeSideMenu = function() {
+    setSideMenuState(false);
+};
+
+window.toggleMobileMenu = function() {
+    const menu = document.getElementById('mobileSideMenu');
+    if (!menu) return;
+    setSideMenuState(!menu.classList.contains('open'));
 };
 
 // =========================================================================
@@ -228,11 +276,11 @@ window.toggleMobileMenu = function() {
 function initLoginModal() {
     if (document.getElementById('saasLoginModal')) return;
 
-    const termsUrl = `${SiteConfig.root}/user/legal/terms.html`;
-    const privacyUrl = `${SiteConfig.root}/user/legal/privacy.html`;
+    const termsUrl = SiteConfig.url(SiteConfig.routes.terms);
+    const privacyUrl = SiteConfig.url(SiteConfig.routes.privacy);
 
     const modalHTML = `
-        <div id="saasLoginModal" class="login-modal-overlay" onclick="if(event.target === this) closeLoginModal()">
+        <div id="saasLoginModal" class="login-modal-overlay" role="dialog" aria-modal="true" aria-labelledby="loginModalTitle" onclick="if(event.target === this) closeLoginModal()">
             <div class="login-modal-content">
                 <button class="close-modal-btn" onclick="closeLoginModal()" aria-label="Close">
                     <i class="fa-solid fa-xmark"></i>
@@ -242,7 +290,8 @@ function initLoginModal() {
                     <div class="modal-logo">
                         <i class="fa-solid fa-mountain-sun"></i>
                     </div>
-                    <h2>Sign in to hpgk.toolblaster.com</h2>
+                    <h2 id="loginModalTitle">Sign in to ${SiteConfig.brandName}</h2>
+                    <div class="login-modal-slogan">${SiteConfig.slogan}</div>
                     <p class="login-modal-desc">
                         Log in for free to unlock all <strong>6,500+ MCQs</strong>, save your progress across devices, and access your personalised dashboard.
                     </p>
@@ -254,7 +303,7 @@ function initLoginModal() {
                 </button>
                 
                 <div class="login-terms">
-                    By continuing, you agree to our <a href="${termsUrl}">Terms</a> & <a href="${privacyUrl}">Privacy Policy</a>.
+                    By continuing, you agree to our <a href="${termsUrl}">Terms</a> &amp; <a href="${privacyUrl}">Privacy Policy</a>.
                 </div>
             </div>
         </div>
@@ -272,7 +321,7 @@ function initLoginModal() {
             
             .login-modal-content {
                 background: #ffffff !important; 
-                width: 95%; max-width: 330px; margin: auto;
+                width: 95%; max-width: 340px; margin: auto;
                 border: 1px solid #e2e8f0 !important;
                 border-radius: 16px; padding: 25px 20px;
                 box-shadow: 0 20px 40px rgba(0,0,0,0.15) !important; 
@@ -304,9 +353,14 @@ function initLoginModal() {
             [data-theme="dark"] .modal-logo { color: #60a5fa; background: rgba(96, 165, 250, 0.15); }
             
             .login-modal-header h2 { 
-                font-size: 1.1rem; font-weight: 800; margin: 0 0 8px 0; 
+                font-size: 1.15rem; font-weight: 800; margin: 0 0 4px 0; 
                 color: #0f172a !important; letter-spacing: -0.3px; 
             }
+            .login-modal-slogan {
+                font-size: 0.72rem; font-weight: 700; color: #2563eb !important;
+                margin-bottom: 10px; letter-spacing: 0.2px;
+            }
+            [data-theme="dark"] .login-modal-slogan { color: #60a5fa !important; }
             
             .login-modal-desc { 
                 font-size: 12.5px; color: #475569 !important; margin: 0; line-height: 1.5; 
@@ -377,18 +431,31 @@ window.startGoogleLogin = function() {
  */
 function renderHeader(options = {}) {
     const { 
-        title = 'HPGK Quiz', 
-        subtitle = 'by toolblaster.com', 
+        title: rawTitle = SiteConfig.brandName, 
+        subtitle: rawSubtitle = SiteConfig.slogan, 
         iconClass = 'fa-solid fa-mountain-sun', 
-        link = 'https://hpgk.toolblaster.com', 
+        link: rawLink = SiteConfig.root, 
         isQuizPage = false, 
         rootPath = '.' 
     } = options;
 
     currentRootPath = rootPath;
 
-    let cleanLink = link.replace(/\/index\.html$/, '/').replace(/^index\.html$/, './');
-    if (cleanLink === '#') cleanLink = 'https://hpgk.toolblaster.com';
+    const title = /^hpgk(\s*quiz)?$/i.test(String(rawTitle || '').trim())
+        ? SiteConfig.brandName
+        : (rawTitle || SiteConfig.brandName);
+    const subtitle = (!rawSubtitle || /^by\s+/i.test(String(rawSubtitle).trim()))
+        ? SiteConfig.slogan
+        : rawSubtitle;
+
+    const displayTitleHTML = (title === SiteConfig.brandName)
+        ? `<span class="brand-title-inline">${SiteConfig.brandName}<span class="brand-tld">.com</span></span>`
+        : `<span class="brand-title-inline">${title}</span>`;
+
+    let cleanLink = String(rawLink || SiteConfig.root)
+        .replace(/\/index\.html$/, '/')
+        .replace(/^index\.html$/, './');
+    if (cleanLink === '#' || /^https?:\/\/hpgk\./i.test(cleanLink)) cleanLink = SiteConfig.root;
 
     const headerEl = document.getElementById('site-header');
     if (!headerEl) return;
@@ -404,7 +471,7 @@ function renderHeader(options = {}) {
             <a href="${cleanLink}" class="brand" style="display: inline-flex; align-items: center; gap: 6px; text-decoration: none;">
                 <i class="${iconClass} brand-icon" style="margin: 0 !important; flex-shrink: 0; ${isQuizPage ? 'font-size:1.15rem;' : ''}"></i>
                 <div class="brand-name" style="margin: 0; line-height: 1.15;">
-                    ${title}
+                    ${displayTitleHTML}
                     <span class="brand-sub">${subtitle}</span>
                 </div>
             </a>
@@ -418,7 +485,7 @@ function renderHeader(options = {}) {
                     </div>
                 </div>
                 
-                <button class="hamburger-btn" onclick="toggleMobileMenu()" aria-label="Open Menu">
+                <button class="hamburger-btn" onclick="toggleMobileMenu()" aria-label="Open Menu" aria-expanded="false" aria-controls="mobileSideMenu">
                     <i class="fa-solid fa-bars-staggered"></i>
                 </button>
             </div>
@@ -505,8 +572,32 @@ function renderHeader(options = {}) {
                 flex-shrink: 0 !important;
             }
             .brand-name {
+                display: block !important;
                 margin: 0 !important;
                 line-height: 1.15 !important;
+                font-family: 'Inter', system-ui, -apple-system, sans-serif;
+                font-weight: 800;
+                letter-spacing: -0.4px;
+            }
+            .brand-title-inline {
+                display: inline-flex;
+                align-items: baseline;
+                white-space: nowrap;
+                color: inherit;
+            }
+            .brand-tld {
+                font-size: 0.78em;
+                font-weight: 700;
+                letter-spacing: 0;
+                color: inherit;
+            }
+            .brand-sub {
+                display: block;
+                font-size: 0.68rem;
+                font-weight: 600;
+                letter-spacing: 0.1px;
+                color: var(--text-sec);
+                margin-top: 1px;
             }
 
             @media (max-width: 600px) {
@@ -535,6 +626,7 @@ function renderHeader(options = {}) {
 
 /**
  * Renders the Global Footer
+ * @param {string} rootPath Relative root path for sub-pages
  */
 function renderFooter(rootPath = '.') {
     const footerEl = document.getElementById('site-footer');
@@ -547,42 +639,43 @@ function renderFooter(rootPath = '.') {
     footerEl.style.marginTop = 'auto'; 
     document.body.style.paddingBottom = '0px';
 
+    const cleanRoot = (rootPath || '.').replace(/\/+$/, '') || '.';
     const currentYear = new Date().getFullYear();
     
     footerEl.innerHTML = `
         <footer class="site-footer-compact">
             <div class="footer-container">
                 <div class="footer-top-row">
-                    <a href="${rootPath}/" class="footer-brand-box">
+                    <a href="${cleanRoot}/" class="footer-brand-box">
                         <i class="fa-solid fa-mountain-sun footer-brand-icon"></i>
                         <div style="display:flex; flex-direction:column;">
-                            <span class="footer-brand-text">HPGK Quiz</span>
-                            <span class="footer-brand-sub">toolblaster.com</span>
+                            <span class="footer-brand-text" style="display:inline-flex; align-items:baseline; white-space:nowrap;">${SiteConfig.brandName}<span style="font-size:0.78em; font-weight:700; color:inherit;">.com</span></span>
+                            <span class="footer-brand-sub">${SiteConfig.slogan}</span>
                         </div>
                     </a>
 
-                    <nav class="footer-nav">
-                        <a href="${rootPath}/himachal-pradesh-gk/history/" class="footer-link">History</a>
-                        <a href="${rootPath}/himachal-pradesh-gk/geography/" class="footer-link">Geography</a>
-                        <a href="${rootPath}/himachal-pradesh-gk/district/" class="footer-link">Districts</a>
-                        <a href="${rootPath}/himachal-pradesh-gk/polity/" class="footer-link">Polity</a>
-                        <a href="${rootPath}/himachal-pradesh-gk/economy/" class="footer-link">Economy</a>
-                        <a href="${rootPath}/himachal-pradesh-gk/famous-people/" class="footer-link">Famous People</a>
-                        <a href="${rootPath}/himachal-pradesh-gk/environment/" class="footer-link">Environment</a>
-                        <a href="${rootPath}/himachal-pradesh-gk/tourism/" class="footer-link">Tourism</a>
-                        <a href="${rootPath}/himachal-pradesh-gk/art-culture/" class="footer-link">Art & Culture</a>
-                        <a href="${rootPath}/himachal-pradesh-gk/rivers/" class="footer-link">Rivers</a>
+                    <nav class="footer-nav" aria-label="Footer Subjects">
+                        <a href="${cleanRoot}/himachal-pradesh-gk/history/" class="footer-link">History</a>
+                        <a href="${cleanRoot}/himachal-pradesh-gk/geography/" class="footer-link">Geography</a>
+                        <a href="${cleanRoot}/himachal-pradesh-gk/district/" class="footer-link">Districts</a>
+                        <a href="${cleanRoot}/himachal-pradesh-gk/polity/" class="footer-link">Polity</a>
+                        <a href="${cleanRoot}/himachal-pradesh-gk/economy/" class="footer-link">Economy</a>
+                        <a href="${cleanRoot}/himachal-pradesh-gk/famous-people/" class="footer-link">Famous People</a>
+                        <a href="${cleanRoot}/himachal-pradesh-gk/environment/" class="footer-link">Environment</a>
+                        <a href="${cleanRoot}/himachal-pradesh-gk/tourism/" class="footer-link">Tourism</a>
+                        <a href="${cleanRoot}/himachal-pradesh-gk/art-culture/" class="footer-link">Art &amp; Culture</a>
+                        <a href="${cleanRoot}/himachal-pradesh-gk/rivers/" class="footer-link">Rivers</a>
                     </nav>
                 </div>
 
                 <div class="footer-divider"></div>
 
                 <div class="footer-bottom-row">
-                    <span>&copy; ${currentYear} hpgk.toolblaster.com</span>
+                    <span>&copy; ${currentYear} All rights reserved.</span>
                     <div class="footer-legal-links">
-                        <a href="${SiteConfig.root}/user/legal/about.html" class="footer-legal-link">About</a>
-                        <a href="${SiteConfig.root}/user/legal/privacy.html" class="footer-legal-link">Privacy</a>
-                        <a href="${SiteConfig.root}/user/legal/terms.html" class="footer-legal-link">Terms</a>
+                        <a href="${SiteConfig.url(SiteConfig.routes.about)}" class="footer-legal-link">About</a>
+                        <a href="${SiteConfig.url(SiteConfig.routes.privacy)}" class="footer-legal-link">Privacy</a>
+                        <a href="${SiteConfig.url(SiteConfig.routes.terms)}" class="footer-legal-link">Terms</a>
                     </div>
                 </div>
             </div>
@@ -642,7 +735,7 @@ function initBackToTop() {
     window.addEventListener('scroll', () => {
         if (window.scrollY > 300) btn.classList.add('show');
         else btn.classList.remove('show');
-    });
+    }, { passive: true });
 
     btn.addEventListener('click', () => {
         window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -716,7 +809,7 @@ async function initFirebase() {
                 // Show Admin Control Room link only for authorized admin email
                 const adminLink = document.getElementById('sideMenuAdminLink');
                 if (adminLink) {
-                    adminLink.style.display = (user.email === 'amanrana7350@gmail.com') ? 'flex' : 'none';
+                    adminLink.style.display = (user.email === SiteConfig.adminEmail) ? 'flex' : 'none';
                 }
             } else {
                 window.HPGK_User.isLoggedIn = false;
@@ -787,7 +880,7 @@ async function initFirebase() {
                     return; 
                 }
 
-                showToast("Login failed. Please check your internet connection and try again.");
+                showToast("Login failed. Please check your internet connection and try again.", "error");
             }
         };
 
@@ -819,7 +912,8 @@ function updateAuthUI(user) {
     const authContainer = document.getElementById('auth-ui-container');
     if (!authContainer) return;
 
-    const dashLink = currentRootPath === '.' ? './user/dashboard.html' : currentRootPath + '/user/dashboard.html';
+    const cleanRoot = (currentRootPath || '.').replace(/\/+$/, '') || '.';
+    const dashLink = cleanRoot === '.' ? './user/dashboard.html' : `${cleanRoot}/user/dashboard.html`;
 
     if (user) {
         const userPhoto = user.photoURL || 'https://ui-avatars.com/api/?name=' + encodeURIComponent(user.displayName || 'S') + '&background=2563eb&color=fff';
@@ -831,7 +925,7 @@ function updateAuthUI(user) {
                     <span class="text-desktop">My Dashboard</span>
                 </a>
                 <img src="${userPhoto}" alt="Profile" class="user-avatar" title="${user.displayName || 'Student'}">
-                <button class="logout-icon-btn" onclick="logoutUser()" title="Logout">
+                <button class="logout-icon-btn" onclick="logoutUser()" title="Logout" aria-label="Logout">
                     <i class="fa-solid fa-power-off"></i>
                 </button>
             </div>
@@ -978,6 +1072,7 @@ function injectModalStyles() {
             display: flex;
             flex-direction: column;
             gap: 10px;
+            max-width: calc(100vw - 32px);
         }
         .hpgk-toast {
             background: linear-gradient(135deg, #1e293b, #0f172a);
@@ -993,6 +1088,9 @@ function injectModalStyles() {
             gap: 12px;
             animation: hpgkToastSlide 0.3s ease forwards;
         }
+        .hpgk-toast.toast-success { border-color: rgba(16, 185, 129, 0.5); }
+        .hpgk-toast.toast-error { border-color: rgba(239, 68, 68, 0.5); }
+        .hpgk-toast.toast-warning { border-color: rgba(245, 158, 11, 0.5); }
         @keyframes hpgkToastSlide {
             from { transform: translateX(100%); opacity: 0; }
             to { transform: translateX(0); opacity: 1; }
@@ -1020,6 +1118,8 @@ function showBonusCountdownModal(forceOpen = false) {
         backdrop = document.createElement('div');
         backdrop.id = 'hpgk-bonus-modal';
         backdrop.className = 'hpgk-modal-backdrop';
+        backdrop.setAttribute('role', 'dialog');
+        backdrop.setAttribute('aria-modal', 'true');
         backdrop.innerHTML = `
             <div class="hpgk-modal-card">
                 <div style="font-size: 2.5rem; margin-bottom: 8px;"><i class="fa-solid fa-unlock-keyhole" style="color: #facc15;"></i></div>
@@ -1028,7 +1128,7 @@ function showBonusCountdownModal(forceOpen = false) {
                 </h2>
                 <p style="color: #94a3b8; font-size: 0.9rem; margin: 0; line-height: 1.5;" id="hpgk-bonus-subtext">
                     You have reached the <strong style="color: #facc15;">30 Free Guest Questions</strong> limit. 
-                    Log in now with Google to unlock <strong style="color: #facc15;">Unlimited Free MCQs</strong> and save your progress!
+                    Log in now with Google to unlock <strong style="color: #facc15;">Unlimited Free MCQs</strong> on ${SiteConfig.brandName} and save your progress!
                 </p>
                 
                 <div class="hpgk-timer-badge" id="hpgk-timer-display">
@@ -1037,7 +1137,7 @@ function showBonusCountdownModal(forceOpen = false) {
 
                 <button class="hpgk-btn-primary" id="hpgk-bonus-login-btn">
                     <i class="fa-brands fa-google"></i>
-                    Log in Free & Continue Practicing
+                    Log in Free &amp; Continue Practicing
                 </button>
 
                 <button class="hpgk-btn-secondary" id="hpgk-bonus-dismiss-btn">
@@ -1046,6 +1146,13 @@ function showBonusCountdownModal(forceOpen = false) {
             </div>
         `;
         document.body.appendChild(backdrop);
+
+        backdrop.addEventListener('click', (e) => {
+            if (e.target === backdrop) {
+                backdrop.classList.remove('active');
+                sessionStorage.setItem('hpgk_bonus_modal_dismissed', 'true');
+            }
+        });
 
         document.getElementById('hpgk-bonus-login-btn').addEventListener('click', () => {
             backdrop.classList.remove('active');
@@ -1081,7 +1188,7 @@ function showBonusCountdownModal(forceOpen = false) {
             timerDisplay.textContent = "00:00";
             timerDisplay.classList.add('expired');
             if (subtext) {
-                subtext.innerHTML = `Log in with your Google account to unlock <strong style="color: #facc15;">Unlimited Free MCQs</strong> across all HP GK topics.`;
+                subtext.innerHTML = `Log in with your Google account to unlock <strong style="color: #facc15;">Unlimited Free MCQs</strong> across all ${SiteConfig.brandName} topics.`;
             }
             if (loginBtn) {
                 loginBtn.innerHTML = `
@@ -1104,7 +1211,7 @@ function showBonusCountdownModal(forceOpen = false) {
 
 /**
  * Shows the Mock Master Upgrade Modal (Preserved for Mock Tests)
- * @param {number} quota - Optional quota message
+ * @param {number|string} quota - Optional quota message
  */
 function showUpgradeModal(quota) {
     injectModalStyles();
@@ -1114,27 +1221,29 @@ function showUpgradeModal(quota) {
         backdrop = document.createElement('div');
         backdrop.id = 'hpgk-upgrade-modal';
         backdrop.className = 'hpgk-modal-backdrop';
+        backdrop.setAttribute('role', 'dialog');
+        backdrop.setAttribute('aria-modal', 'true');
         backdrop.innerHTML = `
             <div class="hpgk-modal-card" style="max-width: 500px;">
                 <div style="font-size: 2.5rem; margin-bottom: 8px;"><i class="fa-solid fa-crown" style="color: #facc15;"></i></div>
                 <h2 style="font-size: 1.4rem; font-weight: 800; color: #fff; margin: 0 0 6px 0;">
                     Unlock Mock Master Pass
                 </h2>
-                <p style="color: #94a3b8; font-size: 0.9rem; margin: 0 0 16px 0;">
-                    Upgrade to an active Mock Master Pass for unlimited full-length mock tests, Official PYQs, and detailed exam analytics.
+                <p id="hpgk-upgrade-subtext" style="color: #94a3b8; font-size: 0.9rem; margin: 0 0 16px 0;">
+                    Upgrade to an active ${SiteConfig.brandName} Mock Master Pass for unlimited full-length mock tests, Official PYQs, and detailed exam analytics.
                 </p>
 
                 <div style="display: flex; flex-direction: column; gap: 12px; margin-bottom: 20px;">
                     <div style="background: rgba(234, 179, 8, 0.1); border: 1px solid rgba(234, 179, 8, 0.3); padding: 14px; border-radius: 12px; text-align: left; display: flex; justify-content: space-between; align-items: center;">
                         <div>
                             <div style="font-weight: 700; color: #fff;">Mock Master Pass</div>
-                            <div style="font-size: 0.8rem; color: #94a3b8;">All Full-Length Mock Exams & Official PYQs</div>
+                            <div style="font-size: 0.8rem; color: #94a3b8;">All Full-Length Mock Exams &amp; Official PYQs</div>
                         </div>
                         <div style="font-weight: 800; font-size: 1.2rem; color: #facc15;">&#8377;89<span style="font-size: 0.75rem; color: #94a3b8;">/mo</span></div>
                     </div>
                 </div>
 
-                <button class="hpgk-btn-primary" onclick="window.location.href='${SiteConfig.root}/user/upgrade.html'">
+                <button class="hpgk-btn-primary" onclick="window.location.href='${SiteConfig.url(SiteConfig.routes.upgrade)}'">
                     View Mock Master Pass Options
                 </button>
                 <button class="hpgk-btn-secondary" onclick="document.getElementById('hpgk-upgrade-modal').classList.remove('active')">
@@ -1143,6 +1252,17 @@ function showUpgradeModal(quota) {
             </div>
         `;
         document.body.appendChild(backdrop);
+
+        backdrop.addEventListener('click', (e) => {
+            if (e.target === backdrop) {
+                backdrop.classList.remove('active');
+            }
+        });
+    }
+
+    const subtext = document.getElementById('hpgk-upgrade-subtext');
+    if (subtext && quota) {
+        subtext.textContent = `You've used your free preview (${quota}). Upgrade to an active ${SiteConfig.brandName} Mock Master Pass for unlimited full-length mock tests, Official PYQs, and detailed exam analytics.`;
     }
 
     backdrop.classList.add('active');
@@ -1151,8 +1271,9 @@ function showUpgradeModal(quota) {
 /**
  * Displays a lightweight floating toast notification
  * @param {string} message - Toast content to render
+ * @param {'info'|'success'|'error'|'warning'} [type='info'] - Visual variant
  */
-function showToast(message) {
+function showToast(message, type = 'info') {
     injectModalStyles();
 
     let container = document.getElementById('hpgk-toast-container');
@@ -1163,8 +1284,16 @@ function showToast(message) {
         document.body.appendChild(container);
     }
 
+    const iconMap = {
+        success: '<i class="fa-solid fa-circle-check" style="color:#10b981;"></i>',
+        error: '<i class="fa-solid fa-circle-exclamation" style="color:#ef4444;"></i>',
+        warning: '<i class="fa-solid fa-triangle-exclamation" style="color:#f59e0b;"></i>',
+        info: '<i class="fa-solid fa-circle-info" style="color:#facc15;"></i>'
+    };
+
     const toast = document.createElement('div');
-    toast.className = 'hpgk-toast';
+    toast.className = `hpgk-toast toast-${type}`;
+    toast.innerHTML = iconMap[type] || iconMap.info;
     const span = document.createElement('span');
     span.textContent = message;
     toast.appendChild(span);
@@ -1178,10 +1307,22 @@ function showToast(message) {
     }, 4000);
 }
 
-// Attach renderer methods to window.HPGK_Layout
+// Attach renderer and utility methods to window.HPGK_Layout (and window.HimCrack.layout)
 window.HPGK_Layout.showBonusCountdownModal = showBonusCountdownModal;
 window.HPGK_Layout.showUpgradeModal = showUpgradeModal;
 window.HPGK_Layout.showToast = showToast;
+window.HPGK_Layout.openSideMenu = window.openSideMenu;
+window.HPGK_Layout.closeSideMenu = window.closeSideMenu;
+window.HPGK_Layout.toggleMobileMenu = window.toggleMobileMenu;
+window.HPGK_Layout.renderHeader = renderHeader;
+window.HPGK_Layout.renderFooter = renderFooter;
+window.HPGK_Layout.toggleTheme = toggleTheme;
+window.HPGK_Layout.getBrandConfig = () => SiteConfig;
+window.HPGK_Layout.updatePageTitle = (pageTitle) => {
+    document.title = pageTitle
+        ? `${pageTitle} | ${SiteConfig.brandName}`
+        : `${SiteConfig.brandName} — ${SiteConfig.slogan}`;
+};
 
 // Initialize everything when the DOM is ready
 document.addEventListener('DOMContentLoaded', () => {
