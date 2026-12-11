@@ -5,9 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex, nofollow">
     <meta name="description" content="Access your personalized student dashboard to track quiz progress, review mock test scores, claim XP rewards, and manage Mock Master access.">
-    <title>Student Dashboard: Track Progress & Rewards | HPGK</title>
+    <title>Student Dashboard: Track Progress & Rewards | HimCrack</title>
 
-    <link rel="canonical" href="https://hpgk.toolblaster.com/user/dashboard.html">
+    <link rel="canonical" href="https://himcrack.com/user/dashboard.html">
     <link rel="apple-touch-icon" sizes="180x180" href="../js/favicon/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="512x512" href="../js/favicon/web-app-manifest-512x512.png">
     <link rel="icon" type="image/png" sizes="192x192" href="../js/favicon/web-app-manifest-192x192.png">
@@ -500,7 +500,7 @@
 
 <noscript>
     <div style="padding: 16px; text-align: center; color: #7f1d1d; background: #fef2f2;">
-        <strong>JavaScript is required.</strong> Please enable JavaScript to use the HPGK Quiz application.
+        <strong>JavaScript is required.</strong> Please enable JavaScript to use the HimCrack application.
     </div>
 </noscript>
 
@@ -663,7 +663,7 @@
                         <span style="font-size:0.65rem; font-weight:800; color:var(--text-sec); text-transform:uppercase; letter-spacing:0.3px;"><i class="fa-solid fa-link" style="color:var(--success);"></i> Referral Link:</span>
                         <div style="display:flex; align-items:center; gap:6px; width:100%;">
                             <div style="flex:1; background: var(--input-bg); border: 1px solid rgba(16, 185, 129, 0.35); padding: 6px 10px; border-radius: 8px; font-size: 0.68rem; color: var(--success); font-weight:800; font-family: monospace; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; user-select: all;" id="ref-url-display">
-                                https://hpgk.toolblaster.com/?ref=...
+                                https://himcrack.com/?ref=...
                             </div>
                             <button class="btn-copy-ref" onclick="copyReferralLink()" id="inline-copy-ref-btn" style="width:auto; padding:6px 10px; flex-shrink:0;" title="Copy Referral Link">
                                 <i class="fa-solid fa-copy"></i>
@@ -983,7 +983,7 @@
             "key": "rzp_test_SiCgoJg1G0fb0m",
             "amount": window.currentPayPrice * 100,
             "currency": "INR",
-            "name": "HPGK Quiz Platform",
+            "name": "HimCrack",
             "description": "Unlock " + (planNames[window.currentPayPlan] || 'Mock Master Pass'),
             "image": "../js/favicon/web-app-manifest-192x192.png",
             "handler": function (response) {
@@ -1108,21 +1108,21 @@
 
     window.shareReferralWhatsApp = function() {
         const uid = window.HPGK_User ? window.HPGK_User.uid : 'GUEST';
-        const refLink = `https://hpgk.toolblaster.com/?ref=${uid}`;
-        const msg = `Hey! I'm preparing for HP Exams on HPGK Quiz. Practice 6,500+ Free MCQs, Mock Tests, and earn VIP trial passes!\n\nPractice here: ${refLink}`;
+        const refLink = `https://himcrack.com/?ref=${uid}`;
+        const msg = `Hey! I'm preparing for HP Exams on HimCrack. Practice 6,500+ Free MCQs, Mock Tests, and earn VIP trial passes!\n\nPractice here: ${refLink}`;
         window.open(`https://wa.me/?text=${encodeURIComponent(msg)}`, '_blank');
     };
 
     window.shareReferralTelegram = function() {
         const uid = window.HPGK_User ? window.HPGK_User.uid : 'GUEST';
-        const refLink = `https://hpgk.toolblaster.com/?ref=${uid}`;
-        const msg = `Hey! I'm preparing for HP Exams on HPGK Quiz. Practice 6,500+ Free MCQs, Mock Tests, and earn VIP passes!`;
+        const refLink = `https://himcrack.com/?ref=${uid}`;
+        const msg = `Hey! I'm preparing for HP Exams on HimCrack. Practice 6,500+ Free MCQs, Mock Tests, and earn VIP passes!`;
         window.open(`https://t.me/share/url?url=${encodeURIComponent(refLink)}&text=${encodeURIComponent(msg)}`, '_blank');
     };
 
     window.shareReferralInstagram = async function() {
         const uid = window.HPGK_User ? window.HPGK_User.uid : 'GUEST';
-        const refLink = `https://hpgk.toolblaster.com/?ref=${uid}`;
+        const refLink = `https://himcrack.com/?ref=${uid}`;
         let copied = false;
 
         if (navigator.clipboard && window.isSecureContext) {
@@ -1148,7 +1148,7 @@
 
     window.copyReferralLink = async function() {
         const uid = window.HPGK_User ? window.HPGK_User.uid : 'GUEST';
-        const refLink = `https://hpgk.toolblaster.com/?ref=${uid}`;
+        const refLink = `https://himcrack.com/?ref=${uid}`;
         let copied = false;
 
         if (navigator.clipboard && window.isSecureContext) {
@@ -1188,7 +1188,7 @@
         const email = window.HPGK_User ? window.HPGK_User.email : 'N/A';
         const name = window.HPGK_User ? (window.HPGK_User.displayName || 'Student') : 'Student';
 
-        const msg = `Hello Admin, I earned a reward on HPGK Quiz!\n\n` +
+        const msg = `Hello Admin, I earned a reward on HimCrack!\n\n` +
                     `Reward: ${window.currentClaimDetails.name}\n` +
                     `Claim Token: ${window.currentClaimDetails.token}\n` +
                     `Student Name: ${name}\n` +
@@ -1234,7 +1234,7 @@
 
             const refDisplay = document.getElementById('ref-url-display');
             if (refDisplay) {
-                refDisplay.innerText = `https://hpgk.toolblaster.com/?ref=${user.uid}`;
+                refDisplay.innerText = `https://himcrack.com/?ref=${user.uid}`;
             }
 
             const referrerUid = sessionStorage.getItem('hpgk_ref_by');
