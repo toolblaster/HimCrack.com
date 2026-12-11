@@ -79,9 +79,7 @@
                 transform: translateZ(0);
                 -webkit-transform: translateZ(0);
                 will-change: transform;
-                backface-visibility: hidden;
                 -webkit-backface-visibility: hidden;
-                contain: layout style;
                 backface-visibility: hidden;
                 -webkit-transform-style: preserve-3d;
                 transform-style: preserve-3d;
@@ -103,7 +101,8 @@
 
             .glass-panel {
                 background: var(--card-bg);
-                
+                backdrop-filter: blur(16px);
+                -webkit-backdrop-filter: blur(16px);
                 border: 1px solid var(--card-border);
                 box-shadow: var(--glass-shadow);
             }
@@ -197,7 +196,7 @@
             .hero-title {
                 margin: 0 0 8px 0; letter-spacing: -0.5px; background: linear-gradient(135deg, var(--text-main) 0%, var(--primary) 100%);
                 -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
-                color: var(--primary); font-size: 25px !important; font-weight: 800; line-height: 1.2;
+                color: var(--primary); font-size: 28px !important; font-weight: 800; line-height: 1.2;
             }
 
             .hero-interlinks {
@@ -314,6 +313,7 @@
                 content: ''; position: absolute; top: 50%; left: 0; right: 0; height: 1px;
                 background: linear-gradient(90deg, transparent, var(--primary), transparent); opacity: 0.3; z-index: 1;
             }
+            .divider-tag-lead { white-space: nowrap; display: inline-flex; align-items: center; gap: 6px; }
             .divider-tag {
                 position: relative; z-index: 2; background: var(--card-bg); border: 1px solid var(--primary);
                 color: var(--primary-dark); padding: 6px 18px; border-radius: 20px; font-size: 0.8rem;
@@ -331,9 +331,9 @@
 
             .intro-grid { display: grid; gap: 12px; text-align: left; }
             .intro-card { background: var(--input-bg); border: 1px solid var(--card-border); border-radius: var(--radius-lg); padding: 15px; box-shadow: var(--shadow-sm); box-sizing: border-box; width: 100%; }
-            .intro-card h2 { font-size: 1.05rem; color: var(--primary); margin: 0 0 8px 0; display: flex; align-items: center; gap: 8px; font-weight: 700; justify-content: center; }
+            .intro-card h2 { font-size: 0.94rem; line-height: 1.35; color: var(--primary); margin: 0 0 8px 0; display: flex; align-items: center; gap: 6px; font-weight: 700; justify-content: center; flex-wrap: wrap; text-align: center; }
             .intro-card p { font-size: 0.85rem; color: var(--text-body); margin: 0; line-height: 1.5; }
-            .intro-list { margin: 8px 0 0 0; padding-left: 20px; font-size: 0.85rem; color: var(--text-body); line-height: 1.5; font-weight: 500; }
+            .intro-list { margin: 8px 0 0 0; padding-left: 18px; font-size: 0.82rem; color: var(--text-body); line-height: 1.48; font-weight: 500; }
             .intro-list li { margin-bottom: 6px; }
 
             .quiz-card { border-radius: var(--radius-xl); display: flex; flex-direction: column; overflow: hidden; height: auto; min-height: 480px; background: var(--card-bg); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid var(--card-border); box-shadow: var(--glass-shadow); position: sticky; top: 80px; box-sizing: border-box; width: 100%; }
@@ -387,7 +387,7 @@
             .v-divider { width: 1px; height: 16px; background: var(--card-border); margin: 0 2px; border-radius: 2px; flex-shrink: 0; }
 
             .quiz-mcq-container {
-                display: flex; flex-direction: column; flex: 1; overflow: visible; margin: 10px 15px 15px 15px;
+                display: flex; flex-direction: column; flex: 1; overflow: hidden; margin: 10px 15px 15px 15px;
                 border: 1px solid rgba(37, 99, 235, 0.25); border-radius: var(--radius-lg); background: var(--input-bg);
                 box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.03); box-sizing: border-box;
             }
@@ -481,7 +481,8 @@
             .seo-content-wrapper {
                 margin: 0 auto 30px auto;
                 background: var(--card-bg);
-                
+                backdrop-filter: blur(16px);
+                -webkit-backdrop-filter: blur(16px);
                 border: 1px solid var(--card-border);
                 box-shadow: var(--glass-shadow);
                 border-radius: var(--radius-xl);
@@ -519,7 +520,8 @@
                 margin: 20px auto 30px auto;
                 width: 100%;
                 background: var(--card-bg);
-                
+                backdrop-filter: blur(16px);
+                -webkit-backdrop-filter: blur(16px);
                 border: 1px solid var(--card-border);
                 box-shadow: var(--glass-shadow);
                 border-radius: var(--radius-xl);
@@ -614,7 +616,7 @@
             @media (max-width: 600px) {
                 .page-header-top { margin-top: 6px; }
                 .hero-glass-section { padding: 16px 12px; }
-                .hero-title { font-size: 20px !important; white-space: normal; padding: 0 8px; line-height: 1.2; margin-bottom: 6px; }
+                .hero-title { font-size: 22px !important; white-space: normal; padding: 0 8px; line-height: 1.2; margin-bottom: 6px; }
                 .hero-desc { font-size: 12px !important; line-height: 1.4 !important; max-width: 96%; }
                 .hero-desc span.hi-desc { font-size: 11px !important; line-height: 1.35 !important; margin-top: 2px; }
                 .top-meta-bar { flex-wrap: nowrap; justify-content: space-between; }
@@ -735,7 +737,7 @@
         if (!widgetSlot.innerHTML.trim()) {
             widgetSlot.innerHTML = `
                 <div class="quiz-card glass-panel">
-                    <button class="quick-start-ribbon" onclick="toggleQuickMode('start')">
+                    <button class="quick-start-ribbon" onclick="toggleQuickMode(true)">
                         <i class="fa-solid fa-bolt"></i> Start Quick 10 Quiz
                     </button>
 
@@ -870,10 +872,10 @@
 
         if (typeof renderHeader === 'function') {
             renderHeader({
-                title: meta.title || 'HPGK Topic',
-                subtitle: meta.subtitle || (isQuizPage ? 'HPGK Series' : 'Study Material'),
+                title: meta.title || (window.SiteConfig ? window.SiteConfig.brandName : 'HimCrack'),
+                subtitle: meta.subtitle || (isQuizPage ? 'HimCrack Series' : 'Study Material'),
                 iconClass: meta.iconClass || 'fa-solid fa-layer-group',
-                link: meta.headerLink || (isQuizPage ? 'https://hpgk.toolblaster.com' : '../'),
+                link: meta.headerLink || (isQuizPage ? (window.SiteConfig ? window.SiteConfig.root : 'https://himcrack.com') : '../'),
                 isQuizPage: isQuizPage,
                 rootPath: rootPath
             });
