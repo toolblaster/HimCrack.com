@@ -30,7 +30,7 @@ const engine = (function() {
 
     function injectUIWatermark() {
         const wm = document.createElement('div');
-        wm.innerHTML = 'HPGK.TOOLBLASTER.COM';
+        wm.innerHTML = (window.SiteConfig && window.SiteConfig.domain ? window.SiteConfig.domain.toUpperCase() : 'HIMCRACK.COM');
         wm.style.cssText = 'position:fixed; top:50%; left:50%; transform:translate(-50%, -50%) rotate(-35deg); font-size:clamp(3rem, 6vw, 6rem); color:rgba(100, 116, 139, 0.04); z-index:0; pointer-events:none; white-space:nowrap; font-weight:900; letter-spacing:4px; font-family:Inter, sans-serif; user-select:none;';
         document.body.appendChild(wm);
     }
