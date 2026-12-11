@@ -18,20 +18,20 @@
             heroTitle: 'HP Patwari Full Mock Test Series',
             heroDesc: 'Elevate your exam readiness with strictly syllabus-aligned 120-question full-length mock tests and authentic official Previous Year Papers (PYPs).',
             iconClass: 'fa-solid fa-file-signature',
-            thirdPill: { icon: 'fa-solid fa-calculator', text: '0.25 Penalty Mode' },
-            simulatorDesc: 'Real exam timer with 0.25 negative marking.',
+            thirdPill: { icon: 'fa-solid fa-check-double', text: 'No Negative Marking' },
+            simulatorDesc: 'Real exam timer (90 mins) with zero negative marking.',
             faqSeriesName: 'HP Patwari Mock Series',
-            faqQ1Answer: '<strong>Yes.</strong> All mocks feature exactly 120 questions divided across Arithmetic, Hindi, English, and General Knowledge.',
-            faqQ2Answer: 'Our engine strictly simulates a <strong>0.25 negative marking</strong> penalty for every incorrect answer to help you practice time management.',
+            faqQ1Answer: '<strong>Yes.</strong> All mocks follow the latest HPRCA TCS iON 2026 pattern with 120 questions divided into Part A: Core Subjects (85 Qs) and Part B: General Awareness (35 Qs).',
+            faqQ2Answer: 'No. Following the official HPRCA Patwari 2026 pattern, each correct answer awards <strong>+1 mark</strong> with <strong>0 negative marking</strong>.',
             mocks: Array.from({ length: 12 }, (_, idx) => {
                 const num = idx + 1;
                 return {
                     testId: `hpgkdata.patwari-mock-test-${num}`,
                     title: `HP Patwari Full Mock Test ${num}`,
                     qs: 120,
-                    mins: 120,
+                    mins: 90,
                     pos: '+1',
-                    neg: '-0.25',
+                    neg: '0',
                     isFree: num === 1
                 };
             }),
@@ -81,20 +81,20 @@
             heroTitle: 'HP Police Constable Mock Test Series',
             heroDesc: 'Elevate your exam readiness with strictly syllabus-aligned full-length mock tests and authentic official Previous Year Papers (PYPs).',
             iconClass: 'fa-solid fa-shield-halved',
-            thirdPill: { icon: 'fa-solid fa-calculator', text: '0.25 Penalty Mode' },
-            simulatorDesc: 'Real exam timer with 0.25 negative marking.',
+            thirdPill: { icon: 'fa-solid fa-check-double', text: 'No Negative Marking' },
+            simulatorDesc: 'Real exam timer (90 mins) with zero negative marking.',
             faqSeriesName: 'Police Constable Mock Series',
             faqQ1Answer: '<strong>Yes.</strong> All mocks feature questions perfectly divided across General Knowledge, Hindi, English, Math & Science, and Reasoning.',
-            faqQ2Answer: 'Our engine strictly simulates a <strong>0.25 negative marking</strong> penalty for every incorrect answer to help you practice time management.',
+            faqQ2Answer: 'No. Following the official HPRCA Patwari 2026 pattern, each correct answer awards <strong>+1 mark</strong> with <strong>0 negative marking</strong>.',
             mocks: Array.from({ length: 10 }, (_, idx) => {
                 const num = idx + 1;
                 return {
                     testId: `hpgkdata.hp-police-constable-mock-test-${num}`,
                     title: `HP Police Full Mock Test ${num}`,
                     qs: 90,
-                    mins: 120,
+                    mins: 90,
                     pos: '+1',
-                    neg: '-0.25',
+                    neg: '0',
                     isFree: num === 1
                 };
             }),
