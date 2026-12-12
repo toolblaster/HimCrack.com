@@ -169,6 +169,17 @@
             pyps: [
                 { testId: 'hpgkdata.hp-panchayat-secretary-pyp-2021', title: 'HP Panchayat Secretary 2021 Official Paper (HPU)', qs: 85, mins: 90, pos: '+1', neg: '0', isFree: false }
             ],
+            shifts: [
+                { testId: 'hprca-panchayat-shifts-2026/panchayat-secretary-hprca-2026-shift-1', title: 'HPRCA Panchayat Secretary 2026 — Shift 1', qs: 120, mins: 90, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: true },
+                { testId: 'hprca-panchayat-shifts-2026/panchayat-secretary-hprca-2026-shift-2', title: 'HPRCA Panchayat Secretary 2026 — Shift 2', qs: 120, mins: 90, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: true },
+                { testId: 'hprca-panchayat-shifts-2026/panchayat-secretary-hprca-2026-shift-3', title: 'HPRCA Panchayat Secretary 2026 — Shift 3', qs: 120, mins: 90, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: false },
+                { testId: 'hprca-panchayat-shifts-2026/panchayat-secretary-hprca-2026-shift-4', title: 'HPRCA Panchayat Secretary 2026 — Shift 4', qs: 120, mins: 90, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: false },
+                { testId: 'hprca-panchayat-shifts-2026/panchayat-secretary-hprca-2026-shift-5', title: 'HPRCA Panchayat Secretary 2026 — Shift 5', qs: 120, mins: 90, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: false },
+                { testId: 'hprca-panchayat-shifts-2026/panchayat-secretary-hprca-2026-shift-6', title: 'HPRCA Panchayat Secretary 2026 — Shift 6', qs: 120, mins: 90, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: false },
+                { testId: 'hprca-panchayat-shifts-2026/panchayat-secretary-hprca-2026-shift-7', title: 'HPRCA Panchayat Secretary 2026 — Shift 7', qs: 120, mins: 90, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: false },
+                { testId: 'hprca-panchayat-shifts-2026/panchayat-secretary-hprca-2026-shift-8', title: 'HPRCA Panchayat Secretary 2026 — Shift 8', qs: 120, mins: 90, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: false },
+                { testId: 'hprca-panchayat-shifts-2026/panchayat-secretary-hprca-2026-shift-9', title: 'HPRCA Panchayat Secretary 2026 — Shift 9', qs: 120, mins: 90, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: false }
+            ],
             relatedSeries: [
                 { slug: 'hp-patwari-mock', title: 'HP Patwari', comingSoon: false },
                 { slug: 'hp-police-constable-mock', title: 'HP Police Constable', comingSoon: false },
