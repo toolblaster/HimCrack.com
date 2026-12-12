@@ -68,7 +68,7 @@
             relatedSeries: [
                 { slug: 'hp-police-constable-mock', title: 'HP Police Constable', comingSoon: false },
                 { slug: 'hp-hrtc-conductor-mock', title: 'HP HRTC Conductor', comingSoon: false },
-                { slug: 'hp-panchayat-secretary', title: 'HP Panchayat Secretary', comingSoon: true }
+                { slug: 'hp-panchayat-secretary', title: 'HP Panchayat Secretary', comingSoon: false }
             ]
         },
 
@@ -107,7 +107,7 @@
             relatedSeries: [
                 { slug: 'hp-patwari-mock', title: 'HP Patwari', comingSoon: false },
                 { slug: 'hp-hrtc-conductor-mock', title: 'HP HRTC Conductor', comingSoon: false },
-                { slug: 'hp-panchayat-secretary', title: 'HP Panchayat Secretary', comingSoon: true }
+                { slug: 'hp-panchayat-secretary', title: 'HP Panchayat Secretary', comingSoon: false }
             ]
         },
 
@@ -141,7 +141,38 @@
             relatedSeries: [
                 { slug: 'hp-patwari-mock', title: 'HP Patwari', comingSoon: false },
                 { slug: 'hp-police-constable-mock', title: 'HP Police Constable', comingSoon: false },
-                { slug: 'hp-panchayat-secretary', title: 'HP Panchayat Secretary', comingSoon: true }
+                { slug: 'hp-panchayat-secretary', title: 'HP Panchayat Secretary', comingSoon: false }
+            ]
+        },
+
+        'hp-panchayat-secretary': {
+            headerTitle: 'Panchayat Secretary',
+            breadcrumbName: 'Panchayat Secretary',
+            badgeText: 'HP Panchayat Secretary',
+            heroTitle: 'HP Panchayat Secretary Mock Test Series',
+            heroDesc: 'Practice HPRCA 2026 pattern 120-MCQ full-length mock tests covering Graduation-level Panchayati Raj, GS, Maths, Computers, HP GK & Matric-level subjects.',
+            iconClass: 'fa-solid fa-building-columns',
+            thirdPill: { icon: 'fa-solid fa-check-double', text: '120 Marks • CBT Pattern' },
+            simulatorDesc: 'HPRCA 3-part CBT layout with question palette & mark-for-review.',
+            mocks: Array.from({ length: 12 }, (_, idx) => {
+                const num = idx + 1;
+                return {
+                    testId: `hpgkdata.hp-panchayat-secretary-mock-test-${num}`,
+                    title: `HP Panchayat Secretary Mock Test ${num}`,
+                    qs: 120,
+                    mins: 90,
+                    pos: '+1',
+                    neg: '0',
+                    isFree: num === 1
+                };
+            }),
+            pyps: [
+                { testId: 'hpgkdata.hp-panchayat-secretary-pyp-2021', title: 'HP Panchayat Secretary 2021 Official Paper (HPU)', qs: 85, mins: 90, pos: '+1', neg: '0', isFree: false }
+            ],
+            relatedSeries: [
+                { slug: 'hp-patwari-mock', title: 'HP Patwari', comingSoon: false },
+                { slug: 'hp-police-constable-mock', title: 'HP Police Constable', comingSoon: false },
+                { slug: 'hp-hrtc-conductor-mock', title: 'HP HRTC Conductor', comingSoon: false }
             ]
         }
     };
@@ -474,7 +505,7 @@
             { slug: 'hp-patwari-mock', title: 'HP Patwari', comingSoon: false },
             { slug: 'hp-police-constable-mock', title: 'HP Police Constable', comingSoon: false },
             { slug: 'hp-hrtc-conductor-mock', title: 'HP HRTC Conductor', comingSoon: false },
-            { slug: 'hp-panchayat-secretary', title: 'HP Panchayat Secretary', comingSoon: true }
+            { slug: 'hp-panchayat-secretary', title: 'HP Panchayat Secretary', comingSoon: false }
         ];
         const relatedHtml = allExamStripItems.map(item => {
             if (item.slug === examSlug) {
