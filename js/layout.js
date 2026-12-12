@@ -58,7 +58,7 @@ function initMobileMenu() {
 
     const menuHTML = `
         <div id="mobileMenuOverlay" class="mobile-menu-overlay" onclick="closeSideMenu()" aria-hidden="true"></div>
-        <nav id="mobileSideMenu" class="mobile-side-menu" role="dialog" aria-modal="true" aria-label="Main Navigation" aria-hidden="true">
+        <nav id="mobileSideMenu" class="mobile-side-menu" role="dialog" aria-modal="true" aria-label="Main Navigation" aria-hidden="true" inert>
             <div class="side-menu-header">
                 <a href="${SiteConfig.url(SiteConfig.routes.home)}" class="brand" style="text-decoration:none; display:flex; align-items:center; gap:8px;">
                     <i class="fa-solid fa-mountain-sun brand-icon" style="color:var(--primary); font-size:1.25rem; margin:0;"></i>
@@ -248,8 +248,16 @@ function setSideMenuState(isOpen) {
     const hamburger = document.querySelector('.hamburger-btn');
     if (!menu || !overlay) return;
 
+    if (!isOpen && menu.contains(document.activeElement)) {
+        if (hamburger) hamburger.focus();
+        else if (document.activeElement && typeof document.activeElement.blur === 'function') document.activeElement.blur();
+    }
+
     menu.classList.toggle('open', isOpen);
     overlay.classList.toggle('show', isOpen);
+    menu.inert = !isOpen;
+    if (isOpen) menu.removeAttribute('inert');
+    else menu.setAttribute('inert', '');
     menu.setAttribute('aria-hidden', String(!isOpen));
     overlay.setAttribute('aria-hidden', String(!isOpen));
     if (hamburger) hamburger.setAttribute('aria-expanded', String(isOpen));
