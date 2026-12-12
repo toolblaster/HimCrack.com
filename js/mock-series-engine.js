@@ -324,6 +324,49 @@
             .modern-google-btn { background: var(--input-bg); color: var(--text-main); border: 1px solid var(--card-border); padding: 9px 14px; border-radius: 30px; font-size: 0.82rem; font-weight: 700; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 8px; font-family: 'Inter', sans-serif; width: 100%; transition: background 0.2s; }
             .modern-google-btn:hover { background: var(--card-border); }
             @media (max-width: 820px) { .test-list { grid-template-columns: 1fr; } }
+
+            /* SYLLABUS TAB STYLING */
+            .syllabus-hero-banner {
+                background: linear-gradient(135deg, rgba(37, 99, 235, 0.10), rgba(14, 165, 233, 0.08));
+                border: 1px solid rgba(37, 99, 235, 0.22);
+                border-radius: 14px;
+                padding: 14px 16px;
+                margin-bottom: 14px;
+                display: flex;
+                flex-wrap: wrap;
+                align-items: center;
+                justify-content: space-between;
+                gap: 12px;
+            }
+            .syllabus-hero-banner > div:first-child { flex: 1 1 340px; min-width: 0; }
+            [data-theme="dark"] .syllabus-hero-banner {
+                background: linear-gradient(135deg, rgba(37, 99, 235, 0.18), rgba(14, 165, 233, 0.12));
+                border-color: rgba(96, 165, 250, 0.28);
+            }
+            .syllabus-banner-title { font-size: 0.96rem; font-weight: 800; color: var(--text-main); margin: 0 0 3px 0; display: flex; align-items: center; gap: 8px; }
+            .syllabus-banner-title i { color: var(--primary); }
+            .syllabus-banner-sub { font-size: 0.76rem; color: var(--text-muted); margin: 0; font-weight: 500; line-height: 1.4; }
+            .syllabus-badge-row { display: flex; flex-wrap: nowrap; align-items: center; gap: 6px; flex-shrink: 0; }
+            .syllabus-meta-pill { font-size: clamp(0.6rem, 2.4vw, 0.68rem); font-weight: 700; padding: 4px 9px; border-radius: 999px; background: var(--card-bg); border: 1px solid var(--card-border); color: var(--text-main); white-space: nowrap; display: inline-flex; align-items: center; gap: 4px; }
+            .syllabus-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+            .syllabus-card { background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 14px; padding: 14px 16px; box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04); }
+            .syllabus-card.full-span { grid-column: 1 / -1; }
+            [data-theme="dark"] .syllabus-card { box-shadow: 0 2px 10px rgba(0, 0, 0, 0.22); }
+            .syllabus-card-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; padding-bottom: 8px; border-bottom: 1px solid var(--card-border); }
+            .syllabus-card-title { font-size: 0.9rem; font-weight: 800; color: var(--text-main); margin: 0; display: flex; align-items: center; gap: 8px; }
+            .syllabus-card-title i { color: var(--primary); font-size: 0.88rem; }
+            .syllabus-part-tag { font-size: 0.64rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.4px; padding: 3px 8px; border-radius: 999px; background: rgba(37, 99, 235, 0.10); color: var(--primary); white-space: nowrap; }
+            [data-theme="dark"] .syllabus-part-tag { background: rgba(96, 165, 250, 0.16); color: #93c5fd; }
+            .syllabus-subgrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+            .syllabus-subbox { background: rgba(248, 250, 252, 0.75); border: 1px solid var(--card-border); border-radius: 10px; padding: 11px 13px; }
+            [data-theme="dark"] .syllabus-subbox { background: rgba(15, 23, 42, 0.45); }
+            .syllabus-subhead { font-size: 0.82rem; font-weight: 800; color: var(--primary); margin: 0 0 6px 0; }
+            [data-theme="dark"] .syllabus-subhead { color: #93c5fd; }
+            .syllabus-minihead { font-size: 0.76rem; font-weight: 700; color: var(--text-main); margin: 8px 0 4px 0; }
+            .syllabus-list { margin: 0; padding-left: 17px; font-size: 0.77rem; line-height: 1.55; color: var(--text-main); }
+            .syllabus-list li { margin-bottom: 2px; }
+            .syllabus-list ul { margin: 2px 0 4px 0; padding-left: 16px; list-style-type: circle; }
+
             @media (max-width: 600px) {
                 .hero-glass-card, .oneliner-parts-strip, .section-glass-panel, .breadcrumb-list { backdrop-filter: none; -webkit-backdrop-filter: none; }
                 main { padding: 8px 12px 24px 12px; gap: 10px; }
@@ -348,6 +391,13 @@
                 #btn-mocks { order: 1; }
                 #btn-pyps { order: 2; }
                 #btn-shifts { order: 3; grid-column: 1 / -1; }
+                .toggle-container.has-syllabus #btn-shifts { order: 2; grid-column: auto; }
+                .toggle-container.has-syllabus #btn-pyps { order: 3; }
+                .toggle-container.has-syllabus #btn-syllabus { order: 4; }
+                .toggle-container.has-syllabus.no-shifts #btn-pyps { order: 2; }
+                .toggle-container.has-syllabus.no-shifts #btn-syllabus { order: 3; grid-column: 1 / -1; }
+                .syllabus-grid { grid-template-columns: 1fr !important; }
+                .syllabus-subgrid { grid-template-columns: 1fr !important; }
                 .test-card { flex-direction: column; align-items: flex-start; gap: 6px; padding: 10px 10px; }
                 .tc-left { width: 100%; align-items: flex-start; }
                 .tc-action-box { width: 100%; }
@@ -413,6 +463,8 @@
         const mocksHtml = config.mocks.map(m => buildTestCardHTML(examSlug, m, false)).join('');
         const shiftsHtml = hasShifts ? config.shifts.map(s => buildTestCardHTML(examSlug, s, true)).join('') : '';
         const pypsHtml = config.pyps.map(p => buildTestCardHTML(examSlug, p, true)).join('');
+        const syllabusSourceEl = document.getElementById('static-syllabus-source');
+        const hasSyllabus = Boolean(syllabusSourceEl);
         const allExamStripItems = [
             { slug: 'hp-patwari-mock', title: 'HP Patwari', comingSoon: false },
             { slug: 'hp-police-constable-mock', title: 'HP Police Constable', comingSoon: false },
@@ -507,7 +559,7 @@
                 <!-- MAIN TEST COLLECTION SECTION PANEL -->
                 <section class="section-glass-panel soft-glass">
                     <div class="section-header-box" style="justify-content: center;">
-                        <div class="toggle-container">
+                        <div class="toggle-container${hasSyllabus ? ' has-syllabus' : ''}${hasShifts ? '' : ' no-shifts'}">
                             <button id="btn-mocks" class="toggle-btn active" onclick="switchTab('mocks')">
                                 Mock Tests <span class="t-count">${config.mocks.length}</span>
                             </button>
@@ -518,6 +570,10 @@
                             <button id="btn-pyps" class="toggle-btn" onclick="switchTab('pyps')">
                                 Previous Papers <span class="t-count">${config.pyps.length}</span>
                             </button>
+                            ${hasSyllabus ? `
+                            <button id="btn-syllabus" class="toggle-btn" onclick="switchTab('syllabus')">
+                                <i class="fa-solid fa-book-open" style="font-size:0.72rem;"></i> Official Syllabus
+                            </button>` : ''}
                         </div>
                     </div>
 
@@ -536,6 +592,7 @@
                     <div id="tab-pyps" class="tab-content">
                         <div class="test-list">${pypsHtml}</div>
                     </div>
+                    ${hasSyllabus ? `<div id="tab-syllabus" class="tab-content"></div>` : ''}
                 </section>
 
             </main>
@@ -670,7 +727,7 @@
     };
 
     window.switchTab = function(tabId) {
-        ['mocks', 'shifts', 'pyps'].forEach(id => {
+        ['mocks', 'shifts', 'pyps', 'syllabus'].forEach(id => {
             const btn = document.getElementById('btn-' + id);
             const tab = document.getElementById('tab-' + id);
             if (btn) btn.classList.remove('active');
@@ -969,7 +1026,15 @@
             renderFooter('../..');
         }
 
+        const syllabusSourceEl = document.getElementById('static-syllabus-source');
         renderSeriesPage(examSlug, config);
+        if (syllabusSourceEl) {
+            const syllabusTab = document.getElementById('tab-syllabus');
+            if (syllabusTab) {
+                syllabusSourceEl.style.display = 'block';
+                syllabusTab.appendChild(syllabusSourceEl);
+            }
+        }
         const staticFaqWrap = document.querySelector('.static-faq-wrap');
         if (staticFaqWrap) staticFaqWrap.style.display = 'block';
 
