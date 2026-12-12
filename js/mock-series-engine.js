@@ -366,6 +366,8 @@
             .syllabus-list { margin: 0; padding-left: 17px; font-size: 0.77rem; line-height: 1.55; color: var(--text-main); }
             .syllabus-list li { margin-bottom: 2px; }
             .syllabus-list ul { margin: 2px 0 4px 0; padding-left: 16px; list-style-type: circle; }
+            .syllabus-list.two-col { columns: 2; column-gap: 24px; }
+            .syllabus-list.two-col li { break-inside: avoid; }
 
             @media (max-width: 600px) {
                 .hero-glass-card, .oneliner-parts-strip, .section-glass-panel, .breadcrumb-list { backdrop-filter: none; -webkit-backdrop-filter: none; }
@@ -398,10 +400,13 @@
                 .toggle-container.has-syllabus.no-shifts #btn-syllabus { order: 3; grid-column: 1 / -1; }
                 .syllabus-grid { grid-template-columns: 1fr !important; }
                 .syllabus-subgrid { grid-template-columns: 1fr !important; }
+                .syllabus-list.two-col { columns: 1 !important; }
                 .test-card { flex-direction: column; align-items: flex-start; gap: 6px; padding: 10px 10px; }
                 .tc-left { width: 100%; align-items: flex-start; }
-                .tc-action-box { width: 100%; }
-                .btn-action { width: 100%; padding: 7px; font-size: 0.74rem; justify-content: center; }
+                .tc-action-box { width: 100%; display: flex; align-items: center; gap: 6px; box-sizing: border-box; }
+                .tc-action-box .btn-action { flex: 1 1 auto; width: 100%; min-width: 0; padding: 7px 10px; font-size: 0.74rem; justify-content: center; box-sizing: border-box; }
+                .tc-action-box .btn-summary { flex: 7 1 0%; width: auto; }
+                .tc-action-box .btn-reattempt { flex: 3 1 0%; width: auto; padding: 7px 6px; }
                 .tc-icon { display: none; }
             }
         `;
@@ -641,14 +646,14 @@
                 <div class="modal-box soft-glass">
                     <button onclick="hideReattemptModal()" class="modal-close"><i class="fa-solid fa-xmark"></i></button>
                     <div class="modal-icon" style="color: var(--danger);"><i class="fa-solid fa-rotate-right"></i></div>
-                    <h2 class="modal-title">Re-attempt Mock Test?</h2>
-                    <p class="modal-desc">Your previous score for this test will be cleared and a fresh timed attempt will begin.</p>
+                    <h2 class="modal-title">Reset Mock Test?</h2>
+                    <p class="modal-desc">Your previous score and saved answers for this test will be cleared so you can attempt it fresh anytime.</p>
                     <div style="display: flex; gap: 10px; justify-content: center;">
                         <button onclick="hideReattemptModal()" class="btn-action" style="background: var(--input-bg); color: var(--text-main); border-color: var(--card-border); flex: 1;">
                             Cancel
                         </button>
                         <button id="confirmReattemptBtn" class="btn-action" style="background: var(--danger); color: #ffffff; flex: 1;">
-                            Start Fresh
+                            Reset Test
                         </button>
                     </div>
                 </div>
@@ -885,6 +890,8 @@
                         if (!scoresData[data.testId] || scoresData[data.testId].timestamp < data.timestamp) {
                             scoresData[data.testId] = data;
                             window.userMockDocs[data.testId] = docSnap.id;
+                        } else if (testId && !scoresData[testId] && card.getAttribute('data-attempted') === 'true') {
+                            resetCardToFreshState(card);
                         }
                     });
 
@@ -921,8 +928,8 @@
                                 <button onclick="checkAccessAndRedirect('${testUrl}&mode=summary', ${isPremium})" class="btn-action btn-summary" title="View Score Summary">
                                     Summary <i class="fa-solid fa-chart-pie"></i>
                                 </button>
-                                <button onclick="reAttemptTest('${testId}', '${testUrl}', ${isPremium})" class="btn-action btn-reattempt" title="Re-attempt Test">
-                                    <i class="fa-solid fa-rotate-right"></i>
+                                <button onclick="reAttemptTest('${testId}', '${testUrl}', ${isPremium})" class="btn-action btn-reattempt" title="Reset Test">
+                                    <i class="fa-solid fa-rotate-right"></i> Reset
                                 </button>
                             `;
                         }
@@ -948,6 +955,42 @@
                     setCardsSyncingState(false);
                 }
             });
+
+            function resetCardToFreshState(card) {
+                if (!card) return;
+                const testId = card.getAttribute('data-testid');
+                const isFreeCard = card.getAttribute('data-isfree') === 'true';
+                const testUrl = `../../mock-engine/index.html?exam=${encodeURIComponent(examSlug)}&testId=${encodeURIComponent(testId)}`;
+                card.removeAttribute('data-attempted');
+                card.classList.remove('is-syncing');
+
+                const badgeContainer = card.querySelector('.tc-badges');
+                if (badgeContainer) {
+                    const existingBadge = badgeContainer.querySelector('.score-badge-added');
+                    if (existingBadge) existingBadge.remove();
+                }
+
+                const tcIcon = card.querySelector('.tc-icon');
+                if (tcIcon) {
+                    tcIcon.style.color = isFreeCard ? 'var(--primary)' : 'var(--text-sec)';
+                    tcIcon.innerHTML = isFreeCard
+                        ? '<i class="fa-solid fa-file-signature"></i>'
+                        : '<i class="fa-solid fa-lock"></i>';
+                }
+
+                const actionBox = card.querySelector('.tc-action-box');
+                if (actionBox) {
+                    const hasPass = Boolean(window.HPGK_User && window.HPGK_User.isLoggedIn && isPassActive(window.HPGK_User.passes));
+                    if (isFreeCard) {
+                        actionBox.innerHTML = `<button onclick="handleTestClick('${testUrl}', false)" class="btn-action btn-free">Attempt Free <i class="fa-solid fa-arrow-right"></i></button>`;
+                    } else if (hasPass) {
+                        actionBox.innerHTML = `<button onclick="handleTestClick('${testUrl}', true)" class="btn-action btn-free">Start Test <i class="fa-solid fa-arrow-right"></i></button>`;
+                    } else {
+                        actionBox.innerHTML = `<button onclick="handleTestClick('${testUrl}', true)" class="btn-action btn-pro">Unlock <i class="fa-solid fa-lock"></i></button>`;
+                    }
+                }
+                if (window.HPGK_AutoUnlockPremiumUI) window.HPGK_AutoUnlockPremiumUI();
+            }
 
             window.reAttemptTest = function(testId, url, isPremium) {
                 const user = window.HPGK_User;
@@ -978,8 +1021,12 @@
                         await Promise.all(deletePromises);
 
                         localStorage.removeItem(`mock_history_${testId}`);
+                        const targetCard = document.querySelector(`.test-card[data-testid="${testId}"]`);
+                        resetCardToFreshState(targetCard);
                         window.hideReattemptModal();
-                        window.checkAccessAndRedirect(url, isPremium);
+                        if (window.HPGK_Layout && typeof window.HPGK_Layout.showToast === 'function') {
+                            window.HPGK_Layout.showToast("Test reset! You can attempt it fresh anytime.");
+                        }
                     } catch (error) {
                         console.error(error);
                         if (window.HPGK_Layout && typeof window.HPGK_Layout.showToast === 'function') {
@@ -987,7 +1034,7 @@
                         }
                     } finally {
                         confirmBtn.disabled = false;
-                        confirmBtn.innerHTML = 'Start Fresh';
+                        confirmBtn.innerHTML = 'Reset Test';
                     }
                 };
             };
