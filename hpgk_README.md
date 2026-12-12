@@ -1,10 +1,10 @@
-🏔️ HPGK Quiz Platform — Master Technical Documentation & Architecture Guide
+🏔️ HimCrack (himcrack.com) — Master Technical Documentation & Architecture Guide
 
-Welcome to the comprehensive technical documentation for the HPGK Quiz Platform (hpgk.toolblaster.com). This document serves as the single source of truth for both AI models and human developers to understand the system architecture, centralized rendering engines, UI design patterns, database schema, security models, freemium access guards, payment webhooks, and deployment workflows.
+Welcome to the comprehensive technical documentation for the HimCrack (https://himcrack.com — "One Mission, Crack it."). This document serves as the single source of truth for both AI models and human developers to understand the system architecture, centralized rendering engines, UI design patterns, database schema, security models, freemium access guards, payment webhooks, and deployment workflows.
 
 📌 1. Project Overview & Core Features
 
-The HPGK Quiz Platform is a high-performance, zero-framework EdTech web application tailored for Himachal Pradesh state competitive examinations (HPAS, HPPSC, Allied Services, HP Patwari, Police Constable, HRTC Conductor, etc.) as well as specialized agricultural exams (ICAR JRF, IBPS AFO, NABARD, ADO).
+HimCrack is a high-performance, zero-framework EdTech web application tailored for Himachal Pradesh state competitive examinations (HPAS, HPPSC, Allied Services, HP Patwari, Police Constable, HRTC Conductor, etc.) as well as specialized agricultural exams (ICAR JRF, IBPS AFO, NABARD, ADO).
 
 Key Platform Features
 
@@ -24,7 +24,7 @@ Centralized Zero-Flicker Page Engines:
 
 js/topic-page-engine.js synchronously injects shared styles, quiz toolbars, stats dashboards, mobile "Jump to MCQ Quiz" CTAs, help modals, and header/footer layouts in <head> to eliminate Flash of Unstyled Content (FOUC).
 
-js/mock-series-engine.js renders all exam mock series hubs (Patwari, Police Constable, HRTC Conductor) from a single central registry (SERIES_REGISTRY) with isolated pass sync shimmer states (syncMockSeriesCardsUI()).
+js/mock-series-engine.js renders all exam mock series hubs (Patwari, Police Constable, HRTC Conductor, plus HP Panchayat Secretary Coming Soon pill) from a single central registry (SERIES_REGISTRY) with isolated pass sync shimmer states (syncMockSeriesCardsUI()), 2+1 mobile toggle grids, min-height CLS prevention (#series-app { min-height: 760px; }), and static SEO FAQ reveal after render.
 
 Free-With-Login MCQ Model: Guests receive 30 free preview questions per topic (loginLimit: 30), while authenticated Google users unlock all 6,500+ topic-wise MCQs 100% free (freeWithLogin: true).
 
@@ -84,7 +84,7 @@ Serverless webhook running firebase-admin SDK for Razorpay verification.
 
 Hosting & CDN
 
-Custom Domain HTTPS (hpgk.toolblaster.com)
+Custom Domain HTTPS (https://himcrack.com)
 
 Edge-cached static asset delivery.
 
@@ -108,7 +108,7 @@ Edge-cached static asset delivery.
 ├── user/
 │   ├── admin.html                       # Super Admin Control Center, Token Vault & Audit Logs
 │   ├── dashboard.html                   # Student Analytics, XP Levels, Streak Rewards, Referrals & Pass Vault
-│   ├── upgrade.html                     # 2-Card Store (Free MCQ Access ₹0 vs. Mock Master Pass ₹89/mo)
+│   ├── upgrade.html                     # 2-Card Store (Free MCQ Access vs. Mock Master Pass)
 │   └── legal/                           # Platform Legal Documents
 │       ├── about.html                   # Platform Overview & Vision
 │       ├── privacy.html                 # Privacy Policy
@@ -137,11 +137,20 @@ Edge-cached static asset delivery.
 └── study-notes/                         # HP GK Revision Notes & Bilingual One-Liners (Glass Hero Style)
     ├── index.html                       # Study Notes Master Hub (6 Core Modules)
     ├── hp-govt-schemes.html             # HP Government Schemes Study Guide
-    ├── economic-survey/                 # HP Economic Survey Notes
-    ├── hp-agriculture-and-horticulture/ # HP Agriculture & Horticulture Study Notes
-    ├── hp-revenue-and-land-laws/        # HP Revenue & Land Laws Guide + Quiz
+    ├── economic-survey/                 # HP Economic Survey & Budget Notes
     │   ├── index.html
-    │   └── quiz/index.html
+    │   ├── hp-govt-budget.html          # HP Govt Budget Notes
+    │   ├── eco-one-liners-part-1..4.html# Economy One-Liners (4 Parts)
+    │   └── quiz/index.html              # Economic Survey Quiz
+    ├── hp-agriculture-and-horticulture/ # HP Agriculture & Horticulture Study Notes
+    │   ├── index.html
+    │   ├── hp-agri-one-liners-part-1..4.html # Agri One-Liners (4 Parts)
+    │   └── quiz/index.html              # HP Agriculture Quiz
+    ├── hp-revenue-and-land-laws/        # HP Revenue & Land Laws Guide + Tools
+    │   ├── index.html
+    │   ├── hp-land-section-118.html     # Section 118 Tenancy & Land Reforms Guide
+    │   ├── land-calculator.html         # HP Land Unit Converter & Portals
+    │   └── quiz/index.html              # Revenue & Land Laws Quiz
     ├── hpgk-one-liners/                 # 2,250+ Bilingual One-Liners (8 Flat Parts)
     │   ├── index.html                   # One-Liners Master Hub
     │   ├── hp-gk-one-liner-500-part-1.html
@@ -166,6 +175,7 @@ Edge-cached static asset delivery.
         ├── bilaspur.html                # Phase 3: 300 Facts
         ├── hamirpur.html                # Phase 3: 300 Facts
         └── una.html                     # Phase 3: 300 Facts
+
 
 
 ⚙️ 4. Core System Subsystem Architectures
@@ -214,7 +224,7 @@ Injects shared CSS in <head> to prevent FOUC, renders Mock & PYP tabs, displays 
 
 F. Dynamic Layout & Modal Manager (js/layout.js)
 
-Injects the global header (renderHeader()), compact footer (renderFooter()), slide-out navigation menu (with subtle, stationary hover states and without any deprecated Leaderboard links), light/dark theme toggle, Back-to-Top button, Google Login Modal, and non-blocking floating toast notifications (HPGK_Layout.showToast()).
+Injects the global header (renderHeader(), #site-header { min-height: 64px; }), compact footer (renderFooter()), slide-out navigation menu (inert attribute when closed + focus restoration in setSideMenuState(isOpen) for Lighthouse accessibility, stationary hover states, zero Leaderboard links), light/dark theme toggle, Back-to-Top button, Google Login Modal, and non-blocking floating toast notifications (HPGK_Layout.showToast()).
 
 🔐 5. Access Configuration (window.TOPIC_META & window.PAGE_ACCESS)
 
@@ -233,6 +243,7 @@ window.TOPIC_META = {
 };
 
 
+
 topic-page-engine.js automatically populates window.PAGE_ACCESS for MCQ pages:
 
 window.PAGE_ACCESS = {
@@ -240,6 +251,7 @@ window.PAGE_ACCESS = {
     loginLimit: 30,                 // Free preview questions for anonymous guests
     freeWithLogin: true             // All topic MCQs unlocked free after Google sign-in
 };
+
 
 
 💳 6. Payment Integration & Cloud Run Webhook Flow
@@ -266,13 +278,14 @@ window.PAGE_ACCESS = {
 [Frontend onSnapshot Listener Unlocks All Mocks & PYPs]
 
 
+
 Frontend Razorpay Checkout Configuration (user/upgrade.html):
 
 var options = {
     "key": "rzp_live_YOUR_KEY_HERE",
     "amount": 8900, // ₹89 in paise
     "currency": "INR",
-    "name": "HPGK Quiz Platform",
+    "name": "HimCrack",
     "description": "Unlock Mock Master Pass (All Inclusive)",
     "handler": function (response) {
         document.getElementById('payment-processing-overlay').style.display = 'flex';
@@ -283,6 +296,7 @@ var options = {
         "planId": "mock_master_pass"
     }
 };
+
 
 
 Google Cloud Run Webhook Handler (Node.js 22):
@@ -339,6 +353,7 @@ exports.razorpayWebhook = functions.https.onRequest(async (req, res) => {
 });
 
 
+
 🗄️ 7. Firebase Firestore & Security Rules Schema
 
 All application documents live under the /artifacts/hpgk-quiz/ namespace and are protected by FirestoreDatabase.rules:
@@ -364,6 +379,7 @@ artifacts/
     │           └── {referredUid}        # Verified friend referrals (+20 XP per referral)
     └── admin_logs/
         └── {logId}                      # Immutable admin action log (adminEmail, actionType, targetUid, details)
+
 
 
 Note on Leaderboard Removal: The standalone public leaderboard.html page and leaderboard navigation links have been permanently retired to streamline the student workspace around personal XP milestones, streaks, and Mock Master rewards.
@@ -418,4 +434,140 @@ Add the exam configuration (or new mock/PYP item) inside SERIES_REGISTRY in js/m
 
 Create hp-exam-full-mock-test/{exam_slug}/index.html with <div id="series-app" data-series="{exam_slug}"></div> and <script src="../../js/mock-series-engine.js"></script> in <head>.
 
-Maintained by ToolBlaster Dev Team.
+🌐 10. Complete Live URL Directory (https://himcrack.com)
+
+Core Platform & User Workspace
+
+Home: https://himcrack.com/
+
+Mock Test Hub: https://himcrack.com/hp-exam-full-mock-test/
+
+HP Patwari Mock Series: https://himcrack.com/hp-exam-full-mock-test/hp-patwari-mock/
+
+HP Police Constable Mock Series: https://himcrack.com/hp-exam-full-mock-test/hp-police-constable-mock/
+
+HRTC Conductor Mock Series: https://himcrack.com/hp-exam-full-mock-test/hp-hrtc-conductor-mock/
+
+Student Dashboard: https://himcrack.com/user/dashboard.html
+
+About Us: https://himcrack.com/user/legal/about.html
+
+Privacy Policy: https://himcrack.com/user/legal/privacy.html
+
+Terms & Conditions: https://himcrack.com/user/legal/terms.html
+
+Himachal Pradesh GK & Subject Quizzes
+
+HP GK Master Hub: https://himcrack.com/himachal-pradesh-gk/
+
+Art & Culture: https://himcrack.com/himachal-pradesh-gk/art-culture/
+
+Districts: https://himcrack.com/himachal-pradesh-gk/district/
+
+Economy: https://himcrack.com/himachal-pradesh-gk/economy/
+
+Environment: https://himcrack.com/himachal-pradesh-gk/environment/
+
+Famous People: https://himcrack.com/himachal-pradesh-gk/famous-people/
+
+Geography: https://himcrack.com/himachal-pradesh-gk/geography/
+
+History: https://himcrack.com/himachal-pradesh-gk/history/
+
+Polity: https://himcrack.com/himachal-pradesh-gk/polity/
+
+Rivers: https://himcrack.com/himachal-pradesh-gk/rivers/
+
+Tourism: https://himcrack.com/himachal-pradesh-gk/tourism/
+
+General Agriculture Quiz: https://himcrack.com/subject-quiz/general-agriculture/
+
+Study Notes, Economic Survey, Agriculture & Revenue Laws
+
+Study Notes Master Hub: https://himcrack.com/study-notes/
+
+HP Govt Schemes: https://himcrack.com/study-notes/hp-govt-schemes.html
+
+Economic Survey Hub: https://himcrack.com/study-notes/economic-survey/
+
+HP Govt Budget: https://himcrack.com/study-notes/economic-survey/hp-govt-budget.html
+
+Eco One-Liners Part 1: https://himcrack.com/study-notes/economic-survey/eco-one-liners-part-1.html
+
+Eco One-Liners Part 2: https://himcrack.com/study-notes/economic-survey/eco-one-liners-part-2.html
+
+Eco One-Liners Part 3: https://himcrack.com/study-notes/economic-survey/eco-one-liners-part-3.html
+
+Eco One-Liners Part 4: https://himcrack.com/study-notes/economic-survey/eco-one-liners-part-4.html
+
+Economic Survey Quiz: https://himcrack.com/study-notes/economic-survey/quiz/
+
+HP Agriculture & Horticulture Hub: https://himcrack.com/study-notes/hp-agriculture-and-horticulture/
+
+HP Agri One-Liners Part 1: https://himcrack.com/study-notes/hp-agriculture-and-horticulture/hp-agri-one-liners-part-1.html
+
+HP Agri One-Liners Part 2: https://himcrack.com/study-notes/hp-agriculture-and-horticulture/hp-agri-one-liners-part-2.html
+
+HP Agri One-Liners Part 3: https://himcrack.com/study-notes/hp-agriculture-and-horticulture/hp-agri-one-liners-part-3.html
+
+HP Agri One-Liners Part 4: https://himcrack.com/study-notes/hp-agriculture-and-horticulture/hp-agri-one-liners-part-4.html
+
+HP Agriculture Quiz: https://himcrack.com/study-notes/hp-agriculture-and-horticulture/quiz/
+
+HP Revenue & Land Laws Hub: https://himcrack.com/study-notes/hp-revenue-and-land-laws/
+
+HP Land Section 118: https://himcrack.com/study-notes/hp-revenue-and-land-laws/hp-land-section-118.html
+
+HP Land Calculator: https://himcrack.com/study-notes/hp-revenue-and-land-laws/land-calculator.html
+
+HP Revenue Quiz: https://himcrack.com/study-notes/hp-revenue-and-land-laws/quiz/
+
+General HP GK One-Liners (8 Parts)
+
+HP GK One-Liners Hub: https://himcrack.com/study-notes/hpgk-one-liners/
+
+Part 1 (500 Facts): https://himcrack.com/study-notes/hpgk-one-liners/hp-gk-one-liner-500-part-1.html
+
+Part 2 (250 Facts): https://himcrack.com/study-notes/hpgk-one-liners/hp-gk-one-liner-250-part-2.html
+
+Part 3 (250 Facts): https://himcrack.com/study-notes/hpgk-one-liners/hp-gk-one-liner-250-part-3.html
+
+Part 4 (250 Facts): https://himcrack.com/study-notes/hpgk-one-liners/hp-gk-one-liner-250-part-4.html
+
+Part 5 (250 Facts): https://himcrack.com/study-notes/hpgk-one-liners/hp-gk-one-liner-250-part-5.html
+
+Part 6 (250 Facts): https://himcrack.com/study-notes/hpgk-one-liners/hp-gk-one-liner-250-part-6.html
+
+Part 7 (250 Facts): https://himcrack.com/study-notes/hpgk-one-liners/hp-gk-one-liner-250-part-7.html
+
+Part 8 (250 Facts): https://himcrack.com/study-notes/hpgk-one-liners/hp-gk-one-liner-250-part-8.html
+
+HP District Mastery (12 Districts)
+
+District Mastery Hub: https://himcrack.com/study-notes/hp-district-mastery/
+
+Kangra: https://himcrack.com/study-notes/hp-district-mastery/kangra.html
+
+Mandi: https://himcrack.com/study-notes/hp-district-mastery/mandi.html
+
+Shimla: https://himcrack.com/study-notes/hp-district-mastery/shimla.html
+
+Kullu: https://himcrack.com/study-notes/hp-district-mastery/kullu.html
+
+Chamba: https://himcrack.com/study-notes/hp-district-mastery/chamba.html
+
+Sirmaur: https://himcrack.com/study-notes/hp-district-mastery/sirmaur.html
+
+Kinnaur: https://himcrack.com/study-notes/hp-district-mastery/kinnaur.html
+
+Lahaul & Spiti: https://himcrack.com/study-notes/hp-district-mastery/lahaul-spiti.html
+
+Solan: https://himcrack.com/study-notes/hp-district-mastery/solan.html
+
+Bilaspur: https://himcrack.com/study-notes/hp-district-mastery/bilaspur.html
+
+Hamirpur: https://himcrack.com/study-notes/hp-district-mastery/hamirpur.html
+
+Una: https://himcrack.com/study-notes/hp-district-mastery/una.html
+
+Maintained by HimCrack Dev Team.
