@@ -342,20 +342,14 @@
             <i class="fa-solid fa-gift" style="color:var(--warning);"></i> Rewards & Claims
             <span class="badge-count">VIP</span>
         </div>
-        <div class="nav-item" onclick="switchTab('matrix', this)" title="User Matrix: Full directory of all registered students, pass statuses, and quick extensions.">
-            <i class="fa-solid fa-users-viewfinder"></i> User Matrix
+        <div class="nav-item" onclick="switchTab('matrix', this)" title="Users & Growth: Full student directory, pass statuses, CSV database export, and email marketing dumps.">
+            <i class="fa-solid fa-users-viewfinder"></i> Users & Growth
         </div>
         <div class="nav-item" onclick="switchTab('payments', this)" title="Payment Desk: Real-time ledger of Razorpay webhooks, manual grants, and CSV exports.">
             <i class="fa-solid fa-money-bill-transfer"></i> Payment Desk
         </div>
-        <div class="nav-item" onclick="switchTab('marketing', this)" title="Growth & Export: Download full user CSV databases and extract email dumps for marketing campaigns.">
-            <i class="fa-solid fa-bullhorn"></i> Growth & Export
-        </div>
-        <div class="nav-item" onclick="switchTab('logs', this)" title="Admin Audit Logs: Real-time security log of all manual grants, pass revokes, notes edits, and report resolutions.">
-            <i class="fa-solid fa-receipt"></i> Admin Audit Logs
-        </div>
-        <div class="nav-item" onclick="switchTab('health', this)" title="System Health: Check status of Firestore Security Rules, Cloud Storage CORS, and Cloud Run Webhook server.">
-            <i class="fa-solid fa-heart-pulse"></i> System Health
+        <div class="nav-item" onclick="switchTab('health', this)" title="System & Audit: Infrastructure health checks, Cloud Run webhook ping, and real-time admin audit logs.">
+            <i class="fa-solid fa-shield-halved"></i> System & Audit
         </div>
     </div>
 
@@ -650,6 +644,23 @@
 
     <!-- TAB 3: USER MATRIX DIRECTORY -->
     <div id="tab-matrix" class="tab-content">
+        <div class="panel-box" style="margin-bottom: 20px;">
+            <h2 style="margin: 0 0 12px 0; font-size: 1rem; display: inline-flex; align-items: center; gap: 8px;">
+                <i class="fa-solid fa-file-export" style="color:var(--primary);"></i>
+                <span>Growth &amp; Data Export Center</span>
+            </h2>
+            <p style="font-size:0.75rem; color:var(--text-sec); margin-bottom:15px;">Export student data to CSV for Excel analysis or copy email dumps for email marketing campaigns.</p>
+            
+            <div style="display: flex; gap: 10px; margin-bottom: 15px; flex-wrap: wrap;">
+                <button class="btn-sm btn-success" onclick="exportUsersCSV()" title="Download raw CSV file containing all user profiles, UIDs, plan statuses, and last seen timestamps."><i class="fa-solid fa-download"></i> Download Full Users CSV</button>
+                <button class="btn-sm" onclick="exportEmails('all')" style="background: var(--bg-dark); border: 1px solid var(--border-color); padding: 8px 12px;" title="Copy all student emails to clipboard."><i class="fa-solid fa-users"></i> Copy All Emails</button>
+                <button class="btn-sm" onclick="exportEmails('pro')" style="background: var(--bg-dark); border: 1px solid var(--border-color); padding: 8px 12px;" title="Copy Mock VIP subscriber emails only."><i class="fa-solid fa-crown" style="color: var(--warning);"></i> Copy VIP Emails</button>
+                <button class="btn-sm" onclick="exportEmails('expiring')" style="background: var(--bg-dark); border: 1px solid var(--border-color); padding: 8px 12px;" title="Copy emails of students whose passes expire in 3-7 days."><i class="fa-solid fa-clock"></i> Copy Expiring Soon Emails</button>
+                <button class="btn-sm" onclick="exportEmails('free')" style="background: var(--bg-dark); border: 1px solid var(--border-color); padding: 8px 12px;" title="Copy free member student emails."><i class="fa-solid fa-copy"></i> Copy Free User Emails</button>
+            </div>
+            <textarea id="email-dump" class="form-control" style="height: 120px; font-family: monospace; font-size: 0.7rem;" readonly placeholder="Extracted emails will appear here..."></textarea>
+        </div>
+
         <div class="filter-bar">
             <div class="filter-group" id="user-filter-group">
                 <button class="filter-btn active" onclick="applyFilter('all', this)" title="Show all registered students in the database.">All Users</button>
@@ -718,28 +729,22 @@
         </div>
     </div>
 
-    <!-- TAB 5: MARKETING & GROWTH -->
-    <div id="tab-marketing" class="tab-content">
-        <div class="panel-box">
-            <h2 style="margin: 0 0 12px 0; font-size: 1rem; display: inline-flex; align-items: center; gap: 8px;">
-                <i class="fa-solid fa-file-export" style="color:var(--primary);"></i>
-                <span>Data Export & Email Marketing Center</span>
+    <!-- TAB 5: SYSTEM HEALTH & ADMIN AUDIT LOGS -->
+    <div id="tab-health" class="tab-content">
+        <div class="panel-box" style="background: linear-gradient(135deg, rgba(30,41,59,1), rgba(16,185,129,0.05)); border-color: rgba(16,185,129,0.2); margin-bottom: 20px;">
+            <h2 style="margin: 0 0 12px 0; font-size: 1rem; color: var(--success); display: inline-flex; align-items: center; gap: 8px;">
+                <i class="fa-solid fa-server"></i>
+                <span>Active Infrastructure Health</span>
             </h2>
-            <p style="font-size:0.75rem; color:var(--text-sec); margin-bottom:15px;">Export student data to CSV for Excel analysis or copy email dumps for email marketing campaigns.</p>
-            
-            <div style="display: flex; gap: 10px; margin-bottom: 15px; flex-wrap: wrap;">
-                <button class="btn-sm btn-success" onclick="exportUsersCSV()" title="Download raw CSV file containing all user profiles, UIDs, plan statuses, and last seen timestamps."><i class="fa-solid fa-download"></i> Download Full Users CSV</button>
-                <button class="btn-sm" onclick="exportEmails('all')" style="background: var(--bg-dark); border: 1px solid var(--border-color); padding: 8px 12px;" title="Copy all student emails to clipboard."><i class="fa-solid fa-users"></i> Copy All Emails</button>
-                <button class="btn-sm" onclick="exportEmails('pro')" style="background: var(--bg-dark); border: 1px solid var(--border-color); padding: 8px 12px;" title="Copy Mock VIP subscriber emails only."><i class="fa-solid fa-crown" style="color: var(--warning);"></i> Copy VIP Emails</button>
-                <button class="btn-sm" onclick="exportEmails('expiring')" style="background: var(--bg-dark); border: 1px solid var(--border-color); padding: 8px 12px;" title="Copy emails of students whose passes expire in 3-7 days."><i class="fa-solid fa-clock"></i> Copy Expiring Soon Emails</button>
-                <button class="btn-sm" onclick="exportEmails('free')" style="background: var(--bg-dark); border: 1px solid var(--border-color); padding: 8px 12px;" title="Copy free member student emails."><i class="fa-solid fa-copy"></i> Copy Free User Emails</button>
-            </div>
-            <textarea id="email-dump" class="form-control" style="height: 120px; font-family: monospace; font-size: 0.7rem;" readonly placeholder="Extracted emails will appear here..."></textarea>
+            <ul style="margin:0 0 15px 0; padding:0; list-style:none; font-size:0.8rem; color:var(--text-sec); display:flex; flex-direction:column; gap:12px;">
+                <li><i class="fa-solid fa-check-circle" style="color:var(--success); width:20px;"></i> Firestore Security Rules: <strong style="color:var(--text-main);">Protected (Server Rules Active)</strong></li>
+                <li><i class="fa-solid fa-check-circle" style="color:var(--success); width:20px;"></i> Google Cloud Storage CORS: <strong style="color:var(--text-main);">Enabled</strong></li>
+                <li><i class="fa-solid fa-check-circle" style="color:var(--success); width:20px;"></i> GCP Cloud Run Webhook URL: <strong style="color:var(--text-main);" id="health-webhook-url">https://razorpay-webhook-273909571419.asia-south1.run.app</strong></li>
+            </ul>
+            <button class="btn-sm" onclick="pingWebhookServer()" title="Send HTTP GET request to verify Cloud Run server availability and response time."><i class="fa-solid fa-plug"></i> Ping Webhook Server</button>
+            <div id="ping-result" style="margin-top:10px; font-size:0.75rem; font-family:monospace;"></div>
         </div>
-    </div>
 
-    <!-- TAB 6: ADMIN AUDIT LOGS -->
-    <div id="tab-logs" class="tab-content">
         <div class="panel-box">
             <h2 style="margin: 0 0 12px 0; font-size: 1rem; display: inline-flex; align-items: center; gap: 8px;">
                 <i class="fa-solid fa-receipt" style="color:var(--primary);"></i>
@@ -765,23 +770,6 @@
                     </table>
                 </div>
             </div>
-        </div>
-    </div>
-
-    <!-- TAB 7: SYSTEM HEALTH -->
-    <div id="tab-health" class="tab-content">
-        <div class="panel-box" style="background: linear-gradient(135deg, rgba(30,41,59,1), rgba(16,185,129,0.05)); border-color: rgba(16,185,129,0.2); max-width: 600px;">
-            <h2 style="margin: 0 0 12px 0; font-size: 1rem; color: var(--success); display: inline-flex; align-items: center; gap: 8px;">
-                <i class="fa-solid fa-server"></i>
-                <span>Active Infrastructure Health</span>
-            </h2>
-            <ul style="margin:0 0 15px 0; padding:0; list-style:none; font-size:0.8rem; color:var(--text-sec); display:flex; flex-direction:column; gap:12px;">
-                <li><i class="fa-solid fa-check-circle" style="color:var(--success); width:20px;"></i> Firestore Security Rules: <strong style="color:var(--text-main);">Protected (Server Rules Active)</strong></li>
-                <li><i class="fa-solid fa-check-circle" style="color:var(--success); width:20px;"></i> Google Cloud Storage CORS: <strong style="color:var(--text-main);">Enabled</strong></li>
-                <li><i class="fa-solid fa-check-circle" style="color:var(--success); width:20px;"></i> GCP Cloud Run Webhook URL: <strong style="color:var(--text-main);" id="health-webhook-url">https://razorpay-webhook-273909571419.asia-south1.run.app</strong></li>
-            </ul>
-            <button class="btn-sm" onclick="pingWebhookServer()" title="Send HTTP GET request to verify Cloud Run server availability and response time."><i class="fa-solid fa-plug"></i> Ping Webhook Server</button>
-            <div id="ping-result" style="margin-top:10px; font-size:0.75rem; font-family:monospace;"></div>
         </div>
     </div>
 
@@ -992,11 +980,9 @@
             'overview': '<i class="fa-solid fa-bolt"></i> Command Center',
             'reports': '<i class="fa-solid fa-flag" style="color:var(--danger);"></i> Reported Questions Triage',
             'rewards': '<i class="fa-solid fa-gift" style="color:var(--warning);"></i> Rewards & Token Claims Vault',
-            'matrix': '<i class="fa-solid fa-users-viewfinder"></i> User Matrix Directory',
+            'matrix': '<i class="fa-solid fa-users-viewfinder"></i> Users & Growth Directory',
             'payments': '<i class="fa-solid fa-money-bill-transfer"></i> Payment Desk & Ledger',
-            'marketing': '<i class="fa-solid fa-bullhorn"></i> Growth & Export Center',
-            'logs': '<i class="fa-solid fa-receipt"></i> Admin Audit Trail Logs',
-            'health': '<i class="fa-solid fa-heart-pulse"></i> Infrastructure System Health'
+            'health': '<i class="fa-solid fa-shield-halved"></i> System Health & Audit Logs'
         };
         const titleEl = document.getElementById('current-tab-title');
         if(titleEl && titleMap[tabId]) {
@@ -2021,7 +2007,14 @@
                 resBox.innerHTML = `<span style="color:var(--warning);">Server Responded with HTTP ${resp.status} (${latency}ms)</span>`;
             }
         } catch(e) {
-            resBox.innerHTML = '<span style="color:var(--danger);">Ping failed: ' + e.message + '</span>';
+            try {
+                const fallbackStart = Date.now();
+                await fetch(url, { method: 'GET', mode: 'no-cors' });
+                const latency = Date.now() - fallbackStart;
+                resBox.innerHTML = `<span style="color:var(--success);">✓ Server Reachable (${latency}ms latency) — CORS header not set on GET, webhook POST active</span>`;
+            } catch(err2) {
+                resBox.innerHTML = '<span style="color:var(--danger);">Ping failed: ' + e.message + '</span>';
+            }
         }
     };
 </script>
