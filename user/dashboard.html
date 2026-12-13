@@ -20,55 +20,66 @@
 
     <style>
         :root {
-            --site-width: 1100px;
+            --site-width: 1120px;
             --bg-gradient:
-                radial-gradient(ellipse 80% 45% at 50% -10%, rgba(37, 99, 235, 0.14), transparent 70%),
-                linear-gradient(135deg, #f8fafc 0%, #eff6ff 50%, #f5f3ff 100%);
-            --card-bg: rgba(255, 255, 255, 0.96);
-            --card-bg-soft: rgba(255, 255, 255, 0.8);
-            --card-border: rgba(15, 23, 42, 0.09);
-            --card-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.9);
-            --glass-shadow: 0 2px 6px rgba(15, 23, 42, 0.04), 0 10px 26px -6px rgba(15, 23, 42, 0.07);
-            --input-bg: rgba(241, 245, 249, 0.88);
+                radial-gradient(ellipse 80% 45% at 50% -10%, rgba(37, 99, 235, 0.12), transparent 70%),
+                linear-gradient(180deg, #f8fafc 0%, #f1f5f9 100%);
+            --card-bg: #ffffff;
+            --card-soft: #f1f5f9;
+            --inner-muted-bg: #f1f5f9;
+            --inner-muted-border: rgba(15, 23, 42, 0.11);
+            --card-border: #e2e8f0;
+            --card-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+            --input-bg: #f1f5f9;
             --primary: #2563eb;
             --primary-hover: #1d4ed8;
-            --primary-light: rgba(37, 99, 235, 0.09);
-            --primary-dark: #1e3a8a;
-            --accent: #ea580c;
+            --primary-light: rgba(37, 99, 235, 0.08);
             --text-main: #0f172a;
             --text-body: #1e293b;
-            --text-sec: #475569;
-            --success: #15803d;
-            --warning: #b45309;
-            --danger: #b91c1c;
+            --text-sec: #64748b;
+            --success: #16a34a;
+            --success-soft: rgba(22, 163, 74, 0.1);
+            --warning: #d97706;
+            --warning-soft: rgba(217, 119, 6, 0.1);
+            --danger: #dc2626;
+            --danger-soft: rgba(220, 38, 38, 0.09);
             --gold: #b45309;
-            --radius-sm: 8px;
-            --radius-md: 10px;
-            --radius-lg: 14px;
-            --radius-xl: 18px;
+            --radius-md: 12px;
+            --radius-lg: 16px;
+            --radius-xl: 20px;
         }
 
         [data-theme="dark"] {
             --bg-gradient:
-                radial-gradient(ellipse 80% 45% at 50% -10%, rgba(59, 130, 246, 0.2), transparent 70%),
-                linear-gradient(135deg, #090d1a 0%, #0f172a 50%, #111827 100%);
-            --card-bg: rgba(30, 41, 59, 0.88);
-            --card-bg-soft: rgba(30, 41, 59, 0.62);
-            --card-border: rgba(255, 255, 255, 0.1);
-            --card-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.06);
-            --glass-shadow: 0 4px 12px rgba(0, 0, 0, 0.28), 0 12px 28px -8px rgba(0, 0, 0, 0.45);
-            --input-bg: rgba(15, 23, 42, 0.6);
+                radial-gradient(ellipse 80% 45% at 50% -10%, rgba(59, 130, 246, 0.18), transparent 70%),
+                linear-gradient(180deg, #090d1a 0%, #0f172a 100%);
+            --card-bg: #1e293b;
+            --card-soft: #0f172a;
+            --inner-muted-bg: rgba(15, 23, 42, 0.72);
+            --inner-muted-border: rgba(148, 163, 184, 0.2);
+            --card-border: #334155;
+            --card-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+            --input-bg: #0f172a;
             --primary: #60a5fa;
             --primary-hover: #93c5fd;
             --primary-light: rgba(96, 165, 250, 0.14);
-            --primary-dark: #bfdbfe;
             --text-main: #f8fafc;
             --text-body: #e2e8f0;
             --text-sec: #94a3b8;
             --success: #4ade80;
+            --success-soft: rgba(74, 222, 128, 0.12);
             --warning: #fbbf24;
-            --danger: #fca5a5;
+            --warning-soft: rgba(251, 191, 36, 0.12);
+            --danger: #f87171;
+            --danger-soft: rgba(248, 113, 113, 0.12);
             --gold: #fbbf24;
+        }
+
+        *, *::before, *::after { box-sizing: border-box; }
+
+        html, body {
+            max-width: 100%;
+            overflow-x: hidden;
         }
 
         body {
@@ -79,8 +90,8 @@
             min-height: 100vh;
             display: flex;
             flex-direction: column;
-            line-height: 1.4;
-            overflow-x: hidden;
+            line-height: 1.45;
+            -webkit-font-smoothing: antialiased;
         }
 
         #site-header { min-height: 64px; }
@@ -88,16 +99,41 @@
         main {
             flex: 1;
             width: 100%;
-            padding: 10px 15px 32px 15px;
-            box-sizing: border-box;
             max-width: var(--site-width);
             margin: 0 auto;
+            padding: 4px 15px 32px 15px;
             display: flex;
             flex-direction: column;
-            gap: 14px;
+            gap: 8px;
         }
 
-        /* Breadcrumb Top Meta Bar */
+        /* Modern Skeleton Shimmer (Zero Flicker) */
+        @keyframes dashShimmer {
+            0% { background-position: 200% 0; }
+            100% { background-position: -200% 0; }
+        }
+        .skel-block {
+            background: linear-gradient(90deg, rgba(148, 163, 184, 0.14) 25%, rgba(148, 163, 184, 0.28) 50%, rgba(148, 163, 184, 0.14) 75%);
+            background-size: 200% 100%;
+            animation: dashShimmer 1.35s infinite linear;
+            border-radius: 8px;
+        }
+        [data-theme="dark"] .skel-block {
+            background: linear-gradient(90deg, rgba(51, 65, 85, 0.45) 25%, rgba(71, 85, 105, 0.75) 50%, rgba(51, 65, 85, 0.45) 75%);
+            background-size: 200% 100%;
+        }
+        .is-loading-val {
+            color: transparent !important;
+            background: linear-gradient(90deg, rgba(148, 163, 184, 0.18) 25%, rgba(148, 163, 184, 0.34) 50%, rgba(148, 163, 184, 0.18) 75%);
+            background-size: 200% 100%;
+            animation: dashShimmer 1.35s infinite linear;
+            border-radius: 6px;
+            min-width: 46px;
+            display: inline-block;
+            user-select: none;
+        }
+
+        /* Top Meta & Breadcrumb Bar (Matches Site Standard) */
         .top-meta-bar {
             display: flex;
             justify-content: space-between;
@@ -106,291 +142,751 @@
             margin: 0 auto;
             flex-wrap: nowrap;
             gap: 8px;
-            box-sizing: border-box;
             height: 22px;
         }
-        .breadcrumb-nav { margin: 0; flex-shrink: 1; display: flex; align-items: center; height: 22px; overflow-x: auto; scrollbar-width: none; }
+        .breadcrumb-nav {
+            margin: 0;
+            flex-shrink: 1;
+            display: flex;
+            align-items: center;
+            height: 22px;
+            overflow-x: auto;
+            scrollbar-width: none;
+        }
         .breadcrumb-nav::-webkit-scrollbar { display: none; }
         .breadcrumb-list {
-            list-style: none; padding: 0 10px; margin: 0; display: flex; flex-wrap: nowrap;
-            align-items: center; gap: 4px; background: var(--card-bg-soft); border-radius: 999px;
-            border: 1px solid var(--card-border); box-shadow: 0 1px 2px rgba(0,0,0,0.04);
-            height: 22px; box-sizing: border-box;
+            list-style: none;
+            padding: 0 10px;
+            margin: 0;
+            display: flex;
+            flex-wrap: nowrap;
+            align-items: center;
+            gap: 4px;
+            background: rgba(255, 255, 255, 0.55);
+            border-radius: 999px;
+            border: 1px solid var(--card-border);
+            box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+            height: 22px;
         }
-        .breadcrumb-item { font-size: 0.62rem; font-weight: 600; color: var(--text-sec); display: flex; align-items: center; white-space: nowrap; height: 100%; line-height: 1; }
-        .breadcrumb-item a { color: var(--text-sec); text-decoration: none; transition: color 0.2s; display: flex; align-items: center; gap: 4px; }
+        [data-theme="dark"] .breadcrumb-list {
+            background: rgba(30, 41, 59, 0.65);
+        }
+        .breadcrumb-item {
+            font-size: 0.62rem;
+            font-weight: 600;
+            color: var(--text-sec);
+            display: flex;
+            align-items: center;
+            white-space: nowrap;
+            height: 100%;
+            line-height: 1;
+        }
+        .breadcrumb-item a { color: var(--text-sec); text-decoration: none; display: flex; align-items: center; gap: 4px; transition: color 0.2s; }
         .breadcrumb-item a:hover { color: var(--primary); }
         .breadcrumb-item.active { color: var(--primary); pointer-events: none; font-weight: 700; }
         .breadcrumb-separator { font-size: 0.52rem; color: var(--text-sec); opacity: 0.6; margin: 0 2px; }
 
         .quick-practice-pill {
-            display: inline-flex; align-items: center; gap: 5px; height: 22px;
-            background: var(--primary-light); color: var(--primary); border: 1px solid rgba(37, 99, 235, 0.22);
-            padding: 0 10px; border-radius: 999px; font-size: 0.62rem; font-weight: 700;
-            text-decoration: none; transition: all 0.2s ease; white-space: nowrap;
-        }
-        .quick-practice-pill:hover { background: var(--primary); color: #ffffff; }
-
-        /* Clean Card Surface (No heavy backdrop blur for instant zero-lag scroll) */
-        .glass-panel {
-            background: var(--card-bg);
-            border: 1px solid var(--card-border);
-            border-radius: var(--radius-xl);
-            padding: 16px;
-            box-shadow: var(--card-highlight), var(--glass-shadow);
-            position: relative;
-        }
-
-        #logged-in-state { display: none; flex-direction: column; gap: 14px; }
-
-        .dashboard-section { display: flex; flex-direction: column; gap: 8px; }
-        .section-label-header {
-            font-size: 0.72rem; font-weight: 800; color: var(--text-sec);
-            text-transform: uppercase; letter-spacing: 0.6px;
-            display: flex; align-items: center; gap: 6px; margin-left: 2px;
-        }
-
-        /* Top Profile & Membership Split */
-        .top-dashboard-grid { display: grid; grid-template-columns: 4fr 6fr; gap: 12px; }
-        .compact-top-card { padding: 14px 16px; margin-bottom: 0; display: flex; }
-
-        .profile-panel { flex-direction: column; justify-content: center; gap: 10px; }
-        .profile-main-row { display: flex; align-items: center; gap: 12px; width: 100%; }
-        .avatar-wrapper { position: relative; flex-shrink: 0; }
-        .avatar { width: 50px; height: 50px; border-radius: 14px; object-fit: cover; border: 1.5px solid var(--card-border); background: #ffffff; box-shadow: 0 3px 10px rgba(0,0,0,0.08); }
-        .status-dot { position: absolute; bottom: -2px; right: -2px; width: 12px; height: 12px; background-color: #16a34a; border: 2px solid var(--card-bg); border-radius: 50%; }
-        .user-info { display: flex; flex-direction: column; justify-content: center; flex: 1; min-width: 0; }
-        .user-info h1 { font-size: 0.98rem; font-weight: 800; margin: 0 0 2px 0; color: var(--text-main); letter-spacing: -0.2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-        .user-info p { color: var(--text-sec); margin: 0 0 5px 0; font-size: 0.72rem; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-
-        .badge-uid-copy {
-            font-size: 0.65rem; font-weight: 800; text-transform: uppercase;
-            padding: 3px 8px; border-radius: 999px; display: inline-flex; align-items: center; gap: 5px;
-            background: var(--input-bg); border: 1px solid var(--card-border); color: var(--text-main);
-            cursor: pointer; transition: all 0.2s ease; width: fit-content;
-        }
-        .badge-uid-copy:hover { border-color: var(--primary); color: var(--primary); background: var(--primary-light); }
-
-        /* Daily Study Goal */
-        .daily-goal-box {
-            background: var(--primary-light);
-            border: 1px solid rgba(37, 99, 235, 0.18);
-            border-radius: var(--radius-md);
-            padding: 7px 10px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 8px;
-        }
-        .goal-text { font-size: 0.68rem; font-weight: 800; color: var(--text-main); display: flex; align-items: center; gap: 5px; }
-        .goal-bar-track { width: 90px; height: 7px; background: var(--input-bg); border-radius: 999px; overflow: hidden; border: 1px solid var(--card-border); flex-shrink: 0; }
-        .goal-bar-fill { height: 100%; background: linear-gradient(90deg, #10b981, #059669); width: 0%; border-radius: 999px; transition: width 0.6s ease; }
-
-        /* Purchases / Membership Panel */
-        .purchases-panel { display: flex; align-items: stretch; gap: 12px; width: 100%; }
-        .purchases-left { flex: 1; display: flex; flex-direction: column; justify-content: center; border-right: 1px dashed var(--card-border); padding-right: 12px; }
-        .purchases-right { flex: 1; display: flex; flex-direction: column; justify-content: center; }
-        .mini-section-title { font-size: 0.68rem; font-weight: 800; color: var(--text-sec); text-transform: uppercase; margin-bottom: 6px; letter-spacing: 0.4px; display: flex; align-items: center; gap: 5px; }
-
-        .active-plan-box { background: var(--input-bg); border: 1px solid var(--card-border); border-radius: var(--radius-md); padding: 9px 12px; position: relative; }
-        .plan-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; gap: 6px; }
-        .plan-name { font-size: 0.85rem; font-weight: 800; color: var(--text-main); display: flex; align-items: center; gap: 5px; }
-        .plan-details { font-size: 0.7rem; color: var(--text-sec); line-height: 1.4; font-weight: 600; }
-        .plan-details strong { color: var(--text-main); font-weight: 800; }
-
-        .badge-all-access {
-            background: linear-gradient(135deg, #f59e0b, #d97706);
-            color: #0f172a !important; padding: 2px 9px; border-radius: 999px;
-            font-size: 0.62rem; font-weight: 900; letter-spacing: 0.3px;
-            text-transform: uppercase; display: inline-flex; align-items: center; gap: 4px; white-space: nowrap;
-        }
-
-        .expired-passes-box { margin-top: 8px; padding: 6px 10px; background: var(--input-bg); border: 1px dashed var(--card-border); border-radius: var(--radius-sm); font-size: 0.66rem; }
-        .expired-pass-row { display: flex; justify-content: space-between; align-items: center; padding: 3px 0; border-bottom: 1px dotted var(--card-border); }
-        .expired-pass-row:last-child { border-bottom: none; }
-
-        .compact-upgrade-item { display: flex; justify-content: space-between; align-items: center; background: var(--input-bg); border: 1px solid var(--card-border); padding: 8px 10px; border-radius: var(--radius-md); gap: 8px; }
-        .compact-btn-buy { background: linear-gradient(135deg, #f59e0b, #d97706); color: #0f172a; font-size: 0.7rem; font-weight: 900; padding: 6px 11px; border-radius: 8px; cursor: pointer; border: none; text-transform: uppercase; transition: transform 0.15s ease; white-space: nowrap; }
-        .compact-btn-buy:hover { transform: translateY(-1px); }
-
-        /* 60% / 40% Gamification & Referral Split */
-        .game-ref-split-grid { display: grid; grid-template-columns: 6fr 4fr; gap: 12px; width: 100%; }
-
-        .gamification-container {
-            background: linear-gradient(135deg, rgba(245, 158, 11, 0.06) 0%, var(--card-bg) 100%);
-            border: 1px solid rgba(245, 158, 11, 0.32);
-            border-radius: var(--radius-xl);
-            padding: 15px 16px;
-            display: flex;
-            flex-direction: column;
-            gap: 10px;
-            box-shadow: var(--card-highlight), var(--glass-shadow);
-        }
-
-        .game-top-bar { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
-        .game-level-box { display: flex; align-items: center; gap: 10px; }
-        .level-badge-icon {
-            width: 40px; height: 40px; border-radius: 12px;
-            background: linear-gradient(135deg, #f59e0b, #d97706);
-            color: #ffffff; display: flex; align-items: center; justify-content: center;
-            font-size: 1.15rem; box-shadow: 0 4px 10px rgba(217, 119, 6, 0.25); flex-shrink: 0;
-        }
-        .level-info { display: flex; flex-direction: column; }
-        .level-title { font-size: 0.9rem; font-weight: 900; color: var(--text-main); letter-spacing: -0.2px; }
-        .level-sub { font-size: 0.7rem; color: var(--text-sec); font-weight: 600; }
-
-        .streak-pill {
-            background: rgba(220, 38, 38, 0.1);
-            border: 1px solid rgba(220, 38, 38, 0.28);
-            color: var(--danger);
-            padding: 4px 10px;
-            border-radius: 999px;
-            font-size: 0.7rem;
-            font-weight: 800;
             display: inline-flex;
             align-items: center;
             gap: 5px;
+            height: 22px;
+            padding: 0 10px;
+            border-radius: 999px;
+            background: var(--primary-light);
+            color: var(--primary);
+            border: 1px solid rgba(37, 99, 235, 0.22);
+            font-size: 0.62rem;
+            font-weight: 700;
+            text-decoration: none;
+            white-space: nowrap;
+            flex-shrink: 0;
+            transition: 0.18s;
         }
+        .quick-practice-pill:hover { background: var(--primary); color: #ffffff; }
 
-        .xp-bar-wrapper { width: 100%; display: flex; flex-direction: column; gap: 4px; }
-        .xp-bar-track { width: 100%; height: 8px; background: var(--input-bg); border-radius: 999px; overflow: hidden; border: 1px solid var(--card-border); }
-        .xp-bar-fill { height: 100%; background: linear-gradient(90deg, #2563eb, #f59e0b); border-radius: 999px; width: 0%; transition: width 0.8s ease; }
-        .xp-bar-text { display: flex; justify-content: space-between; font-size: 0.66rem; font-weight: 700; color: var(--text-sec); }
-
-        .rank-roadmap-strip {
-            display: flex; align-items: center; justify-content: space-between;
-            background: var(--input-bg); border: 1px solid var(--card-border);
-            border-radius: var(--radius-md); padding: 6px 10px;
-        }
-        .roadmap-step { display: flex; align-items: center; gap: 4px; font-size: 0.64rem; font-weight: 800; color: var(--text-sec); opacity: 0.6; }
-        .roadmap-step.active { color: var(--gold); opacity: 1; }
-        .roadmap-arrow { font-size: 0.55rem; color: var(--text-sec); opacity: 0.45; }
-
-        .rewards-vault-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; width: 100%; }
-        .reward-card {
-            background: var(--input-bg); border: 1px solid var(--card-border);
-            border-radius: var(--radius-md); padding: 9px 7px;
-            display: flex; flex-direction: column; justify-content: space-between; align-items: center; text-align: center;
-        }
-        .reward-card.locked { opacity: 0.78; }
-        .reward-card.unlocked { border-color: rgba(245, 158, 11, 0.55); background: rgba(251, 191, 36, 0.08); }
-        .reward-icon { font-size: 1.1rem; margin-bottom: 3px; }
-        .reward-name { font-size: 0.68rem; font-weight: 800; color: var(--text-main); line-height: 1.25; margin-bottom: 3px; }
-        .reward-req { font-size: 0.62rem; color: var(--text-sec); font-weight: 600; margin-bottom: 6px; }
-
-        .btn-claim-reward {
-            background: linear-gradient(135deg, #f59e0b, #d97706); color: #0f172a; border: none;
-            padding: 5px 8px; border-radius: 6px; font-size: 0.66rem; font-weight: 900;
-            cursor: pointer; width: 100%; text-transform: uppercase; transition: transform 0.15s ease;
-        }
-        .btn-claim-reward:hover:not(:disabled) { transform: translateY(-1px); }
-        .btn-claim-reward:disabled { background: var(--card-bg); color: var(--text-sec); cursor: not-allowed; border: 1px solid var(--card-border); }
-
-        .btn-xp-info-prominent {
-            background: var(--primary-light); color: var(--primary) !important;
-            border: 1px solid rgba(37, 99, 235, 0.25); padding: 4px 10px; border-radius: 999px;
-            font-size: 0.68rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 5px;
-            transition: all 0.2s ease;
-        }
-        .btn-xp-info-prominent:hover { background: var(--primary); color: #ffffff !important; }
-
-        /* Referral Hub */
-        .referral-container {
-            background: linear-gradient(135deg, rgba(16, 185, 129, 0.06) 0%, var(--card-bg) 100%);
-            border: 1px solid rgba(16, 185, 129, 0.32);
+        /* Core Card Surface */
+        .dash-card {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
             border-radius: var(--radius-xl);
-            padding: 15px 16px;
+            padding: 16px 18px;
+            box-shadow: var(--card-shadow);
+            transform: translateZ(0);
+            backface-visibility: hidden;
+            min-width: 0;
+            max-width: 100%;
+        }
+
+        .section-heading {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            margin-bottom: 12px;
+            flex-wrap: wrap;
+        }
+        .section-title {
+            margin: 0;
+            font-size: 0.96rem;
+            font-weight: 800;
+            color: var(--text-main);
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .section-sub {
+            font-size: 0.72rem;
+            font-weight: 600;
+            color: var(--text-sec);
+        }
+        .pill-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            padding: 3px 9px;
+            border-radius: 999px;
+            font-size: 0.65rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.3px;
+        }
+
+        #logged-in-state {
+            display: none;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        /* 1. IDENTITY + DAILY GOAL HERO (SEPARATE USER CARD) */
+        .identity-hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            flex-wrap: wrap;
+            border: 1px solid rgba(37, 99, 235, 0.2);
+            box-shadow: inset 2px 0 0 rgba(37, 99, 235, 0.55), var(--card-shadow);
+            background: linear-gradient(135deg, var(--card-bg) 0%, rgba(37, 99, 235, 0.035) 100%);
+            margin-bottom: 2px;
+        }
+        .identity-left {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            min-width: 0;
+            flex: 1 1 280px;
+        }
+        .avatar-wrapper { position: relative; flex-shrink: 0; }
+        .avatar {
+            width: 54px;
+            height: 54px;
+            border-radius: 16px;
+            object-fit: cover;
+            border: 2px solid var(--card-border);
+            background: #ffffff;
+        }
+        .status-dot {
+            position: absolute;
+            bottom: -2px;
+            right: -2px;
+            width: 13px;
+            height: 13px;
+            background: #16a34a;
+            border: 2px solid var(--card-bg);
+            border-radius: 50%;
+        }
+        .user-meta { min-width: 0; flex: 1; }
+        .user-meta h1 {
+            margin: 0 0 2px 0;
+            font-size: 15px;
+            font-weight: 800;
+            color: var(--text-main);
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .user-meta p {
+            margin: 0 0 6px 0;
+            font-size: 0.74rem;
+            font-weight: 600;
+            color: var(--text-sec);
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .identity-pills {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            flex-wrap: wrap;
+        }
+        .badge-uid-copy {
+            font-size: 0.65rem;
+            font-weight: 800;
+            padding: 3px 9px;
+            border-radius: 999px;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            background: var(--input-bg);
+            border: 1px solid var(--card-border);
+            color: var(--text-main);
+            cursor: pointer;
+            transition: 0.18s;
+        }
+        .badge-uid-copy:hover { border-color: var(--primary); color: var(--primary); }
+        .streak-pill {
+            background: var(--danger-soft);
+            border: 1px solid rgba(220, 38, 38, 0.25);
+            color: var(--danger);
+            padding: 3px 9px;
+            border-radius: 999px;
+            font-size: 0.65rem;
+            font-weight: 800;
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .identity-center {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 6px;
+            padding: 8px 14px;
+            background: var(--card-soft);
+            border: 1px solid var(--card-border);
+            border-radius: var(--radius-md);
+            flex: 0 1 auto;
+        }
+        .hero-rank-chip {
+            font-size: 0.68rem;
+            font-weight: 800;
+            color: var(--text-main);
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .hero-quick-links {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            flex-wrap: wrap;
+        }
+        .hero-mini-link {
+            font-size: 0.64rem;
+            font-weight: 700;
+            color: var(--text-sec);
+            text-decoration: none;
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            padding: 3px 8px;
+            border-radius: 999px;
+            transition: 0.18s;
+        }
+        .hero-mini-link:hover { border-color: var(--primary); color: var(--primary); }
+
+        .identity-right {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+        .daily-goal-box {
+            background: var(--inner-muted-bg);
+            border: 1px solid var(--inner-muted-border);
+            border-radius: var(--radius-md);
+            padding: 9px 12px;
+            min-width: 195px;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+        .goal-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.7rem;
+            font-weight: 800;
+            color: var(--text-main);
+        }
+        .goal-bar-track {
+            width: 100%;
+            height: 7px;
+            background: var(--input-bg);
+            border-radius: 999px;
+            overflow: hidden;
+            border: 1px solid var(--card-border);
+        }
+        .goal-bar-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #10b981, #059669);
+            width: 0%;
+            border-radius: 999px;
+            transition: width 0.5s ease;
+        }
+        .btn-cta-mock {
+            background: linear-gradient(135deg, #2563eb, #1d4ed8);
+            color: #ffffff;
+            text-decoration: none;
+            padding: 10px 16px;
+            border-radius: var(--radius-md);
+            font-size: 0.78rem;
+            font-weight: 800;
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            white-space: nowrap;
+            box-shadow: 0 6px 16px rgba(37, 99, 235, 0.25);
+            transition: transform 0.15s ease;
+        }
+        .btn-cta-mock:hover { transform: translateY(-1px); }
+
+        /* 2. PASS WALLET (CURRENT + LAST 3 PAST PASSES) */
+        .wallet-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+            gap: 14px;
+            align-items: stretch;
+        }
+        .wallet-grid > * { min-width: 0; }
+        .active-pass-card {
+            background: linear-gradient(135deg, rgba(245, 158, 11, 0.1) 0%, var(--card-soft) 100%);
+            border: 1px solid rgba(245, 158, 11, 0.35);
+            border-radius: var(--radius-lg);
+            padding: 14px 16px;
             display: flex;
             flex-direction: column;
             justify-content: space-between;
             gap: 10px;
-            box-shadow: var(--card-highlight), var(--glass-shadow);
         }
-        .ref-header { display: flex; align-items: center; gap: 10px; }
-        .ref-icon { width: 38px; height: 38px; border-radius: 12px; background: rgba(16, 185, 129, 0.14); color: var(--success); display: flex; align-items: center; justify-content: center; font-size: 1.05rem; flex-shrink: 0; border: 1px solid rgba(16, 185, 129, 0.25); }
-        .ref-details h3 { margin: 0; font-size: 0.88rem; font-weight: 800; color: var(--text-main); }
-        .ref-details p { margin: 2px 0 0 0; font-size: 0.68rem; color: var(--text-sec); font-weight: 600; line-height: 1.35; }
-
-        .ref-actions-col { display: flex; flex-direction: column; gap: 6px; width: 100%; }
-
-        .social-share-btn {
-            display: inline-flex; align-items: center; justify-content: center; gap: 5px;
-            padding: 7px 8px; border-radius: 8px; font-size: 0.7rem; font-weight: 800;
-            border: none; cursor: pointer; color: #ffffff; white-space: nowrap; text-decoration: none;
-            transition: opacity 0.2s ease, transform 0.15s ease; box-sizing: border-box; line-height: 1;
+        .active-pass-card.is-free {
+            background: linear-gradient(135deg, rgba(22, 163, 74, 0.08) 0%, var(--card-soft) 100%);
+            border-color: rgba(22, 163, 74, 0.3);
         }
-        .social-share-btn:hover { transform: translateY(-1px); opacity: 0.92; }
-        .social-share-btn.wa { background: #16a34a; }
-        .social-share-btn.tg { background: #0284c7; }
-        .social-share-btn.ig { background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); }
-
-        .btn-copy-ref {
-            background: var(--input-bg); color: var(--text-main); border: 1px solid var(--card-border);
-            padding: 7px 10px; border-radius: 8px; font-size: 0.72rem; font-weight: 800;
-            cursor: pointer; display: flex; align-items: center; justify-content: center;
-            gap: 6px; transition: all 0.2s ease; width: 100%; white-space: nowrap; box-sizing: border-box;
+        .wallet-top-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 10px;
+            flex-wrap: wrap;
         }
-        .btn-copy-ref:hover { border-color: var(--primary); color: var(--primary); }
-
-        /* Performance Metrics Section */
-        .metrics-section-panel {
+        .wallet-plan-name {
+            font-size: 0.96rem;
+            font-weight: 900;
+            color: var(--text-main);
+            display: flex;
+            align-items: center;
+            gap: 7px;
+        }
+        .badge-vip {
+            background: linear-gradient(135deg, #f59e0b, #d97706);
+            color: #0f172a;
+            padding: 3px 10px;
+            border-radius: 999px;
+            font-size: 0.62rem;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+        }
+        .badge-free-pill {
+            background: #16a34a;
+            color: #ffffff;
+            padding: 3px 10px;
+            border-radius: 999px;
+            font-size: 0.62rem;
+            font-weight: 900;
+            text-transform: uppercase;
+        }
+        .wallet-meta-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 8px;
+        }
+        .wallet-meta-tile {
+            background: var(--card-bg);
             border: 1px solid var(--card-border);
-            border-radius: var(--radius-xl);
-            padding: 15px 16px;
+            border-radius: 10px;
+            padding: 7px 10px;
+        }
+        .wallet-meta-lbl {
+            font-size: 0.6rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--text-sec);
+            display: block;
+        }
+        .wallet-meta-val {
+            font-size: 0.74rem;
+            font-weight: 800;
+            color: var(--text-main);
+            margin-top: 2px;
+            display: block;
+        }
+        .compact-btn-buy {
+            background: linear-gradient(135deg, #f59e0b, #d97706);
+            color: #0f172a;
+            font-size: 0.74rem;
+            font-weight: 900;
+            padding: 8px 14px;
+            border-radius: 10px;
+            cursor: pointer;
+            border: none;
+            text-transform: uppercase;
+            white-space: nowrap;
+            transition: transform 0.15s ease;
+        }
+        .compact-btn-buy:hover { transform: translateY(-1px); }
+
+        .past-passes-card {
+            background: var(--card-soft);
+            border: 1px solid var(--card-border);
+            border-radius: var(--radius-lg);
+            padding: 13px 15px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        .past-pass-list {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+        .past-pass-item {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 10px;
+            padding: 8px 11px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px;
+        }
+        .past-pass-name {
+            font-size: 0.74rem;
+            font-weight: 800;
+            color: var(--text-main);
+        }
+        .past-pass-sub {
+            font-size: 0.64rem;
+            font-weight: 600;
+            color: var(--text-sec);
+        }
+        .past-pass-status {
+            font-size: 0.62rem;
+            font-weight: 800;
+            color: var(--danger);
+            background: var(--danger-soft);
+            padding: 3px 8px;
+            border-radius: 999px;
+            white-space: nowrap;
+        }
+
+        /* 2, 3 & 4. 70/30 DESKTOP BENTO (LEFT: PASS WALLET + MOCK CENTER | RIGHT: TOPIC PULSE + WEAK SPOTS) */
+        .analytics-split-70-30 {
+            display: grid;
+            grid-template-columns: minmax(0, 2.25fr) minmax(0, 1fr);
+            gap: 14px;
+            align-items: stretch;
+            width: 100%;
+            max-width: 100%;
+        }
+        .analytics-split-70-30 > * { min-width: 0; }
+        .bento-left-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            min-width: 0;
+        }
+        .topic-pulse-card {
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+        .btn-past-passes-info {
+            background: var(--input-bg);
+            border: 1px solid var(--card-border);
+            color: var(--text-sec);
+            padding: 3px 9px;
+            border-radius: 999px;
+            font-size: 0.65rem;
+            font-weight: 800;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            transition: 0.18s;
+        }
+        .btn-past-passes-info:hover { border-color: var(--primary); color: var(--primary); }
+
+        /* 3. MOCK COMMAND CENTER (70% PRIMARY FOCUS) */
+        .mock-hero-panel {
+            border-top: 3px solid var(--primary);
+        }
+        .mock-kpi-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 10px;
+            margin-bottom: 14px;
+        }
+        .kpi-tile {
+            background: var(--inner-muted-bg);
+            border: 1px solid var(--inner-muted-border);
+            border-radius: var(--radius-md);
+            padding: 11px 13px;
+            display: flex;
+            flex-direction: column;
+            gap: 3px;
+        }
+        .kpi-lbl {
+            font-size: 0.66rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--text-sec);
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        .kpi-val {
+            font-size: 1.25rem;
+            font-weight: 900;
+            color: var(--text-main);
+            line-height: 1.15;
+        }
+        .kpi-sub {
+            font-size: 0.66rem;
+            font-weight: 700;
+            color: var(--text-sec);
+        }
+
+        .mock-mastery-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 10px;
+        }
+        .mock-attempt-row {
+            background: var(--inner-muted-bg);
+            border: 1px solid var(--inner-muted-border);
+            border-radius: var(--radius-md);
+            padding: 11px 13px;
+            display: flex;
+            flex-direction: column;
+            gap: 7px;
+            transition: border-color 0.18s ease, transform 0.15s ease;
+        }
+        .mock-attempt-row:hover {
+            border-color: rgba(37, 99, 235, 0.35);
+        }
+        .mock-row-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 8px;
+        }
+        .mock-row-title {
+            font-size: 0.8rem;
+            font-weight: 800;
+            color: var(--text-main);
+            line-height: 1.3;
+        }
+        .mock-row-meta {
+            font-size: 0.66rem;
+            font-weight: 700;
+            color: var(--text-sec);
+            margin-top: 2px;
+        }
+        .mock-acc-pill {
+            font-size: 0.72rem;
+            font-weight: 900;
+            padding: 2px 8px;
+            border-radius: 999px;
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            white-space: nowrap;
+        }
+        .perf-track {
+            width: 100%;
+            height: 6px;
+            background: var(--card-bg);
+            border-radius: 999px;
+            overflow: hidden;
+            border: 1px solid var(--inner-muted-border);
+        }
+        .perf-fill { height: 100%; border-radius: 999px; transition: width 0.6s ease; }
+        .perf-fill.green-grad { background: linear-gradient(90deg, #16a34a, #22c55e); }
+        .perf-fill.yellow-grad { background: linear-gradient(90deg, #d97706, #f59e0b); }
+        .perf-fill.red-grad { background: linear-gradient(90deg, #dc2626, #ef4444); }
+
+        .mock-row-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px;
+        }
+        .btn-review-mini {
+            font-size: 0.66rem;
+            font-weight: 800;
+            color: var(--primary);
+            text-decoration: none;
+            background: var(--primary-light);
+            padding: 3px 9px;
+            border-radius: 999px;
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            transition: 0.18s;
+        }
+        .btn-review-mini:hover { background: var(--primary); color: #ffffff; }
+
+        /* 4. TOPIC MCQ PULSE (30% COMPACT SECONDARY SECTION) */
+        .topic-pulse-card {
             background: var(--card-bg);
         }
-
-        .stats-wrapper { display: flex; flex-direction: column; gap: 8px; }
-        .stats-density-grid { display: grid; grid-template-columns: 1.35fr repeat(5, 1fr); gap: 8px; }
-
-        .stat-group-card {
-            border-radius: var(--radius-md); padding: 9px 12px; display: flex; align-items: center; gap: 9px;
-            position: relative; overflow: hidden; text-decoration: none; cursor: pointer;
-            transition: transform 0.18s ease, opacity 0.18s ease; min-height: 52px; box-sizing: border-box;
+        .topic-mini-strip {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 5px;
+            margin-bottom: 9px;
         }
-        .stat-group-card:hover { transform: translateY(-1px); opacity: 0.95; }
-        .stat-group-card.mock-bg { background: linear-gradient(135deg, #dc2626 0%, #991b1b 100%); }
-        .stat-group-card.topic-bg { background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%); }
-        .stat-group-bg-icon { position: absolute; right: -6px; bottom: -6px; font-size: 3rem; opacity: 0.14; color: #ffffff; z-index: 1; }
-        .stat-group-icon { font-size: 1.15rem; color: #ffffff; z-index: 2; flex-shrink: 0; }
-        .stat-group-text { display: flex; flex-direction: column; z-index: 2; }
-        .stat-group-text h4 { color: #ffffff; margin: 0; font-size: 0.8rem; font-weight: 900; text-transform: uppercase; letter-spacing: 0.3px; line-height: 1.1; }
-        .stat-group-text p { color: rgba(255,255,255,0.88); margin: 2px 0 0 0; font-size: 0.62rem; font-weight: 700; text-transform: uppercase; }
-
-        .stat-dense-card {
-            background: var(--input-bg); border: 1px solid var(--card-border); border-radius: var(--radius-md);
-            padding: 8px 10px; display: flex; flex-direction: column; justify-content: center; align-items: center;
-            text-align: center; min-height: 52px; box-sizing: border-box;
+        .topic-mini-pill {
+            background: var(--inner-muted-bg);
+            border: 1px solid var(--inner-muted-border);
+            border-radius: 9px;
+            padding: 6px 7px;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 1px;
+            min-width: 0;
         }
-        .stat-dense-label { font-size: 0.64rem; color: var(--text-sec); font-weight: 700; text-transform: uppercase; margin-bottom: 3px; white-space: nowrap; display: flex; align-items: center; justify-content: center; gap: 4px; width: 100%; }
-        .stat-dense-val { font-size: 0.98rem; font-weight: 900; color: var(--text-main); display: flex; align-items: center; justify-content: center; width: 100%; line-height: 1; }
-        .cw-text { font-size: 0.9rem; display: flex; align-items: center; justify-content: center; }
-        .cw-slash { font-size: 0.75rem; color: var(--text-sec); opacity: 0.45; margin: 0 3px; font-weight: 400; }
+        .topic-mini-pill span:first-child { font-size: 0.58rem; font-weight: 700; color: var(--text-sec); white-space: nowrap; }
+        .topic-mini-pill strong { font-size: 0.82rem; font-weight: 900; color: var(--text-main); }
 
-        /* Mastery Breakdown Columns */
-        .dashboard-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-        .section-header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--card-border); padding-bottom: 8px; margin-bottom: 10px; flex-wrap: wrap; gap: 6px; }
-        .section-title { font-size: 0.88rem; font-weight: 800; margin: 0; display: flex; align-items: center; gap: 6px; color: var(--text-main); }
-        .section-title span { font-size: 0.62rem; background: var(--input-bg); padding: 2px 7px; border-radius: 999px; color: var(--text-sec); border: 1px solid var(--card-border); font-weight: 800; }
-
-        .dense-list { display: flex; flex-direction: column; gap: 9px; }
-        .subject-perf-item { margin-bottom: 2px; }
-        .perf-labels { display: flex; justify-content: space-between; align-items: center; font-size: 0.76rem; font-weight: 700; color: var(--text-main); margin-bottom: 4px; gap: 6px; }
-        .perf-track { width: 100%; height: 6px; background: var(--input-bg); border-radius: 999px; overflow: hidden; border: 1px solid var(--card-border); }
-
-        .perf-fill { height: 100%; border-radius: 999px; transition: width 0.7s ease; }
-        .perf-fill.green-grad { background: linear-gradient(90deg, #16a34a 0%, #22c55e 100%); }
-        .perf-fill.yellow-grad { background: linear-gradient(90deg, #d97706 0%, #f59e0b 100%); }
-        .perf-fill.red-grad { background: linear-gradient(90deg, #dc2626 0%, #ef4444 100%); }
+        .topic-insight-row {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 6px;
+            margin-bottom: 9px;
+        }
+        .topic-insight-pill {
+            background: var(--inner-muted-bg);
+            border: 1px solid var(--inner-muted-border);
+            border-radius: 9px;
+            padding: 6px 8px;
+            min-width: 0;
+        }
+        .topic-insight-lbl {
+            font-size: 0.58rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            color: var(--text-sec);
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+        .topic-insight-val {
+            font-size: 0.7rem;
+            font-weight: 800;
+            color: var(--text-main);
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            margin-top: 2px;
+            display: block;
+        }
+        .topic-scroll-list {
+            flex: 1 1 auto;
+            min-height: 140px;
+            max-height: 280px;
+            overflow-y: auto;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 6px;
+            padding-right: 3px;
+        }
+        .quick-free-hubs {
+            margin-top: auto;
+            padding-top: 10px;
+            border-top: 1px dashed var(--card-border);
+        }
+        .quick-hub-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 6px;
+            margin-top: 7px;
+        }
+        .quick-hub-link {
+            background: var(--inner-muted-bg);
+            border: 1px solid var(--inner-muted-border);
+            border-radius: 9px;
+            padding: 6px 8px;
+            font-size: 0.68rem;
+            font-weight: 700;
+            color: var(--text-main);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 5px;
+            transition: border-color 0.18s ease, color 0.18s ease;
+        }
+        .quick-hub-link:hover {
+            border-color: var(--primary);
+            color: var(--primary);
+        }
+        .topic-item-card {
+            background: var(--inner-muted-bg);
+            border: 1px solid var(--inner-muted-border);
+            border-radius: 9px;
+            padding: 7px 9px;
+            transition: border-color 0.18s ease;
+        }
+        .topic-item-card:hover {
+            border-color: rgba(37, 99, 235, 0.35);
+        }
+        .perf-labels {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.7rem;
+            font-weight: 700;
+            color: var(--text-main);
+            margin-bottom: 4px;
+            gap: 5px;
+        }
+        .topic-search-input {
+            background: var(--input-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 8px;
+            padding: 5px 10px;
+            font-size: 0.72rem;
+            color: var(--text-main);
+            outline: none;
+            width: 165px;
+            font-family: inherit;
+        }
+        .topic-search-input:focus { border-color: var(--primary); }
 
         .badge-weak {
-            font-size: 0.6rem; background: rgba(220, 38, 38, 0.12); color: var(--danger);
-            padding: 2px 6px; border-radius: 4px; font-weight: 800; border: 1px solid rgba(220, 38, 38, 0.25);
-            display: inline-flex; align-items: center; gap: 3px; margin: 0 4px; line-height: 1.1;
+            font-size: 0.58rem;
+            background: var(--danger-soft);
+            color: var(--danger);
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-weight: 800;
         }
-
+        .btn-improve-link {
+            font-size: 0.64rem;
+            color: var(--primary);
+            font-weight: 800;
+            text-decoration: none;
+            padding: 2px 7px;
+            border-radius: 999px;
+            background: var(--primary-light);
+        }
         .weak-spot-pill {
-            background: rgba(220, 38, 38, 0.08);
+            background: var(--danger-soft);
             border: 1px solid rgba(220, 38, 38, 0.28);
             color: var(--danger);
             padding: 5px 11px;
@@ -399,70 +895,143 @@
             font-weight: 800;
             display: inline-flex;
             align-items: center;
-            gap: 6px;
+            gap: 5px;
             text-decoration: none;
-            transition: all 0.18s ease;
-            white-space: nowrap;
         }
-        .weak-spot-pill:hover { background: #dc2626; color: #ffffff !important; border-color: #dc2626; }
+        .weak-spot-pill:hover { background: #dc2626; color: #ffffff; }
 
-        .btn-improve-link {
-            font-size: 0.66rem; color: var(--primary); font-weight: 800; text-decoration: none;
-            padding: 2px 8px; border-radius: 999px; line-height: 1.2; background: var(--primary-light);
-            border: 1px solid rgba(37, 99, 235, 0.2); display: inline-flex; align-items: center; gap: 4px;
-            transition: all 0.18s ease;
+        /* 5. REWARDS & REFERRAL STUDIO */
+        .studio-split {
+            display: grid;
+            grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+            gap: 14px;
+            width: 100%;
+            max-width: 100%;
         }
-        .btn-improve-link:hover { background: var(--primary); color: #ffffff !important; }
-
-        .topic-search-input {
-            background: var(--input-bg); border: 1px solid var(--card-border); border-radius: 8px;
-            padding: 4px 9px; font-size: 0.7rem; color: var(--text-main); outline: none; width: 125px; font-family: inherit;
+        .studio-split > * { min-width: 0; }
+        .gamification-card {
+            background: linear-gradient(135deg, rgba(245, 158, 11, 0.06) 0%, var(--card-bg) 100%);
+            border-color: rgba(245, 158, 11, 0.3);
+            display: flex;
+            flex-direction: column;
+            gap: 11px;
         }
-        .topic-search-input:focus { border-color: var(--primary); }
+        .game-top-bar { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+        .game-level-box { display: flex; align-items: center; gap: 10px; }
+        .level-badge-icon {
+            width: 40px; height: 40px; border-radius: 12px;
+            background: linear-gradient(135deg, #f59e0b, #d97706);
+            color: #ffffff; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; flex-shrink: 0;
+        }
+        .level-title { font-size: 0.9rem; font-weight: 900; color: var(--text-main); }
+        .level-sub { font-size: 0.7rem; color: var(--text-sec); font-weight: 600; }
+        .btn-xp-info {
+            background: var(--primary-light);
+            color: var(--primary);
+            border: 1px solid rgba(37, 99, 235, 0.25);
+            padding: 4px 10px;
+            border-radius: 999px;
+            font-size: 0.68rem;
+            font-weight: 800;
+            cursor: pointer;
+        }
+        .xp-bar-track { width: 100%; height: 8px; background: var(--input-bg); border-radius: 999px; overflow: hidden; border: 1px solid var(--card-border); }
+        .xp-bar-fill { height: 100%; background: linear-gradient(90deg, #2563eb, #f59e0b); border-radius: 999px; width: 0%; transition: width 0.7s ease; }
+        .xp-bar-text { display: flex; justify-content: space-between; font-size: 0.66rem; font-weight: 700; color: var(--text-sec); margin-top: 4px; }
+        .rank-roadmap-strip {
+            display: flex; align-items: center; justify-content: space-between;
+            background: var(--card-soft); border: 1px solid var(--card-border);
+            border-radius: 10px; padding: 6px 10px;
+        }
+        .roadmap-step { display: flex; align-items: center; gap: 4px; font-size: 0.64rem; font-weight: 800; color: var(--text-sec); opacity: 0.6; }
+        .roadmap-step.active { color: var(--gold); opacity: 1; }
+        .roadmap-arrow { font-size: 0.55rem; color: var(--text-sec); opacity: 0.45; }
 
+        .rewards-vault-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+        .reward-card {
+            background: var(--card-soft); border: 1px solid var(--card-border);
+            border-radius: 12px; padding: 10px 8px; text-align: center;
+            display: flex; flex-direction: column; justify-content: space-between; gap: 5px;
+        }
+        .reward-card.unlocked { border-color: rgba(245, 158, 11, 0.55); background: var(--warning-soft); }
+        .reward-name { font-size: 0.68rem; font-weight: 800; color: var(--text-main); line-height: 1.25; }
+        .reward-req { font-size: 0.62rem; color: var(--text-sec); font-weight: 600; }
+        .btn-claim-reward {
+            background: linear-gradient(135deg, #f59e0b, #d97706); color: #0f172a; border: none;
+            padding: 6px 8px; border-radius: 8px; font-size: 0.66rem; font-weight: 900;
+            cursor: pointer; width: 100%; text-transform: uppercase;
+        }
+        .btn-claim-reward:disabled { background: var(--card-bg); color: var(--text-sec); cursor: not-allowed; border: 1px solid var(--card-border); }
+
+        .referral-card {
+            background: linear-gradient(135deg, rgba(22, 163, 74, 0.06) 0%, var(--card-bg) 100%);
+            border-color: rgba(22, 163, 74, 0.3);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 10px;
+        }
+        .ref-header { display: flex; align-items: center; gap: 10px; }
+        .ref-icon { width: 38px; height: 38px; border-radius: 12px; background: var(--success-soft); color: var(--success); display: flex; align-items: center; justify-content: center; font-size: 1.05rem; flex-shrink: 0; }
+        .ref-header h3 { margin: 0; font-size: 0.9rem; font-weight: 800; color: var(--text-main); }
+        .ref-header p { margin: 2px 0 0 0; font-size: 0.68rem; color: var(--text-sec); font-weight: 600; }
+        .social-share-btn {
+            display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+            padding: 8px; border-radius: 8px; font-size: 0.7rem; font-weight: 800;
+            border: none; cursor: pointer; color: #ffffff; flex: 1;
+        }
+        .social-share-btn.wa { background: #16a34a; }
+        .social-share-btn.tg { background: #0284c7; }
+        .social-share-btn.ig { background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); }
+        .btn-copy-ref {
+            background: var(--input-bg); color: var(--text-main); border: 1px solid var(--card-border);
+            padding: 8px 10px; border-radius: 8px; font-size: 0.72rem; font-weight: 800;
+            cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+        }
+
+        /* Logged Out & Modals */
+        .auth-warning { text-align: center; padding: 38px 20px; }
+        .auth-warning h2 { font-size: 1.2rem; margin: 0 0 6px 0; color: var(--text-main); font-weight: 800; }
+        .auth-warning p { font-size: 0.82rem; margin: 0 auto 18px auto; color: var(--text-sec); max-width: 420px; }
+        .modern-google-btn {
+            background: var(--primary); color: #ffffff; border: none; padding: 10px 22px;
+            border-radius: 999px; font-size: 0.84rem; font-weight: 800; cursor: pointer;
+            display: inline-flex; align-items: center; gap: 8px;
+        }
+        .modal-overlay { position: fixed; inset: 0; background: rgba(15,23,42,0.72); z-index: 9999; display: none; align-items: center; justify-content: center; padding: 16px; }
+        .modal-box { background: var(--card-bg); border: 1px solid var(--card-border); width: 100%; max-width: 400px; padding: 22px 18px; text-align: center; border-radius: var(--radius-xl); position: relative; box-shadow: 0 20px 45px rgba(0,0,0,0.3); }
+        .modal-close-btn { position: absolute; top: 12px; right: 14px; background: transparent; border: none; font-size: 1.2rem; cursor: pointer; color: var(--text-sec); }
         .rules-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; text-align: left; margin: 10px 0; }
-        .rules-item { background: var(--input-bg); border: 1px solid var(--card-border); padding: 9px 11px; border-radius: var(--radius-md); font-size: 0.72rem; color: var(--text-body); }
+        .rules-item { background: var(--card-soft); border: 1px solid var(--card-border); padding: 9px 11px; border-radius: 10px; font-size: 0.72rem; }
         .rules-item strong { color: var(--text-main); display: block; margin-bottom: 2px; }
 
-        /* Logged Out State */
-        .auth-warning { text-align: center; padding: 34px 20px; }
-        .auth-warning h2 { font-size: 1.15rem; margin-bottom: 6px; color: var(--text-main); font-weight: 800; }
-        .auth-warning p { font-size: 0.82rem; margin-bottom: 18px; color: var(--text-sec); max-width: 420px; margin-inline: auto; font-weight: 500; }
-        .modern-google-btn {
-            background: var(--primary); color: #ffffff; border: none; padding: 10px 20px;
-            border-radius: 999px; font-size: 0.84rem; font-weight: 800; cursor: pointer;
-            display: inline-flex; align-items: center; gap: 8px; box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
-            font-family: 'Inter', sans-serif; transition: background 0.2s;
-        }
-        .modern-google-btn:hover { background: var(--primary-hover); }
-
-        /* Modals */
-        .modal-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(15,23,42,0.72); z-index: 9999; display: none; align-items: center; justify-content: center; backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); padding: 16px; box-sizing: border-box; }
-        .modal-box { background: var(--card-bg); border: 1px solid var(--card-border); width: 100%; max-width: 390px; padding: 22px 18px; text-align: center; border-radius: var(--radius-xl); position: relative; box-shadow: 0 18px 40px rgba(0,0,0,0.3); }
-        .modal-close-btn { position: absolute; top: 12px; right: 14px; background: transparent; border: none; font-size: 1.2rem; cursor: pointer; color: var(--text-sec); }
-
-        #payment-processing-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(15, 23, 42, 0.9); z-index: 99999; display: none; flex-direction: column; align-items: center; justify-content: center; color: #ffffff; text-align: center; padding: 20px; box-sizing: border-box; }
+        #payment-processing-overlay { position: fixed; inset: 0; background: rgba(15, 23, 42, 0.92); z-index: 99999; display: none; flex-direction: column; align-items: center; justify-content: center; color: #ffffff; text-align: center; padding: 20px; }
         .spinner { width: 44px; height: 44px; border: 4px solid rgba(255,255,255,0.2); border-top-color: #10b981; border-radius: 50%; animation: spin 1s infinite linear; margin-bottom: 14px; }
         @keyframes spin { 100% { transform: rotate(360deg); } }
 
-        @media (max-width: 1024px) {
-            .stats-density-grid { grid-template-columns: repeat(3, 1fr); }
-            .stat-group-card { grid-column: span 3; }
+        @media (max-width: 960px) {
+            .analytics-split-70-30 { grid-template-columns: 1fr; }
         }
-        @media (max-width: 850px) {
-            .game-ref-split-grid { grid-template-columns: 1fr; }
-            .top-dashboard-grid, .dashboard-cols { grid-template-columns: 1fr; }
+        @media (max-width: 900px) {
+            .wallet-grid, .studio-split { grid-template-columns: 1fr; }
+            .mock-kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .mock-mastery-grid, .topic-scroll-list { grid-template-columns: 1fr; }
+        }
+        @media (max-width: 900px) {
+            .identity-center { width: 100%; }
         }
         @media (max-width: 600px) {
-            main { padding: 8px 12px 24px 12px !important; gap: 10px; }
-            #logged-in-state { gap: 10px; }
-            .glass-panel, .metrics-section-panel, .gamification-container, .referral-container { padding: 12px; }
-            .stats-density-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
-            .stat-group-card { width: 100%; padding: 8px 10px; min-height: 46px; }
-            .stat-dense-card { width: calc(50% - 3px); box-sizing: border-box; padding: 8px 6px; min-height: 46px; }
-            .purchases-panel { flex-direction: column; gap: 8px; }
-            .purchases-left { border-right: none; border-bottom: 1px dashed var(--card-border); padding-right: 0; padding-bottom: 8px; }
+            main { padding: 4px 12px 28px 12px; gap: 8px; }
+            .identity-center { display: none; }
+            .dash-card { padding: 13px 13px; border-radius: 16px; }
+            .identity-right { width: 100%; }
+            .daily-goal-box { flex: 1; min-width: 0; }
+            .btn-cta-mock { width: 100%; justify-content: center; }
+            .wallet-meta-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .topic-mini-strip { grid-template-columns: 1fr; gap: 6px; }
             .rewards-vault-grid { grid-template-columns: 1fr; }
+            .topic-search-input { width: 100%; }
+            .rules-grid { grid-template-columns: 1fr; }
         }
     </style>
 
@@ -474,6 +1043,7 @@
             let str = (rawKey || catName || '').toLowerCase().trim();
             str = str.replace(/hpgk_/g, '').replace(/[-_]/g, ' ').replace(/&/g, 'and').replace(/\s+/g, ' ').trim();
 
+            if (str.includes('panchayat')) return '../hp-exam-full-mock-test/hp-panchayat-secretary/';
             if (str.includes('patwari')) return '../hp-exam-full-mock-test/hp-patwari-mock/';
             if (str.includes('police') || str.includes('constable')) return '../hp-exam-full-mock-test/hp-police-constable-mock/';
             if (str.includes('hrtc') || str.includes('conductor')) return '../hp-exam-full-mock-test/hp-hrtc-conductor-mock/';
@@ -522,301 +1092,316 @@
                 <li class="breadcrumb-item active" aria-current="page">Dashboard</li>
             </ol>
         </nav>
-        <a href="../himachal-pradesh-gk/" class="quick-practice-pill" title="Practice HP GK Topic MCQs">
-            <i class="fa-solid fa-bolt"></i> Practice MCQs
+        <a href="../hp-exam-full-mock-test/" class="quick-practice-pill">
+            <i class="fa-solid fa-file-signature"></i> All Mock Series
         </a>
     </div>
 
     <!-- Skeleton Loading State -->
-    <div id="loading-state" style="display: flex; flex-direction: column; gap: 12px;">
-        <div class="top-dashboard-grid">
-            <div class="glass-panel" style="height: 105px;"></div>
-            <div class="glass-panel" style="height: 105px;"></div>
+    <div id="loading-state" style="display: flex; flex-direction: column; gap: 14px;">
+        <div class="dash-card" style="display:flex; align-items:center; justify-content:space-between; gap:14px; flex-wrap:wrap;">
+            <div style="display:flex; align-items:center; gap:12px;">
+                <div class="skel-block" style="width:54px; height:54px; border-radius:16px;"></div>
+                <div style="display:flex; flex-direction:column; gap:7px;">
+                    <div class="skel-block" style="width:180px; height:16px;"></div>
+                    <div class="skel-block" style="width:130px; height:11px;"></div>
+                </div>
+            </div>
+            <div class="skel-block" style="width:210px; height:42px; border-radius:12px;"></div>
         </div>
-        <div class="glass-panel" style="height: 140px;"></div>
-        <div class="glass-panel" style="height: 120px;"></div>
+        <div class="dash-card" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:12px;">
+            <div class="skel-block" style="height:115px; border-radius:14px;"></div>
+            <div class="skel-block" style="height:115px; border-radius:14px;"></div>
+        </div>
+        <div class="dash-card" style="display:flex; flex-direction:column; gap:12px;">
+            <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(140px, 1fr)); gap:10px;">
+                <div class="skel-block" style="height:68px;"></div>
+                <div class="skel-block" style="height:68px;"></div>
+                <div class="skel-block" style="height:68px;"></div>
+                <div class="skel-block" style="height:68px;"></div>
+            </div>
+            <div class="skel-block" style="height:90px;"></div>
+        </div>
     </div>
 
     <!-- Logged Out State -->
-    <div id="logged-out-state" class="glass-panel auth-warning" style="display: none;">
-        <i class="fa-solid fa-lock" style="font-size: 1.8rem; color: var(--primary); margin-bottom: 10px;"></i>
+    <div id="logged-out-state" class="dash-card auth-warning" style="display: none;">
+        <i class="fa-solid fa-lock" style="font-size: 2rem; color: var(--primary); margin-bottom: 10px;"></i>
         <h2>Student Workspace Locked</h2>
-        <p>Sign in securely with Google to unlock all 6,500+ topic MCQs free, track your daily streak rewards, and review mock test analytics.</p>
+        <p>Sign in securely with Google to track full mock analytics, manage your Mock Master pass, and unlock 6,500+ free topic MCQs.</p>
         <button class="modern-google-btn" onclick="if(window.openLoginModal) window.openLoginModal(); else if(window.loginWithGoogle) window.loginWithGoogle();">
             <i class="fa-brands fa-google"></i> Sign In With Google
         </button>
     </div>
 
+    <!-- LOGGED IN DASHBOARD -->
     <div id="logged-in-state">
 
-        <!-- SECTION 1: USER PROFILE & PASS STATUS -->
-        <div class="dashboard-section">
-            <div class="top-dashboard-grid">
-                <div class="glass-panel compact-top-card profile-panel">
-                    <div class="profile-main-row">
-                        <div class="avatar-wrapper">
-                            <img id="user-photo" src="" alt="Avatar" class="avatar">
-                            <div class="status-dot"></div>
-                        </div>
-                        <div class="user-info">
-                            <h1 id="user-name">Welcome back, Student!</h1>
-                            <p id="user-email">student@email.com</p>
-                            <span class="badge-uid-copy" id="uid-copy-btn" onclick="copyUidToClipboard()" title="Click to copy full UID">
-                                UID: <span id="user-short-id">...</span> <i class="fa-solid fa-copy" style="font-size:0.62rem;"></i>
-                            </span>
-                        </div>
-                    </div>
-
-                    <div class="daily-goal-box">
-                        <span class="goal-text"><i class="fa-solid fa-bullseye" style="color:var(--success);"></i> Daily Goal: <span id="daily-solved-count">0</span>/20 Solved</span>
-                        <div class="goal-bar-track">
-                            <div class="goal-bar-fill" id="goal-bar-fill" style="width: 0%;"></div>
-                        </div>
-                    </div>
+        <!-- 1. IDENTITY + DAILY GOAL HERO -->
+        <section class="dash-card identity-hero">
+            <div class="identity-left">
+                <div class="avatar-wrapper">
+                    <img id="user-photo" src="" alt="Avatar" class="avatar">
+                    <div class="status-dot"></div>
                 </div>
-
-                <div class="glass-panel compact-top-card purchases-panel" id="smart-purchases-container"></div>
-            </div>
-        </div>
-
-        <!-- SECTION 2: GAMIFICATION & REFERRAL HUB -->
-        <div class="dashboard-section">
-            <div class="game-ref-split-grid">
-
-                <!-- GAMIFICATION HUB (60% Width) -->
-                <div class="gamification-container">
-                    <div class="game-top-bar">
-                        <div class="game-level-box">
-                            <div class="level-badge-icon" id="user-level-icon"><i class="fa-solid fa-shield-halved"></i></div>
-                            <div class="level-info">
-                                <div class="level-title"><span id="user-level-name">Pahari Quiz Abhyarthi</span></div>
-                                <div class="level-sub">Hard-Earned XP: <strong style="color:var(--text-main);" id="user-xp-val">0 XP</strong></div>
-                            </div>
-                        </div>
-
-                        <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
-                            <button class="btn-xp-info-prominent" onclick="document.getElementById('xpRulesModal').style.display='flex'" title="View XP rules & rank breakdown">
-                                <i class="fa-solid fa-circle-info"></i> XP Rules
-                            </button>
-                            <div class="streak-pill">
-                                <i class="fa-solid fa-fire"></i> <span id="user-streak-val">1 Day Streak</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="xp-bar-wrapper">
-                        <div class="xp-bar-track">
-                            <div class="xp-bar-fill" id="xp-bar-fill"></div>
-                        </div>
-                        <div class="xp-bar-text">
-                            <span>Progress to next rank</span>
-                            <span id="xp-progress-label">0 / 500 XP</span>
-                        </div>
-                    </div>
-
-                    <div class="rank-roadmap-strip">
-                        <span class="roadmap-step active" id="step-1"><i class="fa-solid fa-seedling"></i> Abhyarthi</span>
-                        <i class="fa-solid fa-chevron-right roadmap-arrow"></i>
-                        <span class="roadmap-step" id="step-2"><i class="fa-solid fa-swords"></i> Yoddha</span>
-                        <i class="fa-solid fa-chevron-right roadmap-arrow"></i>
-                        <span class="roadmap-step" id="step-3"><i class="fa-solid fa-award"></i> Tehsildar</span>
-                        <i class="fa-solid fa-chevron-right roadmap-arrow"></i>
-                        <span class="roadmap-step" id="step-4"><i class="fa-solid fa-crown"></i> Shikhar</span>
-                    </div>
-
-                    <div class="section-label-header" style="margin-top:2px;"><i class="fa-solid fa-gift" style="color:var(--gold);"></i> Claim VIP Trial Pass Vouchers</div>
-                    <div class="rewards-vault-grid">
-                        <div class="reward-card" id="reward-card-1">
-                            <div class="reward-icon"><i class="fa-solid fa-bolt" style="color:#2563eb;"></i></div>
-                            <div class="reward-name">HPGK 12-Hour Speed Pass</div>
-                            <div class="reward-req" id="req-text-1">Requires 500 XP</div>
-                            <button class="btn-claim-reward" id="claim-btn-1" onclick="claimRewardCoupon('12HR_500XP', 'HPGK 12-Hour Speed Pass')" disabled>Locked</button>
-                        </div>
-
-                        <div class="reward-card" id="reward-card-2">
-                            <div class="reward-icon"><i class="fa-solid fa-crown" style="color:#b45309;"></i></div>
-                            <div class="reward-name">HPGK 24-Hour VIP Trial</div>
-                            <div class="reward-req" id="req-text-2">1,200 XP + 7-Day Streak</div>
-                            <button class="btn-claim-reward" id="claim-btn-2" onclick="claimRewardCoupon('24HR_1200XP', 'HPGK 24-Hour VIP Trial')" disabled>Locked</button>
-                        </div>
-
-                        <div class="reward-card" id="reward-card-3">
-                            <div class="reward-icon"><i class="fa-solid fa-medal" style="color:#c2410c;"></i></div>
-                            <div class="reward-name">HPGK 5-Day All-Access Pass</div>
-                            <div class="reward-req" id="req-text-3">2,500 XP + 15-Day Streak</div>
-                            <button class="btn-claim-reward" id="claim-btn-3" onclick="claimRewardCoupon('5DAY_2500XP', 'HPGK 5-Day All-Access Pass')" disabled>Locked</button>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- REFERRAL HUB (40% Width) -->
-                <div class="referral-container">
-                    <div class="ref-header">
-                        <div class="ref-icon"><i class="fa-solid fa-user-plus"></i></div>
-                        <div class="ref-details">
-                            <h3>Invite &amp; Earn +20 XP</h3>
-                            <p>Earn +20 XP instantly for every friend who joins! <span style="color:var(--success); font-weight:800;" id="ref-count-badge">(0 Joined)</span></p>
-                        </div>
-                    </div>
-
-                    <div style="display:flex; flex-direction:column; gap:4px;">
-                        <span style="font-size:0.65rem; font-weight:800; color:var(--text-sec); text-transform:uppercase; letter-spacing:0.3px;"><i class="fa-solid fa-link" style="color:var(--success);"></i> Referral Link:</span>
-                        <div style="display:flex; align-items:center; gap:6px; width:100%;">
-                            <div style="flex:1; background: var(--input-bg); border: 1px solid rgba(16, 185, 129, 0.35); padding: 6px 10px; border-radius: 8px; font-size: 0.68rem; color: var(--success); font-weight:800; font-family: monospace; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; user-select: all;" id="ref-url-display">
-                                https://himcrack.com/?ref=...
-                            </div>
-                            <button class="btn-copy-ref" onclick="copyReferralLink()" id="inline-copy-ref-btn" style="width:auto; padding:6px 10px; flex-shrink:0;" title="Copy Referral Link">
-                                <i class="fa-solid fa-copy"></i>
-                            </button>
-                        </div>
-                    </div>
-
-                    <div class="ref-actions-col">
-                        <span style="font-size:0.65rem; font-weight:800; color:var(--text-sec); text-transform:uppercase; letter-spacing:0.3px;"><i class="fa-solid fa-share-nodes" style="color:var(--success);"></i> Quick Share:</span>
-                        <div style="display:flex; gap:6px; width:100%; align-items:center; justify-content:space-between; flex-wrap:nowrap;">
-                            <button class="social-share-btn wa" onclick="shareReferralWhatsApp()" title="Share via WhatsApp" style="flex:1;">
-                                <i class="fa-brands fa-whatsapp"></i> <span>WhatsApp</span>
-                            </button>
-                            <button class="social-share-btn tg" onclick="shareReferralTelegram()" title="Share via Telegram" style="flex:1;">
-                                <i class="fa-brands fa-telegram"></i> <span>Telegram</span>
-                            </button>
-                            <button class="social-share-btn ig" onclick="shareReferralInstagram()" title="Share via Instagram" style="flex:1;">
-                                <i class="fa-brands fa-instagram"></i> <span>Instagram</span>
-                            </button>
-                        </div>
-
-                        <button class="btn-copy-ref" onclick="openInvitedFriendsModal()" style="background:rgba(16, 185, 129, 0.12); color:var(--success); border-color:rgba(16, 185, 129, 0.3); width:100%; margin-top:2px;" title="View friends who joined using your link">
-                            <i class="fa-solid fa-users"></i> Friends Joined <span id="invited-friends-badge">(0)</span>
-                        </button>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-
-        <!-- SECTION 3: SMART WEAK-SPOT TARGETER -->
-        <div id="weak-spot-banner-container" class="dashboard-section" style="display: none;"></div>
-
-        <!-- SECTION 4: PERFORMANCE METRICS -->
-        <div class="dashboard-section">
-            <div class="metrics-section-panel glass-panel">
-                <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 12px; border-bottom: 1px dashed var(--card-border); padding-bottom: 8px;">
-                    <div class="section-label-header"><i class="fa-solid fa-chart-simple" style="color:var(--primary);"></i> Performance Metrics &amp; Accuracy</div>
-                    <span style="font-size: 0.68rem; font-weight: 700; color: var(--text-sec);">Auto-synced with your cloud &amp; browser progress</span>
-                </div>
-
-                <div class="stats-wrapper">
-                    <!-- FULL MOCKS ROW -->
-                    <div class="stats-density-grid">
-                        <a href="../hp-exam-full-mock-test/" class="stat-group-card mock-bg">
-                            <i class="fa-solid fa-file-signature stat-group-bg-icon"></i>
-                            <div class="stat-group-icon"><i class="fa-solid fa-file-signature"></i></div>
-                            <div class="stat-group-text">
-                                <h4>Full Mocks</h4>
-                                <p>Performance</p>
-                            </div>
-                        </a>
-
-                        <div class="stat-dense-card">
-                            <span class="stat-dense-label"><i class="fa-solid fa-flag-checkered"></i> Mocks Taken</span>
-                            <div class="stat-dense-val"><span id="stat-mock-count">0</span></div>
-                        </div>
-                        <div class="stat-dense-card">
-                            <span class="stat-dense-label"><i class="fa-solid fa-list-ol"></i> Qs Solved</span>
-                            <div class="stat-dense-val"><span id="stat-mock-qs">0</span></div>
-                        </div>
-                        <div class="stat-dense-card">
-                            <span class="stat-dense-label"><i class="fa-solid fa-check-double"></i> Right / Wrong</span>
-                            <div class="stat-dense-val"><span id="stat-mock-cw" class="cw-text"><span style="color:var(--success);">0</span> <span class="cw-slash">/</span> <span style="color:var(--danger);">0</span></span></div>
-                        </div>
-                        <div class="stat-dense-card">
-                            <span class="stat-dense-label"><i class="fa-solid fa-bullseye"></i> Accuracy</span>
-                            <div class="stat-dense-val"><span id="stat-mock-acc" style="color:var(--primary);">0%</span></div>
-                        </div>
-                        <div class="stat-dense-card">
-                            <span class="stat-dense-label"><i class="fa-regular fa-clock"></i> Avg Time/Q</span>
-                            <div class="stat-dense-val"><span id="stat-mock-time" style="color:var(--warning);">0s</span></div>
-                        </div>
-                    </div>
-
-                    <!-- TOPIC MCQS ROW -->
-                    <div class="stats-density-grid">
-                        <a href="../himachal-pradesh-gk/" class="stat-group-card topic-bg">
-                            <i class="fa-solid fa-layer-group stat-group-bg-icon"></i>
-                            <div class="stat-group-icon"><i class="fa-solid fa-layer-group"></i></div>
-                            <div class="stat-group-text">
-                                <h4>Topic MCQs</h4>
-                                <p>Performance</p>
-                            </div>
-                        </a>
-
-                        <div class="stat-dense-card">
-                            <span class="stat-dense-label"><i class="fa-solid fa-flag-checkered"></i> Topics Taken</span>
-                            <div class="stat-dense-val"><span id="stat-topic-count">0</span></div>
-                        </div>
-                        <div class="stat-dense-card">
-                            <span class="stat-dense-label"><i class="fa-solid fa-list-ol"></i> Qs Solved</span>
-                            <div class="stat-dense-val"><span id="stat-topic-qs">0</span></div>
-                        </div>
-                        <div class="stat-dense-card">
-                            <span class="stat-dense-label"><i class="fa-solid fa-check-double"></i> Right / Wrong</span>
-                            <div class="stat-dense-val"><span id="stat-topic-cw" class="cw-text"><span style="color:var(--success);">0</span> <span class="cw-slash">/</span> <span style="color:var(--danger);">0</span></span></div>
-                        </div>
-                        <div class="stat-dense-card">
-                            <span class="stat-dense-label"><i class="fa-solid fa-bullseye"></i> Accuracy</span>
-                            <div class="stat-dense-val"><span id="stat-topic-acc" style="color:var(--primary);">0%</span></div>
-                        </div>
-                        <div class="stat-dense-card">
-                            <span class="stat-dense-label"><i class="fa-solid fa-infinity"></i> Avg Time/Q</span>
-                            <div class="stat-dense-val"><span id="stat-topic-time" style="color:var(--text-sec);">N/A</span></div>
-                        </div>
+                <div class="user-meta">
+                    <h1 id="user-name">Welcome back, Student!</h1>
+                    <p id="user-email">student@email.com</p>
+                    <div class="identity-pills">
+                        <span class="badge-uid-copy" id="uid-copy-btn" onclick="copyUidToClipboard()" title="Click to copy full UID">
+                            UID: <span id="user-short-id">...</span> <i class="fa-solid fa-copy"></i>
+                        </span>
+                        <span class="streak-pill">
+                            <i class="fa-solid fa-fire"></i> <span id="user-streak-val">1 Day Streak</span>
+                        </span>
                     </div>
                 </div>
             </div>
+
+            <div class="identity-right">
+                <div class="daily-goal-box">
+                    <div class="goal-top">
+                        <span><i class="fa-solid fa-bullseye" style="color:var(--success);"></i> Daily Goal</span>
+                        <span><span id="daily-solved-count">0</span> / 20 Qs</span>
+                    </div>
+                    <div class="goal-bar-track">
+                        <div class="goal-bar-fill" id="goal-bar-fill" style="width: 0%;"></div>
+                    </div>
+                </div>
+                <a href="../hp-exam-full-mock-test/" class="btn-cta-mock">
+                    <i class="fa-solid fa-play"></i> Attempt Mock
+                </a>
+            </div>
+        </section>
+
+        <!-- 2, 3 & 4. 70/30 BENTO (LEFT: PASS WALLET + MOCK CENTER | RIGHT: TOPIC PULSE + WEAK SPOTS) -->
+        <div class="analytics-split-70-30">
+        <div class="bento-left-stack">
+        <section class="dash-card" id="smart-purchases-container"></section>
+
+        <section class="dash-card mock-hero-panel">
+            <div class="section-heading" style="flex-direction:column; align-items:stretch; gap:3px;">
+                <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; width:100%;">
+                    <h2 class="section-title"><i class="fa-solid fa-file-signature" style="color:var(--primary);"></i> Mock Test Command Center</h2>
+                    <span class="pill-badge" style="background:var(--primary-light); color:var(--primary); flex-shrink:0;">Primary Focus</span>
+                </div>
+                <span class="section-sub" style="display:block;">Full-length HPRCA / HPPSC mock tests &amp; 2026 shift analytics</span>
+            </div>
+
+            <div class="mock-kpi-grid">
+                <div class="kpi-tile">
+                    <span class="kpi-lbl"><i class="fa-solid fa-flag-checkered" style="color:var(--primary);"></i> Mocks Attempted</span>
+                    <span class="kpi-val is-loading-val" id="stat-mock-count">0</span>
+                    <span class="kpi-sub" id="stat-mock-qs">0 Qs Solved</span>
+                </div>
+                <div class="kpi-tile">
+                    <span class="kpi-lbl"><i class="fa-solid fa-bullseye" style="color:var(--success);"></i> Mock Accuracy</span>
+                    <span class="kpi-val is-loading-val" id="stat-mock-acc" style="color:var(--success);">0%</span>
+                    <span class="kpi-sub" id="stat-mock-cw">0 Right / 0 Wrong</span>
+                </div>
+                <div class="kpi-tile">
+                    <span class="kpi-lbl"><i class="fa-solid fa-chart-line" style="color:#8b5cf6;"></i> Avg Score</span>
+                    <span class="kpi-val is-loading-val" id="stat-mock-avg-score">0%</span>
+                    <span class="kpi-sub">Across latest attempts</span>
+                </div>
+                <div class="kpi-tile">
+                    <span class="kpi-lbl"><i class="fa-regular fa-clock" style="color:var(--warning);"></i> Avg Pace / Q</span>
+                    <span class="kpi-val is-loading-val" id="stat-mock-time" style="color:var(--warning);">0s</span>
+                    <span class="kpi-sub">Speed indicator</span>
+                </div>
+            </div>
+
+            <div class="section-heading" style="margin-bottom:8px;">
+                <span style="font-size:0.78rem; font-weight:800; color:var(--text-main);">Recent Mock Tests &amp; Shifts (Top 15)</span>
+                <a href="../hp-exam-full-mock-test/" style="font-size:0.7rem; font-weight:800; color:var(--primary); text-decoration:none;">Explore Series <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+            <div class="mock-mastery-grid" id="mock-perf-list">
+                <div class="skel-block" style="height:78px; border-radius:12px;"></div>
+                <div class="skel-block" style="height:78px; border-radius:12px;"></div>
+            </div>
+        </section>
         </div>
 
-        <!-- SECTION 5: DETAILED MASTERY BREAKDOWN -->
-        <div class="dashboard-section">
-            <div class="section-label-header"><i class="fa-solid fa-medal"></i> Detailed Mastery Breakdown</div>
-            <div class="dashboard-cols">
-                <div class="glass-panel">
-                    <div class="section-header">
-                        <h2 class="section-title"><i class="fa-solid fa-medal" style="color:var(--warning);"></i> Mock Mastery <span>Top 15</span></h2>
+        <!-- 4. TOPIC MCQ PULSE (30% COMPACT SECONDARY SECTION + MERGED WEAK-SPOT) -->
+        <section class="dash-card topic-pulse-card">
+            <div class="section-heading" style="flex-direction:column; align-items:stretch; gap:8px;">
+                <div style="display:flex; flex-direction:column; gap:3px; width:100%;">
+                    <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; width:100%;">
+                        <h2 class="section-title"><i class="fa-solid fa-layer-group" style="color:var(--success);"></i> Topic MCQ Pulse</h2>
+                        <a href="../himachal-pradesh-gk/" class="quick-practice-pill" style="flex-shrink:0;"><i class="fa-solid fa-bolt"></i> Practice Free</a>
                     </div>
-                    <div class="dense-list" id="mock-perf-list">
-                        <div style="text-align: center; padding: 12px; color: var(--text-sec); font-size: 0.72rem;">Analyzing performance data...</div>
+                    <span class="section-sub" style="display:block;">Free topic-wise practice summary</span>
+                </div>
+                <input type="text" id="topic-mastery-search" class="topic-search-input" style="width:100%;" placeholder="Filter topics..." onkeyup="filterTopicMasteryList()">
+            </div>
+
+            <div class="topic-mini-strip">
+                <div class="topic-mini-pill">
+                    <span>Topics Taken</span>
+                    <strong id="stat-topic-count" class="is-loading-val">0</strong>
+                </div>
+                <div class="topic-mini-pill">
+                    <span>Qs Solved</span>
+                    <strong id="stat-topic-qs" class="is-loading-val">0</strong>
+                </div>
+                <div class="topic-mini-pill">
+                    <span>Accuracy (<span id="stat-topic-cw">0/0</span>)</span>
+                    <strong id="stat-topic-acc" class="is-loading-val" style="color:var(--success);">0%</strong>
+                </div>
+            </div>
+
+            <div class="topic-insight-row" id="topic-insight-row" style="display:none;">
+                <div class="topic-insight-pill">
+                    <span class="topic-insight-lbl"><i class="fa-solid fa-trophy" style="color:var(--success);"></i> Top Strength</span>
+                    <span class="topic-insight-val" id="insight-top-topic">--</span>
+                </div>
+                <div class="topic-insight-pill">
+                    <span class="topic-insight-lbl"><i class="fa-solid fa-crosshairs" style="color:var(--warning);"></i> Priority Focus</span>
+                    <span class="topic-insight-val" id="insight-focus-topic">--</span>
+                </div>
+            </div>
+
+            <div class="topic-scroll-list" id="subject-perf-list">
+                <div class="skel-block" style="height:46px; border-radius:10px;"></div>
+                <div class="skel-block" style="height:46px; border-radius:10px;"></div>
+            </div>
+            <!-- MERGED SMART WEAK-SPOT TARGETER -->
+            <div id="weak-spot-banner-container" style="display: none; margin-top: 10px;"></div>
+
+            <!-- QUICK FREE PRACTICE HUBS (BALANCES RIGHT CARD HEIGHT) -->
+            <div class="quick-free-hubs">
+                <div style="display:flex; justify-content:space-between; align-items:center; gap:6px;">
+                    <span style="font-size:0.72rem; font-weight:800; color:var(--text-main);"><i class="fa-solid fa-compass" style="color:var(--primary);"></i> Quick Free Practice</span>
+                    <a href="../himachal-pradesh-gk/" style="font-size:0.64rem; font-weight:800; color:var(--primary); text-decoration:none;">All Topics <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <div class="quick-hub-grid">
+                    <a href="../himachal-pradesh-gk/history/" class="quick-hub-link"><span>HP History</span><i class="fa-solid fa-chevron-right" style="font-size:0.55rem; opacity:0.65;"></i></a>
+                    <a href="../himachal-pradesh-gk/geography/" class="quick-hub-link"><span>HP Geography</span><i class="fa-solid fa-chevron-right" style="font-size:0.55rem; opacity:0.65;"></i></a>
+                    <a href="../himachal-pradesh-gk/district/" class="quick-hub-link"><span>HP Districts</span><i class="fa-solid fa-chevron-right" style="font-size:0.55rem; opacity:0.65;"></i></a>
+                    <a href="../himachal-pradesh-gk/polity/" class="quick-hub-link"><span>HP Polity</span><i class="fa-solid fa-chevron-right" style="font-size:0.55rem; opacity:0.65;"></i></a>
+                    <a href="../himachal-pradesh-gk/economy/" class="quick-hub-link"><span>HP Economy</span><i class="fa-solid fa-chevron-right" style="font-size:0.55rem; opacity:0.65;"></i></a>
+                    <a href="../subject-quiz/general-agriculture/" class="quick-hub-link"><span>Agriculture</span><i class="fa-solid fa-chevron-right" style="font-size:0.55rem; opacity:0.65;"></i></a>
+                </div>
+            </div>
+        </section>
+        </div>
+
+        <!-- 5. REWARDS & REFERRAL STUDIO -->
+        <section class="studio-split">
+            <!-- GAMIFICATION VAULT -->
+            <div class="dash-card gamification-card">
+                <div class="game-top-bar">
+                    <div class="game-level-box">
+                        <div class="level-badge-icon" id="user-level-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                        <div>
+                            <div class="level-title"><span id="user-level-name">Pahari Quiz Abhyarthi</span></div>
+                            <div class="level-sub">Hard-Earned XP: <strong style="color:var(--text-main);" id="user-xp-val">0 XP</strong></div>
+                        </div>
+                    </div>
+                    <button class="btn-xp-info" onclick="document.getElementById('xpRulesModal').style.display='flex'">
+                        <i class="fa-solid fa-circle-info"></i> XP Rules
+                    </button>
+                </div>
+
+                <div>
+                    <div class="xp-bar-track"><div class="xp-bar-fill" id="xp-bar-fill"></div></div>
+                    <div class="xp-bar-text">
+                        <span>Progress to next rank</span>
+                        <span id="xp-progress-label">0 / 500 XP</span>
                     </div>
                 </div>
 
-                <div class="glass-panel">
-                    <div class="section-header">
-                        <h2 class="section-title"><i class="fa-solid fa-chart-column" style="color:var(--primary);"></i> Topic Mastery <span>Top 15</span></h2>
-                        <input type="text" id="topic-mastery-search" class="topic-search-input" placeholder="Search topic..." onkeyup="filterTopicMasteryList()">
+                <div class="rank-roadmap-strip">
+                    <span class="roadmap-step active" id="step-1"><i class="fa-solid fa-seedling"></i> Abhyarthi</span>
+                    <i class="fa-solid fa-chevron-right roadmap-arrow"></i>
+                    <span class="roadmap-step" id="step-2"><i class="fa-solid fa-swords"></i> Yoddha</span>
+                    <i class="fa-solid fa-chevron-right roadmap-arrow"></i>
+                    <span class="roadmap-step" id="step-3"><i class="fa-solid fa-award"></i> Kesari</span>
+                    <i class="fa-solid fa-chevron-right roadmap-arrow"></i>
+                    <span class="roadmap-step" id="step-4"><i class="fa-solid fa-crown"></i> Shikhar</span>
+                </div>
+
+                <div class="rewards-vault-grid">
+                    <div class="reward-card" id="reward-card-1">
+                        <div><i class="fa-solid fa-bolt" style="color:#2563eb; font-size:1rem;"></i></div>
+                        <div class="reward-name">12-Hour Speed Pass</div>
+                        <div class="reward-req" id="req-text-1">Requires 500 XP</div>
+                        <button class="btn-claim-reward" id="claim-btn-1" onclick="claimRewardCoupon('12HR_500XP', '12-Hour Speed Pass', this)" disabled>Locked</button>
                     </div>
-                    <div class="dense-list" id="subject-perf-list">
-                        <div style="text-align: center; padding: 12px; color: var(--text-sec); font-size: 0.72rem;">Analyzing performance data...</div>
+                    <div class="reward-card" id="reward-card-2">
+                        <div><i class="fa-solid fa-crown" style="color:#b45309; font-size:1rem;"></i></div>
+                        <div class="reward-name">24-Hour VIP Trial</div>
+                        <div class="reward-req" id="req-text-2">1,200 XP + 7d Streak</div>
+                        <button class="btn-claim-reward" id="claim-btn-2" onclick="claimRewardCoupon('24HR_1200XP', '24-Hour VIP Trial', this)" disabled>Locked</button>
+                    </div>
+                    <div class="reward-card" id="reward-card-3">
+                        <div><i class="fa-solid fa-medal" style="color:#c2410c; font-size:1rem;"></i></div>
+                        <div class="reward-name">5-Day All-Access</div>
+                        <div class="reward-req" id="req-text-3">2,500 XP + 15d Streak</div>
+                        <button class="btn-claim-reward" id="claim-btn-3" onclick="claimRewardCoupon('5DAY_2500XP', '5-Day All-Access Pass', this)" disabled>Locked</button>
                     </div>
                 </div>
             </div>
-        </div>
+
+            <!-- REFERRAL HUB -->
+            <div class="dash-card referral-card">
+                <div class="ref-header">
+                    <div class="ref-icon"><i class="fa-solid fa-user-plus"></i></div>
+                    <div>
+                        <h3>Invite &amp; Earn +20 XP</h3>
+                        <p>+20 XP per new friend (max 25 • 1 per device) <strong style="color:var(--success);" id="ref-count-badge">(0 Joined)</strong></p>
+                    </div>
+                </div>
+
+                <div style="display:flex; align-items:center; gap:6px; width:100%; min-width:0;">
+                    <div style="flex:1; min-width:0; background: var(--input-bg); border: 1px solid rgba(22, 163, 74, 0.35); padding: 7px 10px; border-radius: 8px; font-size: 0.68rem; color: var(--success); font-weight:800; font-family: monospace; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;" id="ref-url-display">
+                        https://himcrack.com/?ref=...
+                    </div>
+                    <button class="btn-copy-ref" onclick="copyReferralLink()" id="inline-copy-ref-btn" title="Copy Referral Link">
+                        <i class="fa-solid fa-copy"></i>
+                    </button>
+                </div>
+
+                <div style="display:flex; gap:6px; width:100%;">
+                    <button class="social-share-btn wa" onclick="shareReferralWhatsApp()"><i class="fa-brands fa-whatsapp"></i> WhatsApp</button>
+                    <button class="social-share-btn tg" onclick="shareReferralTelegram()"><i class="fa-brands fa-telegram"></i> Telegram</button>
+                    <button class="social-share-btn ig" onclick="shareReferralInstagram()"><i class="fa-brands fa-instagram"></i> Instagram</button>
+                </div>
+
+                <button class="btn-copy-ref" onclick="openInvitedFriendsModal()" style="background:var(--success-soft); color:var(--success); border-color:rgba(22,163,74,0.3); width:100%;">
+                    <i class="fa-solid fa-users"></i> Friends Joined <span id="invited-friends-badge">(0)</span>
+                </button>
+            </div>
+        </section>
 
     </div>
 </main>
+
+<!-- PAST PASSES MODAL (Last 3) -->
+<div id="pastPassesModal" class="modal-overlay" onclick="if(event.target === this) this.style.display='none'">
+    <div class="modal-box" style="max-width: 420px; text-align: left; padding: 20px;">
+        <button onclick="document.getElementById('pastPassesModal').style.display='none'" class="modal-close-btn"><i class="fa-solid fa-xmark"></i></button>
+        <div style="display:flex; align-items:center; gap:9px; margin-bottom: 12px;">
+            <i class="fa-solid fa-clock-rotate-left" style="font-size: 1.3rem; color: var(--warning);"></i>
+            <div>
+                <h3 style="margin:0; font-size: 1rem; font-weight: 800; color: var(--text-main);">Past Passes (Last 3)</h3>
+                <p style="margin:2px 0 0 0; font-size:0.68rem; color:var(--text-sec);">Your recently expired Mock Master or trial memberships.</p>
+            </div>
+        </div>
+        <div id="past-passes-modal-body" class="past-pass-list"></div>
+    </div>
+</div>
 
 <!-- CLAIM REWARD MODAL -->
 <div id="claimRewardModal" class="modal-overlay" onclick="if(event.target === this) this.style.display='none'">
     <div class="modal-box">
         <button onclick="document.getElementById('claimRewardModal').style.display='none'" class="modal-close-btn"><i class="fa-solid fa-xmark"></i></button>
-        <div style="font-size: 2.2rem; color: var(--gold); margin-bottom: 6px;"><i class="fa-solid fa-gift"></i></div>
-        <h3 id="claim-modal-title" style="margin: 0 0 4px 0; font-size: 1.05rem; font-weight: 800; color: var(--text-main);">Reward Unlocked!</h3>
-        <p style="font-size: 0.75rem; color: var(--text-sec); margin-bottom: 12px; font-weight: 600;">Send your claim token to Admin to instantly activate or extend your VIP trial pass.</p>
-
-        <div style="background: var(--input-bg); border: 1.5px dashed var(--card-border); padding: 10px; border-radius: 8px; font-weight: 900; font-size: 1.05rem; color: var(--primary); letter-spacing: 1px; margin-bottom: 14px;" id="claim-token-display">
-            CLAIM-XP-1234
-        </div>
-
-        <button id="send-admin-btn" style="width: 100%; background: #16a34a; color: white; border: none; padding: 10px; border-radius: 8px; font-weight: 800; font-size: 0.85rem; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 8px;" onclick="sendClaimToAdmin()">
-            <i class="fa-brands fa-whatsapp" style="font-size:1.1rem;"></i> Send Claim to Admin for Activation
+        <div style="font-size: 2.2rem; color: var(--success); margin-bottom: 6px;"><i class="fa-solid fa-circle-check"></i></div>
+        <h3 id="claim-modal-title" style="margin: 0 0 4px 0; font-size: 1.05rem; font-weight: 800; color: var(--text-main);">Pass Activated!</h3>
+        <p id="claim-modal-desc" style="font-size: 0.76rem; color: var(--text-sec); margin-bottom: 14px; font-weight: 600;">Your Mock Master Pass has been unlocked automatically.</p>
+        <div style="background: var(--input-bg); border: 1.5px dashed var(--card-border); padding: 10px; border-radius: 8px; font-weight: 800; font-size: 0.88rem; color: var(--primary); margin-bottom: 14px;" id="claim-token-display">Valid Till: --</div>
+        <button style="width: 100%; background: var(--primary); color: white; border: none; padding: 10px; border-radius: 8px; font-weight: 800; font-size: 0.85rem; cursor: pointer;" onclick="document.getElementById('claimRewardModal').style.display='none'">
+            Continue Studying
         </button>
     </div>
 </div>
@@ -829,11 +1414,10 @@
             <i class="fa-solid fa-users-viewfinder" style="font-size: 1.5rem; color: var(--success);"></i>
             <div>
                 <h3 style="margin:0; font-size: 1.05rem; font-weight: 800; color: var(--text-main);">Friends Joined Via Your Link</h3>
-                <p style="margin:2px 0 0 0; font-size:0.7rem; color:var(--text-sec);">Every active Google account sign-in earns you +20 XP instantly.</p>
+                <p style="margin:2px 0 0 0; font-size:0.7rem; color:var(--text-sec);">Every active Google sign-in earns you +20 XP instantly.</p>
             </div>
         </div>
-
-        <div style="max-height: 260px; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; margin-top: 10px; padding-right: 4px;" id="invited-friends-container">
+        <div style="max-height: 260px; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; margin-top: 10px;" id="invited-friends-container">
             <div style="text-align:center; padding: 20px; color: var(--text-sec); font-size: 0.75rem;">Loading invited friends...</div>
         </div>
     </div>
@@ -843,51 +1427,21 @@
 <div id="xpRulesModal" class="modal-overlay" onclick="if(event.target === this) this.style.display='none'">
     <div class="modal-box" style="max-width: 470px; padding: 22px; text-align: left;">
         <button onclick="document.getElementById('xpRulesModal').style.display='none'" class="modal-close-btn"><i class="fa-solid fa-xmark"></i></button>
-
         <div style="display:flex; align-items:center; gap:10px; margin-bottom: 12px;">
             <i class="fa-solid fa-award" style="font-size: 1.6rem; color: var(--gold);"></i>
             <h3 style="margin:0; font-size: 1.15rem; font-weight: 800; color: var(--text-main);">How XP &amp; Rewards Work</h3>
         </div>
-
-        <div style="font-size: 0.75rem; font-weight: 800; color: var(--primary); text-transform: uppercase; margin-top: 12px; display:flex; align-items:center; gap:6px;">
-            <i class="fa-solid fa-coins"></i> 1. How to Earn XP Points
-        </div>
         <div class="rules-grid">
-            <div class="rules-item">
-                <strong>+1 XP / Answer</strong>
-                Solve MCQs correctly across topic quizzes.
-            </div>
-            <div class="rules-item">
-                <strong>+15 XP Accuracy</strong>
-                Score &gt;80% accuracy on sets with 15+ Qs.
-            </div>
-            <div class="rules-item">
-                <strong>+30 XP / Valid Mock</strong>
-                Complete full mock paper (≥40% Qs, ≥2 mins, ≥25% score).
-            </div>
-            <div class="rules-item">
-                <strong>+20 XP / Referral</strong>
-                Invite friends via your custom link.
-            </div>
+            <div class="rules-item"><strong>+1 XP / Right MCQ</strong>Valid only on sets with &ge;10 Qs &amp; &ge;50% accuracy.</div>
+            <div class="rules-item"><strong>+10 XP Accuracy</strong>Score &ge;85% accuracy on sets with 20+ Qs.</div>
+            <div class="rules-item"><strong>+25 XP / Valid Mock</strong>Complete mock (&ge;50% Qs, &ge;5 mins, &ge;35% score).</div>
+            <div class="rules-item"><strong>+20 XP / Referral</strong>New Google accounts (&lt;24h), 1/device, max 25 (500 XP cap).</div>
         </div>
-
-        <div style="font-size: 0.75rem; font-weight: 800; color: var(--gold); text-transform: uppercase; margin-top: 14px; display:flex; align-items:center; gap:6px;">
-            <i class="fa-solid fa-crown"></i> 2. 4 Authentic HP Rank Rungs
-        </div>
-        <div style="background: var(--input-bg); border: 1px solid var(--card-border); padding: 10px 12px; border-radius: var(--radius-md); font-size: 0.72rem; color: var(--text-body); margin-top: 6px; line-height: 1.6;">
-            <strong>0 – 500 XP</strong>: Pahari Quiz Abhyarthi<br>
-            <strong>500 – 1,200 XP</strong>: Pahari Study Yoddha<br>
-            <strong>1,200 – 2,500 XP</strong>: Himachal Tehsildar Elite<br>
-            <strong>2,500 – 4,500+ XP</strong>: HPAS Pahari Shikhar Officer
-        </div>
-
-        <div style="font-size: 0.75rem; font-weight: 800; color: var(--success); text-transform: uppercase; margin-top: 14px; display:flex; align-items:center; gap:6px;">
-            <i class="fa-solid fa-clock-rotate-left"></i> 3. Already Have an Active Pass?
-        </div>
-        <div style="background: rgba(22, 163, 74, 0.08); border: 1px solid rgba(22, 163, 74, 0.25); padding: 10px 12px; border-radius: var(--radius-md); font-size: 0.72rem; color: var(--text-main); margin-top: 6px; line-height: 1.5;">
-            <strong style="color:var(--success); display:block; margin-bottom:4px;">Auto-Extension &amp; VIP Trial Access</strong>
-            - <strong>Auto-Extension</strong>: Claiming rewards adds extra days on top of your existing Mock Master Pass expiry date!<br>
-            - <strong>VIP Trial Access</strong>: Free members unlock Mock Master VIP features during the reward period.
+        <div style="background: var(--card-soft); border: 1px solid var(--card-border); padding: 10px 12px; border-radius: 10px; font-size: 0.72rem; margin-top: 8px; line-height: 1.6;">
+            <strong>0–500 XP:</strong> Pahari Quiz Abhyarthi<br>
+            <strong>500–1,200 XP:</strong> Pahari Study Yoddha<br>
+            <strong>1,200–2,500 XP:</strong> Himachal Pariksha Kesari<br>
+            <strong>2,500–4,500+ XP:</strong> HPAS Pahari Shikhar Officer
         </div>
     </div>
 </div>
@@ -898,12 +1452,10 @@
         <button onclick="closeQuickPay()" class="modal-close-btn"><i class="fa-solid fa-xmark"></i></button>
         <div style="font-size: 2.2rem; color: var(--primary); margin-bottom: 6px;"><i class="fa-solid fa-shield-halved"></i></div>
         <h3 id="qp-title" style="margin: 0 0 4px 0; font-size: 1.1rem; font-weight: 800; color: var(--text-main);">Plan Name</h3>
-        <div id="qp-price" style="font-size: 1.9rem; font-weight: 900; color: var(--text-main); margin-bottom: 14px; letter-spacing: -0.5px;">₹0</div>
-
+        <div id="qp-price" style="font-size: 1.9rem; font-weight: 900; color: var(--text-main); margin-bottom: 14px;">₹0</div>
         <button id="qp-pay-btn" style="width: 100%; background: var(--primary); color: white; border: none; padding: 10px; border-radius: 8px; font-weight: 800; font-size: 0.88rem; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 8px; margin-bottom: 12px;" onclick="processQuickPayment()">
             Pay Securely <i class="fa-solid fa-arrow-right"></i>
         </button>
-
         <a href="upgrade.html" style="font-size: 0.72rem; color: var(--text-sec); text-decoration: underline; font-weight: 700;">View full features &amp; comparison</a>
     </div>
 </div>
@@ -936,7 +1488,6 @@
     window.HPGK_verifyQuickPayAndReload = function(planId) {
         document.getElementById('verify-title').innerText = "Securing Your Pass...";
         document.getElementById('verify-desc').innerText = "Waiting for bank confirmation. Do not refresh.";
-
         try {
             const db = getFirestore(getApp());
             const uid = window.HPGK_User.uid;
@@ -946,9 +1497,6 @@
             const fallbackTimer = setTimeout(() => {
                 if (!isReloaded) {
                     isReloaded = true;
-                    if (window.HPGK_Layout && typeof window.HPGK_Layout.showToast === 'function') {
-                        window.HPGK_Layout.showToast("Payment Success! Reloading dashboard...");
-                    }
                     window.location.reload();
                 }
             }, 10000);
@@ -965,7 +1513,6 @@
                 }
             });
         } catch(e) {
-            console.error("Verification failed", e);
             setTimeout(() => { window.location.reload(); }, 3000);
         }
     };
@@ -977,7 +1524,6 @@
             }
             return;
         }
-
         const planNames = { 'mock_master_pass': 'Mock Master Pass' };
         var options = {
             "key": "rzp_test_SiCgoJg1G0fb0m",
@@ -986,7 +1532,7 @@
             "name": "HimCrack",
             "description": "Unlock " + (planNames[window.currentPayPlan] || 'Mock Master Pass'),
             "image": "../js/favicon/web-app-manifest-192x192.png",
-            "handler": function (response) {
+            "handler": function () {
                 document.getElementById('quickPayModal').style.display = 'none';
                 document.getElementById('payment-processing-overlay').style.display = 'flex';
                 window.HPGK_verifyQuickPayAndReload(window.currentPayPlan);
@@ -1001,7 +1547,6 @@
             },
             "theme": { "color": "#2563eb" }
         };
-
         var rzp1 = new Razorpay(options);
         rzp1.on('payment.failed', function (res) {
             if (window.HPGK_Layout && typeof window.HPGK_Layout.showToast === 'function') {
@@ -1015,7 +1560,7 @@
 <script type="module">
     import { initializeApp, getApp } from "https://www.gstatic.com/firebasejs/10.10.0/firebase-app.js";
     import { getAuth, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.10.0/firebase-auth.js";
-    import { getFirestore, collection, getDocs, doc, setDoc, onSnapshot } from "https://www.gstatic.com/firebasejs/10.10.0/firebase-firestore.js";
+    import { getFirestore, collection, getDocs, getDoc, doc, setDoc, onSnapshot } from "https://www.gstatic.com/firebasejs/10.10.0/firebase-firestore.js";
 
     const firebaseConfig = {
         apiKey: "AIzaSyDfz5Y4oVQHl-crnATIv5dMWsw7edSKddQ",
@@ -1042,36 +1587,105 @@
 
     const urlParams = new URLSearchParams(window.location.search);
     const refUid = urlParams.get('ref');
-    if (refUid) {
-        sessionStorage.setItem('hpgk_ref_by', refUid);
+    if (refUid) sessionStorage.setItem('hpgk_ref_by', refUid);
+
+    function escapeHtml(str) {
+        return String(str ?? '')
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;')
+            .replace(/'/g, '&#39;');
     }
+
+    const SHORT_MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+    function formatHumanDate(rawVal, fallbackTs, includeTime = false) {
+        if (rawVal === 'Lifetime' || Number(fallbackTs) === 9999) return 'Lifetime';
+        if (typeof rawVal === 'string' && rawVal.trim()) {
+            const trimmed = rawVal.trim();
+            const dmy = trimmed.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})(?:[\s,]+(\d{1,2}:\d{2}(?:\s*[ap]m)?))?/i);
+            if (dmy) {
+                const day = dmy[1].padStart(2, '0');
+                const mIdx = parseInt(dmy[2], 10) - 1;
+                const yr = dmy[3];
+                if (mIdx >= 0 && mIdx <= 11) {
+                    const base = `${day} ${SHORT_MONTHS[mIdx]} ${yr}`;
+                    return (includeTime && dmy[4]) ? `${base}, ${dmy[4].toUpperCase()}` : base;
+                }
+            }
+            const parsedMs = Date.parse(trimmed);
+            if (!isNaN(parsedMs)) {
+                const d = new Date(parsedMs);
+                return `${String(d.getDate()).padStart(2, '0')} ${SHORT_MONTHS[d.getMonth()]} ${d.getFullYear()}`;
+            }
+            return trimmed;
+        }
+        const ts = Number(fallbackTs);
+        if (Number.isFinite(ts) && ts > 0 && ts !== 9999) {
+            const d = new Date(ts);
+            return `${String(d.getDate()).padStart(2, '0')} ${SHORT_MONTHS[d.getMonth()]} ${d.getFullYear()}`;
+        }
+        return '';
+    }
+
+    function getRemainingTimeLabel(passData) {
+        if (!passData) return 'N/A';
+        if (passData.expiryDate === 'Lifetime' || passData.expiryTimestamp === 9999) return 'Lifetime Access';
+        const ts = Number(passData.expiryTimestamp);
+        if (Number.isFinite(ts) && ts > 0) {
+            const diffMs = ts - Date.now();
+            if (diffMs <= 0) return 'Expired';
+            const totalMins = Math.floor(diffMs / 60000);
+            const days = Math.floor(totalMins / 1440);
+            const hrs = Math.floor((totalMins % 1440) / 60);
+            const mins = totalMins % 60;
+            if (days > 0) return `${days}d ${hrs}h left`;
+            if (hrs > 0) return `${hrs}h ${mins}m left`;
+            return `${Math.max(1, mins)}m left`;
+        }
+        return formatHumanDate(passData.expiryDate, passData.expiryTimestamp) || 'Active';
+    }
+
+    window.lastThreeExpiredPasses = [];
+    window.openPastPassesModal = function() {
+        const body = document.getElementById('past-passes-modal-body');
+        const list = window.lastThreeExpiredPasses || [];
+        if (body) {
+            body.innerHTML = list.length > 0 ? list.map(p => `
+                <div class="past-pass-item">
+                    <div>
+                        <div class="past-pass-name">${escapeHtml(p.name || p.id)}</div>
+                        <div class="past-pass-sub">Ended: ${escapeHtml(formatHumanDate(p.expiryDate, p.expiryTimestamp) || 'Ended')}</div>
+                    </div>
+                    <span class="past-pass-status">Expired</span>
+                </div>
+            `).join('') : `<div style="font-size:0.74rem; color:var(--text-sec); padding:14px 4px; text-align:center;">No expired passes recorded yet.</div>`;
+        }
+        document.getElementById('pastPassesModal').style.display = 'flex';
+    };
 
     window.openInvitedFriendsModal = function() {
         const container = document.getElementById('invited-friends-container');
         document.getElementById('invitedFriendsModal').style.display = 'flex';
-
         if (window.invitedFriendsList.length === 0) {
-            container.innerHTML = `<div style="text-align:center; padding: 20px; color: var(--text-sec); font-size: 0.75rem;">No friends have joined via your link yet. Share your custom link to earn +20 XP per friend!</div>`;
+            container.innerHTML = `<div style="text-align:center; padding: 20px; color: var(--text-sec); font-size: 0.75rem;">No friends have joined via your link yet. Share your link to earn +20 XP per friend!</div>`;
             return;
         }
-
         container.innerHTML = window.invitedFriendsList.map(item => {
             const dateStr = item.timestamp ? new Date(item.timestamp).toLocaleDateString('en-IN', { day:'2-digit', month:'short', year:'numeric' }) : 'Recently';
             let rawEmail = item.referredEmail || 'Student Friend';
             let maskedEmail = rawEmail;
             if (rawEmail.includes('@')) {
                 const parts = rawEmail.split('@');
-                const namePart = parts[0];
-                maskedEmail = namePart.substring(0, 2) + '***' + namePart.slice(-1) + '@' + parts[1];
+                maskedEmail = parts[0].substring(0, 2) + '***' + parts[0].slice(-1) + '@' + parts[1];
             }
-
             return `
-                <div style="background:var(--input-bg); border:1px solid var(--card-border); padding: 8px 12px; border-radius: 8px; display: flex; justify-content: space-between; align-items: center; font-size:0.75rem;">
+                <div style="background:var(--card-soft); border:1px solid var(--card-border); padding: 8px 12px; border-radius: 10px; display: flex; justify-content: space-between; align-items: center; font-size:0.75rem;">
                     <div>
-                        <strong style="color:var(--text-main); display:block;">${maskedEmail}</strong>
-                        <span style="font-size:0.65rem; color:var(--text-sec);">Joined on ${dateStr}</span>
+                        <strong style="color:var(--text-main); display:block;">${escapeHtml(maskedEmail)}</strong>
+                        <span style="font-size:0.65rem; color:var(--text-sec);">Joined on ${escapeHtml(dateStr)}</span>
                     </div>
-                    <span style="background:rgba(22, 163, 74, 0.15); color:var(--success); border:1px solid rgba(22,163,74,0.3); padding:2px 8px; border-radius:12px; font-weight:800; font-size:0.65rem;">+20 XP Credited</span>
+                    <span style="background:var(--success-soft); color:var(--success); padding:2px 8px; border-radius:999px; font-weight:800; font-size:0.65rem;">+20 XP Credited</span>
                 </div>
             `;
         }).join('');
@@ -1080,7 +1694,6 @@
     window.copyUidToClipboard = async function() {
         const fullUid = (window.HPGK_User && window.HPGK_User.uid) || (auth && auth.currentUser && auth.currentUser.uid);
         if (!fullUid) return;
-
         let success = false;
         if (navigator.clipboard && window.isSecureContext) {
             try { await navigator.clipboard.writeText(fullUid); success = true; } catch (err) {}
@@ -1091,17 +1704,15 @@
             tempInput.style.position = 'fixed';
             tempInput.style.left = '-9999px';
             document.body.appendChild(tempInput);
-            tempInput.focus();
             tempInput.select();
-            try { document.execCommand('copy'); success = true; } catch (err) {}
+            try { document.execCommand('copy'); } catch (err) {}
             document.body.removeChild(tempInput);
         }
-
         const copyBtn = document.getElementById('uid-copy-btn');
         if (copyBtn) {
             copyBtn.innerHTML = `<i class="fa-solid fa-check" style="color:var(--success);"></i> Copied!`;
             setTimeout(() => {
-                copyBtn.innerHTML = `UID: <span id="user-short-id">${fullUid.substring(0, 9)}</span> <i class="fa-solid fa-copy" style="font-size:0.62rem;"></i>`;
+                copyBtn.innerHTML = `UID: <span id="user-short-id">${fullUid.substring(0, 9)}</span> <i class="fa-solid fa-copy"></i>`;
             }, 1800);
         }
     };
@@ -1121,51 +1732,19 @@
     };
 
     window.shareReferralInstagram = async function() {
-        const uid = window.HPGK_User ? window.HPGK_User.uid : 'GUEST';
-        const refLink = `https://himcrack.com/?ref=${uid}`;
-        let copied = false;
-
-        if (navigator.clipboard && window.isSecureContext) {
-            try { await navigator.clipboard.writeText(refLink); copied = true; } catch(e){}
-        }
-        if (!copied) {
-            const tempInput = document.createElement('textarea');
-            tempInput.value = refLink;
-            tempInput.style.position = 'fixed';
-            tempInput.style.left = '-9999px';
-            document.body.appendChild(tempInput);
-            tempInput.focus();
-            tempInput.select();
-            try { document.execCommand('copy'); } catch(e){}
-            document.body.removeChild(tempInput);
-        }
-
+        await window.copyReferralLink();
         if (window.HPGK_Layout && typeof window.HPGK_Layout.showToast === 'function') {
             window.HPGK_Layout.showToast("Referral link copied! Opening Instagram...");
         }
-        window.open(`https://instagram.com`, '_blank');
+        window.open('https://instagram.com', '_blank');
     };
 
     window.copyReferralLink = async function() {
         const uid = window.HPGK_User ? window.HPGK_User.uid : 'GUEST';
         const refLink = `https://himcrack.com/?ref=${uid}`;
-        let copied = false;
-
         if (navigator.clipboard && window.isSecureContext) {
-            try { await navigator.clipboard.writeText(refLink); copied = true; } catch (e) {}
+            try { await navigator.clipboard.writeText(refLink); } catch (e) {}
         }
-        if (!copied) {
-            const tempInput = document.createElement('textarea');
-            tempInput.value = refLink;
-            tempInput.style.position = 'fixed';
-            tempInput.style.left = '-9999px';
-            document.body.appendChild(tempInput);
-            tempInput.focus();
-            tempInput.select();
-            try { document.execCommand('copy'); } catch(err) {}
-            document.body.removeChild(tempInput);
-        }
-
         const inlineBtn = document.getElementById('inline-copy-ref-btn');
         if (inlineBtn) {
             inlineBtn.innerHTML = `<i class="fa-solid fa-check" style="color:var(--success);"></i>`;
@@ -1173,29 +1752,85 @@
         }
     };
 
-    window.claimRewardCoupon = function(rewardKey, rewardName) {
-        const uid = window.HPGK_User ? window.HPGK_User.uid : 'GUEST';
-        const claimToken = `CLAIM-${rewardKey}-${uid.substring(0,6).toUpperCase()}`;
+    // Replace with your deployed Cloud Function Gen 2 URL for 'claimXpReward'
+    const XP_CLAIM_ENDPOINT = 'https://claimxpreward-hpgk-quiz.a.run.app';
+    window.userClaimedRewards = {};
+    window.currentStreakDays = 1;
 
-        window.currentClaimDetails = { token: claimToken, name: rewardName };
-        document.getElementById('claim-modal-title').innerText = `${rewardName} Ready!`;
-        document.getElementById('claim-token-display').innerText = claimToken;
-        document.getElementById('claimRewardModal').style.display = 'flex';
+    window.syncRewardButtonsUI = function(xp, streak) {
+        const rules = [
+            { key: '12HR_500XP', cardId: 'reward-card-1', reqId: 'req-text-1', btnId: 'claim-btn-1', ok: xp >= 500 },
+            { key: '24HR_1200XP', cardId: 'reward-card-2', reqId: 'req-text-2', btnId: 'claim-btn-2', ok: xp >= 1200 && streak >= 7 },
+            { key: '5DAY_2500XP', cardId: 'reward-card-3', reqId: 'req-text-3', btnId: 'claim-btn-3', ok: xp >= 2500 && streak >= 15 }
+        ];
+        rules.forEach(r => {
+            const card = document.getElementById(r.cardId);
+            const reqEl = document.getElementById(r.reqId);
+            const btn = document.getElementById(r.btnId);
+            if (!btn || !card || !reqEl) return;
+            const isClaimed = Boolean(window.userClaimedRewards && window.userClaimedRewards[r.key]);
+            if (isClaimed) {
+                card.classList.add('unlocked');
+                reqEl.innerText = '✓ Activated';
+                btn.innerText = 'Activated';
+                btn.disabled = true;
+            } else if (r.ok) {
+                card.classList.add('unlocked');
+                reqEl.innerText = '✓ Requirement Met!';
+                btn.innerText = 'Unlock Pass';
+                btn.disabled = false;
+            }
+        });
+    };
+
+    window.claimRewardCoupon = async function(rewardKey, rewardName, btnEl) {
+        const currentUser = auth.currentUser;
+        if (!currentUser || currentUser.isAnonymous) {
+            if (window.HPGK_Layout?.showToast) window.HPGK_Layout.showToast('Please sign in with Google first.');
+            return;
+        }
+        const origText = btnEl ? btnEl.innerText : 'Unlock Pass';
+        if (btnEl) { btnEl.disabled = true; btnEl.innerText = 'Activating...'; }
+
+        try {
+            const idToken = await currentUser.getIdToken();
+            const resp = await fetch(XP_CLAIM_ENDPOINT, {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                    'Authorization': `Bearer ${idToken}`
+                },
+                body: JSON.stringify({
+                    rewardKey,
+                    streakDays: window.currentStreakDays || 1
+                })
+            });
+            const data = await resp.json().catch(() => ({}));
+            if (!resp.ok) {
+                throw new Error(data.error || `Server error (${resp.status})`);
+            }
+            window.userClaimedRewards[rewardKey] = { claimed: true };
+            if (btnEl) { btnEl.innerText = 'Activated'; btnEl.disabled = true; }
+            document.getElementById('claim-modal-title').innerText = `${rewardName} Activated!`;
+            document.getElementById('claim-modal-desc').innerText = `Verified ${data.verifiedXP || ''} XP on server. Your Mock Master Pass is now live!`;
+            document.getElementById('claim-token-display').innerText = `Valid Till: ${formatHumanDate(data.expiryDate, data.expiryTimestamp, true)}`;
+            document.getElementById('claimRewardModal').style.display = 'flex';
+        } catch (err) {
+            if (btnEl) { btnEl.disabled = false; btnEl.innerText = origText; }
+            if (window.HPGK_Layout?.showToast) {
+                window.HPGK_Layout.showToast(err.message || 'Could not auto-unlock pass. Please try again.');
+            } else {
+                alert(err.message || 'Could not auto-unlock pass.');
+            }
+        }
     };
 
     window.sendClaimToAdmin = function() {
         const uid = window.HPGK_User ? window.HPGK_User.uid : 'N/A';
         const email = window.HPGK_User ? window.HPGK_User.email : 'N/A';
         const name = window.HPGK_User ? (window.HPGK_User.displayName || 'Student') : 'Student';
-
-        const msg = `Hello Admin, I earned a reward on HimCrack!\n\n` +
-                    `Reward: ${window.currentClaimDetails.name}\n` +
-                    `Claim Token: ${window.currentClaimDetails.token}\n` +
-                    `Student Name: ${name}\n` +
-                    `Email: ${email}\n` +
-                    `Full UID: ${uid}\n\n` +
-                    `Please allot my free VIP trial pass! Thank you.`;
-
+        const b = window.lastXpBreakdown || { totalXP: 0, mcqXP: 0, mockXP: 0, bonusXP: 0, refXP: 0, referrals: 0, streak: 1 };
+        const msg = `Hello Admin, I earned a reward on HimCrack!\n\nReward: ${window.currentClaimDetails.name}\nClaim Token: ${window.currentClaimDetails.token}\nStudent Name: ${name}\nEmail: ${email}\nFull UID: ${uid}\nXP Proof: ${b.totalXP} XP (MCQs: ${b.mcqXP} | Mocks: ${b.mockXP} | Bonus: ${b.bonusXP} | Ref: ${b.refXP} [${b.referrals}] | Streak: ${b.streak}d)\n\nPlease verify & allot my free VIP trial pass! Thank you.`;
         window.open(`https://wa.me/?text=${encodeURIComponent(msg)}`, '_blank');
     };
 
@@ -1233,35 +1868,58 @@
             } catch (err) {}
 
             const refDisplay = document.getElementById('ref-url-display');
-            if (refDisplay) {
-                refDisplay.innerText = `https://himcrack.com/?ref=${user.uid}`;
-            }
+            if (refDisplay) refDisplay.innerText = `https://himcrack.com/?ref=${user.uid}`;
 
-            const referrerUid = sessionStorage.getItem('hpgk_ref_by');
+            const referrerUid = (sessionStorage.getItem('hpgk_ref_by') || '').trim();
             if (referrerUid && referrerUid !== user.uid) {
                 try {
-                    const refDocRef = doc(db, 'artifacts', 'hpgk-quiz', 'users', referrerUid, 'referrals', user.uid);
-                    await setDoc(refDocRef, {
-                        referredEmail: user.email,
-                        timestamp: Date.now()
-                    }, { merge: true });
+                    const createdMs = user.metadata && user.metadata.creationTime ? Date.parse(user.metadata.creationTime) : 0;
+                    const isNewAccount = createdMs > 0 && (Date.now() - createdMs) <= (24 * 60 * 60 * 1000);
+                    const deviceUsed = localStorage.getItem('hpgk_device_ref_used');
+                    if (isNewAccount && !deviceUsed) {
+                        const myUserRef = doc(db, 'artifacts', 'hpgk-quiz', 'users', user.uid);
+                        const myUserSnap = await getDoc(myUserRef);
+                        const alreadyReferred = myUserSnap.exists() && Boolean(myUserSnap.data().referredBy);
+                        if (!alreadyReferred) {
+                            const refDocRef = doc(db, 'artifacts', 'hpgk-quiz', 'users', referrerUid, 'referrals', user.uid);
+                            const existingRefSnap = await getDoc(refDocRef);
+                            if (!existingRefSnap.exists()) {
+                                await setDoc(refDocRef, {
+                                    referredEmail: user.email || '',
+                                    referredUid: user.uid,
+                                    timestamp: Date.now(),
+                                    accountCreatedAt: createdMs
+                                });
+                                await setDoc(myUserRef, {
+                                    referredBy: referrerUid,
+                                    referredAt: Date.now()
+                                }, { merge: true });
+                                localStorage.setItem('hpgk_device_ref_used', user.uid);
+                            }
+                        }
+                    }
+                } catch(e) {} finally {
                     sessionStorage.removeItem('hpgk_ref_by');
-                } catch(e) {}
+                }
             }
 
             const smartContainer = document.getElementById('smart-purchases-container');
             const userDocRef = doc(db, 'artifacts', 'hpgk-quiz', 'users', user.uid);
 
-            if (userPassUnsubscribe) {
-                userPassUnsubscribe();
-                userPassUnsubscribe = null;
-            }
+            if (userPassUnsubscribe) { userPassUnsubscribe(); userPassUnsubscribe = null; }
 
             userPassUnsubscribe = onSnapshot(userDocRef, (uDoc) => {
                 let passes = {};
-                if (uDoc.exists() && uDoc.data().passes) {
-                    passes = uDoc.data().passes;
-                    if (window.HPGK_User) window.HPGK_User.passes = passes;
+                if (uDoc.exists()) {
+                    const uData = uDoc.data();
+                    if (uData.passes) {
+                        passes = uData.passes;
+                        if (window.HPGK_User) window.HPGK_User.passes = passes;
+                    }
+                    window.userClaimedRewards = uData.claimedRewards || {};
+                    if (window.lastXpBreakdown) {
+                        window.syncRewardButtonsUI(window.lastXpBreakdown.totalXP, window.currentStreakDays);
+                    }
                 }
 
                 let activeMockMaster = null;
@@ -1280,72 +1938,80 @@
                     }
                 }
 
-                let expiredMarkup = '';
-                if (expiredPassesList.length > 0) {
-                    const lastTwoExpired = expiredPassesList.slice(-2);
-                    expiredMarkup = `
-                        <div class="expired-passes-box">
-                            <div style="font-weight: 800; color: var(--text-sec); margin-bottom: 3px; display: flex; justify-content: space-between;">
-                                <span><i class="fa-solid fa-clock-rotate-left"></i> Past Passes</span>
-                                <span>Last ${lastTwoExpired.length}</span>
-                            </div>
-                            ${lastTwoExpired.map(p => `
-                                <div class="expired-pass-row">
-                                    <span style="font-weight: 700; color: var(--text-main);">${p.name || p.id}</span>
-                                    <span style="color: var(--danger); font-weight: 800;">Expired (${p.expiryDate || 'Ended'})</span>
+                // Sort expired passes newest first & store last 3 for (i) modal
+                expiredPassesList.sort((a, b) => (Number(b.timestamp) || 0) - (Number(a.timestamp) || 0));
+                window.lastThreeExpiredPasses = expiredPassesList.slice(0, 3);
+
+                let currentPassHtml = '';
+                if (activeMockMaster) {
+                    const startDate = formatHumanDate(activeMockMaster.purchaseDate, activeMockMaster.timestamp) || 'Active';
+                    const validTillDate = formatHumanDate(activeMockMaster.expiryDate, activeMockMaster.expiryTimestamp) || 'Lifetime';
+                    const remainingStr = getRemainingTimeLabel(activeMockMaster);
+                    currentPassHtml = `
+                        <div class="active-pass-card">
+                            <div class="wallet-top-row">
+                                <div>
+                                    <div style="font-size:0.64rem; font-weight:800; color:var(--warning); text-transform:uppercase; margin-bottom:2px;">Current Membership</div>
+                                    <div class="wallet-plan-name"><i class="fa-solid fa-crown" style="color:var(--warning);"></i> ${escapeHtml(activeMockMaster.name || 'Mock Master Pass (VIP)')}</div>
                                 </div>
-                            `).join('')}
+                                <span class="badge-vip"><i class="fa-solid fa-shield-halved"></i> ALL ACCESS</span>
+                            </div>
+                            <div class="wallet-meta-grid">
+                                <div class="wallet-meta-tile">
+                                    <span class="wallet-meta-lbl">Activated</span>
+                                    <span class="wallet-meta-val">${escapeHtml(startDate)}</span>
+                                </div>
+                                <div class="wallet-meta-tile">
+                                    <span class="wallet-meta-lbl">Valid Till</span>
+                                    <span class="wallet-meta-val">${escapeHtml(validTillDate)}</span>
+                                </div>
+                                <div class="wallet-meta-tile">
+                                    <span class="wallet-meta-lbl">Time Left</span>
+                                    <span class="wallet-meta-val" style="color:var(--success);">${escapeHtml(remainingStr)}</span>
+                                </div>
+                            </div>
+                            <div style="font-size:0.7rem; font-weight:700; color:var(--success);">
+                                <i class="fa-solid fa-circle-check"></i> All Full Mock Tests, 2026 Shifts, PYPs &amp; 6,500+ Topic MCQs Unlocked
+                            </div>
+                        </div>
+                    `;
+                } else {
+                    currentPassHtml = `
+                        <div class="active-pass-card is-free">
+                            <div class="wallet-top-row">
+                                <div>
+                                    <div style="font-size:0.64rem; font-weight:800; color:var(--success); text-transform:uppercase; margin-bottom:2px;">Current Membership</div>
+                                    <div class="wallet-plan-name"><i class="fa-solid fa-user-check" style="color:var(--success);"></i> Free Member</div>
+                                </div>
+                                <span class="badge-free-pill">MCQS UNLOCKED</span>
+                            </div>
+                            <div style="font-size:0.74rem; font-weight:600; color:var(--text-sec); line-height:1.45;">
+                                <strong style="color:var(--success);">✓ 6,500+ Topic MCQs Free</strong> — Unlock all 12+ Full Mock Tests, HPRCA 2026 Shifts &amp; Official PYPs with Mock Master Pass.
+                            </div>
+                            <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; background:var(--card-bg); border:1px solid var(--card-border); padding:9px 12px; border-radius:10px;">
+                                <div>
+                                    <div style="font-size:0.76rem; font-weight:800; color:var(--text-main);"><i class="fa-solid fa-crown" style="color:var(--warning);"></i> Mock Master Pass</div>
+                                    <div style="font-size:0.65rem; color:var(--text-sec); font-weight:600;">Full Mocks + PYPs + Detailed Analytics</div>
+                                </div>
+                                <button onclick="openQuickPay('mock_master_pass', 89, 'Mock Master Pass')" class="compact-btn-buy">Unlock ₹89/mo</button>
+                            </div>
                         </div>
                     `;
                 }
 
-                if (activeMockMaster) {
-                    smartContainer.innerHTML = `
-                        <div style="width: 100%;">
-                            <div class="mini-section-title"><i class="fa-solid fa-crown" style="color:var(--warning);"></i> VIP Membership Active</div>
-                            <div class="active-plan-box" style="border-left: 3px solid var(--warning); width: 100%; box-sizing: border-box;">
-                                <div class="plan-header">
-                                    <span class="plan-name"><i class="fa-solid fa-crown" style="color:var(--warning);"></i> ${activeMockMaster.name}</span>
-                                    <span class="badge-all-access"><i class="fa-solid fa-shield-halved"></i> ALL ACCESS</span>
-                                </div>
-                                <div class="plan-details">
-                                    Purchased: <strong>${activeMockMaster.purchaseDate || 'Active'}</strong> &nbsp;|&nbsp; Valid: <strong>${activeMockMaster.expiryDate || 'Lifetime'}</strong><br>
-                                    <span style="color:var(--success); font-weight:800; display:inline-block; margin-top:3px;">✓ Full Mocks, PYPs &amp; 6,500+ MCQs Unlocked</span>
-                                </div>
-                            </div>
-                            ${expiredMarkup}
+                const pastBtnBadge = window.lastThreeExpiredPasses.length > 0 ? ` (${window.lastThreeExpiredPasses.length})` : '';
+                smartContainer.innerHTML = `
+                    <div class="section-heading" style="margin-bottom:10px;">
+                        <h2 class="section-title"><i class="fa-solid fa-wallet" style="color:var(--warning);"></i> Pass Wallet &amp; History</h2>
+                        <div style="display:flex; align-items:center; gap:8px;">
+                            <button type="button" class="btn-past-passes-info" onclick="openPastPassesModal()" title="View last 3 expired passes">
+                                <i class="fa-solid fa-circle-info" style="color:var(--primary);"></i> Past Passes${pastBtnBadge}
+                            </button>
+                            <a href="upgrade.html" style="font-size:0.7rem; font-weight:800; color:var(--primary); text-decoration:none;">Compare Plans <i class="fa-solid fa-arrow-right"></i></a>
                         </div>
-                    `;
-                } else {
-                    smartContainer.innerHTML = `
-                        <div class="purchases-left">
-                            <div class="mini-section-title"><i class="fa-solid fa-user-astronaut"></i> Current Status</div>
-                            <div class="active-plan-box" style="border-left: 3px solid var(--success);">
-                                <div class="plan-header">
-                                    <span class="plan-name">Free Member</span>
-                                    <span class="badge-all-access" style="background:#16a34a; color:#ffffff !important;">MCQS UNLOCKED</span>
-                                </div>
-                                <div class="plan-details">
-                                    <span style="color:var(--success); font-weight:800;">✓ All 6,500+ Topic MCQs Free</span><br>
-                                    Upgrade to unlock Full Mock Tests &amp; PYPs.
-                                </div>
-                            </div>
-                            ${expiredMarkup}
-                        </div>
-                        <div class="purchases-right">
-                            <div class="mini-section-title"><i class="fa-solid fa-store"></i> Mock Test Pass</div>
-                            <div style="display: flex; flex-direction: column; gap: 4px;">
-                                <div class="compact-upgrade-item" style="background: rgba(251, 191, 36, 0.08); border-color: rgba(245, 158, 11, 0.3);">
-                                    <div>
-                                        <div style="font-size: 0.74rem; font-weight: 800; color: var(--text-main);"><i class="fa-solid fa-crown" style="color:var(--gold);"></i> Mock Master Pass</div>
-                                        <div style="font-size: 0.64rem; color: var(--text-sec); font-weight:600;">Unlock All Full-Length Mocks &amp; PYPs</div>
-                                    </div>
-                                    <button onclick="openQuickPay('mock_master_pass', 89, 'Mock Master Pass')" class="compact-btn-buy">₹89/mo</button>
-                                </div>
-                            </div>
-                        </div>
-                    `;
-                }
+                    </div>
+                    ${currentPassHtml}
+                `;
 
                 elLoading.style.display = 'none';
                 elLoggedOut.style.display = 'none';
@@ -1354,10 +2020,7 @@
 
             await loadUserStatsAndSyncProfile(user);
         } else {
-            if (userPassUnsubscribe) {
-                userPassUnsubscribe();
-                userPassUnsubscribe = null;
-            }
+            if (userPassUnsubscribe) { userPassUnsubscribe(); userPassUnsubscribe = null; }
             elLoading.style.display = 'none';
             elLoggedIn.style.display = 'none';
             elLoggedOut.style.display = 'block';
@@ -1375,13 +2038,13 @@
 
             try {
                 const querySnapshot = await fetchWithTimeout(getDocs(scoresRef), 8000);
-                querySnapshot.forEach((doc) => { records.push({ id: doc.id, ...doc.data() }); });
+                querySnapshot.forEach((d) => { records.push({ id: d.id, ...d.data() }); });
 
                 let mockRecords = [];
                 try {
                     const mockRef = collection(db, 'artifacts', appId, 'users', user.uid, 'mock_results');
                     const mockSnap = await fetchWithTimeout(getDocs(mockRef), 8000);
-                    mockSnap.forEach(doc => { mockRecords.push({ id: doc.id, ...doc.data(), isMock: true }); });
+                    mockSnap.forEach(d => { mockRecords.push({ id: d.id, ...d.data(), isMock: true }); });
                 } catch(e) {}
                 records.push(...mockRecords);
 
@@ -1389,8 +2052,7 @@
                     const refSnap = await fetchWithTimeout(getDocs(referralsRef), 5000);
                     referralCount = refSnap.size || 0;
                     window.invitedFriendsList = [];
-                    refSnap.forEach(doc => { window.invitedFriendsList.push(doc.data()); });
-
+                    refSnap.forEach(d => { window.invitedFriendsList.push(d.data()); });
                     document.getElementById('ref-count-badge').innerText = `(${referralCount} Joined)`;
                     const friendBadge = document.getElementById('invited-friends-badge');
                     if (friendBadge) friendBadge.innerText = `(${referralCount})`;
@@ -1404,19 +2066,10 @@
                         try {
                             const data = JSON.parse(localStorage.getItem(key));
                             if (data && data.answers) {
-                                const answers = data.answers;
-                                const total = Object.keys(answers).length;
+                                const total = Object.keys(data.answers).length;
                                 if (total > 0) {
                                     const catKey = key.replace(`hpgk_usr_${user.uid}_`, '').replace('hpgk_guest_', '').replace('hpgk_v1_', '').replace('_v1', '');
-                                    records.push({
-                                        id: key,
-                                        category: catKey,
-                                        score: total,
-                                        total: total,
-                                        correct: total,
-                                        wrong: 0,
-                                        timestamp: Date.now()
-                                    });
+                                    records.push({ id: key, category: catKey, score: total, total, correct: total, wrong: 0, timestamp: Date.now() });
                                 }
                             }
                         } catch(e) {}
@@ -1433,7 +2086,7 @@
                 'agriculture': 'General Agriculture', 'district': 'Districts of HP', 'tourism': 'Tourism of HP',
                 'environment': 'Environment of HP', 'hp patwari mock': 'HP Patwari Mock',
                 'hp-patwari-mock': 'HP Patwari Mock', 'hp-police-constable-mock': 'HP Police Constable',
-                'hp-hrtc-conductor-mock': 'HP HRTC Conductor'
+                'hp-hrtc-conductor-mock': 'HP HRTC Conductor', 'hp-panchayat-secretary': 'HP Panchayat Secretary'
             };
 
             const catStats = {};
@@ -1492,27 +2145,25 @@
                     const timeSecs = r._safeTime || 0;
                     const mockKey = r.testId || r.category || r.id;
 
-                    const isAttemptValid = totalQs > 0 && ((attempted / totalQs) >= 0.40 || attempted >= 15);
-                    const isTimeValid = timeSecs >= 120 || (timeSecs >= attempted * 3);
-                    const isScoreValid = totalQs > 0 && ((correct / totalQs) >= 0.25);
+                    const isAttemptValid = totalQs > 0 && ((attempted / totalQs) >= 0.50);
+                    const isTimeValid = timeSecs >= 300 || (timeSecs >= attempted * 5);
+                    const isScoreValid = totalQs > 0 && ((correct / totalQs) >= 0.35);
 
-                    if (isAttemptValid && isTimeValid && isScoreValid) {
-                        if (!validatedMockPaperIds.has(mockKey)) {
-                            validatedMockPaperIds.add(mockKey);
-                            validMocksCompleted++;
-                        }
+                    if (isAttemptValid && isTimeValid && isScoreValid && !validatedMockPaperIds.has(mockKey)) {
+                        validatedMockPaperIds.add(mockKey);
+                        validMocksCompleted++;
                     }
                 } else {
                     const correctCount = (r.correct || r.score || 0);
                     const totalQs = (r.total || 0);
-                    totalCorrectAnswers += correctCount;
-
-                    if (totalQs >= 15 && (correctCount / totalQs) >= 0.8) {
-                        highAccuracyBonusSets++;
+                    if (totalQs >= 10 && (correctCount / totalQs) >= 0.50) {
+                        totalCorrectAnswers += correctCount;
                     }
+                    if (totalQs >= 20 && (correctCount / totalQs) >= 0.85) highAccuracyBonusSets++;
                 }
             });
 
+            // Daily Goal
             const todayStart = new Date();
             todayStart.setHours(0,0,0,0);
             const todayKey = `hpgk_daily_solved_${user.uid}_${todayStart.toDateString()}`;
@@ -1524,26 +2175,22 @@
                     }
                 });
             }
-            const goalTarget = 20;
-            const goalFillPct = Math.min(100, Math.round((todaySolvedCount / goalTarget) * 100));
-            const goalBarEl = document.getElementById('goal-bar-fill');
-            const goalTextEl = document.getElementById('daily-solved-count');
-            if (goalBarEl) goalBarEl.style.width = `${goalFillPct}%`;
-            if (goalTextEl) goalTextEl.innerText = todaySolvedCount;
+            const goalFillPct = Math.min(100, Math.round((todaySolvedCount / 20) * 100));
+            document.getElementById('goal-bar-fill').style.width = `${goalFillPct}%`;
+            document.getElementById('daily-solved-count').innerText = todaySolvedCount;
 
-            const calculatedXP = (totalCorrectAnswers * 1) + (validMocksCompleted * 30) + (highAccuracyBonusSets * 15) + (referralCount * 20);
+            const effectiveReferrals = Math.min(referralCount, 25);
+            const calculatedXP = (totalCorrectAnswers * 1) + (validMocksCompleted * 25) + (highAccuracyBonusSets * 10) + (effectiveReferrals * 20);
 
             let streakDays = 1;
             const lastActiveDate = localStorage.getItem(`hpgk_last_active_${user.uid}`);
             const todayMidnight = new Date();
             todayMidnight.setHours(0, 0, 0, 0);
             const todayStr = todayMidnight.toDateString();
-
             if (lastActiveDate) {
                 const prevDate = new Date(lastActiveDate);
                 prevDate.setHours(0, 0, 0, 0);
                 const diffDays = Math.round((todayMidnight.getTime() - prevDate.getTime()) / (1000 * 60 * 60 * 24));
-
                 let savedStreak = Number(localStorage.getItem(`hpgk_streak_${user.uid}`)) || 1;
                 if (diffDays === 0) streakDays = savedStreak;
                 else if (diffDays === 1) streakDays = savedStreak + 1;
@@ -1552,72 +2199,36 @@
             localStorage.setItem(`hpgk_last_active_${user.uid}`, todayStr);
             localStorage.setItem(`hpgk_streak_${user.uid}`, streakDays);
 
+            window.lastXpBreakdown = {
+                totalXP: calculatedXP,
+                mcqXP: totalCorrectAnswers,
+                mockXP: validMocksCompleted * 25,
+                bonusXP: highAccuracyBonusSets * 10,
+                refXP: effectiveReferrals * 20,
+                referrals: referralCount,
+                streak: streakDays
+            };
             document.getElementById('user-xp-val').innerText = `${calculatedXP.toLocaleString('en-IN')} XP`;
             document.getElementById('user-streak-val').innerText = `${streakDays} Day${streakDays > 1 ? 's' : ''} Streak`;
 
-            let levelName = 'Pahari Quiz Abhyarthi';
-            let levelIcon = '<i class="fa-solid fa-seedling"></i>';
-            let targetXP = 500;
-            let currentStepIdx = 1;
-
-            if (calculatedXP >= 4500) {
-                levelName = 'HPAS Pahari Shikhar Officer';
-                levelIcon = '<i class="fa-solid fa-crown"></i>';
-                targetXP = 10000;
-                currentStepIdx = 4;
-            } else if (calculatedXP >= 2500) {
-                levelName = 'Himachal Tehsildar Elite';
-                levelIcon = '<i class="fa-solid fa-award"></i>';
-                targetXP = 4500;
-                currentStepIdx = 3;
-            } else if (calculatedXP >= 500) {
-                levelName = 'Pahari Study Yoddha';
-                levelIcon = '<i class="fa-solid fa-swords"></i>';
-                targetXP = calculatedXP >= 1200 ? 2500 : 1200;
-                currentStepIdx = 2;
-            }
+            let levelName = 'Pahari Quiz Abhyarthi', levelIcon = '<i class="fa-solid fa-seedling"></i>', targetXP = 500, currentStepIdx = 1;
+            if (calculatedXP >= 4500) { levelName = 'HPAS Pahari Shikhar Officer'; levelIcon = '<i class="fa-solid fa-crown"></i>'; targetXP = 10000; currentStepIdx = 4; }
+            else if (calculatedXP >= 2500) { levelName = 'Himachal Pariksha Kesari'; levelIcon = '<i class="fa-solid fa-award"></i>'; targetXP = 4500; currentStepIdx = 3; }
+            else if (calculatedXP >= 500) { levelName = 'Pahari Study Yoddha'; levelIcon = '<i class="fa-solid fa-swords"></i>'; targetXP = calculatedXP >= 1200 ? 2500 : 1200; currentStepIdx = 2; }
 
             document.getElementById('user-level-name').innerText = levelName;
+            const heroRankEl = document.getElementById('hero-rank-label');
+            if (heroRankEl) heroRankEl.innerText = `${levelName} • ${calculatedXP.toLocaleString('en-IN')} XP`;
             document.getElementById('user-level-icon').innerHTML = levelIcon;
-
             for (let s = 1; s <= 4; s++) {
                 const stepEl = document.getElementById(`step-${s}`);
-                if (stepEl) {
-                    if (s <= currentStepIdx) stepEl.classList.add('active');
-                    else stepEl.classList.remove('active');
-                }
+                if (stepEl) stepEl.classList.toggle('active', s <= currentStepIdx);
             }
-
-            const xpPercentage = Math.min(100, Math.round((calculatedXP / targetXP) * 100));
-            document.getElementById('xp-bar-fill').style.width = `${xpPercentage}%`;
+            document.getElementById('xp-bar-fill').style.width = `${Math.min(100, Math.round((calculatedXP / targetXP) * 100))}%`;
             document.getElementById('xp-progress-label').innerText = `${calculatedXP} / ${targetXP} XP`;
 
-            if (calculatedXP >= 500) {
-                document.getElementById('reward-card-1').classList.remove('locked');
-                document.getElementById('reward-card-1').classList.add('unlocked');
-                document.getElementById('req-text-1').innerText = '✓ Requirement Met!';
-                const btn1 = document.getElementById('claim-btn-1');
-                btn1.innerText = 'Claim Code';
-                btn1.disabled = false;
-            }
-
-            if (calculatedXP >= 1200 && streakDays >= 7) {
-                document.getElementById('reward-card-2').classList.remove('locked');
-                document.getElementById('reward-card-2').classList.add('unlocked');
-                document.getElementById('req-text-2').innerText = '✓ Requirement Met!';
-                const btn2 = document.getElementById('claim-btn-2');
-                btn2.innerText = 'Claim Code';
-                btn2.disabled = false;
-            }
-
-            if (calculatedXP >= 2500 && streakDays >= 15) {
-                document.getElementById('reward-card-3').classList.remove('locked');
-                document.getElementById('reward-card-3').classList.add('unlocked');
-                document.getElementById('req-text-3').innerText = '✓ Requirement Met!';
-                const btn3 = document.getElementById('claim-btn-3');
-                btn3.innerText = 'Claim Code';
-                btn3.disabled = false;
-            }
+            window.currentStreakDays = streakDays;
+            window.syncRewardButtonsUI(calculatedXP, streakDays);
 
             const finalMocks = Object.values(latestMocks).sort((a,b) => (b.timestamp || 0) - (a.timestamp || 0));
             const finalTopics = Object.values(latestTopics).sort((a,b) => (b.timestamp || 0) - (a.timestamp || 0));
@@ -1630,65 +2241,79 @@
 
             if (finalMocks.length > 0) {
                 document.getElementById('stat-mock-count').innerText = finalMocks.length;
-                let mockLatestTotalQs = 0, mockLatestCorrectQs = 0, mockLatestWrongQs = 0, mockTotalTimeSecs = 0;
+                let mockQs = 0, mockRight = 0, mockWrong = 0, mockTime = 0, scorePctSum = 0, scorePctCount = 0;
                 finalMocks.forEach(data => {
-                    mockLatestTotalQs += data._safeTotal;
-                    mockLatestCorrectQs += data._safeCorrect;
-                    mockLatestWrongQs += data._safeWrong;
-                    mockTotalTimeSecs += data._safeTime;
+                    mockQs += data._safeTotal;
+                    mockRight += data._safeCorrect;
+                    mockWrong += data._safeWrong;
+                    mockTime += data._safeTime;
+                    if (data._safeTotal > 0) {
+                        scorePctSum += Math.max(0, Math.round((Number(data.score || data._safeCorrect) / data._safeTotal) * 100));
+                        scorePctCount++;
+                    }
                 });
-                const mockAvgAcc = mockLatestTotalQs > 0 ? Math.round((mockLatestCorrectQs / mockLatestTotalQs) * 100) : 0;
-                const mockAvgTime = mockLatestTotalQs > 0 ? Math.round(mockTotalTimeSecs / mockLatestTotalQs) : 0;
-                document.getElementById('stat-mock-qs').innerText = mockLatestTotalQs;
-                document.getElementById('stat-mock-cw').innerHTML = `<span style="color:var(--success);">${mockLatestCorrectQs}</span> <span class="cw-slash">/</span> <span style="color:var(--danger);">${mockLatestWrongQs}</span>`;
+                const attemptedTotal = mockRight + mockWrong;
+                const mockAvgAcc = attemptedTotal > 0 ? Math.round((mockRight / attemptedTotal) * 100) : 0;
+                const mockAvgScorePct = scorePctCount > 0 ? Math.round(scorePctSum / scorePctCount) : 0;
+                const mockAvgTime = mockQs > 0 ? Math.round(mockTime / mockQs) : 0;
+
+                document.getElementById('stat-mock-qs').innerText = `${mockQs} Qs Total`;
+                document.getElementById('stat-mock-cw').innerText = `${mockRight} Right / ${mockWrong} Wrong`;
                 document.getElementById('stat-mock-acc').innerText = mockAvgAcc + '%';
+                document.getElementById('stat-mock-avg-score').innerText = mockAvgScorePct + '%';
                 document.getElementById('stat-mock-time').innerText = mockAvgTime + 's';
             }
 
             if (finalTopics.length > 0) {
                 document.getElementById('stat-topic-count').innerText = finalTopics.length;
-                let topicLatestTotalQs = 0, topicLatestCorrectQs = 0, topicLatestWrongQs = 0, topicTotalTimeSecs = 0;
+                let tQs = 0, tRight = 0, tWrong = 0;
                 finalTopics.forEach(data => {
-                    topicLatestTotalQs += data._safeTotal;
-                    topicLatestCorrectQs += data._safeCorrect;
-                    topicLatestWrongQs += data._safeWrong;
-                    topicTotalTimeSecs += data._safeTime;
+                    tQs += data._safeTotal;
+                    tRight += data._safeCorrect;
+                    tWrong += data._safeWrong;
                 });
-                const topicAvgAcc = topicLatestTotalQs > 0 ? Math.round((topicLatestCorrectQs / topicLatestTotalQs) * 100) : 0;
-                const topicAvgTime = topicLatestTotalQs > 0 && topicTotalTimeSecs > 0 ? Math.round(topicTotalTimeSecs / topicLatestTotalQs) + 's' : 'N/A';
-                document.getElementById('stat-topic-qs').innerText = topicLatestTotalQs;
-                document.getElementById('stat-topic-cw').innerHTML = `<span style="color:var(--success);">${topicLatestCorrectQs}</span> <span class="cw-slash">/</span> <span style="color:var(--danger);">${topicLatestWrongQs}</span>`;
-                document.getElementById('stat-topic-acc').innerText = topicAvgAcc + '%';
-                document.getElementById('stat-topic-time').innerText = topicAvgTime;
+                const tAcc = tQs > 0 ? Math.round((tRight / tQs) * 100) : 0;
+                document.getElementById('stat-topic-qs').innerText = tQs;
+                document.getElementById('stat-topic-cw').innerText = `${tRight}/${tWrong}`;
+                document.getElementById('stat-topic-acc').innerText = tAcc + '%';
             }
 
+            // Render Mock Mastery Cards
             const sortedMocks = finalMocks.slice(0, 15);
             if (sortedMocks.length > 0) {
-                let mockHtml = '';
-                sortedMocks.forEach(data => {
-                    let c = data._safeCorrect;
-                    let w = data._safeWrong;
-                    let attempted = c + w;
-                    let acc = data.accuracy !== undefined ? data.accuracy : (attempted > 0 ? Math.round((c / attempted) * 100) : 0);
-                    let barClass = 'red-grad';
-                    let barColor = 'var(--danger)';
+                document.getElementById('mock-perf-list').innerHTML = sortedMocks.map(data => {
+                    const c = data._safeCorrect;
+                    const w = data._safeWrong;
+                    const attempted = c + w;
+                    const acc = data.accuracy !== undefined ? data.accuracy : (attempted > 0 ? Math.round((c / attempted) * 100) : 0);
+                    let barClass = 'red-grad', barColor = 'var(--danger)';
                     if (acc >= 75) { barClass = 'green-grad'; barColor = 'var(--success)'; }
                     else if (acc >= 50) { barClass = 'yellow-grad'; barColor = 'var(--warning)'; }
 
-                    mockHtml += `
-                    <div class="subject-perf-item">
-                        <div class="perf-labels">
-                            <span>${data.displayTitle} <span style="font-size:0.65rem; color:var(--text-sec); font-weight:600;">(Score: ${data.score}/${data.totalMarks || data.total})</span></span>
-                            <span style="color:${barColor}; font-weight:800;">${acc}%</span>
+                    const dateLabel = data.timestamp ? new Date(data.timestamp).toLocaleDateString('en-IN', { day:'2-digit', month:'short' }) : '';
+                    const reviewHref = (data.category && data.testId)
+                        ? `../mock-engine/index.html?exam=${encodeURIComponent(data.category)}&testId=${encodeURIComponent(data.testId)}&mode=summary`
+                        : '../hp-exam-full-mock-test/';
+
+                    return `
+                        <div class="mock-attempt-row">
+                            <div class="mock-row-top">
+                                <div>
+                                    <div class="mock-row-title">${escapeHtml(data.displayTitle)}</div>
+                                    <div class="mock-row-meta">Score: ${escapeHtml(data.score)}/${escapeHtml(data.totalMarks || data.total)} ${dateLabel ? '• ' + escapeHtml(dateLabel) : ''}</div>
+                                </div>
+                                <span class="mock-acc-pill" style="color:${barColor};">${acc}% Acc</span>
+                            </div>
+                            <div class="perf-track"><div class="perf-fill ${barClass}" style="width:${acc}%;"></div></div>
+                            <div class="mock-row-footer">
+                                <span style="font-size:0.64rem; color:var(--text-sec); font-weight:700;">${c} Right • ${w} Wrong</span>
+                                <a href="${reviewHref}" class="btn-review-mini">View Solutions <i class="fa-solid fa-arrow-right"></i></a>
+                            </div>
                         </div>
-                        <div class="perf-track">
-                            <div class="perf-fill ${barClass}" style="width: ${acc}%;"></div>
-                        </div>
-                    </div>`;
-                });
-                document.getElementById('mock-perf-list').innerHTML = mockHtml;
+                    `;
+                }).join('');
             } else {
-                document.getElementById('mock-perf-list').innerHTML = `<div style="text-align:center; padding:12px; color:var(--text-sec); font-size:0.72rem;">No mock test attempts recorded yet.</div>`;
+                document.getElementById('mock-perf-list').innerHTML = `<div style="text-align:center; padding:18px; color:var(--text-sec); font-size:0.75rem; grid-column:1 / -1;">No mock test attempts recorded yet. Start your first mock test above!</div>`;
             }
 
             window.rawSortedTopics = Object.keys(catStats).map(cat => ({
@@ -1699,119 +2324,93 @@
             })).sort((a, b) => b.total - a.total);
 
             renderTopicMasteryList(window.rawSortedTopics.slice(0, 15));
+            const insightRow = document.getElementById('topic-insight-row');
+            if (window.rawSortedTopics.length > 0 && insightRow) {
+                const byAccDesc = [...window.rawSortedTopics].sort((a, b) => b.acc - a.acc);
+                const best = byAccDesc[0];
+                const worst = byAccDesc[byAccDesc.length - 1];
+                document.getElementById('insight-top-topic').innerText = `${best.name} (${best.acc}%)`;
+                document.getElementById('insight-focus-topic').innerText = `${worst.name} (${worst.acc}%)`;
+                insightRow.style.display = 'grid';
+            }
 
-            // SMART WEAK-SPOTS TARGETER
+            // Weak Spot Targeter
             const weakSpotContainer = document.getElementById('weak-spot-banner-container');
             const weakCats = window.rawSortedTopics.filter(c => c.acc < 50).sort((a, b) => a.acc - b.acc);
-
             if (weakCats.length > 0 && weakSpotContainer) {
                 const weakRawKeys = weakCats.map(c => c.rawCat || c.name);
                 const weakPillsHtml = weakCats.map(wc => {
                     const url = window.getCategoryUrl(wc.rawCat, wc.name);
-                    return `<a href="${url}" class="weak-spot-pill" title="Practice ${wc.name} directly">${wc.name} (${wc.acc}%) <i class="fa-solid fa-arrow-right" style="font-size:0.55rem;"></i></a>`;
+                    return `<a href="${url}" class="weak-spot-pill">${escapeHtml(wc.name)} (${wc.acc}%) <i class="fa-solid fa-arrow-right" style="font-size:0.55rem;"></i></a>`;
                 }).join('');
 
                 weakSpotContainer.innerHTML = `
-                    <div class="glass-panel" style="background: rgba(220, 38, 38, 0.05); border: 1px solid rgba(220, 38, 38, 0.28); display: flex; flex-direction: column; gap: 10px; padding: 14px 16px;">
-                        <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;">
-                            <div style="display: flex; align-items: center; gap: 10px;">
-                                <div style="width: 36px; height: 36px; border-radius: 10px; background: rgba(220, 38, 38, 0.14); color: var(--danger); display: flex; align-items: center; justify-content: center; font-size: 1.05rem; flex-shrink: 0;">
-                                    <i class="fa-solid fa-bolt"></i>
-                                </div>
-                                <div>
-                                    <div style="font-size: 0.88rem; font-weight: 800; color: var(--text-main); display: flex; align-items: center; gap: 6px; flex-wrap: wrap;">
-                                        Smart Weak-Spot Targeter
-                                        <span style="font-size: 0.6rem; background: #dc2626; color: #fff; padding: 2px 7px; border-radius: 999px; font-weight: 800;">${weakCats.length} Focus Area${weakCats.length > 1 ? 's' : ''}</span>
-                                    </div>
-                                    <div style="font-size: 0.7rem; color: var(--text-sec); font-weight: 600; margin-top: 2px;">
-                                        Focus on weak topics below or launch a combined 10-question booster set.
-                                    </div>
-                                </div>
+                    <div style="background: var(--danger-soft); border: 1px solid rgba(220, 38, 38, 0.28); border-radius: 12px; padding: 10px 11px; display: flex; flex-direction: column; gap: 7px;">
+                        <div style="display: flex; justify-content: space-between; align-items: center; gap: 6px; flex-wrap: wrap;">
+                            <div style="font-size: 0.74rem; font-weight: 800; color: var(--text-main); display: flex; align-items: center; gap: 5px;">
+                                <i class="fa-solid fa-bolt" style="color:var(--danger);"></i> Weak-Spot Targeter
+                                <span style="font-size: 0.56rem; background: #dc2626; color: #fff; padding: 1px 6px; border-radius: 999px;">${weakCats.length}</span>
                             </div>
-                            <button id="launch-weakspot-btn" style="background: #dc2626; color: #ffffff; border: none; padding: 8px 15px; border-radius: 8px; font-size: 0.75rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap;">
-                                Launch 10-Q Booster <i class="fa-solid fa-arrow-right"></i>
+                            <button id="launch-weakspot-btn" style="background: #dc2626; color: #ffffff; border: none; padding: 4px 10px; border-radius: 999px; font-size: 0.64rem; font-weight: 800; cursor: pointer;">
+                                10-Q Booster <i class="fa-solid fa-arrow-right"></i>
                             </button>
                         </div>
-                        <div style="display: flex; gap: 6px; flex-wrap: wrap; align-items: center; border-top: 1px dashed var(--card-border); padding-top: 8px; margin-top: 2px;">
-                            <span style="font-size: 0.65rem; font-weight: 800; color: var(--text-sec); text-transform: uppercase;">Weak Topics (&lt;50%):</span>
-                            ${weakPillsHtml}
-                        </div>
+                        <div style="display: flex; gap: 5px; flex-wrap: wrap; align-items: center;">${weakPillsHtml}</div>
                     </div>
                 `;
-                const weakBtn = document.getElementById('launch-weakspot-btn');
-                if (weakBtn) {
-                    weakBtn.addEventListener('click', () => launchWeakSpotBooster(weakRawKeys));
-                }
+                document.getElementById('launch-weakspot-btn')?.addEventListener('click', () => launchWeakSpotBooster(weakRawKeys));
                 weakSpotContainer.style.display = 'block';
             } else if (weakSpotContainer) {
                 weakSpotContainer.style.display = 'none';
             }
-
         } catch (error) {
             console.error("Error fetching stats:", error);
+        } finally {
+            document.querySelectorAll('.is-loading-val').forEach(el => el.classList.remove('is-loading-val'));
         }
     }
 
     window.renderTopicMasteryList = function(list) {
+        const box = document.getElementById('subject-perf-list');
         if (!list || list.length === 0) {
-            document.getElementById('subject-perf-list').innerHTML = `<div style="text-align:center; padding:12px; color:var(--text-sec); font-size:0.72rem;">No matching topics found.</div>`;
+            box.innerHTML = `<div style="text-align:center; padding:14px; color:var(--text-sec); font-size:0.72rem; grid-column:1 / -1;">No matching topics found.</div>`;
             return;
         }
-
-        let subjectHtml = '';
-        list.forEach(cat => {
-            let barClass = 'red-grad';
-            let barColor = 'var(--danger)';
-            let weakBadge = '';
-            let improveLink = '';
-
+        box.innerHTML = list.map(cat => {
+            let barClass = 'red-grad', barColor = 'var(--danger)', weakBadge = '', improveLink = '';
             const topicUrl = window.getCategoryUrl(cat.rawCat, cat.name);
-
-            if (cat.acc >= 75) {
-                barClass = 'green-grad';
-                barColor = 'var(--success)';
-            } else if (cat.acc >= 50) {
-                barClass = 'yellow-grad';
-                barColor = 'var(--warning)';
-            } else {
-                barClass = 'red-grad';
-                barColor = 'var(--danger)';
-                weakBadge = `<span class="badge-weak"><i class="fa-solid fa-triangle-exclamation"></i> Focus</span>`;
-                improveLink = `<a href="${topicUrl}" class="btn-improve-link">Improve <i class="fa-solid fa-arrow-right"></i></a>`;
+            if (cat.acc >= 75) { barClass = 'green-grad'; barColor = 'var(--success)'; }
+            else if (cat.acc >= 50) { barClass = 'yellow-grad'; barColor = 'var(--warning)'; }
+            else {
+                weakBadge = `<span class="badge-weak">Focus</span>`;
+                improveLink = `<a href="${topicUrl}" class="btn-improve-link">Improve</a>`;
             }
-
-            subjectHtml += `
-            <div class="subject-perf-item">
-                <div class="perf-labels">
-                    <span style="display:flex; align-items:center; flex-wrap:wrap; gap:4px;">${cat.name} ${weakBadge} ${improveLink}</span>
-                    <span style="color:${barColor}; font-weight:800;">${cat.acc}%</span>
+            return `
+                <div class="topic-item-card">
+                    <div class="perf-labels">
+                        <span style="display:flex; align-items:center; flex-wrap:wrap; gap:5px;">${escapeHtml(cat.name)} ${weakBadge} ${improveLink}</span>
+                        <span style="color:${barColor}; font-weight:800;">${cat.acc}%</span>
+                    </div>
+                    <div class="perf-track"><div class="perf-fill ${barClass}" style="width:${cat.acc}%;"></div></div>
                 </div>
-                <div class="perf-track">
-                    <div class="perf-fill ${barClass}" style="width: ${cat.acc}%;"></div>
-                </div>
-            </div>`;
-        });
-        document.getElementById('subject-perf-list').innerHTML = subjectHtml;
+            `;
+        }).join('');
     };
 
     window.filterTopicMasteryList = function() {
         const query = (document.getElementById('topic-mastery-search').value || '').toLowerCase().trim();
         if (!window.rawSortedTopics) return;
-
         if (!query) {
             window.renderTopicMasteryList(window.rawSortedTopics.slice(0, 15));
             return;
         }
-
-        const filtered = window.rawSortedTopics.filter(t => t.name.toLowerCase().includes(query));
-        window.renderTopicMasteryList(filtered);
+        window.renderTopicMasteryList(window.rawSortedTopics.filter(t => t.name.toLowerCase().includes(query)));
     };
 
     window.launchWeakSpotBooster = function(categories) {
         sessionStorage.setItem('hpgk_weak_spots', JSON.stringify(categories));
         const firstCat = categories[0] ? categories[0] : 'history';
-        const targetUrl = window.getCategoryUrl(firstCat) + '?mode=weakspot';
-        window.location.href = targetUrl;
+        window.location.href = window.getCategoryUrl(firstCat) + '?mode=weakspot';
     };
 </script>
 
