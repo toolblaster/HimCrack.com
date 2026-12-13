@@ -183,6 +183,7 @@ Edge-cached static asset delivery.
 
 
 
+
 ⚙️ 4. Core System Subsystem Architectures
 
 A. Session & Pass Validator (js/core.js)
@@ -250,6 +251,7 @@ window.TOPIC_META = {
 
 
 
+
 topic-page-engine.js automatically populates window.PAGE_ACCESS for MCQ pages:
 
 window.PAGE_ACCESS = {
@@ -257,6 +259,7 @@ window.PAGE_ACCESS = {
     loginLimit: 30,                 // Free preview questions for anonymous guests
     freeWithLogin: true             // All topic MCQs unlocked free after Google sign-in
 };
+
 
 
 
@@ -287,6 +290,7 @@ window.PAGE_ACCESS = {
 
 
 
+
 Frontend Razorpay Checkout Configuration (user/upgrade.html):
 
 var options = {
@@ -308,6 +312,7 @@ var options = {
 
 
 
+
 Google Cloud Functions Gen 2 (index.js, Node.js 22 + @google-cloud/functions-framework):
 
 razorpayWebhook (POST from Razorpay):
@@ -318,7 +323,9 @@ Validates planId (mock_master_pass, amountPaise: 8900, durationDays: 30, INR).
 
 Uses db.runTransaction with processed_payments/{paymentId} idempotency, extends from existingExpiryMs if active (renewal stacking), formats IST dates (Asia/Kolkata), and handles refund.processed revocation.
 
-claimXpReward (POST from user/dashboard.html with Authorization: Bearer <Firebase_ID_Token>):
+claimXpReward (POST from user/dashboard.html to https://claim-xp-reward-273909571419.asia-south1.run.app with Authorization: Bearer <Firebase_ID_Token>):
+
+Deployed as a separate Cloud Run Gen 2 service (claim-xp-reward, region asia-south1, entry point claimXpReward, public invocation enabled with in-code Firebase ID Token verification).
 
 Enforces origin CORS allowlist (https://himcrack.com, https://www.himcrack.com, localhost dev ports).
 
@@ -359,15 +366,18 @@ artifacts/
     │       │   └── {resultId}           # Detailed full-length mock result breakdowns
     │       └── referrals/
     │           └── {referredUid}        # Create-once verified friend referrals (+20 XP, 25-ref cap)
+    ├── question_reports/
+    │   └── {reportId}                   # Validated MCQ error reports (exam, testId, questionNumber, reason <= 120, uid, timestamp)
     └── admin_logs/
         └── {logId}                      # Immutable admin action log (adminEmail, actionType, targetUid, details)
 
 
 
 
+
 Note on Leaderboard Removal: The standalone public leaderboard.html page and leaderboard navigation links have been permanently retired to streamline the student workspace around personal XP milestones, streaks, and Mock Master rewards.
 
-Anti-Tampering Protection (firestore.rules): Students can read/write their own scores and mock_results and create-once referrals (non-anonymous signed-in accounts only), while passes, adminNote, and claimedRewards fields are strictly blocked from client writes—writable only by the Cloud Functions Gen 2 backend (razorpayWebhook, claimXpReward) or the verified Admin account (amanrana7350@gmail.com with email_verified == true).
+Anti-Tampering Protection (firestore.rules): Students can read/write their own scores and mock_results and create-once referrals (non-anonymous signed-in accounts only; updates/deletes Admin-only), while passes, adminNote, and claimedRewards fields are strictly blocked from client writes—writable only by the Cloud Functions Gen 2 backend (razorpayWebhook, claimXpReward) or the verified Admin account (amanrana7350@gmail.com with email_verified == true). question_reports allows validated creates (reason <= 120 chars) with Admin-only read/resolve/delete.
 
 Storage Bucket Path: gs://hpgk-quiz.firebasestorage.app/premium_mocks/{exam_category}/{test_id}.json
 
