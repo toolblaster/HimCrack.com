@@ -149,6 +149,107 @@
         .manual-grant-actions { display: grid; grid-template-columns: 2fr 1.2fr 1fr; gap: 8px; }
         .vault-split-grid { display: grid; grid-template-columns: 1fr 2fr; gap: 16px; }
 
+        /* Compact Above-the-Fold Question Reports Triage Panel */
+        .reports-panel {
+            border-color: rgba(245, 158, 11, 0.35);
+            background: linear-gradient(180deg, rgba(245, 158, 11, 0.05) 0%, var(--panel-bg) 100%);
+            padding: 12px 14px;
+            margin-bottom: 14px;
+        }
+        .reports-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 10px;
+        }
+        .reports-title-wrap {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .reports-count-badge {
+            background: rgba(239, 68, 68, 0.16);
+            color: #f87171;
+            border: 1px solid rgba(239, 68, 68, 0.35);
+            padding: 2px 8px;
+            border-radius: 999px;
+            font-size: 0.65rem;
+            font-weight: 800;
+        }
+        .reports-count-badge.clear {
+            background: rgba(16, 185, 129, 0.14);
+            color: var(--success);
+            border-color: rgba(16, 185, 129, 0.35);
+        }
+        .reports-controls {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .reports-select {
+            background: rgba(0, 0, 0, 0.25);
+            border: 1px solid var(--border-color);
+            color: var(--text-main);
+            border-radius: 6px;
+            padding: 4px 8px;
+            font-size: 0.7rem;
+            font-weight: 600;
+            outline: none;
+        }
+        .reports-table-wrap {
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            overflow: hidden;
+            background: rgba(15, 23, 42, 0.45);
+        }
+        .reports-table-scroll {
+            max-height: 210px;
+            overflow-y: auto;
+            overflow-x: auto;
+        }
+        .reports-table-scroll table {
+            min-width: 680px;
+        }
+        .rep-q-pill {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(245, 158, 11, 0.15);
+            color: #fbbf24;
+            border: 1px solid rgba(245, 158, 11, 0.35);
+            font-weight: 800;
+            font-size: 0.72rem;
+            padding: 2px 8px;
+            border-radius: 6px;
+            font-family: monospace;
+        }
+        .rep-total-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            background: rgba(239, 68, 68, 0.16);
+            color: #fca5a5;
+            border: 1px solid rgba(239, 68, 68, 0.35);
+            font-weight: 800;
+            font-size: 0.65rem;
+            padding: 2px 7px;
+            border-radius: 999px;
+            margin-right: 4px;
+        }
+        .rep-reason-chip {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid var(--border-color);
+            color: var(--text-main);
+            font-size: 0.64rem;
+            font-weight: 600;
+            padding: 2px 6px;
+            border-radius: 4px;
+            margin: 2px 4px 2px 0;
+        }
+
         .tx-amount { font-family: monospace; font-weight: 800; font-size: 0.85rem; color: var(--text-main); }
         .tx-id { font-family: monospace; font-size: 0.65rem; color: var(--warning); display: block; margin-top: 2px;}
 
@@ -193,6 +294,7 @@
             .btn-sm { width: 100%; justify-content: center; }
             .filter-bar { flex-direction: column; align-items: stretch; }
             .filter-group { justify-content: flex-start; overflow-x: auto; flex-wrap: nowrap; padding-bottom: 4px; scrollbar-width: none;}
+            .reports-controls { width: 100%; justify-content: space-between; }
         }
     </style>
 </head>
@@ -232,6 +334,10 @@
         <div class="nav-item active" onclick="switchTab('overview', this)" title="Command Center: Financial overview, quick pass activation, and growth statistics.">
             <i class="fa-solid fa-bolt"></i> Command Center
         </div>
+        <div class="nav-item" onclick="switchTab('reports', this)" title="Reported Questions: View and resolve student-flagged MCQ errors grouped by test and question number.">
+            <i class="fa-solid fa-flag" style="color:var(--danger);"></i> Reported Qs
+            <span class="badge-count" id="nav-reports-badge" style="background:var(--danger); color:#fff; display:none;">0</span>
+        </div>
         <div class="nav-item" onclick="switchTab('rewards', this)" title="Rewards & Claims Vault: Validate student claim tokens and convert achievement vouchers to VIP passes.">
             <i class="fa-solid fa-gift" style="color:var(--warning);"></i> Rewards & Claims
             <span class="badge-count">VIP</span>
@@ -245,7 +351,7 @@
         <div class="nav-item" onclick="switchTab('marketing', this)" title="Growth & Export: Download full user CSV databases and extract email dumps for marketing campaigns.">
             <i class="fa-solid fa-bullhorn"></i> Growth & Export
         </div>
-        <div class="nav-item" onclick="switchTab('logs', this)" title="Admin Audit Logs: Real-time security log of all manual grants, pass revokes, notes edits, and purges.">
+        <div class="nav-item" onclick="switchTab('logs', this)" title="Admin Audit Logs: Real-time security log of all manual grants, pass revokes, notes edits, and report resolutions.">
             <i class="fa-solid fa-receipt"></i> Admin Audit Logs
         </div>
         <div class="nav-item" onclick="switchTab('health', this)" title="System Health: Check status of Firestore Security Rules, Cloud Storage CORS, and Cloud Run Webhook server.">
@@ -319,6 +425,45 @@
                     <h3>Rewards Claimed <i class="fa-solid fa-circle-info info-help" title="Number of free reward passes issued to students."></i></h3>
                 </div>
                 <p id="stat-claimed-rewards">0</p>
+            </div>
+        </div>
+
+        <!-- ABOVE-THE-FOLD COMPACT QUESTION REPORTS TRIAGE -->
+        <div class="panel-box reports-panel">
+            <div class="reports-header">
+                <div class="reports-title-wrap">
+                    <i class="fa-solid fa-flag" style="color: var(--warning); font-size: 0.95rem;"></i>
+                    <h2 style="margin: 0; font-size: 0.9rem;">Reported Questions (Grouped Triage)</h2>
+                    <span id="reports-open-badge" class="reports-count-badge clear">0 Open</span>
+                    <i class="fa-solid fa-circle-info info-help" title="Multiple student reports on the same question are automatically grouped here by Exam, Test & Question Number. Highest-flagged questions appear on top."></i>
+                </div>
+                <div class="reports-controls">
+                    <select id="reports-exam-filter" class="reports-select" onchange="renderQuestionReports()">
+                        <option value="all">All Exams</option>
+                    </select>
+                    <button class="btn-sm" style="padding: 4px 9px;" onclick="fetchQuestionReports()" title="Reload reported questions from Firestore">
+                        <i class="fa-solid fa-rotate"></i> Refresh
+                    </button>
+                </div>
+            </div>
+
+            <div class="reports-table-wrap">
+                <div class="reports-table-scroll">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Exam &amp; Mock Test</th>
+                                <th>Q. No.</th>
+                                <th>Issue Summary (Grouped)</th>
+                                <th>Last Flagged &amp; Reporters</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="reports-table-body">
+                            <tr><td colspan="5" style="text-align:center; padding:18px; color:var(--text-sec);"><i class="fa-solid fa-circle-notch fa-spin"></i> Checking question reports...</td></tr>
+                        </tbody>
+                    </table>
+                </div>
             </div>
         </div>
 
@@ -408,24 +553,42 @@
         </div>
     </div>
 
-    <!-- TAB 2: REWARDS & TOKEN CLAIMS VAULT + LEADERBOARD MODERATION -->
-    <div id="tab-rewards" class="tab-content">
-        <!-- LEADERBOARD MODERATION & ANTI-CHEAT SECTION -->
-        <div class="panel-box" style="margin-bottom: 15px;">
-            <h2 style="margin: 0 0 12px 0; font-size: 1rem; display: inline-flex; align-items: center; gap: 8px;">
-                <i class="fa-solid fa-shield-cat" style="color:var(--warning);"></i>
-                <span>Leaderboard Moderation & Anti-Cheat</span>
-            </h2>
-            <p style="font-size:0.75rem; color:var(--text-sec); margin-bottom:15px;">Manage or reset suspicious user ranks, clear cheated score documents, or purge individual leaderboard entries.</p>
-            
-            <div style="display: flex; gap: 10px; max-width: 500px; margin-bottom: 10px;">
-                <input type="text" id="mod-uid" class="form-control" placeholder="Target Student UID to purge..." title="Enter the UID of the user whose rank document you want to delete.">
-                <button class="btn-sm btn-danger" style="white-space:nowrap;" onclick="openPurgeConfirmModal()" title="Permanently delete user rank document from public leaderboard."><i class="fa-solid fa-trash"></i> Purge Rank Data</button>
+    <!-- TAB 1B: DEDICATED REPORTED QUESTIONS TAB -->
+    <div id="tab-reports" class="tab-content">
+        <div class="filter-bar">
+            <div class="filter-group">
+                <select id="reports-full-exam-filter" class="reports-select" style="padding:6px 10px;" onchange="renderFullQuestionReports()">
+                    <option value="all">All Exams</option>
+                </select>
+                <button class="btn-sm" onclick="fetchQuestionReports()" title="Reload reported questions from Firestore">
+                    <i class="fa-solid fa-rotate"></i> Refresh Flags
+                </button>
             </div>
-            <div id="mod-msg" style="font-size:0.75rem; font-weight:700;"></div>
+            <input type="text" class="search-box" id="reports-search" placeholder="Search Test, Q.No. or Reason..." onkeyup="renderFullQuestionReports()">
         </div>
 
-        <!-- STUDENT REWARD CLAIMS & TOKEN CONVERTER -->
+        <div class="table-wrapper">
+            <div class="table-scroll">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Exam &amp; Mock Test</th>
+                            <th>Q. No.</th>
+                            <th>Issue Summary (Grouped)</th>
+                            <th>Last Flagged &amp; Reporters</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="reports-full-table-body">
+                        <tr><td colspan="5" style="text-align:center; padding:30px; color:var(--text-sec);"><i class="fa-solid fa-circle-notch fa-spin"></i> Loading question reports...</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- TAB 2: REWARDS & TOKEN CLAIMS VAULT + LEADERBOARD MODERATION -->
+    <div id="tab-rewards" class="tab-content">
         <!-- STUDENT REWARD CLAIMS & TOKEN CONVERTER -->
         <div class="panel-box">
             <h2 style="margin: 0 0 8px 0; font-size: 1rem; color: var(--text-main); display: inline-flex; align-items: center; gap: 8px;">
@@ -582,7 +745,7 @@
                 <i class="fa-solid fa-receipt" style="color:var(--primary);"></i>
                 <span>Immutable Admin Action Trail</span>
             </h2>
-            <p style="font-size:0.75rem; color:var(--text-sec); margin-bottom:15px;">Real-time security logs of all manual pass grants, revokes, notes edits, and moderation purges.</p>
+            <p style="font-size:0.75rem; color:var(--text-sec); margin-bottom:15px;">Real-time security logs of all manual pass grants, revokes, notes edits, and report resolutions.</p>
             
             <div class="table-wrapper">
                 <div class="table-scroll">
@@ -719,6 +882,7 @@
 
     window.AdminGlobalData = [];
     window.AdminTxData = [];
+    window.AdminGroupedReports = [];
     window.processedClaimsList = [];
     window.activeInspectedUid = null;
     window.currentAdminEmail = '';
@@ -826,6 +990,7 @@
         
         const titleMap = {
             'overview': '<i class="fa-solid fa-bolt"></i> Command Center',
+            'reports': '<i class="fa-solid fa-flag" style="color:var(--danger);"></i> Reported Questions Triage',
             'rewards': '<i class="fa-solid fa-gift" style="color:var(--warning);"></i> Rewards & Token Claims Vault',
             'matrix': '<i class="fa-solid fa-users-viewfinder"></i> User Matrix Directory',
             'payments': '<i class="fa-solid fa-money-bill-transfer"></i> Payment Desk & Ledger',
@@ -856,12 +1021,226 @@
             startInactivityMonitor();
             forceFetchData();
             fetchAdminAuditLogs();
+            fetchQuestionReports();
         } else {
             document.getElementById('access-denied').style.display = 'flex';
             document.getElementById('admin-ui').style.display = 'none';
             document.getElementById('admin-main').style.display = 'none';
         }
     });
+
+    function formatExamLabel(slug) {
+        if (!slug) return 'General Mock';
+        return String(slug)
+            .replace(/[-_]+/g, ' ')
+            .replace(/\b\w/g, c => c.toUpperCase())
+            .replace(/\bHp\b/g, 'HP')
+            .replace(/\bHprca\b/g, 'HPRCA')
+            .replace(/\bHrtc\b/g, 'HRTC');
+    }
+
+    window.fetchQuestionReports = async function() {
+        const tbody = document.getElementById('reports-table-body');
+        const badge = document.getElementById('reports-open-badge');
+        const filterSelect = document.getElementById('reports-exam-filter');
+        if (!tbody) return;
+
+        tbody.innerHTML = `<tr><td colspan="5" style="text-align:center; padding:18px; color:var(--text-sec);"><i class="fa-solid fa-circle-notch fa-spin"></i> Loading question reports...</td></tr>`;
+
+        try {
+            const snap = await getDocs(collection(db, 'artifacts', 'hpgk-quiz', 'question_reports'));
+            const groupedMap = {};
+            const examSet = new Set();
+
+            snap.forEach(docSnap => {
+                const d = docSnap.data() || {};
+                const exam = String(d.exam || 'unknown');
+                const testId = String(d.testId || 'unknown');
+                const qNum = Number(d.questionNumber) || 0;
+                const reason = String(d.reason || 'Issue Reported');
+                const uid = String(d.uid || 'guest');
+                const ts = Number(d.timestamp) || 0;
+
+                examSet.add(exam);
+                const groupKey = `${exam}__${testId}__${qNum}`;
+
+                if (!groupedMap[groupKey]) {
+                    groupedMap[groupKey] = {
+                        groupKey,
+                        exam,
+                        testId,
+                        questionNumber: qNum,
+                        totalCount: 0,
+                        reasons: {},
+                        uids: new Set(),
+                        latestTs: 0,
+                        docIds: []
+                    };
+                }
+
+                const g = groupedMap[groupKey];
+                g.totalCount++;
+                g.reasons[reason] = (g.reasons[reason] || 0) + 1;
+                g.uids.add(uid);
+                if (ts > g.latestTs) g.latestTs = ts;
+                g.docIds.push(docSnap.id);
+            });
+
+            const groupedList = Object.values(groupedMap).sort((a, b) => {
+                if (b.totalCount !== a.totalCount) return b.totalCount - a.totalCount;
+                return b.latestTs - a.latestTs;
+            });
+
+            window.AdminGroupedReports = groupedList;
+
+            const fullFilterSelect = document.getElementById('reports-full-exam-filter');
+            const sortedExams = Array.from(examSet).sort();
+            const optionsHtml = `<option value="all">All Exams (${groupedList.length} Qs)</option>` +
+                sortedExams.map(ex => `<option value="${escapeHtml(ex)}">${escapeHtml(formatExamLabel(ex))}</option>`).join('');
+
+            [filterSelect, fullFilterSelect].forEach(sel => {
+                if (!sel) return;
+                const prev = sel.value || 'all';
+                sel.innerHTML = optionsHtml;
+                if (prev === 'all' || sortedExams.includes(prev)) {
+                    sel.value = prev;
+                }
+            });
+
+            const totalRawReports = snap.size;
+            if (badge) {
+                if (groupedList.length === 0) {
+                    badge.className = 'reports-count-badge clear';
+                    badge.innerText = '0 Open';
+                } else {
+                    badge.className = 'reports-count-badge';
+                    badge.innerText = `${groupedList.length} Qs (${totalRawReports} Flags)`;
+                }
+            }
+
+            const navBadge = document.getElementById('nav-reports-badge');
+            if (navBadge) {
+                if (groupedList.length > 0) {
+                    navBadge.style.display = 'inline-block';
+                    navBadge.innerText = groupedList.length;
+                } else {
+                    navBadge.style.display = 'none';
+                }
+            }
+
+            renderQuestionReports();
+            renderFullQuestionReports();
+        } catch (err) {
+            console.error('Failed to load question reports:', err);
+            tbody.innerHTML = `<tr><td colspan="5" style="text-align:center; padding:16px; color:var(--danger);">Could not load reports. Check Firestore permissions.</td></tr>`;
+        }
+    };
+
+    function buildReportRowHtml(g) {
+        const examLabel = formatExamLabel(g.exam);
+        const testLabel = formatExamLabel(g.testId);
+        const reasonChips = Object.entries(g.reasons)
+            .sort((a, b) => b[1] - a[1])
+            .map(([r, cnt]) => `<span class="rep-reason-chip">${cnt}× ${escapeHtml(r)}</span>`)
+            .join('');
+
+        const timeStr = g.latestTs
+            ? new Date(g.latestTs).toLocaleString('en-IN', { day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' })
+            : 'N/A';
+
+        const uniqueReporters = g.uids.size;
+        const reporterText = uniqueReporters === 1
+            ? (g.uids.has('guest') ? '1 Guest' : '1 Student')
+            : `${uniqueReporters} Users`;
+
+        const safeKey = escapeHtml(g.groupKey);
+        return `
+            <tr>
+                <td>
+                    <strong style="color:var(--text-main); display:block;">${escapeHtml(examLabel)}</strong>
+                    <span style="color:var(--text-sec); font-size:0.65rem;">${escapeHtml(testLabel)}</span>
+                </td>
+                <td><span class="rep-q-pill">Q.${g.questionNumber}</span></td>
+                <td>
+                    <span class="rep-total-pill"><i class="fa-solid fa-flag"></i> ${g.totalCount} ${g.totalCount === 1 ? 'Flag' : 'Flags'}</span>
+                    ${reasonChips}
+                </td>
+                <td>
+                    <span style="color:var(--text-main); font-weight:600; display:block;">${escapeHtml(timeStr)}</span>
+                    <span style="color:var(--text-sec); font-size:0.64rem;">By ${escapeHtml(reporterText)}</span>
+                </td>
+                <td>
+                    <button class="btn-action btn-quick-ext" onclick="resolveQuestionReportGroup('${safeKey}')" title="Mark fixed and clear all ${g.totalCount} flags for Q.${g.questionNumber}">
+                        <i class="fa-solid fa-check-double"></i> Resolve (${g.totalCount})
+                    </button>
+                </td>
+            </tr>
+        `;
+    }
+
+    window.renderQuestionReports = function() {
+        const tbody = document.getElementById('reports-table-body');
+        const filterVal = document.getElementById('reports-exam-filter')?.value || 'all';
+        if (!tbody) return;
+
+        const list = (window.AdminGroupedReports || []).filter(g => filterVal === 'all' || g.exam === filterVal);
+
+        if (list.length === 0) {
+            tbody.innerHTML = `<tr><td colspan="5" style="text-align:center; padding:18px; color:var(--success); font-weight:700;"><i class="fa-solid fa-circle-check"></i> All clear! No pending question reports.</td></tr>`;
+            return;
+        }
+
+        tbody.innerHTML = list.map(buildReportRowHtml).join('');
+    };
+
+    window.renderFullQuestionReports = function() {
+        const tbody = document.getElementById('reports-full-table-body');
+        const filterVal = document.getElementById('reports-full-exam-filter')?.value || 'all';
+        const q = (document.getElementById('reports-search')?.value || '').trim().toLowerCase();
+        if (!tbody) return;
+
+        const list = (window.AdminGroupedReports || []).filter(g => {
+            if (filterVal !== 'all' && g.exam !== filterVal) return false;
+            if (q) {
+                const hay = `${g.exam} ${g.testId} Q.${g.questionNumber} ${Object.keys(g.reasons).join(' ')}`.toLowerCase();
+                if (!hay.includes(q)) return false;
+            }
+            return true;
+        });
+
+        if (list.length === 0) {
+            tbody.innerHTML = `<tr><td colspan="5" style="text-align:center; padding:24px; color:var(--success); font-weight:700;"><i class="fa-solid fa-circle-check"></i> No matching question reports found.</td></tr>`;
+            return;
+        }
+
+        tbody.innerHTML = list.map(buildReportRowHtml).join('');
+    };
+
+    window.resolveQuestionReportGroup = function(groupKey) {
+        const g = (window.AdminGroupedReports || []).find(item => item.groupKey === groupKey);
+        if (!g) return;
+
+        openConfirmModal(
+            'Resolve & Clear Question Flags',
+            `Clear all ${g.totalCount} report(s) for ${formatExamLabel(g.exam)} • ${formatExamLabel(g.testId)} (Q.${g.questionNumber})? Make sure you have updated the JSON/answer key if needed.`,
+            async () => {
+                try {
+                    await Promise.all(
+                        g.docIds.map(id => deleteDoc(doc(db, 'artifacts', 'hpgk-quiz', 'question_reports', id)))
+                    );
+                    await logAdminAction(
+                        'RESOLVE_REPORT',
+                        `${g.testId}#Q${g.questionNumber}`,
+                        `Cleared ${g.totalCount} report(s) for ${g.exam} / ${g.testId} Q.${g.questionNumber}`
+                    );
+                    showAdminToast(`Resolved Q.${g.questionNumber} (${g.totalCount} flags cleared)`);
+                    fetchQuestionReports();
+                } catch (err) {
+                    showAdminToast('Failed to clear report: ' + err.message);
+                }
+            }
+        );
+    };
 
     window.executePassGrant = async function(uidInput, planId, passDays, isComp) {
         if (!uidInput) throw new Error("Student UID or Email is required.");
@@ -974,10 +1353,10 @@
 
         tbody.innerHTML = window.processedClaimsList.map(item => `
             <tr>
-                <td><strong style="color:var(--warning); font-family:monospace;">${item.token}</strong></td>
-                <td><span class="badge bg-pro">${item.type}</span></td>
-                <td><code class="uid-pill">${item.uid}</code></td>
-                <td><span style="color:var(--success); font-weight:800;">✓ ${item.status}</span></td>
+                <td><strong style="color:var(--warning); font-family:monospace;">${escapeHtml(item.token)}</strong></td>
+                <td><span class="badge bg-pro">${escapeHtml(item.type)}</span></td>
+                <td><code class="uid-pill">${escapeHtml(item.uid)}</code></td>
+                <td><span style="color:var(--success); font-weight:800;">✓ ${escapeHtml(item.status)}</span></td>
             </tr>
         `).join('');
     }
@@ -1077,6 +1456,7 @@
         const txBody = document.getElementById('tx-table-body');
         tbody.innerHTML = `<tr><td colspan="5" style="text-align:center; padding: 30px;"><i class="fa-solid fa-circle-notch fa-spin"></i> Syncing Live Data...</td></tr>`;
         txBody.innerHTML = `<tr><td colspan="6" style="text-align:center; padding: 30px;"><i class="fa-solid fa-circle-notch fa-spin"></i> Extracting Transactions...</td></tr>`;
+        fetchQuestionReports();
         
         try {
             const usersSnap = await getDocs(collection(db, 'artifacts', 'hpgk-quiz', 'users'));
@@ -1625,33 +2005,6 @@
         }
     };
 
-    window.openPurgeConfirmModal = function() {
-        const uid = document.getElementById('mod-uid').value.trim();
-        const msgBox = document.getElementById('mod-msg');
-
-        if (!uid) {
-            msgBox.innerHTML = '<span style="color:var(--danger);">Please enter a student UID to purge.</span>';
-            return;
-        }
-
-        openConfirmModal(
-            'Purge Leaderboard Record',
-            `Are you sure you want to PERMANENTLY delete leaderboard data for UID: ${uid}?`,
-            async () => {
-                msgBox.innerHTML = '<span style="color:var(--warning);"><i class="fa-solid fa-circle-notch fa-spin"></i> Purging Leaderboard Data...</span>';
-                try {
-                    const lbDocRef = doc(db, 'artifacts', 'hpgk-quiz', 'public', 'data', 'leaderboard', uid);
-                    await deleteDoc(lbDocRef);
-                    await logAdminAction('PURGE_LEADERBOARD', uid, 'Deleted user score document from public leaderboard.');
-                    msgBox.innerHTML = '<span style="color:var(--success);">✓ Leaderboard record purged successfully.</span>';
-                    document.getElementById('mod-uid').value = '';
-                    setTimeout(() => { forceFetchData(); }, 1500);
-                } catch(e) {
-                    msgBox.innerHTML = '<span style="color:var(--danger);">Purge failed: ' + e.message + '</span>';
-                }
-            }
-        );
-    };
 
     window.pingWebhookServer = async function() {
         const resBox = document.getElementById('ping-result');
