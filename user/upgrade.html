@@ -220,6 +220,10 @@
             margin: 0;
         }
 
+        /* Reserve Header & Footer Space (Zero CLS / Jump) */
+        #site-header { min-height: 64px; }
+        #site-footer { min-height: 120px; margin-top: auto; }
+
         /* Compact Layout Padding */
         main { flex: 1; width: 100%; padding: 12px 0 28px 0 !important; box-sizing: border-box; }
         .container { max-width: var(--site-width); margin: 0 auto; padding: 0 15px; box-sizing: border-box;}
@@ -263,7 +267,7 @@
         /* Hero Section */
         .upgrade-header { text-align: center; margin-bottom: 24px; margin-top: 0; }
         .upgrade-header h1 { 
-            font-size: clamp(1.45rem, 4vw, 2rem); 
+            font-size: 28px; 
             font-weight: 900; 
             color: var(--text-main); 
             margin: 0 0 8px 0; 
@@ -410,6 +414,38 @@
         .buy-btn:hover { background: var(--card-border); color: var(--primary); }
         [data-theme="dark"] .buy-btn { border-color: rgba(255, 255, 255, 0.25); }
         [data-theme="dark"] .buy-btn:hover { background: rgba(255,255,255,0.1); }
+
+        /* Modern Shimmer Sync State (Prevents Button Text/Color Flicker) */
+        @keyframes upgradeBtnShimmer {
+            0% { transform: translateX(-100%); }
+            100% { transform: translateX(100%); }
+        }
+        .buy-btn.is-syncing {
+            pointer-events: none;
+            position: relative;
+            overflow: hidden;
+            background: var(--input-bg);
+            color: var(--text-sec);
+            border: 1px solid var(--card-border);
+            cursor: wait;
+            box-shadow: none;
+        }
+        .buy-btn.is-syncing::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(90deg, transparent, rgba(37, 99, 235, 0.14), transparent);
+            animation: upgradeBtnShimmer 1.2s infinite ease-in-out;
+        }
+        .price-card.premium-combo .buy-btn.is-syncing {
+            background: rgba(255, 255, 255, 0.14) !important;
+            color: #e2e8f0 !important;
+            border: 1px solid rgba(255, 255, 255, 0.25) !important;
+            box-shadow: none !important;
+        }
+        .price-card.premium-combo .buy-btn.is-syncing::after {
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.22), transparent);
+        }
 
         /* Button for Combo Card */
         .price-card.premium-combo .buy-btn {
@@ -635,7 +671,7 @@
                     <li><i class="fa-solid fa-check"></i> <div>1st Full Mock Test <strong>Free Demo</strong> per series</div></li>
                 </ul>
                 
-                <button id="btn-mcq" class="buy-btn" onclick="handleFreeMcqAction()"><i class="fa-brands fa-google"></i> Unlock Free With Login</button>
+                <button id="btn-mcq" class="buy-btn is-syncing" disabled onclick="handleFreeMcqAction()"><i class="fa-solid fa-circle-notch fa-spin"></i> Checking account...</button>
             </div>
 
             <!-- Card 2: Mock Master Pass -->
@@ -657,10 +693,15 @@
                     <li><i class="fa-solid fa-check-double"></i> <div>Topic-wise <strong>Mini Mocks</strong> & Future Series</div></li>
                     <li><i class="fa-solid fa-check-double"></i> <div><strong>Real Exam Interface</strong> with Negative Marking</div></li>
                     <li><i class="fa-solid fa-check-double"></i> <div><strong>Official PYPs Archive</strong> &amp; Performance Analytics</div></li>
-                    <li><i class="fa-solid fa-check-double"></i> <div>100% <strong>Ad-Free</strong> Premium Experience</div></li>
+                    <li><i class="fa-solid fa-check-double"></i> <div><strong>Unlimited Re-Attempts</strong> &amp; Bilingual Solutions</div></li>
                 </ul>
                 
-                <button id="btn-mock" class="buy-btn" onclick="initiatePayment('mock_master_pass', 89)"><i class="fa-solid fa-rocket"></i> Grab Mock Master Pass</button>
+                <button id="btn-mock" class="buy-btn is-syncing" disabled onclick="initiatePayment('mock_master_pass', 89)"><i class="fa-solid fa-circle-notch fa-spin"></i> Syncing pass status...</button>
+                <div id="vip-quick-links" style="display:none; margin-top:8px; text-align:center;">
+                    <a href="dashboard.html" style="color:#bfdbfe; font-size:0.78rem; font-weight:700; text-decoration:none; display:inline-flex; align-items:center; gap:5px;">
+                        <i class="fa-solid fa-gauge-high"></i> Go to Student Dashboard <i class="fa-solid fa-arrow-right" style="font-size:0.7rem;"></i>
+                    </a>
+                </div>
             </div>
 
         </div>
@@ -787,31 +828,57 @@
         }
     });
 
-    // SMART UI LOCKER WITH STRICT TIMESTAMP VALIDATION
-    function updateUpgradeUI(passes, isLoggedIn = false) {
+    // SMART UI LOCKER WITH STRICT TIMESTAMP VALIDATION & ZERO-FLICKER SYNC
+    let upgradeSyncResolved = false;
+
+    function updateUpgradeUI(passes, isLoggedIn = false, mockSyncDone = false) {
         const btnMcq = document.getElementById('btn-mcq');
         const btnMock = document.getElementById('btn-mock');
 
-        if (isLoggedIn && btnMcq) {
-            btnMcq.innerHTML = '<i class="fa-solid fa-circle-check"></i> All MCQs Unlocked (Practice Now)';
-            btnMcq.style.background = 'var(--correct-bg)';
-            btnMcq.style.color = 'var(--correct-text)';
-            btnMcq.style.borderColor = 'var(--correct-border)';
-            btnMcq.onclick = () => { window.location.href = '../himachal-pradesh-gk/'; };
+        if (btnMcq) {
+            btnMcq.classList.remove('is-syncing');
+            btnMcq.disabled = false;
+            if (isLoggedIn) {
+                btnMcq.innerHTML = '<i class="fa-solid fa-circle-check"></i> All MCQs Unlocked (Practice Now)';
+                btnMcq.style.background = 'var(--correct-bg)';
+                btnMcq.style.color = 'var(--correct-text)';
+                btnMcq.style.borderColor = 'var(--correct-border)';
+                btnMcq.onclick = () => { window.location.href = '../himachal-pradesh-gk/'; };
+            } else {
+                btnMcq.innerHTML = '<i class="fa-brands fa-google"></i> Unlock Free With Login';
+                btnMcq.style.background = '';
+                btnMcq.style.color = '';
+                btnMcq.style.borderColor = '';
+                btnMcq.onclick = window.handleFreeMcqAction;
+            }
         }
 
-        if (!passes) return;
+        if (!btnMock || !mockSyncDone) return;
 
-        const mockPass = passes.mock_master_pass || passes.mega_combo_pass || passes.vip_lifetime_pass;
+        btnMock.classList.remove('is-syncing');
+        btnMock.disabled = false;
+
+        const mockPass = passes ? (passes.mock_master_pass || passes.mega_combo_pass || passes.vip_lifetime_pass) : null;
         const hasValidMock = window.HPGK_IsPassValid ? window.HPGK_IsPassValid(mockPass) : !!mockPass;
 
-        if (hasValidMock && btnMock) {
-            btnMock.innerHTML = '<i class="fa-solid fa-circle-check"></i> VIP Pass Active';
+        const vipQuickLinks = document.getElementById('vip-quick-links');
+
+        if (hasValidMock) {
+            btnMock.innerHTML = '<i class="fa-solid fa-circle-check"></i> VIP Pass Active — Go to Mock Hub <i class="fa-solid fa-arrow-right" style="font-size:0.78rem;"></i>';
             btnMock.style.background = '#10b981';
             btnMock.style.color = '#fff';
-            btnMock.style.boxShadow = 'none';
-            btnMock.onclick = null;
-            btnMock.style.cursor = 'default';
+            btnMock.style.boxShadow = '0 4px 12px rgba(16, 185, 129, 0.35)';
+            btnMock.style.cursor = 'pointer';
+            btnMock.onclick = () => { window.location.href = '../hp-exam-full-mock-test/'; };
+            if (vipQuickLinks) vipQuickLinks.style.display = 'block';
+        } else {
+            btnMock.innerHTML = '<i class="fa-solid fa-rocket"></i> Grab Mock Master Pass';
+            btnMock.style.background = '';
+            btnMock.style.color = '';
+            btnMock.style.boxShadow = '';
+            btnMock.style.cursor = 'pointer';
+            btnMock.onclick = () => window.initiatePayment('mock_master_pass', 89);
+            if (vipQuickLinks) vipQuickLinks.style.display = 'none';
         }
     }
 
@@ -825,20 +892,31 @@
         }
     };
 
+    // Safety fallback so buttons never stay in shimmer state if network stalls
+    setTimeout(() => {
+        if (!upgradeSyncResolved) {
+            const isAuth = !!(window.HPGK_User && window.HPGK_User.isLoggedIn);
+            updateUpgradeUI(isAuth ? window.HPGK_User.passes : null, isAuth, true);
+        }
+    }, 4500);
+
     // Listen for Auth changes to lock UI on upgrade page securely
     onAuthStateChanged(auth, async (user) => {
         if (user && !user.isAnonymous) {
-            updateUpgradeUI(null, true);
+            updateUpgradeUI(null, true, false);
             try {
                 const uDoc = await getDoc(doc(db, 'artifacts', 'hpgk-quiz', 'users', user.uid));
-                if (uDoc.exists() && uDoc.data().passes) {
-                    updateUpgradeUI(uDoc.data().passes, true);
-                }
+                upgradeSyncResolved = true;
+                const passes = (uDoc.exists() && uDoc.data().passes) ? uDoc.data().passes : null;
+                updateUpgradeUI(passes, true, true);
             } catch (e) {
-                if (window.HPGK_User && window.HPGK_User.passes) {
-                    updateUpgradeUI(window.HPGK_User.passes, true);
-                }
+                upgradeSyncResolved = true;
+                const passes = (window.HPGK_User && window.HPGK_User.passes) ? window.HPGK_User.passes : null;
+                updateUpgradeUI(passes, true, true);
             }
+        } else {
+            upgradeSyncResolved = true;
+            updateUpgradeUI(null, false, true);
         }
     });
 
