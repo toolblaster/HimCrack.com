@@ -65,6 +65,15 @@
                 { testId: 'hpgkdata.patwari-pyp-2013', title: 'HP Patwari 2013 Official Paper', qs: 100, mins: 120, pos: '+1', neg: '0', isFree: false },
                 { testId: 'hpgkdata.patwari-pyp-2011', title: 'HP Patwari 2011 Official Paper', qs: 100, mins: 120, pos: '+1', neg: '0', isFree: false }
             ],
+            shiftPdfs: Array.from({ length: 24 }, (_, idx) => {
+                const num = idx + 1;
+                return {
+                    title: `HPRCA HP Patwari 2026 — Shift ${num} (Solved PDF)`,
+                    meta: '120 Qs • Bilingual + Answer Key & Explanations',
+                    tag: 'PRO PDF',
+                    storagePath: `premium_mocks/hp-patwari-mock/hprca-patwari-shift-pdf/patwari-shift-${num}.pdf`
+                };
+            }),
             relatedSeries: [
                 { slug: 'hp-police-constable-mock', title: 'HP Police Constable', comingSoon: false },
                 { slug: 'hp-hrtc-conductor-mock', title: 'HP HRTC Conductor', comingSoon: false },
@@ -179,6 +188,23 @@
                 { testId: 'hprca-panchayat-shifts-2026/panchayat-secretary-hprca-2026-shift-7', title: 'HPRCA Panchayat Secretary 2026 — Shift 7', qs: 120, mins: 90, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: false },
                 { testId: 'hprca-panchayat-shifts-2026/panchayat-secretary-hprca-2026-shift-8', title: 'HPRCA Panchayat Secretary 2026 — Shift 8', qs: 120, mins: 90, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: false },
                 { testId: 'hprca-panchayat-shifts-2026/panchayat-secretary-hprca-2026-shift-9', title: 'HPRCA Panchayat Secretary 2026 — Shift 9', qs: 120, mins: 90, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: false }
+            ],
+            shiftPdfs: [
+                {
+                    title: 'HPU HP Panchayat Secretary 2021 — Official PYQ (Solved PDF)',
+                    meta: '85 Qs • Set B + Answer Key & Explanations',
+                    tag: 'PRO PDF',
+                    storagePath: 'premium_mocks/hp-panchayat-secretary/hprca-panchayat-secretary-pdf/HPU-Panchayat-Secretary-2021-Official-PYQ.pdf'
+                },
+                ...Array.from({ length: 9 }, (_, idx) => {
+                    const num = idx + 1;
+                    return {
+                        title: `HPRCA HP Panchayat Secretary 2026 — Shift ${num} (Solved PDF)`,
+                        meta: '120 Qs • Bilingual + Answer Key & Explanations',
+                        tag: 'PRO PDF',
+                        storagePath: `premium_mocks/hp-panchayat-secretary/hprca-panchayat-secretary-pdf/panchayat-secretary-shift-${num}.pdf`
+                    };
+                })
             ],
             relatedSeries: [
                 { slug: 'hp-patwari-mock', title: 'HP Patwari', comingSoon: false },
@@ -440,6 +466,8 @@
                 .toggle-container.has-syllabus #btn-syllabus { order: 4; }
                 .toggle-container.has-syllabus.no-shifts #btn-pyps { order: 2; }
                 .toggle-container.has-syllabus.no-shifts #btn-syllabus { order: 3; grid-column: 1 / -1; }
+                .toggle-container.has-pdfs #btn-pdfs { order: 4; }
+                .toggle-container.has-pdfs.has-syllabus #btn-syllabus { order: 5; grid-column: 1 / -1; }
                 .syllabus-grid { grid-template-columns: 1fr !important; }
                 .syllabus-subgrid { grid-template-columns: 1fr !important; }
                 .syllabus-list.two-col { columns: 1 !important; }
@@ -502,14 +530,40 @@
         `;
     }
 
+    function buildPdfCardHTML(item) {
+        return `
+            <div class="test-card soft-glass pdf-card" data-pdfpath="${item.storagePath}" data-isfree="false">
+                <div class="tc-left">
+                    <div class="tc-icon" style="color:#ef4444;"><i class="fa-solid fa-file-pdf"></i></div>
+                    <div class="tc-info">
+                        <h3>${item.title}</h3>
+                        <div class="tc-meta">${item.meta}</div>
+                        <div class="tc-badges">
+                            <span class="tc-badge-common">EN / HI</span>
+                            <span class="tc-badge-common" style="background:rgba(239,68,68,0.12); color:#ef4444; border-color:rgba(239,68,68,0.25);">PDF</span>
+                            <span class="tc-badge-common pro-badge"><i class="fa-solid fa-crown"></i> PRO</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="tc-action-box">
+                    <button onclick="handlePdfClick('${item.storagePath}', this)" class="btn-action btn-pro">
+                        Unlock PDF <i class="fa-solid fa-lock"></i>
+                    </button>
+                </div>
+            </div>
+        `;
+    }
+
     function renderSeriesPage(examSlug, config) {
         const appContainer = document.getElementById('series-app');
         if (!appContainer || !config) return;
 
         const hasShifts = Array.isArray(config.shifts) && config.shifts.length > 0;
+        const hasPdfs = Array.isArray(config.shiftPdfs) && config.shiftPdfs.length > 0;
         const mocksHtml = config.mocks.map(m => buildTestCardHTML(examSlug, m, false)).join('');
         const shiftsHtml = hasShifts ? config.shifts.map(s => buildTestCardHTML(examSlug, s, true)).join('') : '';
         const pypsHtml = config.pyps.map(p => buildTestCardHTML(examSlug, p, true)).join('');
+        const pdfsHtml = hasPdfs ? config.shiftPdfs.map(p => buildPdfCardHTML(p)).join('') : '';
         const syllabusSourceEl = document.getElementById('static-syllabus-source');
         const hasSyllabus = Boolean(syllabusSourceEl);
         const allExamStripItems = [
@@ -606,7 +660,7 @@
                 <!-- MAIN TEST COLLECTION SECTION PANEL -->
                 <section class="section-glass-panel soft-glass">
                     <div class="section-header-box" style="justify-content: center;">
-                        <div class="toggle-container${hasSyllabus ? ' has-syllabus' : ''}${hasShifts ? '' : ' no-shifts'}">
+                        <div class="toggle-container${hasSyllabus ? ' has-syllabus' : ''}${hasShifts ? '' : ' no-shifts'}${hasPdfs ? ' has-pdfs' : ''}">
                             <button id="btn-mocks" class="toggle-btn active" onclick="switchTab('mocks')">
                                 Mock Tests <span class="t-count">${config.mocks.length}</span>
                             </button>
@@ -617,6 +671,10 @@
                             <button id="btn-pyps" class="toggle-btn" onclick="switchTab('pyps')">
                                 Previous Papers <span class="t-count">${config.pyps.length}</span>
                             </button>
+                            ${hasPdfs ? `
+                            <button id="btn-pdfs" class="toggle-btn" onclick="switchTab('pdfs')">
+                                <i class="fa-solid fa-file-pdf" style="font-size:0.72rem;"></i> Shift PDFs <span class="t-count">${config.shiftPdfs.length}</span>
+                            </button>` : ''}
                             ${hasSyllabus ? `
                             <button id="btn-syllabus" class="toggle-btn" onclick="switchTab('syllabus')">
                                 <i class="fa-solid fa-book-open" style="font-size:0.72rem;"></i> Official Syllabus
@@ -639,6 +697,13 @@
                     <div id="tab-pyps" class="tab-content">
                         <div class="test-list">${pypsHtml}</div>
                     </div>
+                    ${hasPdfs ? `
+                    <div id="tab-pdfs" class="tab-content">
+                        <div style="margin-bottom: 10px;">
+                            <input type="text" id="pdf-search-input" oninput="filterPdfs(this.value)" placeholder="Search Shift PDFs (e.g., Shift 1, 2021)..." style="width:100%; box-sizing:border-box; padding:8px 12px; border-radius:10px; border:1px solid var(--card-border); background:var(--input-bg); color:var(--text-main); font-size:0.78rem; font-family:'Inter',sans-serif; outline:none;">
+                        </div>
+                        <div id="pdfs-list" class="test-list">${pdfsHtml}</div>
+                    </div>` : ''}
                     ${hasSyllabus ? `<div id="tab-syllabus" class="tab-content"></div>` : ''}
                 </section>
 
@@ -708,6 +773,7 @@
     // =========================================================================
     let passSyncCompleted = false;
     let pendingTestUrl = '';
+    let pendingPdfPath = '';
     let pendingIsPremium = false;
 
     function setCardsSyncingState(isSyncing) {
@@ -740,9 +806,11 @@
                checkPass(passes['mega_combo_pass']);
     }
 
-    window.HPGK_AutoUnlockPremiumUI = function() {
+    function syncSeriesCardsUnlockUI() {
         const user = window.HPGK_User;
         const hasPass = Boolean(user && user.isLoggedIn && isPassActive(user.passes));
+
+        document.querySelectorAll('.test-card').forEach(c => c.classList.remove('is-syncing'));
 
         if (!hasPass) {
             setCardsSyncingState(false);
@@ -751,18 +819,27 @@
 
         document.querySelectorAll('.test-card:not([data-attempted="true"])').forEach(card => {
             card.classList.remove('is-syncing');
+            const isPdfCard = card.classList.contains('pdf-card');
             const btnPro = card.querySelector('.btn-pro');
             if (btnPro) {
                 btnPro.classList.remove('btn-pro');
                 btnPro.classList.add('btn-free');
-                btnPro.innerHTML = 'Attempt Free <i class="fa-solid fa-arrow-right"></i>';
+                btnPro.innerHTML = isPdfCard
+                    ? 'Download PDF <i class="fa-solid fa-download"></i>'
+                    : 'Attempt Free <i class="fa-solid fa-arrow-right"></i>';
             }
             const iconEl = card.querySelector('.tc-icon i');
             if (iconEl && !iconEl.classList.contains('fa-circle-check')) {
-                const isPypCard = (card.getAttribute('data-testid') || '').includes('-pyp-') || (card.getAttribute('data-testid') || '').includes('previous-year');
-                iconEl.className = isPypCard ? 'fa-solid fa-clock-rotate-left' : 'fa-solid fa-file-signature';
-                const tcIcon = card.querySelector('.tc-icon');
-                if (tcIcon) tcIcon.style.color = isPypCard ? 'var(--accent)' : 'var(--primary)';
+                if (isPdfCard) {
+                    iconEl.className = 'fa-solid fa-file-pdf';
+                    const tcIcon = card.querySelector('.tc-icon');
+                    if (tcIcon) tcIcon.style.color = '#ef4444';
+                } else {
+                    const isPypCard = (card.getAttribute('data-testid') || '').includes('-pyp-') || (card.getAttribute('data-testid') || '').includes('previous-year');
+                    iconEl.className = isPypCard ? 'fa-solid fa-clock-rotate-left' : 'fa-solid fa-file-signature';
+                    const tcIcon = card.querySelector('.tc-icon');
+                    if (tcIcon) tcIcon.style.color = isPypCard ? 'var(--accent)' : 'var(--primary)';
+                }
             }
             const proBadge = card.querySelector('.pro-badge');
             if (proBadge) {
@@ -771,10 +848,11 @@
                 proBadge.innerHTML = '<i class="fa-solid fa-unlock"></i> UNLOCKED';
             }
         });
-    };
+    }
+    window.HPGK_AutoUnlockPremiumUI = syncSeriesCardsUnlockUI;
 
     window.switchTab = function(tabId) {
-        ['mocks', 'shifts', 'pyps', 'syllabus'].forEach(id => {
+        ['mocks', 'shifts', 'pyps', 'pdfs', 'syllabus'].forEach(id => {
             const btn = document.getElementById('btn-' + id);
             const tab = document.getElementById('tab-' + id);
             if (btn) btn.classList.remove('active');
@@ -798,13 +876,74 @@
         });
     };
 
+    window.filterPdfs = function(query) {
+        const list = document.getElementById('pdfs-list');
+        if (!list) return;
+        const q = (query || '').trim().toLowerCase();
+        list.querySelectorAll('.test-card').forEach(card => {
+            const title = (card.querySelector('h3')?.textContent || '').toLowerCase();
+            card.style.display = (!q || title.includes(q)) ? '' : 'none';
+        });
+    };
+
     window.handleTestClick = function(url, isPremium) {
+        pendingPdfPath = '';
         if (window.HPGK_User && window.HPGK_User.isLoggedIn) {
             window.checkAccessAndRedirect(url, isPremium);
         } else {
             pendingTestUrl = url;
             pendingIsPremium = isPremium;
             document.getElementById('authModal').style.display = 'flex';
+        }
+    };
+
+    window.handlePdfClick = async function(storagePath, btn) {
+        const user = window.HPGK_User;
+        if (!user || !user.isLoggedIn) {
+            pendingTestUrl = '';
+            pendingPdfPath = storagePath;
+            pendingIsPremium = true;
+            document.getElementById('authModal').style.display = 'flex';
+            return;
+        }
+        const hasPass = Boolean(isPassActive(user.passes));
+        if (!hasPass) {
+            document.getElementById('upgradeModal').style.display = 'flex';
+            return;
+        }
+        if (!window._hpgkStorage || !window._hpgkStorageRef) {
+            if (window.HPGK_Layout && typeof window.HPGK_Layout.showToast === 'function') {
+                window.HPGK_Layout.showToast('PDF storage is loading, please try again in a moment.');
+            }
+            return;
+        }
+        const origHtml = btn ? btn.innerHTML : '';
+        if (btn) {
+            btn.disabled = true;
+            btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Opening...';
+        }
+        try {
+            const { ref, getDownloadURL } = window._hpgkStorageRef;
+            const fileRef = ref(window._hpgkStorage, storagePath);
+            const downloadUrl = await getDownloadURL(fileRef);
+            window.open(downloadUrl, '_blank', 'noopener,noreferrer');
+        } catch (err) {
+            console.error('PDF download error:', err);
+            if (window.HPGK_Layout && typeof window.HPGK_Layout.showToast === 'function') {
+                const code = err && err.code ? err.code : '';
+                if (code === 'storage/object-not-found') {
+                    window.HPGK_Layout.showToast('PDF not uploaded yet. Coming soon!');
+                } else if (code === 'storage/unauthorized') {
+                    window.HPGK_Layout.showToast('Access denied (storage/unauthorized). Please check login/rules.');
+                } else {
+                    window.HPGK_Layout.showToast('Unable to fetch PDF right now. Please try again.');
+                }
+            }
+        } finally {
+            if (btn) {
+                btn.disabled = false;
+                btn.innerHTML = origHtml;
+            }
         }
     };
 
@@ -835,10 +974,15 @@
                     const user = window.HPGK_User;
                     if (user && user.isLoggedIn) {
                         window.hideAuthModal();
-                        if (window.HPGK_AutoUnlockPremiumUI) window.HPGK_AutoUnlockPremiumUI();
+                        syncSeriesCardsUnlockUI();
 
                         const hasPass = isPassActive(user.passes);
-                        if (!pendingIsPremium && pendingTestUrl) {
+                        if (hasPass && pendingPdfPath) {
+                            const path = pendingPdfPath;
+                            pendingPdfPath = '';
+                            const targetBtn = document.querySelector(`.pdf-card[data-pdfpath="${path}"] .btn-action`);
+                            window.handlePdfClick(path, targetBtn);
+                        } else if (!pendingIsPremium && pendingTestUrl) {
                             window.location.href = pendingTestUrl;
                         } else if (hasPass && pendingTestUrl) {
                             window.location.href = pendingTestUrl;
@@ -880,6 +1024,7 @@
             const { initializeApp, getApps, getApp } = await import("https://www.gstatic.com/firebasejs/10.10.0/firebase-app.js");
             const { getFirestore, collection, query, where, onSnapshot, getDocs, deleteDoc, doc } = await import("https://www.gstatic.com/firebasejs/10.10.0/firebase-firestore.js");
             const { getAuth, onAuthStateChanged } = await import("https://www.gstatic.com/firebasejs/10.10.0/firebase-auth.js");
+            const { getStorage, ref, getDownloadURL } = await import("https://www.gstatic.com/firebasejs/10.10.0/firebase-storage.js");
 
             const firebaseConfig = {
                 apiKey: "AIzaSyDfz5Y4oVQHl-crnATIv5dMWsw7edSKddQ",
@@ -893,6 +1038,8 @@
             const app = getApps().length === 0 ? initializeApp(firebaseConfig) : getApp();
             const auth = getAuth(app);
             const db = getFirestore(app);
+            window._hpgkStorage = getStorage(app, "gs://hpgk-quiz.firebasestorage.app");
+            window._hpgkStorageRef = { ref, getDownloadURL };
 
             window.userMockDocs = {};
             let attemptUnsubscribe = null;
@@ -910,9 +1057,7 @@
                     window.HPGK_User.isLoggedIn = true;
                     window.HPGK_User.uid = uid;
                     window.HPGK_User.passes = (snap.exists() && snap.data().passes) ? snap.data().passes : {};
-                    if (typeof window.HPGK_AutoUnlockPremiumUI === 'function') {
-                        window.HPGK_AutoUnlockPremiumUI();
-                    }
+                    syncSeriesCardsUnlockUI();
                 }, () => {
                     passSyncCompleted = true;
                     setCardsSyncingState(false);
@@ -977,7 +1122,7 @@
                         }
                     });
 
-                    if (window.HPGK_AutoUnlockPremiumUI) window.HPGK_AutoUnlockPremiumUI();
+                    syncSeriesCardsUnlockUI();
                 });
             }
 
@@ -1031,7 +1176,7 @@
                         actionBox.innerHTML = `<button onclick="handleTestClick('${testUrl}', true)" class="btn-action btn-pro">Unlock <i class="fa-solid fa-lock"></i></button>`;
                     }
                 }
-                if (window.HPGK_AutoUnlockPremiumUI) window.HPGK_AutoUnlockPremiumUI();
+                syncSeriesCardsUnlockUI();
             }
 
             window.reAttemptTest = function(testId, url, isPremium) {
