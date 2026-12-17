@@ -260,7 +260,47 @@
                 { testId: 'hpgkdata.hp-hrtc-conductor-previous-year-paper-2023', title: 'HRTC Conductor 2023 Official Paper', qs: 100, mins: 120, pos: '+1', isFree: false },
                 { testId: 'hpgkdata.hp-hrtc-conductor-previous-year-paper-2020', title: 'HRTC Conductor 2020 Official Paper', qs: 170, mins: 120, pos: '+0.5', isFree: false },
                 { testId: 'hpgkdata.hp-hrtc-conductor-previous-year-paper-2017', title: 'HRTC Conductor 2017 Official Paper', qs: 85, mins: 90, pos: '+1', isFree: false },
-                { testId: 'hpgkdata.hp-hrtc-conductor-previous-year-paper-2014', title: 'HRTC Conductor 2014 Official Paper', qs: 80, mins: 90, pos: '+1', isFree: false }
+                { testId: 'hpgkdata.hp-hrtc-conductor-previous-year-paper-2014', title: 'HRTC Conductor 2014 Official Paper', qs: 69, mins: 90, pos: '+1', isFree: false }
+            ],
+            mockPdfs: Array.from({ length: 12 }, (_, idx) => {
+                const num = idx + 1;
+                return {
+                    title: `HP HRTC Conductor Full Mock Test ${num} (Solved PDF)`,
+                    meta: '120 Qs • 90 mins • Bilingual + Answer Key & Explanations',
+                    tag: 'PRO PDF',
+                    category: 'mock',
+                    storagePath: `premium_mocks/hp-hrtc-conductor-mock/hp-hrtc-mocks-pdf/hrtc-mock-test-${num}.pdf`
+                };
+            }),
+            pypPdfs: [
+                {
+                    title: 'HRTC Conductor Official Paper (10 Dec 2023) — PYQ PDF',
+                    meta: '100 Qs • 120 mins • Answer Key & Explanations',
+                    tag: 'PRO PDF',
+                    category: 'pyp',
+                    storagePath: 'premium_mocks/hp-hrtc-conductor-mock/hp-hrtc-pyp-pdf/hrtc-pyp-2023-official.pdf'
+                },
+                {
+                    title: 'HRTC Conductor Official Paper (2020) — PYQ PDF',
+                    meta: '170 Qs • 120 mins • 85 Marks (+0.5 Each) • Answer Key & Explanations',
+                    tag: 'PRO PDF',
+                    category: 'pyp',
+                    storagePath: 'premium_mocks/hp-hrtc-conductor-mock/hp-hrtc-pyp-pdf/hrtc-pyp-2020-official.pdf'
+                },
+                {
+                    title: 'HRTC Conductor Official Paper (19 Oct 2017) — PYQ PDF',
+                    meta: '85 Qs • 90 mins • Answer Key & Explanations',
+                    tag: 'PRO PDF',
+                    category: 'pyp',
+                    storagePath: 'premium_mocks/hp-hrtc-conductor-mock/hp-hrtc-pyp-pdf/hrtc-pyp-2017-official.pdf'
+                },
+                {
+                    title: 'HRTC Conductor Official Paper (19 Oct 2014) — PYQ PDF',
+                    meta: '69 Qs • 90 mins • Answer Key & Explanations',
+                    tag: 'PRO PDF',
+                    category: 'pyp',
+                    storagePath: 'premium_mocks/hp-hrtc-conductor-mock/hp-hrtc-pyp-pdf/hrtc-pyp-2014-official.pdf'
+                }
             ],
             relatedSeries: [
                 { slug: 'hp-patwari-mock', title: 'HP Patwari', comingSoon: false },
