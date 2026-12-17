@@ -85,6 +85,43 @@
                     storagePath: `premium_mocks/hp-patwari-mock/hprca-patwari-shift-pdf/patwari-shift-${num}.pdf`
                 };
             }),
+            pypPdfs: [
+                {
+                    title: 'HP Patwari Official Paper (17 Nov 2019) — PYQ PDF',
+                    meta: '100 Qs • 90 mins • Official PYQ + Answer Key',
+                    tag: 'PRO PDF',
+                    category: 'pyp',
+                    storagePath: 'premium_mocks/hp-patwari-mock/hp-patwari-pyp-pdf/patwari-pyp-2019-official.pdf'
+                },
+                {
+                    title: 'HP Patwari Official Paper (Held In 2016) — PYQ PDF',
+                    meta: '100 Qs • 120 mins • Bilingual + Answer Key',
+                    tag: 'PRO PDF',
+                    category: 'pyp',
+                    storagePath: 'premium_mocks/hp-patwari-mock/hp-patwari-pyp-pdf/patwari-pyp-2016-official.pdf'
+                },
+                {
+                    title: 'HP Patwari Official Paper (Held In 2015) — PYQ PDF',
+                    meta: '100 Qs • 90 mins • Bilingual + Answer Key',
+                    tag: 'PRO PDF',
+                    category: 'pyp',
+                    storagePath: 'premium_mocks/hp-patwari-mock/hp-patwari-pyp-pdf/patwari-pyp-2015-official.pdf'
+                },
+                {
+                    title: 'HP Patwari Official Paper (Held In 2013) — PYQ PDF',
+                    meta: '100 Qs • 100 mins • Bilingual + Answer Key',
+                    tag: 'PRO PDF',
+                    category: 'pyp',
+                    storagePath: 'premium_mocks/hp-patwari-mock/hp-patwari-pyp-pdf/patwari-pyp-2013-official.pdf'
+                },
+                {
+                    title: 'HP Patwari Official Paper (Held In 2012) — PYQ PDF',
+                    meta: '100 Qs • 120 mins • Bilingual + Answer Key',
+                    tag: 'PRO PDF',
+                    category: 'pyp',
+                    storagePath: 'premium_mocks/hp-patwari-mock/hp-patwari-pyp-pdf/patwari-pyp-2012-official.pdf'
+                }
+            ],
             relatedSeries: [
                 { slug: 'hp-police-constable-mock', title: 'HP Police Constable', comingSoon: false },
                 { slug: 'hp-hrtc-conductor-mock', title: 'HP HRTC Conductor', comingSoon: false },
@@ -347,7 +384,7 @@
             .tc-left { display: flex; align-items: center; gap: 8px; flex: 1; }
             .tc-icon { width: 34px; height: 38px; background: var(--input-bg); color: var(--text-main); border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; font-size: 0.95rem; flex-shrink: 0; border: 1px solid var(--card-border); }
             .tc-info { display: flex; flex-direction: column; gap: 1px; }
-            .tc-info h3 { margin: 0; font-size: 14px !important; color: var(--text-main); font-weight: 800; line-height: 1.2; }
+            .tc-info h3 { margin: 0; font-size: 13.5px !important; color: var(--text-main); font-weight: 800; line-height: 1.2; }
             .tc-meta { font-size: 0.64rem; color: var(--text-sec); font-weight: 600; display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
             .tc-badges { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; margin-top: 1px; }
             .tc-badge-common { display: inline-flex; align-items: center; justify-content: center; gap: 3px; font-size: 0.54rem; font-weight: 800; padding: 2px 5px; border-radius: 4px; border: 1px solid var(--card-border); letter-spacing: 0.2px; text-transform: uppercase; background: var(--input-bg); color: var(--text-sec); }
@@ -361,7 +398,7 @@
             [data-theme="dark"] .mark-positive { color: #4ade80; }
             [data-theme="dark"] .mark-negative { color: #f87171; }
             .tc-action-box { display: flex; align-items: center; gap: 5px; flex-shrink: 0; }
-            .btn-action { padding: 6px 12px; border-radius: 8px; font-size: 0.7rem; font-weight: 800; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; gap: 5px; border: 1px solid transparent; cursor: pointer; font-family: 'Inter', sans-serif; white-space: nowrap; flex-shrink: 0; transition: border-color 0.2s ease, background-color 0.2s ease; }
+            .btn-action { padding: 4px 9px; min-height: 25px; border-radius: 6px; font-size: 10.5px; line-height: 1.1; font-weight: 700; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; gap: 4px; border: 1px solid transparent; cursor: pointer; font-family: 'Inter', sans-serif; white-space: nowrap; flex-shrink: 0; box-sizing: border-box; transition: border-color 0.2s ease, background-color 0.2s ease; }
             .btn-free { background: #15803d; color: #ffffff; }
             .btn-free:hover { background: #166534; box-shadow: 0 4px 10px rgba(21, 128, 61, 0.3); }
             [data-theme="dark"] .btn-free { background: #16a34a; color: #ffffff; }
@@ -497,9 +534,9 @@
                 .test-card { flex-direction: column; align-items: flex-start; gap: 6px; padding: 10px 10px; }
                 .tc-left { width: 100%; align-items: flex-start; }
                 .tc-action-box { width: 100%; display: flex; align-items: center; gap: 6px; box-sizing: border-box; }
-                .tc-action-box .btn-action { flex: 1 1 auto; width: 100%; min-width: 0; padding: 7px 10px; font-size: 0.74rem; justify-content: center; box-sizing: border-box; }
+                .tc-action-box .btn-action { flex: 1 1 auto; width: 100%; min-width: 0; min-height: 28px; padding: 5px 8px; font-size: 10.5px; line-height: 1.1; justify-content: center; box-sizing: border-box; }
                 .tc-action-box .btn-summary { flex: 7 1 0%; width: auto; }
-                .tc-action-box .btn-reattempt { flex: 3 1 0%; width: auto; padding: 7px 6px; }
+                .tc-action-box .btn-reattempt { flex: 3 1 0%; width: auto; padding: 5px 5px; }
                 .tc-icon { display: none; }
             }
         `;
@@ -584,7 +621,8 @@
         const hasShifts = Array.isArray(config.shifts) && config.shifts.length > 0;
         const allPdfs = [
             ...(Array.isArray(config.mockPdfs) ? config.mockPdfs : []),
-            ...(Array.isArray(config.shiftPdfs) ? config.shiftPdfs : [])
+            ...(Array.isArray(config.shiftPdfs) ? config.shiftPdfs : []),
+            ...(Array.isArray(config.pypPdfs) ? config.pypPdfs : [])
         ];
         const hasPdfs = allPdfs.length > 0;
         const pdfMockCount = allPdfs.filter(x => x.category === 'mock').length;
