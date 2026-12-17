@@ -65,12 +65,23 @@
                 { testId: 'hpgkdata.patwari-pyp-2013', title: 'HP Patwari 2013 Official Paper', qs: 100, mins: 120, pos: '+1', neg: '0', isFree: false },
                 { testId: 'hpgkdata.patwari-pyp-2011', title: 'HP Patwari 2011 Official Paper', qs: 100, mins: 120, pos: '+1', neg: '0', isFree: false }
             ],
+            mockPdfs: Array.from({ length: 12 }, (_, idx) => {
+                const num = idx + 1;
+                return {
+                    title: `HP Patwari Full Mock Test ${num} (Solved PDF)`,
+                    meta: '120 Qs • Bilingual + Answer Key & Explanations',
+                    tag: 'PRO PDF',
+                    category: 'mock',
+                    storagePath: `premium_mocks/hp-patwari-mock/hp-patwari-mocks-pdf/patwari-mock-test-${num}.pdf`
+                };
+            }),
             shiftPdfs: Array.from({ length: 24 }, (_, idx) => {
                 const num = idx + 1;
                 return {
                     title: `HPRCA HP Patwari 2026 — Shift ${num} (Solved PDF)`,
                     meta: '120 Qs • Bilingual + Answer Key & Explanations',
                     tag: 'PRO PDF',
+                    category: 'shift',
                     storagePath: `premium_mocks/hp-patwari-mock/hprca-patwari-shift-pdf/patwari-shift-${num}.pdf`
                 };
             }),
@@ -189,11 +200,22 @@
                 { testId: 'hprca-panchayat-shifts-2026/panchayat-secretary-hprca-2026-shift-8', title: 'HPRCA Panchayat Secretary 2026 — Shift 8', qs: 120, mins: 90, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: false },
                 { testId: 'hprca-panchayat-shifts-2026/panchayat-secretary-hprca-2026-shift-9', title: 'HPRCA Panchayat Secretary 2026 — Shift 9', qs: 120, mins: 90, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: false }
             ],
+            mockPdfs: Array.from({ length: 12 }, (_, idx) => {
+                const num = idx + 1;
+                return {
+                    title: `HP Panchayat Secretary Full Mock Test ${num} (Solved PDF)`,
+                    meta: '120 Qs • Bilingual + Answer Key & Explanations',
+                    tag: 'PRO PDF',
+                    category: 'mock',
+                    storagePath: `premium_mocks/hp-panchayat-secretary/hp-panchayat-secretary-mocks-pdf/panchayat-secretary-mock-test-${num}.pdf`
+                };
+            }),
             shiftPdfs: [
                 {
                     title: 'HPU HP Panchayat Secretary 2021 — Official PYQ (Solved PDF)',
                     meta: '85 Qs • Set B + Answer Key & Explanations',
                     tag: 'PRO PDF',
+                    category: 'pyp',
                     storagePath: 'premium_mocks/hp-panchayat-secretary/hprca-panchayat-secretary-pdf/HPU-Panchayat-Secretary-2021-Official-PYQ.pdf'
                 },
                 ...Array.from({ length: 9 }, (_, idx) => {
@@ -202,6 +224,7 @@
                         title: `HPRCA HP Panchayat Secretary 2026 — Shift ${num} (Solved PDF)`,
                         meta: '120 Qs • Bilingual + Answer Key & Explanations',
                         tag: 'PRO PDF',
+                        category: 'shift',
                         storagePath: `premium_mocks/hp-panchayat-secretary/hprca-panchayat-secretary-pdf/panchayat-secretary-shift-${num}.pdf`
                     };
                 })
@@ -532,7 +555,7 @@
 
     function buildPdfCardHTML(item) {
         return `
-            <div class="test-card soft-glass pdf-card" data-pdfpath="${item.storagePath}" data-isfree="false">
+            <div class="test-card soft-glass pdf-card" data-pdfpath="${item.storagePath}" data-pdfcat="${item.category || 'shift'}" data-isfree="false">
                 <div class="tc-left">
                     <div class="tc-icon" style="color:#ef4444;"><i class="fa-solid fa-file-pdf"></i></div>
                     <div class="tc-info">
@@ -559,11 +582,18 @@
         if (!appContainer || !config) return;
 
         const hasShifts = Array.isArray(config.shifts) && config.shifts.length > 0;
-        const hasPdfs = Array.isArray(config.shiftPdfs) && config.shiftPdfs.length > 0;
+        const allPdfs = [
+            ...(Array.isArray(config.mockPdfs) ? config.mockPdfs : []),
+            ...(Array.isArray(config.shiftPdfs) ? config.shiftPdfs : [])
+        ];
+        const hasPdfs = allPdfs.length > 0;
+        const pdfMockCount = allPdfs.filter(x => x.category === 'mock').length;
+        const pdfShiftCount = allPdfs.filter(x => x.category === 'shift').length;
+        const pdfPypCount = allPdfs.filter(x => x.category === 'pyp').length;
         const mocksHtml = config.mocks.map(m => buildTestCardHTML(examSlug, m, false)).join('');
         const shiftsHtml = hasShifts ? config.shifts.map(s => buildTestCardHTML(examSlug, s, true)).join('') : '';
         const pypsHtml = config.pyps.map(p => buildTestCardHTML(examSlug, p, true)).join('');
-        const pdfsHtml = hasPdfs ? config.shiftPdfs.map(p => buildPdfCardHTML(p)).join('') : '';
+        const pdfsHtml = hasPdfs ? allPdfs.map(p => buildPdfCardHTML(p)).join('') : '';
         const syllabusSourceEl = document.getElementById('static-syllabus-source');
         const hasSyllabus = Boolean(syllabusSourceEl);
         const allExamStripItems = [
@@ -673,7 +703,7 @@
                             </button>
                             ${hasPdfs ? `
                             <button id="btn-pdfs" class="toggle-btn" onclick="switchTab('pdfs')">
-                                <i class="fa-solid fa-file-pdf" style="font-size:0.72rem;"></i> Shift PDFs <span class="t-count">${config.shiftPdfs.length}</span>
+                                <i class="fa-solid fa-file-pdf" style="font-size:0.72rem;"></i> Solved PDFs <span class="t-count">${allPdfs.length}</span>
                             </button>` : ''}
                             ${hasSyllabus ? `
                             <button id="btn-syllabus" class="toggle-btn" onclick="switchTab('syllabus')">
@@ -699,8 +729,14 @@
                     </div>
                     ${hasPdfs ? `
                     <div id="tab-pdfs" class="tab-content">
+                        <div class="pdf-cat-pills" style="display:flex; flex-wrap:wrap; gap:6px; margin-bottom:10px;">
+                            <button type="button" class="toggle-btn active pdf-cat-btn" data-cat="all" onclick="setPdfCategory('all', this)">All <span class="t-count">${allPdfs.length}</span></button>
+                            ${pdfMockCount ? `<button type="button" class="toggle-btn pdf-cat-btn" data-cat="mock" onclick="setPdfCategory('mock', this)">Mock Tests <span class="t-count">${pdfMockCount}</span></button>` : ''}
+                            ${pdfShiftCount ? `<button type="button" class="toggle-btn pdf-cat-btn" data-cat="shift" onclick="setPdfCategory('shift', this)">2026 Shifts <span class="t-count">${pdfShiftCount}</span></button>` : ''}
+                            ${pdfPypCount ? `<button type="button" class="toggle-btn pdf-cat-btn" data-cat="pyp" onclick="setPdfCategory('pyp', this)">PYQs <span class="t-count">${pdfPypCount}</span></button>` : ''}
+                        </div>
                         <div style="margin-bottom: 10px;">
-                            <input type="text" id="pdf-search-input" oninput="filterPdfs(this.value)" placeholder="Search Shift PDFs (e.g., Shift 1, 2021)..." style="width:100%; box-sizing:border-box; padding:8px 12px; border-radius:10px; border:1px solid var(--card-border); background:var(--input-bg); color:var(--text-main); font-size:0.78rem; font-family:'Inter',sans-serif; outline:none;">
+                            <input type="text" id="pdf-search-input" oninput="filterPdfs(this.value)" placeholder="Search PDFs (e.g., Mock 1, Shift 1, 2021)..." style="width:100%; box-sizing:border-box; padding:8px 12px; border-radius:10px; border:1px solid var(--card-border); background:var(--input-bg); color:var(--text-main); font-size:0.78rem; font-family:'Inter',sans-serif; outline:none;">
                         </div>
                         <div id="pdfs-list" class="test-list">${pdfsHtml}</div>
                     </div>` : ''}
@@ -876,13 +912,24 @@
         });
     };
 
+    let activePdfCategory = 'all';
+    window.setPdfCategory = function(cat, btnEl) {
+        activePdfCategory = cat || 'all';
+        document.querySelectorAll('.pdf-cat-btn').forEach(b => b.classList.remove('active'));
+        if (btnEl) btnEl.classList.add('active');
+        const input = document.getElementById('pdf-search-input');
+        window.filterPdfs(input ? input.value : '');
+    };
     window.filterPdfs = function(query) {
         const list = document.getElementById('pdfs-list');
         if (!list) return;
         const q = (query || '').trim().toLowerCase();
         list.querySelectorAll('.test-card').forEach(card => {
             const title = (card.querySelector('h3')?.textContent || '').toLowerCase();
-            card.style.display = (!q || title.includes(q)) ? '' : 'none';
+            const cat = card.getAttribute('data-pdfcat') || 'shift';
+            const matchCat = (activePdfCategory === 'all' || cat === activePdfCategory);
+            const matchQ = (!q || title.includes(q));
+            card.style.display = (matchCat && matchQ) ? '' : 'none';
         });
     };
 
