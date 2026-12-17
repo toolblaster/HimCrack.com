@@ -1114,11 +1114,63 @@
             btn.disabled = true;
             btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Opening...';
         }
+        const DAILY_PDF_LIMIT = 5;
+        const getIstDateKey = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Kolkata' }).format(new Date());
+        const showToastMsg = (msg) => {
+            if (window.HPGK_Layout && typeof window.HPGK_Layout.showToast === 'function') {
+                window.HPGK_Layout.showToast(msg);
+            }
+        };
+
         try {
+            let quotaRemaining = null;
+            let isReopen = false;
+
+            const isAdminUser = Boolean(
+                user.email && user.email.toLowerCase() === 'amanrana7350@gmail.com' && user.emailVerified !== false
+            );
+
+            // Enforce 5 unique PDF downloads/day per user (resets 12:00 AM IST; same PDF re-open is free; unlimited for Admin)
+            if (!isAdminUser && window._hpgkDb && window._hpgkFs && user.uid) {
+                const { doc: fsDoc, getDoc: fsGetDoc, setDoc: fsSetDoc, serverTimestamp: fsTs } = window._hpgkFs;
+                const dateKey = getIstDateKey();
+                const quotaRef = fsDoc(window._hpgkDb, 'artifacts', 'hpgk-quiz', 'users', user.uid, 'pdf_quota', dateKey);
+                const quotaSnap = await fsGetDoc(quotaRef);
+                const existingPaths = (quotaSnap.exists() && Array.isArray(quotaSnap.data().paths))
+                    ? quotaSnap.data().paths
+                    : [];
+
+                if (existingPaths.includes(storagePath)) {
+                    isReopen = true;
+                    quotaRemaining = Math.max(0, DAILY_PDF_LIMIT - existingPaths.length);
+                } else {
+                    if (existingPaths.length >= DAILY_PDF_LIMIT) {
+                        showToastMsg(`Daily limit reached (${DAILY_PDF_LIMIT}/${DAILY_PDF_LIMIT} PDFs today). Resets at 12:00 AM IST.`);
+                        return;
+                    }
+                    const updatedPaths = [...existingPaths, storagePath];
+                    await fsSetDoc(quotaRef, {
+                        date: dateKey,
+                        paths: updatedPaths,
+                        count: updatedPaths.length,
+                        updatedAt: fsTs()
+                    }, { merge: true });
+                    quotaRemaining = Math.max(0, DAILY_PDF_LIMIT - updatedPaths.length);
+                }
+            }
+
             const { ref, getDownloadURL } = window._hpgkStorageRef;
             const fileRef = ref(window._hpgkStorage, storagePath);
             const downloadUrl = await getDownloadURL(fileRef);
             window.open(downloadUrl, '_blank', 'noopener,noreferrer');
+
+            if (quotaRemaining !== null) {
+                if (isReopen) {
+                    showToastMsg(`Re-opened for free! (${quotaRemaining}/${DAILY_PDF_LIMIT} new PDF downloads left today)`);
+                } else {
+                    showToastMsg(`PDF opened! (${quotaRemaining}/${DAILY_PDF_LIMIT} daily downloads left today)`);
+                }
+            }
         } catch (err) {
             console.error('PDF download error:', err);
             if (window.HPGK_Layout && typeof window.HPGK_Layout.showToast === 'function') {
@@ -1214,7 +1266,7 @@
     async function initFirebaseSync(examSlug) {
         try {
             const { initializeApp, getApps, getApp } = await import("https://www.gstatic.com/firebasejs/10.10.0/firebase-app.js");
-            const { getFirestore, collection, query, where, onSnapshot, getDocs, deleteDoc, doc } = await import("https://www.gstatic.com/firebasejs/10.10.0/firebase-firestore.js");
+            const { getFirestore, collection, query, where, onSnapshot, getDocs, deleteDoc, doc, getDoc, setDoc, serverTimestamp } = await import("https://www.gstatic.com/firebasejs/10.10.0/firebase-firestore.js");
             const { getAuth, onAuthStateChanged } = await import("https://www.gstatic.com/firebasejs/10.10.0/firebase-auth.js");
             const { getStorage, ref, getDownloadURL } = await import("https://www.gstatic.com/firebasejs/10.10.0/firebase-storage.js");
 
@@ -1230,6 +1282,8 @@
             const app = getApps().length === 0 ? initializeApp(firebaseConfig) : getApp();
             const auth = getAuth(app);
             const db = getFirestore(app);
+            window._hpgkDb = db;
+            window._hpgkFs = { doc, getDoc, setDoc, serverTimestamp };
             window._hpgkStorage = getStorage(app, "gs://hpgk-quiz.firebasestorage.app");
             window._hpgkStorageRef = { ref, getDownloadURL };
 
@@ -1326,6 +1380,8 @@
                     window.HPGK_User = window.HPGK_User || {};
                     window.HPGK_User.isLoggedIn = true;
                     window.HPGK_User.uid = user.uid;
+                    window.HPGK_User.email = user.email || '';
+                    window.HPGK_User.emailVerified = Boolean(user.emailVerified);
                     watchUserPasses(user.uid);
                     fetchAndApplyTestStates(user.uid);
                 } else {
