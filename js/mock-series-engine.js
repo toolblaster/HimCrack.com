@@ -154,12 +154,11 @@
                 { testId: 'hpgkdata.hp-police-constable-previous-year-paper-15-june-2025', title: 'HP Police Official Paper (15 June 2025)', qs: 90, mins: 120, pos: '+1', neg: '-0.25', tag: 'NEW PATTERN', isFree: false },
                 { testId: 'hpgkdata.hp-police-constable-previous-year-paper-27-march-2022', title: 'HP Police Official Paper (27 March 2022)', qs: 80, mins: 60, pos: '+1', isFree: false },
                 { testId: 'hpgkdata.hp-police-constable-previous-year-paper-3-july-2022', title: 'HP Police Official Paper (3 July 2022)', qs: 80, mins: 60, pos: '+1', isFree: false },
-                { testId: 'hpgkdata.hp-police-constable-previous-year-paper-2021', title: 'HP Police Official Paper (2021)', qs: 80, mins: 60, pos: '+1', isFree: false },
                 { testId: 'hpgkdata.hp-police-constable-previous-year-paper-2019', title: 'HP Police Official Paper (2019)', qs: 80, mins: 60, pos: '+1', isFree: false },
-                { testId: 'hpgkdata.hp-police-constable-previous-year-paper-2018', title: 'HP Police Official Paper (2018)', qs: 80, mins: 60, pos: '+1', isFree: false },
+                { testId: 'hpgkdata.hp-police-constable-previous-year-paper-2018', title: 'HP Police Official Paper (2018)', qs: 56, mins: 60, pos: '+1', isFree: false },
                 { testId: 'hpgkdata.hp-police-constable-previous-year-paper-2017', title: 'HP Police Official Paper (2017)', qs: 80, mins: 60, pos: '+1', isFree: false },
-                { testId: 'hpgkdata.hp-police-constable-previous-year-paper-2016', title: 'HP Police Official Paper (2016)', qs: 80, mins: 60, pos: '+1', isFree: false },
-                { testId: 'hpgkdata.hp-police-constable-previous-year-paper-2015', title: 'HP Police Official Paper (2015)', qs: 80, mins: 60, pos: '+1', isFree: false }
+                { testId: 'hpgkdata.hp-police-constable-previous-year-paper-2016', title: 'HP Police Official Paper (2016)', qs: 81, mins: 60, pos: '+1', isFree: false },
+                { testId: 'hpgkdata.hp-police-constable-previous-year-paper-2015', title: 'HP Police Official Paper (2015)', qs: 72, mins: 60, pos: '+1', isFree: false }
             ],
             mockPdfs: Array.from({ length: 12 }, (_, idx) => {
                 const num = idx + 1;
@@ -174,63 +173,56 @@
             pypPdfs: [
                 {
                     title: 'HP Police Official Paper (15 June 2025) — PYQ PDF',
-                    meta: '90 Qs • 120 mins • Official PYQ + Answer Key',
+                    meta: '90 Qs • 120 mins • Answer Key & Explanations',
                     tag: 'PRO PDF',
                     category: 'pyp',
                     storagePath: 'premium_mocks/hp-police-constable-mock/hp-police-pyp-pdf/police-pyp-15-june-2025-official.pdf'
                 },
                 {
                     title: 'HP Police Official Paper (27 March 2022) — PYQ PDF',
-                    meta: '80 Qs • 60 mins • Bilingual + Answer Key',
+                    meta: '80 Qs • 60 mins • Answer Key & Explanations',
                     tag: 'PRO PDF',
                     category: 'pyp',
                     storagePath: 'premium_mocks/hp-police-constable-mock/hp-police-pyp-pdf/police-pyp-27-march-2022-official.pdf'
                 },
                 {
                     title: 'HP Police Official Paper (3 July 2022) — PYQ PDF',
-                    meta: '80 Qs • 60 mins • Bilingual + Answer Key',
+                    meta: '80 Qs • 60 mins • Answer Key & Explanations',
                     tag: 'PRO PDF',
                     category: 'pyp',
                     storagePath: 'premium_mocks/hp-police-constable-mock/hp-police-pyp-pdf/police-pyp-3-july-2022-official.pdf'
                 },
                 {
-                    title: 'HP Police Official Paper (2021) — PYQ PDF',
-                    meta: '80 Qs • 60 mins • Bilingual + Answer Key',
-                    tag: 'PRO PDF',
-                    category: 'pyp',
-                    storagePath: 'premium_mocks/hp-police-constable-mock/hp-police-pyp-pdf/police-pyp-2021-official.pdf'
-                },
-                {
                     title: 'HP Police Official Paper (2019) — PYQ PDF',
-                    meta: '80 Qs • 60 mins • Bilingual + Answer Key',
+                    meta: '80 Qs • 60 mins • Answer Key & Explanations',
                     tag: 'PRO PDF',
                     category: 'pyp',
                     storagePath: 'premium_mocks/hp-police-constable-mock/hp-police-pyp-pdf/police-pyp-2019-official.pdf'
                 },
                 {
                     title: 'HP Police Official Paper (2018) — PYQ PDF',
-                    meta: '80 Qs • 60 mins • Bilingual + Answer Key',
+                    meta: '56 Qs • 60 mins • Answer Key & Explanations',
                     tag: 'PRO PDF',
                     category: 'pyp',
                     storagePath: 'premium_mocks/hp-police-constable-mock/hp-police-pyp-pdf/police-pyp-2018-official.pdf'
                 },
                 {
                     title: 'HP Police Official Paper (2017) — PYQ PDF',
-                    meta: '80 Qs • 60 mins • Bilingual + Answer Key',
+                    meta: '80 Qs • 60 mins • Answer Key & Explanations',
                     tag: 'PRO PDF',
                     category: 'pyp',
                     storagePath: 'premium_mocks/hp-police-constable-mock/hp-police-pyp-pdf/police-pyp-2017-official.pdf'
                 },
                 {
                     title: 'HP Police Official Paper (2016) — PYQ PDF',
-                    meta: '80 Qs • 60 mins • Bilingual + Answer Key',
+                    meta: '81 Qs • 60 mins • Answer Key & Explanations',
                     tag: 'PRO PDF',
                     category: 'pyp',
                     storagePath: 'premium_mocks/hp-police-constable-mock/hp-police-pyp-pdf/police-pyp-2016-official.pdf'
                 },
                 {
                     title: 'HP Police Official Paper (2015) — PYQ PDF',
-                    meta: '80 Qs • 60 mins • Bilingual + Answer Key',
+                    meta: '72 Qs • 60 mins • Answer Key & Explanations',
                     tag: 'PRO PDF',
                     category: 'pyp',
                     storagePath: 'premium_mocks/hp-police-constable-mock/hp-police-pyp-pdf/police-pyp-2015-official.pdf'
