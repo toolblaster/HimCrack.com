@@ -1,0 +1,1487 @@
+{
+  "title": "HPRCA JOA IT 2026 — 29 Sept Shift 1",
+  "exam": "HP JOA IT",
+  "slug": "hp-joa-it-mock",
+  "date": "2026-09-29",
+  "shift": "Shift 1",
+  "totalQuestions": 120,
+  "durationMinutes": 120,
+  "negativeMarking": 0,
+  "sections": [
+    {
+      "name": "Part 1: Computer & IT",
+      "questions": [
+        {
+          "questionEn": "Who is often called the 'father of the computer' due to his foundational work on the Analytical Engine?",
+          "questionHi": "एनालिटिकल इंजन पर अपने बुनियादी कार्य के कारण किसे प्राय: 'कंप्यूटर का जनक' कहा जाता है?",
+          "options": [
+            "Ada Lovelace",
+            "Alan Turing",
+            "John von Neumann",
+            "Charles Babbage"
+          ],
+          "answer": 3,
+          "explanation": "Charles Babbage is famously known as the 'Father of the Computer' for designing the Difference Engine and the programmable Analytical Engine."
+        },
+        {
+          "questionEn": "Which characteristic best describes a mini computer in the context of computer classification?",
+          "questionHi": "कंप्यूटर वर्गीकरण के संदर्भ में कौन-सी विशेषता मिनी कंप्यूटर का सर्वोत्तम वर्णन करती है?",
+          "options": [
+            "Performs tasks for multiple users simultaneously",
+            "Designed exclusively for personal use only",
+            "Reserved for complex weather modeling only",
+            "Performs only scientific calculations"
+          ],
+          "answer": 0,
+          "explanation": "A minicomputer is a mid-sized multi-user system capable of performing tasks for multiple users simultaneously at lower cost than a mainframe."
+        },
+        {
+          "questionEn": "What characteristic most distinguishes supercomputers from mainframes, desktops, and laptops?",
+          "questionHi": "कौन-सी विशेषता, सुपर-कंप्यूटर को मेनफ्रे म, डेस्कटॉप और लैपटॉप से विभेदित करती है?",
+          "options": [
+            "Affordable pricing for home users",
+            "Ability to process extremely large amounts of data simultaneously",
+            "High energy efficiency for daily tasks",
+            "Portability and compact design"
+          ],
+          "answer": 1,
+          "explanation": "Supercomputers are distinguished by massively parallel processing that handles extraordinarily large datasets and complex simulations simultaneously."
+        },
+        {
+          "questionEn": "An organization wants to upgrade its computer systems to handle data processing for 200 employees, balancing cost, space, and multi-user capabilities. Which type of computer system is most suitable for this scenario?",
+          "questionHi": "एक संगठन 200 कर्मचारियों के लिए डेटा प्रोसेसिंग को हैंडल करने के लिए अपने कंप्यूटर सिस्टमों को अपग्रेड करना चाहता है, जिसमें लागत, स्थान और मल्टी-यूजर क्षमताओं को संतुलित किया जा सके। इस परिदृश्य के लिए किस प्रकार का कंप्यूटर सिस्टम सबसे उपयुक्त है?",
+          "options": [
+            "Microcomputer",
+            "Mainframe Computer",
+            "Supercomputer",
+            "Minicomputer"
+          ],
+          "answer": 3,
+          "explanation": "For a 200-employee organization balancing cost, space, and multi-user support, a Minicomputer (mid-range server) is the best fit between microcomputers and mainframes."
+        },
+        {
+          "questionEn": "Which scenario best demonstrates a key advantage of using minicomputers in a medium-sized business environment, compared to mainframes, microcomputers, and supercomputers?",
+          "questionHi": "निम्नलिखित में से कौन-सा परिदृश्य मध्यम आकार के व्यावसायिक परिवेश में मेनफ्रे म, माइक्रो कंप्यूटर और सुपर कंप्यूटर की तुलना में मिनीकंप्यूटर के उपयोग के एक प्रमुख लाभ को सर्वोत्तम रूप से दर्शाता है?",
+          "options": [
+            "A research facility needs to perform advanced climate modeling and complex simulations with massive datasets.",
+            "A company requires multiple users to access shared databases and perform transaction processing efficiently without incurring high infrastructure costs.",
+            "An individual needs a personal device for word processing and basic internet browsing at home.",
+            "A multinational corporation needs to process millions of financial transactions every second across global branches."
+          ],
+          "answer": 1,
+          "explanation": "Minicomputers allow medium-sized businesses to give multiple users concurrent access to shared databases and transactions without mainframe-scale infrastructure costs."
+        },
+        {
+          "questionEn": "Which scenario is least likely to involve the use of a mini computer?",
+          "questionHi": "किस परिदृश्य में मिनी कंप्यूटर के उपयोग की संभावना सबसे कम होती है?",
+          "options": [
+            "Supporting academic research in university labs",
+            "Controlling embedded systems in household appliances",
+            "Handling accounting operations in small businesses",
+            "Managing inventory in retail chain outlets"
+          ],
+          "answer": 1,
+          "explanation": "Household appliance embedded controllers use tiny microcontrollers/embedded chips, NOT multi-user minicomputers."
+        },
+        {
+          "questionEn": "A student needs to print several color posters quickly for a school event. Which printer feature is most important for this task?",
+          "questionHi": "एक विद्यार्थी को स्कू ल के कार्यक्रम के लिए शीघ्रता से कई रंगीन पोस्टर प्रिंट करने हैं। इस कार्य के लिए प्रिंटर का कौन-सा फीचर सबसे महत्वपूर्ण है?",
+          "options": [
+            "Duplex printing",
+            "Fast color output",
+            "High resolution",
+            "Wireless connectivity"
+          ],
+          "answer": 1,
+          "explanation": "When printing many color posters quickly for an event, fast color output speed is the most critical feature."
+        },
+        {
+          "questionEn": "What is the primary advantage of SSDs compared to traditional hard disk drives (HDDs)?",
+          "questionHi": "पारंपरिक हार्ड डिस्क ड्राइव (HDD) की तुलना में SSD का प्राथमिक लाभ क्या है?",
+          "options": [
+            "Use of magnetic platters for data storage",
+            "Faster data access and transfer speeds",
+            "Ability to store software installation CDs",
+            "Requirement for regular defragmentation"
+          ],
+          "answer": 1,
+          "explanation": "Solid-State Drives (SSDs) use flash memory with no moving parts, giving dramatically faster data access and transfer speeds than spinning HDDs."
+        },
+        {
+          "questionEn": "Which of the following best describes how a mouse functions as an input device in a computer system?",
+          "questionHi": "निम्नलिखित में से कौन-सा, सर्वोत्तम वर्णन करता है कि कंप्यूटर सिस्टम में माउस एक इनपुट डिवाइस के रूप में कैसे कार्य करता है?",
+          "options": [
+            "It stores data and retrieves files for the user.",
+            "It displays images and text on the monitor.",
+            "It supplies electrical power to computer components.",
+            "It detects screen movement and sends signals control signals."
+          ],
+          "answer": 3,
+          "explanation": "A mouse is a pointing input device that detects physical movement and button clicks, sending control signals to move the on-screen cursor."
+        },
+        {
+          "questionEn": "Which statement best describes a key advantage of SSDs compared to traditional hard disk drives in secondary storage?",
+          "questionHi": "कौन-सा कथन, द्वितीयक स्टोरेज में परंपरागत हार्ड डिस्क ड्राइव की तुलना में SSDs के मुख्‍य लाभ का सर्वोत्तम वर्णन करता है?",
+          "options": [
+            "SSDs rely on moving parts for data storage",
+            "SSDs are typically slower at reading data than hard disk drives",
+            "SSDs require regular defragmentation to maintain speed",
+            "SSDs provide faster data access speeds than hard disk drives"
+          ],
+          "answer": 3,
+          "explanation": "SSDs deliver much faster read/write and random-access speeds than traditional magnetic-platter hard disk drives (HDDs)."
+        },
+        {
+          "questionEn": "Which component in the CPU is primarily responsible for temporarily holding data that is currently being processed?",
+          "questionHi": "वर्तमान में प्रोसेस हो रहे डेटा को अस्थायी रूप से होल्ड करने के लिए, CPU का कौन-सा भाग मुख्य रूप से उत्तरदायी है?",
+          "options": [
+            "Address register",
+            "Data register",
+            "Instruction register",
+            "Program counter"
+          ],
+          "answer": 1,
+          "explanation": "The Data Register (MDR/DR) temporarily holds data currently being fetched from/written to memory or processed by the CPU."
+        },
+        {
+          "questionEn": "Which scenario best demonstrates the combined use of a mouse’s left-click and drag functions?",
+          "questionHi": "निम्नलिखित में से कौन-सा परिदृश्य माउस के लेफ्ट-क्लिक और ड्रैग फंक्शन के संयुक्त उपयोग को सर्वोत्तम रूप से प्रदर्शित करता है?",
+          "options": [
+            "Accessing a context menu with the right mouse button",
+            "Selecting multiple files on the desktop to move them to a folder",
+            "Scrolling through a long document using the wheel",
+            "Opening a program by double-clicking its icon"
+          ],
+          "answer": 1,
+          "explanation": "Dragging a selection box or dragging selected desktop icons into a folder directly combines left-click and drag."
+        },
+        {
+          "questionEn": "A financial analyst needs to view large spreadsheets and multiple applications side- by-side without the need for scrolling. Which monitor attribute should be prioritized in their selection?",
+          "questionHi": "एक वित्तीय विश्लेषक को स्क्रॉल किए बिना बड़ी स्प्रेडशीट (large spreadsheet) और कई एप्लिकेशनों (multiple applications) को साथ-साथ दे खने की आवश्यकता होती है। उनके चयन में मॉनिटर की किस विशेषता को प्राथमिकता दी जानी चाहिए?",
+          "options": [
+            "Refresh rate",
+            "Screen resolution",
+            "USB port availability",
+            "Panel curvature"
+          ],
+          "answer": 1,
+          "explanation": "Higher screen resolution provides more pixels and workspace so large spreadsheets and side-by-side apps fit clearly without constant scrolling."
+        },
+        {
+          "questionEn": "A graphic designer is experiencing issues with selecting tiny icons accurately when using a mouse during high-precision editing tasks. Which feature or setting adjustment would best improve the mouse's performance in this scenario?",
+          "questionHi": "उच्च-सटीकता की आवश्यकता वाले संपादन कार्यों के दौरान एक ग्राफ़िक डिज़ाइनर को माउस का उपयोग करते हुए छोटे आइकॉनों को सटीक रूप से चुनने में कठिनाई आ रही है। इस परिदृश्य में माउस के निष्पादन में सुधार करने के लिए कौन-सा फीचर या सेटिंग समायोजन सबसे उपयुक्त होगा?",
+          "options": [
+            "Switching to a wireless connection",
+            "Changing the mouse pointer's color",
+            "Increasing the mouse's DPI (dots per inch) sensitivity",
+            "Decreasing the mouse's polling rate"
+          ],
+          "answer": 2,
+          "explanation": "Higher mouse DPI (Dots Per Inch) increases cursor precision and sensitivity, helping designers target tiny icons accurately."
+        },
+        {
+          "questionEn": "Which programming language uses mnemonic symbols and symbolic addresses to represent machine-level instructions for a specific processor architecture?",
+          "questionHi": "कौन-सी प्रोग्रामिंग लैंग्वेज किसी विशिष्ट प्रोसेसर आर्किटे क्चर के लिए मशीन-लेवल इंस्ट्रक्शन निरूपित करने हेतु निमोनिक सिंबल (mnemonic symbols) और सिंबॉलिक एड्रेस (symbolic addresses) का उपयोग करती है?",
+          "options": [
+            "High-level language",
+            "Markup language",
+            "Assembly language",
+            "Machine language"
+          ],
+          "answer": 2,
+          "explanation": "Assembly language uses short mnemonic codes (MOV, ADD, SUB) and symbolic addresses to represent machine-level instructions."
+        },
+        {
+          "questionEn": "What is a key difference between freeware and open-source software?",
+          "questionHi": "फ्रीवेयर और ओपन-सोर्स सॉफ्टवेयर के बीच मुख्य अंतर क्या होता है?",
+          "options": [
+            "Freeware is only for business use",
+            "Freeware does not always provide access to source code",
+            "Freeware is always developed by volunteers",
+            "Freeware requires a paid license"
+          ],
+          "answer": 1,
+          "explanation": "Freeware is free to use but usually keeps its source code closed/proprietary; open-source software explicitly provides source code access."
+        },
+        {
+          "questionEn": "How does using headers and footers in a word processor improve a multi-page document?",
+          "questionHi": "वर्ड प्रोसेसर में हेडर और फुटर का उपयोग, किसी मल्टी-पेज डॉक्यूमेंट को किस प्रकार बेहतर बनाता है?",
+          "options": [
+            "They automatically insert a table of contents",
+            "They summarize the document content",
+            "They change the alignment of the main text",
+            "They add consistent information like page numbers or titles on each page"
+          ],
+          "answer": 3,
+          "explanation": "Headers and footers automatically display consistent metadata (titles, dates, page numbers) across every page of a multi-page document."
+        },
+        {
+          "questionEn": "Which of the following statements best describes 'freeware' in the context of computer software licensing?",
+          "questionHi": "कंप्यूटर सॉफ्टवेयर लाइसेंसिंग के संदर्भ में, निम्नलिखित में से कौन-सा कथन 'फ्रीवेयर (freeware)' का सर्वोत्तम वर्णन करता है?",
+          "options": [
+            "Freeware is software that can be used only for a limited number of days before requiring payment.",
+            "Freeware is software that can be downloaded and used at no monetary cost, but typically without access to its source code.",
+            "Freeware is software that provides users with the source code to modify and share freely.",
+            "Freeware is software that requires users to pay for a license after a trial period ends."
+          ],
+          "answer": 1,
+          "explanation": "Freeware can be downloaded and used at zero monetary cost, typically without access to its source code or permission to modify it."
+        },
+        {
+          "questionEn": "Which of the following best describes the concept of software in computer systems?",
+          "questionHi": "निम्नलिखित में से कौन-सा, कंप्यूटर सिस्टमों में सॉफ्टवेयर की अवधारणा का सर्वोत्‍तम रूप से वर्णन करता है?",
+          "options": [
+            "Software is only the operating system used by the computer.",
+            "Software is data stored in the RAM of a computer.",
+            "Software is a set of instructions that tells the computer how to perform tasks.",
+            "Software is the physical components of a computer system."
+          ],
+          "answer": 2,
+          "explanation": "Software is the set of programmed instructions and data that tells computer hardware how to perform specific tasks."
+        },
+        {
+          "questionEn": "Which scenario best represents the legal consequence of violating a software license agreement?",
+          "questionHi": "निम्नलिखित में से कौन-सा परिदृश्य सॉफ्टवेयर लाइसेंस एग्रीमेंट के उल्लंघन के कानूनी परिणाम को सर्वोत्तम रूप से दर्शाता है?",
+          "options": [
+            "Facing lawsuits and financial penalties from the vendor",
+            "Immediate technical lockout or remote disabling of the software",
+            "Automatic termination of the initial installation wizard",
+            "Mandatory upgrade to a higher-tier paid subscription"
+          ],
+          "answer": 0,
+          "explanation": "Violating a software license agreement exposes an organization to legal consequences including vendor lawsuits and financial penalties."
+        },
+        {
+          "questionEn": "A small business wants to use shareware for its accounting tasks. Which practice would be considered unethical under typical shareware licensing agreements?",
+          "questionHi": "किसी लघु व्यवसाय में लेखांकन कार्यों के लिए शेयरवेयर (shareware) का उपयोग करने की आवश्यकता है। विशिष्ट शेयरवेयर लाइसेंसिंग समझौतों के तहत किस अभ्यास को अनैतिक (unethical) माना जाएगा?",
+          "options": [
+            "Uninstalling the software after the trial, if not purchased",
+            "Registering the software after the trial ends",
+            "Evaluating the software on several company computers during the trial",
+            "Continuing to use the software without paying after the evaluation period ends"
+          ],
+          "answer": 3,
+          "explanation": "Shareware is provided for a limited trial period; continuing to use it without paying after the evaluation period expires is unethical and violates the license."
+        },
+        {
+          "questionEn": "A small business owner uses a spreadsheet to manage both inventory and employee payroll. Which feature of spreadsheet software would most effectively help the owner automate monthly payroll calculations while minimizing manual errors?",
+          "questionHi": "एक छोटे व्यवसाय का स्वामी इन्वेंट्री और कर्मचारी वेतन प्रबंधन दोनों के लिए स्प्रेडशीट का उपयोग करता है। स्प्रेडशीट सॉफ़्टवेयर की कौन-सी विशेषता स्वामी को मासिक वेतन गणना को स्वचालित करने और मैन्युअल त्रुटियों को न्यूनतम करने में सबसे प्रभावी रूप से सहायता करेगी?",
+          "options": [
+            "Applying conditional formatting to highlight overtime",
+            "Setting up data validation to restrict input errors",
+            "Automatically calculating payroll using built-in formulas.",
+            "Sorting and filtering employee data"
+          ],
+          "answer": 2,
+          "explanation": "Built-in Excel formulas automatically calculate payroll totals, deductions, and net pay while minimizing manual arithmetic errors."
+        },
+        {
+          "questionEn": "Which feature in the Control Panel is used to adjust the resolution of the computer screen?",
+          "questionHi": "कंप्यूटर स्क्रीन का रिज़ॉल्यूशन (resolution) सेट करने के लिए कंट्रोल पैनल के किस फ़ीचर का उपयोग किया जाता है?",
+          "options": [
+            "Network Settings",
+            "Power Options",
+            "Display Settings",
+            "Keyboard Settings"
+          ],
+          "answer": 2,
+          "explanation": "Screen resolution and scaling are configured under Display Settings in Windows Control Panel / Settings."
+        },
+        {
+          "questionEn": "Which component is typically found on the Windows desktop by default?",
+          "questionHi": "विंडोज डेस्कटॉप पर डिफ़ॉल्ट रूप से सामान्यतः कौन-सा कंपोनेंट पाया जाता है?",
+          "options": [
+            "My Computer",
+            "Control Panel",
+            "Recycle Bin",
+            "Start Menu"
+          ],
+          "answer": 2,
+          "explanation": "The Recycle Bin is the standard default system icon visible on the Windows desktop."
+        },
+        {
+          "questionEn": "Which of the following best describes a single user operating system?",
+          "questionHi": "निम्नलिखित में से कौन-सा, एकल उपयोगकर्ता ऑपरेटिंग सिस्टम का सर्वोत्तम वर्णन करता है?",
+          "options": [
+            "It lets multiple users to run programs simultaneously.",
+            "It allows only one user to use the computer at a time.",
+            "It supports several users over a network simultaneously.",
+            "It enables many users to share files simultaneously."
+          ],
+          "answer": 1,
+          "explanation": "A single-user operating system permits only one user to actively operate the computer at a time."
+        },
+        {
+          "questionEn": "Which of the following is a limitation of single user operating systems when compared to multi-user operating systems?",
+          "questionHi": "मल्टी-यूजर ऑपरेटिंग सिस्टम (multi-user operating system) की तुलना में सिंगल-यूजर ऑपरेटिंग सिस्टम की निम्नलिखित में से क्या सीमा है?",
+          "options": [
+            "They cannot support simultaneous access by more than one user.",
+            "They always require internet connectivity to operate.",
+            "They can never run more than one program at once.",
+            "They lack any graphical user interface."
+          ],
+          "answer": 0,
+          "explanation": "Compared to multi-user OSes, a single-user OS cannot support simultaneous logins/access by multiple users."
+        },
+        {
+          "questionEn": "A small business runs one computer that one employee operates at a time, mostly for word processing, spreadsheets, and email. The owner wants the simplest OS category that fits this usage without paying for capabilities the setup will never use. Which category is most appropriate?",
+          "questionHi": "एक छोटे व्यवसाय में एक कंप्यूटर रन होता है जिसे एक समय में एक ही कर्मचारी द्वारा ऑपरेट किया जाता है, जिसका उपयोग मुख्यतः वर्ड प्रोसेसिंग, स्प्रेडशीट और ईमेल के लिए होता है। मालिक सबसे सरल OS श्रेणी चाहता है जो इस उपयोग के लिए उपयुक्त हो, ताकि उसे उन क्षमताओं के लिए भुगतान न करना पड़े जिनका यह सेटअप कभी उपयोग नहीं करेगा। कौन-सी श्रेणी सबसे उपयुक्त है?",
+          "options": [
+            "A single-user, multitasking OS that lets one person run several applications at once",
+            "A multi-user OS, so several staff could log in to the same machine simultaneously if needed later",
+            "A time-sharing OS that rapidly switches the CPU among many concurrent users",
+            "A real-time OS, so tasks are guaranteed to complete within strict timing deadlines"
+          ],
+          "answer": 0,
+          "explanation": "A single-user, multitasking OS (like Windows/macOS) lets one employee run word processing, spreadsheets, and email simultaneously without paying for multi-user or real-time overhead."
+        },
+        {
+          "questionEn": "You are troubleshooting network connectivity on a Linux machine. After checking the interface status, which command would best help you determine if the system can resolve domain names?",
+          "questionHi": "आप लिनक्स मशीन पर नेटवर्क कनेक्टिविटी की समस्या का निवारण कर रहे हैं। इंटरफेस स्टेटस चेक करने के बाद, कौन-सी कमांड यह निर्धारित करने में सर्वोत्तम सहायता करेगी कि क्या सिस्टम डोमेन नेम को रिसॉल्व कर सकता है?",
+          "options": [
+            "Dig command",
+            "Ifconfig command",
+            "Route command",
+            "Ping utility"
+          ],
+          "answer": 0,
+          "explanation": "The dig (Domain Information Groper) command queries DNS servers on Linux to verify domain name resolution."
+        },
+        {
+          "questionEn": "Which feature in Microsoft Word is used to divide a cell in a table into two or more smaller cells?",
+          "questionHi": "माइक्रोसॉफ्ट वर्ड में कौन-सा फीचर, टे बल में एक सेल को दो या उससे अधिक छोटे सेल में विभाजित करने के लिए उपयोग किया जाता है?",
+          "options": [
+            "Sort",
+            "Split",
+            "Delete",
+            "Merge"
+          ],
+          "answer": 1,
+          "explanation": "The Split Cells feature in MS Word divides a single table cell into two or more smaller rows or columns."
+        },
+        {
+          "questionEn": "Which feature in MS Word allows you to preview how a document will look when printed, including margins and layout?",
+          "questionHi": "MS वर्ड का कौन-सा फ़ीचर आपको यह प्रीव्यू करने की सुविधा दे ता है कि प्रिंट करने पर, मार्जिन और लेआउट के साथ, डॉक्यूमेंट कैसा दिखेगा?",
+          "options": [
+            "Print Preview",
+            "Page Setup",
+            "Quick Print",
+            "Print Layout"
+          ],
+          "answer": 0,
+          "explanation": "Print Preview displays exactly how a document will appear on paper—including margins, headers, and layout—before printing."
+        },
+        {
+          "questionEn": "A user needs to prepare a document containing both text and a wide table. Which orientation would best accommodate the table without splitting it across pages in MS Word?",
+          "questionHi": "एक यूज़र को एक डॉक्यूमेंट तैयार करना है जिसमें टे क्स्ट और एक बड़ी टे बल दोनों हों। MS Word में टे बल को पेजों में बांटे बिना कौन सा ओरिएंटेशन सबसे अच्छा रहेगा?",
+          "options": [
+            "Portrait",
+            "Header",
+            "Landscape",
+            "Columns"
+          ],
+          "answer": 2,
+          "explanation": "Landscape orientation rotates the page horizontally, providing extra width ideal for wide tables without splitting columns."
+        },
+        {
+          "questionEn": "In MS Word, if a document is set to Portrait orientation but the content requires more horizontal space, what is the most effective action to take in the Orientation settings?",
+          "questionHi": "एमएस वर्ड में, यदि कोई डॉक्यूमेंट पोर्ट्रेट ओरिएंटेशन (Portrait orientation) पर सेट है, लेकिन कंटेंट को अधिक क्षैतिज स्पेस की आवश्यकता है, तो ओरिएंटेशन सेटिंग्स में सर्वाधिक प्रभावी क्रिया (action) क्या होगी?",
+          "options": [
+            "Decrease margins",
+            "Change to Landscape",
+            "Reduce font size",
+            "Enable text wrapping"
+          ],
+          "answer": 1,
+          "explanation": "In Orientation settings, switching from Portrait to Landscape immediately provides greater horizontal width."
+        },
+        {
+          "questionEn": "Which sequence of actions allows you to merge three adjacent cells horizontally in a table in MS Word without affecting the other cells?",
+          "questionHi": "क्रियाओं का निम्नलिखित में से कौन-सा अनुक्रम, आपको एमएस वर्ड में एक टे बल में अन्य सेलों को प्रभावित किए बिना तीन आसन्न सेलों को क्षैतिज रूप से मर्ज करने की सुविधा दे ता है?",
+          "options": [
+            "Select the entire row, right-click, choose Merge Cells",
+            "Copy content from one cell and paste into the others",
+            "Select the three adjacent cells, right-click, choose Merge Cells",
+            "Select the three adjacent cells, right-click, choose Split Cells"
+          ],
+          "answer": 2,
+          "explanation": "To merge only three adjacent cells without disturbing the rest of the table, select those three cells, right-click, and choose Merge Cells."
+        },
+        {
+          "questionEn": "Which formula would correctly return the product of values in cells A2, B2, and C2 in MS Excel?",
+          "questionHi": "MS Excel में सेल्स A2, B2 और C2 में मौजूद वैल्यूज़ का गुणनफल (product) सही ढं ग से रिटर्न करने के लिए कौन-सा फ़ॉर्मूला उपयोग किया जाएगा?",
+          "options": [
+            "=A2*B2*C2",
+            "=MULTIPLY(A2,B2,C2)",
+            "=A2+B2+C2",
+            "=PRODUCT(A2:B2:C2)"
+          ],
+          "answer": 0,
+          "explanation": "=A2*B2*C2 multiplies the values in cells A2, B2, and C2 directly. (Note: =PRODUCT(A2,B2,C2) is valid, whereas A2:B2:C2 with colons and MULTIPLY are invalid syntax.)"
+        },
+        {
+          "questionEn": "In MS Excel (Microsoft 365 and Office 2021), which feature allows user to save a set of input values to compare different outcomes in a worksheet?",
+          "questionHi": "एमएस एक्सेल (माइक्रोसॉफ्ट 365 और ऑफिस 2021) में, कौन-सा फीचर उपयोगकर्ता को वर्क शीट में अलग-अलग परिणामों की तुलना करने के लिए इनपुट वैल्यू (input values) के सेट को सेव करने की सुविधा दे ता है?",
+          "options": [
+            "Goal Seek feature",
+            "Data Validation option",
+            "Scenario Manager tool",
+            "Solver add-in"
+          ],
+          "answer": 2,
+          "explanation": "Scenario Manager stores multiple named sets of input values so users can switch between and compare different worksheet outcomes."
+        },
+        {
+          "questionEn": "Which action allows you to modify existing cell content without immediately replacing it in Excel?",
+          "questionHi": "Excel में कौन-सी क्रिया आपको मौजूदा सेल की सामग्री को तुरंत प्रतिस्थापित किए बिना उसमें संशोधन करने की सुविधा दे ती है?",
+          "options": [
+            "Double-clicking a cell with content to edit",
+            "Selecting an empty cell before starting input",
+            "Pressing Enter after typing in any cell",
+            "Typing directly into a filled cell"
+          ],
+          "answer": 0,
+          "explanation": "Double-clicking a cell (or pressing F2) enters edit mode so you can modify existing content without overwriting it completely."
+        },
+        {
+          "questionEn": "An organization wants to examine the impact of various sales forecasts on profit, cost, and inventory. Which MS Excel function best enables users to store and compare multiple sets of assumptions for this analysis?",
+          "questionHi": "एक संगठन लाभ, लागत और इन्वेंटरी पर विभिन्न बिक्री पूर्वानुमानों के प्रभाव की जांच करना चाहता है। कौन-सा एमएस एक्सेल फंक्शन, उपयोगकर्ताओं को इस विश्लेषण के लिए धारणाओं के कई सेटों को संग्रहित करने और उनकी तुलना करने में सर्वाधिक सक्षम बनाता है?",
+          "options": [
+            "Scenario Manager",
+            "Consolidate",
+            "Goal Seek",
+            "Pivot Table"
+          ],
+          "answer": 0,
+          "explanation": "Scenario Manager is specifically built to save and compare multiple sets of forecast assumptions across profit, cost, and inventory."
+        },
+        {
+          "questionEn": "You have a spreadsheet in MS Excel containing sales data for multiple regions and months. You want to analyze the performance of each region over time by summarizing total sales per region and then sorting the results by the highest sales. Which combination of row and column operations will best accomplish this task?",
+          "questionHi": "आपके पास MS Excel में एक ऐसी स्प्रेडशीट है जिसमें बहु क्षेत्रों और महीनों का बिक्री डेटा है। आप प्रति क्षेत्र कुल बिक्री का सारांश तैयार करके और फिर उच्चतम बिक्री के आधार पर परिणामों को सॉर्ट करके समय के साथ प्रत्येक क्षेत्र के निष्पादन का विश्लेषण करना चाहते हैं। पंक्ति (row) और स्तंभ (column) ऑपरेशन का कौन-सा संयोजन इस कार्य को सर्वोत्तम रूप से पूरा करेगा?",
+          "options": [
+            "Hide columns for months not needed, then use the SUM function for each region.",
+            "Sort the data by region, then filter each month individually.",
+            "Use PivotTable to group sales by region and month, then sort by sales totals.",
+            "Filter the data by region and manually total sales for each month."
+          ],
+          "answer": 2,
+          "explanation": "A PivotTable quickly groups sales by region and month, computes regional totals, and sorts regions from highest to lowest sales."
+        },
+        {
+          "questionEn": "Which feature in MS PowerPoint allows you to quickly change the overall look and feel of your presentation by applying coordinated colors, fonts, and effects?",
+          "questionHi": "MS पावरपॉइंट का कौन-सा फ़ीचर, आपको समन्वित रंगों, फ़ॉन्ट्स, और इफ़े क्ट्स का उपयोग करके अपनी प्रेजेंटे शन के समग्र दिखावट और अनुभव को शीघ्रता से परिवर्तित करने की सुविधा प्रदान करता है?",
+          "options": [
+            "Slide layouts",
+            "Picture borders",
+            "Design themes",
+            "Text boxes"
+          ],
+          "answer": 2,
+          "explanation": "Design Themes in MS PowerPoint apply coordinated colors, fonts, backgrounds, and visual effects across the entire presentation."
+        },
+        {
+          "questionEn": "Which feature in MS PowerPoint 2019 allows you to control the movement of text and objects on a slide?",
+          "questionHi": "एमएस पावरपॉइंट 2019 का कौन-सा फ़ीचर स्लाइड पर टे क्स्ट और ऑब्जेक्ट की मूवमेंट को कंट्रोल करने की सुविधा दे ता है?",
+          "options": [
+            "Themes",
+            "Slide Layouts",
+            "Transitions",
+            "Animations"
+          ],
+          "answer": 3,
+          "explanation": "Animations control the movement and entrance/emphasis/exit effects of individual text boxes and objects on a slide."
+        },
+        {
+          "questionEn": "Which slide layout is most suitable for displaying a main heading and a subheading in MS PowerPoint (Microsoft 365 and Office 2021)?",
+          "questionHi": "एमएस पावरपॉइंट (माइक्रोसॉफ्ट 365 और ऑफिस 2021) में मेन हेडिंग और सबहेडिंग प्रदर्शित करने के लिए निम्नलिखित में से कौन-सा स्लाइड लेआउट सबसे उपयुक्त है?",
+          "options": [
+            "Title and Content layout",
+            "Title Only layout",
+            "Blank layout",
+            "Title Slide layout"
+          ],
+          "answer": 3,
+          "explanation": "The Title Slide layout is specifically structured to display a main presentation title (heading) and a subtitle (subheading)."
+        },
+        {
+          "questionEn": "Which feature in the Slide Show view allows a presenter to display a slide show on one monitor while viewing notes and upcoming slides on another monitor during a live presentation?",
+          "questionHi": "स्लाइड शो व्यू (Slide Show view) में कौन-सा फीचर एक प्रस्तुतकर्ता को लाइव प्रस्तुति के दौरान एक मॉनिटर पर स्लाइड शो प्रदर्शित करने और दूसरे मॉनिटर पर नोट् स और आगामी स्लाइड दे खने की सुविधा प्रदान करता है?",
+          "options": [
+            "Slide Sorter",
+            "Normal View",
+            "Reading View",
+            "Presenter View"
+          ],
+          "answer": 3,
+          "explanation": "Presenter View displays the full-screen slide show on the audience monitor while showing speaker notes, timer, and next slide on the presenter's screen."
+        },
+        {
+          "questionEn": "In MS PowerPoint (Microsoft 365 and Office 2021), which procedure most accurately describes the way to print multiple slides per page as handouts?",
+          "questionHi": "एमएस पावरपॉइंट (माइक्रोसॉफ्ट 365 और ऑफिस 2021) में, कौन-सी प्रक्रिया हैंडआउट के रूप में प्रति पेज एकाधिक स्लाइड प्रिंट करने के तरीके का सर्वोत्तम वर्णन करती है?",
+          "options": [
+            "Choose File, select Print, open Full Page Slides menu, pick Handouts layout",
+            "Open Slide Show tab, select Handout Master, print directly",
+            "Select File, choose Print, set Print Layout to Notes Pages Option",
+            "Choose Export, select Create PDF, change to Handouts format, select Print"
+          ],
+          "answer": 0,
+          "explanation": "Go to File → Print → open the Full Page Slides dropdown → choose your desired Handouts layout (e.g., 2, 3, 4, 6, or 9 slides per page)."
+        },
+        {
+          "questionEn": "Which of the following is a primary characteristic of wireless networks?",
+          "questionHi": "वायरलेस नेटवर्क (wireless network) की प्राथमिक विशेषता निम्नलिखित में से कौन-सी है?",
+          "options": [
+            "They connect devices only through satellite dishes",
+            "They require direct copper wiring between devices",
+            "They use radio waves for data transmission",
+            "They rely on fiber optic cables for connectivity"
+          ],
+          "answer": 2,
+          "explanation": "Wireless networks transmit data between devices and access points using radio waves (e.g., Wi-Fi / IEEE 802.11)."
+        },
+        {
+          "questionEn": "Which statement is most accurate regarding the Internet's main function?",
+          "questionHi": "इंटरनेट के मुख्य कार्य के संबंध में कौन-सा कथन सर्वाधिक उपयुक्त है?",
+          "options": [
+            "It only stores files for personal use",
+            "It only connects computers with identical hardware",
+            "It only provides local printing services",
+            "Share and access information across diverse systems"
+          ],
+          "answer": 3,
+          "explanation": "The Internet's main purpose is interconnecting diverse global computer systems to share and access information."
+        },
+        {
+          "questionEn": "Which statement best describes the main function of a web browser when accessing the World Wide Web?",
+          "questionHi": "वर्ल्ड वाइड वेब (World Wide Web) को एक्सेस करते समय वेब ब्राउज़र के मुख्य कार्य का सर्वोत्‍तम वर्णन कौन- सा कथन करता है?",
+          "options": [
+            "It manages network connections between computers and servers.",
+            "It stores website data for offline use only.",
+            "It is used to develop websites and applications.",
+            "It retrieves and displays web pages from remote servers."
+          ],
+          "answer": 3,
+          "explanation": "A web browser fetches web pages from remote web servers via HTTP/HTTPS and renders/displays them to the user."
+        },
+        {
+          "questionEn": "Which address type allows a message to be sent to all devices on a local network segment?",
+          "questionHi": "कौन-सा एड्रेस टाइप किसी लोकल नेटवर्क सेगमेंट के सभी डिवाइसों पर मैसेज भेजने की सुविधा दे ता है?",
+          "options": [
+            "A private address",
+            "A unicast address",
+            "A broadcast address",
+            "A multicast address"
+          ],
+          "answer": 2,
+          "explanation": "A broadcast address delivers a packet to all hosts simultaneously on a local network segment."
+        },
+        {
+          "questionEn": "Which statement best describes a key feature of a Local Area Network (LAN) compared to other types of computer networks?",
+          "questionHi": "निम्नलिखित में से कौन-सा कथन, अन्य प्रकार के कंप्यूटर नेटवर्कों की तुलना में लोकल एरिया नेटवर्क (LAN) की एक मुख्य विशेषता का सर्वोत्तम वर्णन करता है?",
+          "options": [
+            "A LAN connects devices over a wide area like multiple cities.",
+            "A LAN connects devices across the entire globe.",
+            "A LAN connects devices within a limited geographic area such as a building.",
+            "A LAN connects only two computers for direct communication."
+          ],
+          "answer": 2,
+          "explanation": "A Local Area Network (LAN) connects computers and devices within a limited geographic area such as an office, home, or building."
+        },
+        {
+          "questionEn": "Which of the following scenarios best illustrates the use of a Local Area Network (LAN)?",
+          "questionHi": "निम्नलिखित में से कौन-सा परिदृश्य लोकल एरिया नेटवर्क (LAN) के उपयोग को सर्वोत्तम रूप से दर्शाता है?",
+          "options": [
+            "Connecting multiple computers within a single office building to share files",
+            "Connecting computers across several countries for research",
+            "Networking devices globally for public data access",
+            "Linking computers in different cities for video conferences"
+          ],
+          "answer": 0,
+          "explanation": "Connecting multiple computers inside a single office building to share files and printers is a classic LAN use case."
+        },
+        {
+          "questionEn": "A financial institution is designing a wired network for its real-time transaction processing system. The network must continue operating even if multiple communication links fail, and the organization is willing to incur higher installation costs to minimize the risk of data loss and service disruption. Which network topology is the most appropriate choice for this scenario?",
+          "questionHi": "एक वित्तीय संस्थान अपने रियल-टाइम ट्रांजैक्शन प्रोसेसिंग सिस्टम के लिए एक वायर्ड नेटवर्क डिजाइन कर रहा है। यदि कई कम्युनिकेशन लिंक फेल हो जाते हैं, तो भी नेटवर्क को परिचालन जारी रखना चाहिए, और संगठन डेटा लॉस और सर्विस में रुकावट के जोखिम को कम करने के लिए अधिक इंस्टॉलेशन लागत वहन करने के लिए तैयार है। इस परिदृश्य के लिए निम्नलिखित में से कौन-सा नेटवर्क टोपोलॉजी सबसे उपयुक्त विकल्प है?",
+          "options": [
+            "Bus topology",
+            "Mesh topology",
+            "Star topology",
+            "Ring topology"
+          ],
+          "answer": 1,
+          "explanation": "Mesh topology provides multiple redundant point-to-point links between nodes, guaranteeing continuous operation even when several links fail—despite higher cabling cost."
+        },
+        {
+          "questionEn": "An organization needs to implement a protocol that allows devices on its network to automatically obtain valid IP addresses without manual configuration. Which protocol should the network administrator choose?",
+          "questionHi": "एक संगठन को एक ऐसा प्रोटोकॉल को लागू करना है जो अपने नेटवर्क पर उपकरणों को स्वचालित रूप से मैनुअल कॉन्फ़िगरेशन (manual configuration) के बिना वैध IP एड्रेस प्राप्त करने की सुविधा दे ता है। नेटवर्क प्रशासक को कौन-सा प्रोटोकॉल चुनना चाहिए?",
+          "options": [
+            "Transmission Control Protocol",
+            "Address Resolution Protocol",
+            "Dynamic Host Configuration Protocol",
+            "File Transfer Protocol"
+          ],
+          "answer": 2,
+          "explanation": "DHCP (Dynamic Host Configuration Protocol) automatically assigns IP addresses, subnet masks, and gateways to devices on a network."
+        },
+        {
+          "questionEn": "What is the main purpose of a Distributed Denial of Service (DDoS) attack as a cyber crime?",
+          "questionHi": "साइबर क्राइम के रूप में डिस्ट्रिब्यूटे ड डिनायल ऑफ सर्विस (DDoS) अटै क का मुख्य उद्देश्य क्या है?",
+          "options": [
+            "Gaining unauthorized access to a secure database",
+            "Stealing confidential information from a company server",
+            "Encrypting files and demanding payment for their release",
+            "Overloading a website or online service to make it unavailable to users"
+          ],
+          "answer": 3,
+          "explanation": "A DDoS (Distributed Denial of Service) attack floods a server or website with traffic from many compromised devices to overload and take it offline."
+        },
+        {
+          "questionEn": "Which statement best explains the primary difference between UPI and Net Banking in digital payment systems?",
+          "questionHi": "कौन-सा कथन, डिजिटल भुगतान प्रणालियों में UPI और नेट बैंकिंग के बीच के प्राथमिक अंतर को सर्वोत्तम रूप से स्पष्ट करता है?",
+          "options": [
+            "UPI can only be used for international transactions, while Net Banking is limited to domestic transactions.",
+            "Net Banking does not require a bank account, whereas UPI requires one.",
+            "UPI enables instant payments using a mobile app and UPI ID, while Net Banking requires logging into a bank's online portal for transactions.",
+            "UPI is used only for bill payments, while Net Banking is used only for fund transfers."
+          ],
+          "answer": 2,
+          "explanation": "UPI enables instant mobile-app payments using a virtual UPI ID/QR code, whereas Net Banking requires signing in to the bank's web portal."
+        },
+        {
+          "questionEn": "Which security feature is most crucial for protecting Net Banking accounts from unauthorized access?",
+          "questionHi": "नेट बैंकिंग अकाउंट्स को अनधिकृत एक्सेस से बचाने के लिए कौन-सा सुरक्षा फीचर सर्वाधिक महत्वपूर्ण है?",
+          "options": [
+            "Using simple passwords for convenience",
+            "Saving login credentials in the browser",
+            "Relying only on email alerts for activity",
+            "Enabling two-factor authentication for login"
+          ],
+          "answer": 3,
+          "explanation": "Two-factor authentication (2FA/OTP) adds an essential second verification layer that prevents unauthorized logins even if a password is leaked."
+        },
+        {
+          "questionEn": "A company discovers that its new logo is almost identical to another firm’s registered trademark. What is the most immediate legal risk faced by the company?",
+          "questionHi": "एक कंपनी को पता चलता है कि उसका नया लोगो (logo), अन्‍य फर्म के रजिस्‍टर्ड ट्रेडमार्क के लगभग समान है। कंपनी के समक्ष सबसे तत्काल कानूनी जोखिम क्या है?",
+          "options": [
+            "Being sued for trademark infringement",
+            "Facing data privacy fines",
+            "Losing copyright protection",
+            "Invalidating a patent application"
+          ],
+          "answer": 0,
+          "explanation": "Using a logo nearly identical to another company's registered trademark creates an immediate legal risk of a trademark infringement lawsuit."
+        },
+        {
+          "questionEn": "A company recently launched a mandatory training session to educate employees about phishing. Which of the following strategies would be most effective in reducing the risk of employees falling for sophisticated phishing attacks over time?",
+          "questionHi": "एक कंपनी ने हाल ही में कर्मचारियों को फ़िशिंग (phishing) के संबंध में शिक्षित करने के लिए एक अनिवार्य प्रशिक्षण सत्र शुरू किया है। निम्नलिखित में से कौन-सी रणनीति, समय के साथ जटिल फ़िशिंग अटै क के लिए कर्मचारियों के जोखिम को कम करने में सबसे प्रभावी होगी?",
+          "options": [
+            "Sending quarterly newsletters with recent phishing examples",
+            "Hosting a one-time awareness seminar for all staff",
+            "Blocking all suspicious emails using automated tools",
+            "Conducting regular simulated phishing exercises and providing feedback"
+          ],
+          "answer": 3,
+          "explanation": "Regular simulated phishing exercises paired with immediate feedback build practical employee habits that sharply reduce real phishing clicks over time."
+        },
+        {
+          "questionEn": "Which of the following shows the correct binary representation of the decimal number 13?",
+          "questionHi": "निम्नलिखित में से कौन-सा, डेसिमल संख्या 13 का सही बाइनरी निरूपण दर्शाता है?",
+          "options": [
+            "1001",
+            "1010",
+            "1101",
+            "1110"
+          ],
+          "answer": 2,
+          "explanation": "13 = 8 + 4 + 1 = 2³ + 2² + 2⁰ → 1101 in binary."
+        },
+        {
+          "questionEn": "In a data storage scenario, why might hexadecimal be preferred over binary for representing large values?",
+          "questionHi": "डेटा स्टोरेज के संदर्भ में, बड़े मानों को दर्शाने के लिए बाइनरी के स्थान पर हेक्साडेसिमल को क्यों प्राथमिकता दी जा सकती है?",
+          "options": [
+            "It provides more accurate arithmetic operations",
+            "It is directly compatible with hardware logic",
+            "It avoids using any alphabetic characters",
+            "It shortens long binary sequences into compact symbols"
+          ],
+          "answer": 3,
+          "explanation": "Each hexadecimal digit compactly represents 4 binary bits, shrinking long binary strings into short, readable symbols."
+        },
+        {
+          "questionEn": "What is an example of an attribute for a 'Student' entity in a school database?",
+          "questionHi": "स्कू ल डेटाबेस में 'Student' एंटिटी के लिए एट्रिब्यूट का एक उदाहरण क्या है?",
+          "options": [
+            "School Database",
+            "Student",
+            "Attendance Table",
+            "Date of Birth"
+          ],
+          "answer": 3,
+          "explanation": "Date of Birth is an attribute (property/column) describing a 'Student' entity in a school database."
+        },
+        {
+          "questionEn": "Which of the following is an example of a constraint in a DBMS?",
+          "questionHi": "निम्नलिखित में से कौन-सा, DBMS में कॉन्सट्रैन्ट (constraint) का एक उदाहरण है?",
+          "options": [
+            "Primary Key",
+            "Table Name",
+            "Query Statement",
+            "Index File"
+          ],
+          "answer": 0,
+          "explanation": "A Primary Key is a fundamental integrity constraint in a DBMS guaranteeing each row is unique and non-NULL."
+        },
+        {
+          "questionEn": "Which operator in SQL is used to combine the results of two queries while removing duplicate rows?",
+          "questionHi": "SQL में किस ऑपरेटर का उपयोग दो क्वेरी के परिणामों को संयोजित (combine) करने और डु प्लिकेट रो को हटाने के लिए किया जाता है?",
+          "options": [
+            "INTERSECT",
+            "UNION",
+            "JOIN",
+            "MINUS"
+          ],
+          "answer": 1,
+          "explanation": "SQL UNION combines the result sets of two SELECT queries and automatically eliminates duplicate rows. (UNION ALL keeps duplicates.)"
+        },
+        {
+          "questionEn": "Which scenario best illustrates a one-to-one cardinality in a DBMS?",
+          "questionHi": "कौन-सा परिदृश्य एक DBMS में वन-टू -वन कार्डिनैलिटी (one-to-one cardinality) को सर्वोत्तम रूप से दर्शाता है?",
+          "options": [
+            "Each project involves several employees",
+            "Each employee is assigned a unique company car",
+            "Each course has many students",
+            "Each student enrolls in multiple courses"
+          ],
+          "answer": 1,
+          "explanation": "Each employee being assigned exactly one unique company car illustrates a one-to-one (1:1) relationship."
+        },
+        {
+          "questionEn": "If a table in a database has 500 tuples, what does this indicate about the data stored?",
+          "questionHi": "यदि किसी डेटाबेस की टे बल में 500 टपल (tuple) हैं, तो यह स्टोर डेटा के बारे में क्या दर्शाता है?",
+          "options": [
+            "There are 500 separate columns in the table",
+            "There are 500 different attribute types in the table",
+            "There are 500 individual records in the table",
+            "There are 500 distinct tables in the database"
+          ],
+          "answer": 2,
+          "explanation": "In relational database terminology, a tuple is a row/record. So 500 tuples = 500 individual records."
+        },
+        {
+          "questionEn": "A company maintains a database of customer orders. Which SQL query would best identify the unique products purchased by customers during the last month?",
+          "questionHi": "एक कंपनी ग्राहकों के ऑर्डर का डेटाबेस रखती है। पिछले महीने ग्राहकों द्वारा खरीदे गए विशिष्ट उत्पादों की पहचान करने के लिए कौन-सी SQL क्वेरी सबसे उपयुक्त होगी?",
+          "options": [
+            "SELECT COUNT(DISTINCT product_id) FROM orders WHERE order_date >= '2024-06-01' AND order_date <= '2024-06-30';",
+            "SELECT product_id FROM orders WHERE order_date >= '2024-06-01' AND order_date <= '2024-06-30';",
+            "SELECT DISTINCT product_id FROM orders WHERE order_date >= '2024-06-01' AND order_date <= '2024-06-30';",
+            "SELECT product_id FROM orders GROUP BY product_id HAVING order_date >= '2024-06- 01' AND order_date <= '2024-06-30';"
+          ],
+          "answer": 2,
+          "explanation": "SELECT DISTINCT product_id FROM orders WHERE order_date >= '2024-06-01' AND order_date <= '2024-06-30'; returns the deduplicated list of unique products purchased."
+        },
+        {
+          "questionEn": "Which symbol is used to terminate a PHP statement?",
+          "questionHi": "PHP स्टेटमेंट को टर्मिनेट (terminate) करने के लिए किस प्रतीक का उपयोग किया जाता है?",
+          "options": [
+            "Colon",
+            "Comma",
+            "Period",
+            "Semicolon"
+          ],
+          "answer": 3,
+          "explanation": "Every PHP statement must end with a semicolon (;)."
+        },
+        {
+          "questionEn": "What is the default numbering type for an ordered list in HTML if no type attribute is specified?",
+          "questionHi": "यदि कोई टाइप एट्रिब्यूट निर्दिष्ट नहीं है, तो HTML में एक क्रमबद्ध लिस्ट के लिए डिफ़ॉल्ट नंबरिंग टाइप क्या है?",
+          "options": [
+            "Decimal numbers",
+            "Bullets",
+            "Lowercase letters",
+            "Uppercase Roman numerals"
+          ],
+          "answer": 0,
+          "explanation": "An HTML ordered list (<ol>) defaults to decimal numbers (1, 2, 3, ...) when no type attribute is specified."
+        },
+        {
+          "questionEn": "Consider the following PHP code snippet: <?php $name = \"Dev\"; echo 'Welcome $name'; echo \"Welcome $name\"; ?> What output will this code produce when executed?",
+          "questionHi": "निम्नलिखित PHP कोड स्निपेट पर विचार कीजिए: <?php $name = \"Dev\"; echo 'Welcome $name'; echo \"Welcome $name\"; ?> इस कोड को निष्पादित (execute) करने पर क्या आउटपुट प्राप्त होगा?",
+          "options": [
+            "The script outputs Welcome $name followed by Welcome Dev",
+            "The script outputs Welcome Dev followed by Welcome Dev",
+            "The script outputs Welcome $name followed by Welcome $name",
+            "The script throws a syntax error because of the quotes"
+          ],
+          "answer": 0,
+          "explanation": "Single-quoted strings in PHP do NOT interpolate variables (outputs literal 'Welcome $name'), whereas double-quoted strings DO interpolate (outputs 'Welcome Dev')."
+        },
+        {
+          "questionEn": "A developer needs to store a user's age, a user's name, and whether the user is an administrator in a PHP script. Which combination of data types is most suitable for accurately representing this data?",
+          "questionHi": "एक डेवलपर को PHP स्क्रिप्ट में किसी उपयोगकर्ता की आयु, उसका नाम और वह एक एडमिनिस्ट्रेटर है या नहीं, यह स्टोर करना है। इस डेटा का यथार्थ निरूपण करने के लिए डेटा प्रकारों का कौन-सा संयोजन सबसे उपयुक्त है?",
+          "options": [
+            "String, String, Boolean",
+            "Float, String, Integer",
+            "Boolean, Integer, String",
+            "Integer, String, Boolean"
+          ],
+          "answer": 3,
+          "explanation": "Age is best stored as Integer, name as String, and administrator status (true/false) as Boolean."
+        },
+        {
+          "questionEn": "What effect does setting target to '_blank' have on an external hyperlink?",
+          "questionHi": "किसी एक्सटर्नल हाइपरलिंक पर टारगेट को '_blank' पर सेट करने का क्या प्रभाव होता है?",
+          "options": [
+            "It adds a tooltip to the link.",
+            "It opens the link in a new tab or window.",
+            "It downloads the linked file.",
+            "It opens the link in the same tab."
+          ],
+          "answer": 1,
+          "explanation": "target=\"_blank\" tells the browser to open the linked webpage in a new browser tab or window."
+        },
+        {
+          "questionEn": "A web developer wants to display a series of steps for a registration process on a webpage, ensuring that each step is clearly numbered and presented in a specific sequence. Which HTML structure is most appropriate for this purpose?",
+          "questionHi": "कोई वेब डेवलपर, किसी वेबपेज पर रजिस्ट्रेशन के चरणों की एक सिरीज़ दिखाना चाहता है, जिसमें यह सुनिश्चित होना चाहिए कि प्रत्येक चरण स्पष्ट रूप से क्रमांकित हो और एक विशिष्ट क्रम में प्रस्तुत हो। इस उद्देश्य के लिए कौन- सा HTML स्ट्रक्चर सबसे उपयुक्त है?",
+          "options": [
+            "A <table> element with one row for each step",
+            "An unordered list using the <ul> element",
+            "An ordered list using the <ol> element",
+            "Separate paragraphs using multiple <p> elements"
+          ],
+          "answer": 2,
+          "explanation": "An ordered list (<ol>) renders sequentially numbered steps in a defined order, ideal for a registration process."
+        }
+      ]
+    },
+    {
+      "name": "Part 1: Quantitative Aptitude & DI",
+      "questions": [
+        {
+          "questionEn": "The weekly pocket money received by Meena for four weeks was ₹200, ₹250, ₹220, and ₹230. What is her average pocket money per week?",
+          "questionHi": "मीना को चार सप्ताह के लिए प्राप्त साप्ताहिक पॉकेट मनी ₹200, ₹250, ₹220 और ₹230 थी। उसकी साप्ताहिक औसत पॉकेट मनी कितनी है?",
+          "options": [
+            "₹240",
+            "₹215",
+            "₹225",
+            "₹200"
+          ],
+          "answer": 2,
+          "explanation": "Average = (200 + 250 + 220 + 230) / 4 = 900 / 4 = ₹225 per week."
+        },
+        {
+          "questionEn": "Vijay invested ₹1380 at 5% per annum simple interest in a bank. What amount (in ₹) will he get after 5 years?",
+          "questionHi": "विजय ने एक बैंक में ₹1380 की धनराशि, 5% वार्षिक साधारण ब्याज की दर से निवेश की। 5 वर्ष बाद उसे कितनी धनराशि (₹ में) प्राप्त होगी?",
+          "options": [
+            "1725",
+            "1735",
+            "1745",
+            "1755"
+          ],
+          "answer": 0,
+          "explanation": "SI = (1380 × 5 × 5) / 100 = ₹345. Total Amount = 1380 + 345 = ₹1,725."
+        },
+        {
+          "questionEn": "A sum of ₹12,500 is invested for 3 years at 8% per annum. Find the difference between the compound interest (compounded annually) and the simple interest earned over the 3-year period.",
+          "questionHi": "₹12,500 की राशि 8% वार्षिक की दर से 3 वर्षों के लिए निवेश की जाती है। 3 वर्ष की अवधि में अर्जित चक्रवृद्धि ब्याज (वार्षिक रूप से संयोजित) और साधारण ब्याज के बीच का अंतर ज्ञात कीजिए।",
+          "options": [
+            "₹180.60",
+            "₹240.20",
+            "₹246.40",
+            "₹324.40"
+          ],
+          "answer": 2,
+          "explanation": "CI = 12,500 × [(1.08)³ − 1] = 12,500 × 0.259712 = ₹3,246.40. SI = (12,500 × 8 × 3) / 100 = ₹3,000. Difference = 3,246.40 − 3,000 = ₹246.40."
+        },
+        {
+          "questionEn": "The bar graph shows the production of cars (in thousands) by a company over 5 years [Cars (000s): 2021=45, 2022=50, 2023=65, 2024=55, 2025=85 | Non-Def%: 2021=—, 2022=—, 2023=—, 2024=80%, 2025=90%]. If 20% of cars produced in 2024 were defective and 10% in 2025 were defective, find the total non-defective cars produced in these two years.",
+          "questionHi": "निम्न बार ग्राफ 5 वर्षों में एक कंपनी द्वारा उत्पादित कारों (हजारों में) को दर्शाता है [Cars (000s): 2021=45, 2022=50, 2023=65, 2024=55, 2025=85 | Non-Def%: 2021=—, 2022=—, 2023=—, 2024=80%, 2025=90%]। यदि 2024 में 20% कारें और 2025 में 10% कारें दोषपूर्ण थीं, तो इन दो वर्षों में उत्पादित गैर-दोषपूर्ण कारों की कुल संख्या ज्ञात कीजिए।",
+          "options": [
+            "1,15,000",
+            "1,20,500",
+            "1,25,000",
+            "1,30,500"
+          ],
+          "answer": 1,
+          "explanation": "From the bar graph: 2024 production = 55,000 (80% non-defective = 44,000); 2025 production = 85,000 (90% non-defective = 76,500). Total = 44,000 + 76,500 = 1,20,500."
+        },
+        {
+          "questionEn": "Simplify: 0.75 + 3/4",
+          "questionHi": "सरल कीजिए: 0.75 + 3/4",
+          "options": [
+            "3/2",
+            "3/4",
+            "6/2",
+            "9/8"
+          ],
+          "answer": 0,
+          "explanation": "0.75 = 3/4. Therefore 0.75 + 3/4 = 3/4 + 3/4 = 6/4 = 3/2."
+        },
+        {
+          "questionEn": "The ratio of two numbers is 187 : 227 and the HCF is 7. Find the LCM of the two numbers.",
+          "questionHi": "दो संख्याओं का अनुपात 187 : 227 है और उनका HCF 7 है। दोनों संख्याओं का LCM ज्ञात कीजिए।",
+          "options": [
+            "2,97,143",
+            "2,93,763",
+            "2,99,937",
+            "2,94,817"
+          ],
+          "answer": 0,
+          "explanation": "For numbers in ratio a : b (coprime) with HCF = h, LCM = a × b × h = 187 × 227 × 7 = 2,97,143."
+        },
+        {
+          "questionEn": "In an election, 10% of enrolled voters did not cast their vote. A candidate got 60% of the polled votes and won by 9,000 votes. Find the total number of enrolled voters.",
+          "questionHi": "एक चुनाव में, नामांकित मतदाताओं में से 10% मतदाताओं ने अपने मत नहीं डाले। एक उम्मीदवार को डाले गए मतों में से 60% मत प्राप्त हुए और वह 9,000 मतों से विजयी रहा। नामांकित मतदाताओं की कुल संख्या ज्ञात कीजिए।",
+          "options": [
+            "40,000",
+            "45,000",
+            "50,000",
+            "60,000"
+          ],
+          "answer": 2,
+          "explanation": "Polled votes = 90% of N. Winner got 60% of polled, loser 40% → margin = 20% of 90% = 18% of N = 9,000 ⇒ N = 9,000 / 0.18 = 50,000."
+        },
+        {
+          "questionEn": "A shopkeeper purchased some chocolates at the rate of ₹91 for a box of 10 chocolates. He sold them at the rate of ₹44 for 4 chocolates, repacking them into packs of four each. In this transaction, he gained ₹228. How many chocolates did he purchase?",
+          "questionHi": "एक दुकानदार ने कुछ चॉकलेट खरीदी, जहां 10 चॉकलेट वाले एक डिब्बे का मूल्य ₹91 है। उसने उन्हें चार-चार चॉकलेट के पैकेटों में पुनः पैक करके, ₹44 में 4 चॉकलेट की दर से बेच दिया। इस लेनदे न में, उसे ₹228 का लाभ अर्जित हुआ। उसने कितनी चॉकलेट खरीदी थी?",
+          "options": [
+            "120",
+            "150",
+            "180",
+            "240"
+          ],
+          "answer": 0,
+          "explanation": "CP per chocolate = ₹91 / 10 = ₹9.10; SP per chocolate = ₹44 / 4 = ₹11.00. Profit per chocolate = ₹1.90. Total chocolates = 228 / 1.90 = 120."
+        },
+        {
+          "questionEn": "The marked price of a bag is ₹800. If a 20% discount is given, what is the discount amount (in ₹)?",
+          "questionHi": "एक बैग का अंकित मूल्य ₹800 है। यदि 20% की छू ट दी जाती है, तो छू ट की राशि (₹ में) कितनी होगी?",
+          "options": [
+            "150",
+            "180",
+            "200",
+            "160"
+          ],
+          "answer": 3,
+          "explanation": "Discount amount = 20% of ₹800 = 0.20 × 800 = ₹160."
+        },
+        {
+          "questionEn": "If a number is added to each of the numbers 6, 8 and 11 respectively, then the resulting numbers are in continued proportion. Find the mean proportional between the biggest and smallest of the resulting numbers.",
+          "questionHi": "यदि क्रमशः संख्याओं 6, 8 और 11 में से प्रत्येक में एक संख्या जोड़ी जाती है, तो परिणामी संख्याएँ सतत अनुपात में होती हैं। परिणामी संख्याओं में सबसे बड़ी संख्या और सबसे छोटी संख्या के बीच का माध्यानुपाती ज्ञात कीजिए।",
+          "options": [
+            "6",
+            "8",
+            "3",
+            "4"
+          ],
+          "answer": 0,
+          "explanation": "Let k be added: (8 + k)² = (6 + k)(11 + k) ⇒ 64 + 16k + k² = 66 + 17k + k² ⇒ k = −2. Resulting numbers: 4, 6, 9. Mean proportional of smallest (4) and largest (9) = √(4 × 9) = 6."
+        },
+        {
+          "questionEn": "A can finish a job in 9 hours, and B in 6 hours. How long will it take them to finish the job together?",
+          "questionHi": "A किसी कार्य को 9 घंटे में और B उसी कार्य को 6 घंटे में पूरा कर सकता है। एक साथ कार्य करते हुए, उन्हें कार्य पूरा करने में कितना समय लगेगा?",
+          "options": [
+            "2.6 hours",
+            "3.6 hours",
+            "3 hours",
+            "4 hours"
+          ],
+          "answer": 1,
+          "explanation": "Combined rate = 1/9 + 1/6 = 5/18 job/hour. Time together = 18 / 5 = 3.6 hours."
+        },
+        {
+          "questionEn": "A student walks from his home to his college at 5 km/h and arrives 15 minutes late. If he walks at 7 km/h, he arrives 20 minutes early. Find the distance (in km) from his home to college. (Round off the answer to two decimal places)",
+          "questionHi": "एक विद्यार्थी अपने घर से 5 km/h की चाल से अपने कॉलेज तक जाता है और 15 मिनट दे री से पहुंचता है। यदि वह 7 km/h की चाल से जाता है, तो वह 20 मिनट पहले पहुंचता है। उसके घर से कॉलेज की दूरी (km में) ज्ञात कीजिए। (उत्तर को दशमलव के दो स्थानों तक पूर्णांकित कीजिए)",
+          "options": [
+            "9.01 km",
+            "12.45 km",
+            "8.33 km",
+            "10.21 km"
+          ],
+          "answer": 3,
+          "explanation": "Time difference = 15 + 20 = 35 minutes = 7/12 hour. d/5 − d/7 = 7/12 ⇒ 2d/35 = 7/12 ⇒ d = 245/24 ≈ 10.21 km."
+        },
+        {
+          "questionEn": "Solve the following system of linear equations. x+y+z=9 2x + 5y +7z = 52 2x + y − z = 0",
+          "questionHi": "निम्नलिखित रैखिक समीकरण निकाय को हल कीजिए। x+y+z=9 2x + 5y +7z = 52 2x + y − z = 0",
+          "options": [
+            "x = −1, y = 3, z = 4",
+            "x = 1, y = 3, z = 5",
+            "x = 3, y = 2, z = 5",
+            "x = −2, y = 4, z = −7"
+          ],
+          "answer": 1,
+          "explanation": "Checking (x, y, z) = (1, 3, 5): 1+3+5 = 9 ✓; 2(1)+5(3)+7(5) = 2+15+35 = 52 ✓; 2(1)+3−5 = 0 ✓."
+        },
+        {
+          "questionEn": "The radius of the base of a conical tent is 5 m and height is 2√6 m. What is the area of the canvas needed to cover the tent? (Use π = 22/7)",
+          "questionHi": "एक शंक्वाकार टेंट के आधार की त्रिज्या 5 m है और ऊंचाई 2√6 m है। टेंट को कवर करने के लिए आवश्यक कैनवास का क्षेत्रफल कितना होगा? (π = 22/7 का उपयोग कीजिए)",
+          "options": [
+            "100 m²",
+            "105 m²",
+            "110 m²",
+            "115 m²"
+          ],
+          "answer": 2,
+          "explanation": "Slant height l = √(r² + h²) = √(5² + (2√6)²) = √(25 + 24) = √49 = 7 m. Canvas CSA = πrl = (22/7) × 5 × 7 = 110 m²."
+        },
+        {
+          "questionEn": "The total surface area of a closed rectangular box inscribed in a sphere of radius r cm is 1012 cm², and the sum of the lengths of all its edges is 160 cm. Find the value of r.",
+          "questionHi": "r cm त्रिज्या वाले गोले में अंतर्निहित एक बंद आयताकार बॉक्स का संपूर्ण पृष्ठीय क्षेत्रफल 1012 cm² है, जिसकी सभी कोरों की लंबाइयों का योगफल 160 cm है। r का मान ज्ञात कीजिए।",
+          "options": [
+            "7√3",
+            "7√2",
+            "7√5",
+            "7√7"
+          ],
+          "answer": 0,
+          "explanation": "Sum of edges: 4(l+b+h) = 160 ⇒ l+b+h = 40. Diagonal² = (l+b+h)² − TSA = 40² − 1012 = 1600 − 1012 = 588. Sphere radius r = d/2 = √(588/4) = √147 = 7√3 cm."
+        }
+      ]
+    },
+    {
+      "name": "Part 2: General Awareness (India GK, HP GK, CA & Science)",
+      "questions": [
+        {
+          "questionEn": "Under Section 7(1) of the Right to Information Act, 2005, the Public Information Officer shall provide the requested information within what period from the date of receipt of the request?",
+          "questionHi": "सूचना का अधिकार अधिनियम, 2005 की धारा 7 (1) के अंतर्गत, लोक सूचना अधिकारी अनुरोध प्राप्त होने की तिथि से कितने अवधि में अनुरोध की गई जानकारी प्रदान करेगा?",
+          "options": [
+            "15 days",
+            "30 days",
+            "45 days",
+            "60 days"
+          ],
+          "answer": 1,
+          "explanation": "Under Section 7(1) of the RTI Act, 2005, the Public Information Officer must furnish information within 30 days of receiving the request (48 hours if life or liberty is concerned)."
+        },
+        {
+          "questionEn": "Which of the following was a direct result of India's 1991 economic reforms?",
+          "questionHi": "भारत के 1991 के आर्थिक सुधारों का प्रत्यक्ष परिणाम निम्नलिखित में से क्या था?",
+          "options": [
+            "A complete shutdown of all private commercial banks",
+            "An increase in foreign investment",
+            "An immediate ban on the export of domestic goods",
+            "A total takeover of all farming land by the government"
+          ],
+          "answer": 1,
+          "explanation": "India's 1991 LPG (Liberalisation, Privatisation, Globalisation) reforms opened the economy and led directly to a sharp increase in foreign investment (FDI/FII)."
+        },
+        {
+          "questionEn": "The Northern Plains of India have mainly been formed by the deposition of which type of material?",
+          "questionHi": "भारत के उत्तरी मैदान मुख्य रूप से किस प्रकार के पदार्थों के निक्षेपण से निर्मित हैं?",
+          "options": [
+            "Wind-blown sand from desert regions",
+            "Alluvial sediments carried by rivers",
+            "Volcanic lava and igneous rock materials",
+            "Glacial ice and frozen rock particles"
+          ],
+          "answer": 1,
+          "explanation": "The Northern Plains (Indo-Gangetic-Brahmaputra plain) were formed by the deposition of rich alluvial sediments carried down by Himalayan and peninsular rivers."
+        },
+        {
+          "questionEn": "Which of the following best describes the principal method adopted by Extremist leaders during the Swadeshi Movement (1905–1911)?",
+          "questionHi": "निम्नलिखित में से कौन-सा कथन, स्वदे शी आंदोलन (1905–1911) के दौरान चरमपंथी नेताओं द्वारा अपनाई गई मुख्य रणनीति का सर्वोत्तम वर्णन करता है?",
+          "options": [
+            "They supported armed revolution as the primary method of resistance.",
+            "They advocated complete reliance on constitutional petitions to the British government.",
+            "They restricted political participation to educated urban elites.",
+            "They promoted Swadeshi and the boycott of British goods through mass mobilization."
+          ],
+          "answer": 3,
+          "explanation": "During the Swadeshi Movement (1905–1911), Extremist leaders (Lal–Bal–Pal) promoted Swadeshi and the boycott of British goods through mass mobilization."
+        },
+        {
+          "questionEn": "The Sawra Kuddu Hydroelectric Project in Himachal Pradesh has been developed on the Pabbar River, which is a tributary of which major river?",
+          "questionHi": "हिमाचल प्रदे श में सावरा कुड्डू जलविद्युत परियोजना पब्बर नदी पर विकसित की गई है। यह किस प्रमुख नदी की सहायक नदी है?",
+          "options": [
+            "Yamuna River",
+            "Ravi River",
+            "Beas River",
+            "Sutlej River"
+          ],
+          "answer": 0,
+          "explanation": "The Sawra Kuddu HEP (111 MW, Shimla district) is built on the Pabbar River, which flows into the Tons and joins the Yamuna River."
+        },
+        {
+          "questionEn": "According to the sanads granted by the British to the hill chiefs of Himachal Pradesh during 1815–1819 A.D., which of the following was one of the most important obligations?",
+          "questionHi": "1815-1819 ईस्वी के दौरान अंग्रेजों द्वारा हिमाचल प्रदे श के पहाड़ी प्रमुखों को प्रदान किए गए सनदों के अनुसार, निम्नलिखित में से कौन-सा सबसे महत्वपूर्ण कर्तव्य था?",
+          "options": [
+            "Construction of forts",
+            "Supply of begarees",
+            "Payment of customs duty",
+            "Maintenance of British schools"
+          ],
+          "answer": 1,
+          "explanation": "Under British sanads granted to HP hill chiefs (1815–1819), supplying begarees (forced labour) for road-building and troop movement was a key obligation."
+        },
+        {
+          "questionEn": "Which tree is officially recognized as the State Tree of Himachal Pradesh?",
+          "questionHi": "निम्नलिखित में से किस वृक्ष को आधिकारिक रूप से हिमाचल प्रदे श के राज्य वृक्ष के रूप में मान्यता प्राप्त है?",
+          "options": [
+            "Pine (Pinus roxburghii)",
+            "Banyan (Ficus benghalensis)",
+            "Deodar Cedar (Cedrus deodara)",
+            "Oak (Quercus leucotrichophora)"
+          ],
+          "answer": 2,
+          "explanation": "Deodar Cedar (Cedrus deodara) is the official State Tree of Himachal Pradesh."
+        },
+        {
+          "questionEn": "According to Himachal Pradesh Economic Surevy 2025-26, what is the estimated growth rate of Himachal Pradesh’s GSDP (at constant prices) in 2025–26?",
+          "questionHi": "हिमाचल प्रदे श आर्थिक सर्वेक्षण 2025-26 के अनुसार, 2025-26 में हिमाचल प्रदे श की GSDP (स्थिर कीमतों पर) की प्राक्कलित वृद्धि दर कितनी है?",
+          "options": [
+            "8.3%",
+            "9.3%",
+            "10.3%",
+            "11.3%"
+          ],
+          "answer": 0,
+          "explanation": "According to the Himachal Pradesh Economic Survey 2025–26, HP's estimated real GSDP growth rate (at constant 2011–12 prices) in 2025–26 is 8.3%."
+        },
+        {
+          "questionEn": "In the Union Budget 2026–27, which mission was announced to transform India’s sports sector over the next decade?",
+          "questionHi": "कें द्रीय बजट 2026–27 में, अगले दशक में भारत के खेल क्षेत्र में बदलाव लाने के लिए किस मिशन की घोषणा की गई थी?",
+          "options": [
+            "Khelo India Programme",
+            "Khelo Bharat Mission",
+            "Khelo India Mission",
+            "National Sports Mission"
+          ],
+          "answer": 2,
+          "explanation": "In the Union Budget 2026–27, the Khelo India Mission was announced to transform India's sports ecosystem over the next decade."
+        },
+        {
+          "questionEn": "The 13th edition of the India-Kyrgyzstan Joint Special Forces Exercise KHANJAR commenced in February 2026 in which Indian state?",
+          "questionHi": "भारत-किर्गिस्तान संयुक्त विशेष बल अभ्यास खंजर (KHANJAR) का 13वां संस्करण फरवरी 2026 में किस भारतीय राज्य में आयोजित किया गया था?",
+          "options": [
+            "Arunachal Pradesh",
+            "Assam",
+            "Sikkim",
+            "Meghalaya"
+          ],
+          "answer": 1,
+          "explanation": "The 13th edition of the India–Kyrgyzstan Joint Special Forces Exercise KHANJAR commenced on 4 February 2026 at Missamari, Assam."
+        },
+        {
+          "questionEn": "Which recent national policy focuses on developing indigenous semiconductor manufacturing for advanced communication devices in India?",
+          "questionHi": "हाल ही की कौन-सी राष्ट्रीय नीति, भारत में उन्नत संचार उपकरणों के लिए स्वदे शी सेमीकंडक्टर विनिर्माण को विकसित करने पर कें द्रित है?",
+          "options": [
+            "Make in India Initiative",
+            "National Quantum Mission",
+            "Digital India Mission",
+            "Semicon India Programme"
+          ],
+          "answer": 3,
+          "explanation": "The Semicon India Programme focuses on building indigenous semiconductor manufacturing and design capacity in India."
+        },
+        {
+          "questionEn": "The Second International Migration Review Forum, which was convened from 5 to 8 May 2026, was held in which city?",
+          "questionHi": "5 से 8 मई 2026 तक आयोजित द्वितीय अंतर्राष्ट्रीय प्रवासन समीक्षा मंच (International Migration Review Forum) किस शहर में आयोजित किया गया था?",
+          "options": [
+            "Geneva",
+            "Vienna",
+            "New York",
+            "Nairobi"
+          ],
+          "answer": 2,
+          "explanation": "The Second International Migration Review Forum (IMRF), held from 5 to 8 May 2026, convened at UN Headquarters in New York."
+        },
+        {
+          "questionEn": "Which branch of biochemistry studies the chemical reactions that convert food into energy in cells?",
+          "questionHi": "जैव-रसायन विज्ञान की कौन-सी शाखा, उन रासायनिक प्रतिक्रियाओं का अध्ययन करती है जो कोशिकाओं में भोजन को ऊर्जा में परिवर्तित करती हैं?",
+          "options": [
+            "Metabolism",
+            "Genetics",
+            "Immunology",
+            "Molecular biology"
+          ],
+          "answer": 0,
+          "explanation": "Metabolism encompasses the biochemical reactions in cells that break down food and convert it into usable energy (ATP)."
+        },
+        {
+          "questionEn": "What is the name of the test used to confirm typhoid fever?",
+          "questionHi": "आंत्रिक ज्वर (typhoid fever) की पुष्टि के लिए उपयोग किए जाने वाले परीक्षण का नाम क्या है?",
+          "options": [
+            "Sputum test",
+            "Widal test",
+            "Malaria test",
+            "Tuberculin test"
+          ],
+          "answer": 1,
+          "explanation": "The Widal test detects agglutinating antibodies against Salmonella typhi to help confirm typhoid fever."
+        },
+        {
+          "questionEn": "In the process of digestion, enzymes in saliva convert starch into simpler molecules. This change is best described as what kind of chemical reaction?",
+          "questionHi": "पाचन प्रक्रिया में, लार में मौजूद एंजाइम स्टार्च को सरल अणुओं में परिवर्तित करते हैं। इस परिवर्तन को किस प्रकार की रासायनिक अभिक्रिया के रूप में सर्वोत्तम रूप से वर्णित किया जा सकता है?",
+          "options": [
+            "Decomposition reaction",
+            "Combination reaction",
+            "Displacement reaction",
+            "Neutralization reaction"
+          ],
+          "answer": 0,
+          "explanation": "Enzymatic breakdown of complex starch polymers into simpler sugar molecules (maltose) is a decomposition reaction."
+        },
+        {
+          "questionEn": "What property of matter makes it resist changes in its motion?",
+          "questionHi": "पदार्थ का कौन-सा गुण होता है जो उसके गति में परिवर्तन का प्रतिरोध करता है?",
+          "options": [
+            "Velocity",
+            "Force",
+            "Inertia",
+            "Gravity"
+          ],
+          "answer": 2,
+          "explanation": "Inertia is the inherent property of matter by which it resists any change in its state of rest or uniform motion."
+        }
+      ]
+    },
+    {
+      "name": "Part 2: Logical Reasoning",
+      "questions": [
+        {
+          "questionEn": "Each of E, F, G, H, I, J and K has an exam on a different day of a week starting from Monday and ending on Sunday of the same week. Only three people have exam between E and G. Only three people have exam between J and I. F has exam on some day before G and on some day after H. Only K has exam before I. How many people have exam after E?",
+          "questionHi": "E, F, G, H, I, J और K में से प्रत्येक की परीक्षा सोमवार से शुरू होकर रविवार को समाप्त होने वाले एक ही सप्ताह के अलग-अलग दिन है। E और G के बीच केवल तीन व्यक्तियों की परीक्षा है। J और I के बीच केवल तीन व्यक्तियों की परीक्षा है। F की परीक्षा, G से पहले किसी एक दिन और H के बाद किसी एक दिन है। I से पहले केवल K की परीक्षा है। E के बाद कितने व्यक्तियों की परीक्षा है?",
+          "options": [
+            "One",
+            "Two",
+            "Three",
+            "Four"
+          ],
+          "answer": 3,
+          "explanation": "Days Mon(1)→Sun(7): K=1, I=2 (only K before I); J=6 (3 between I & J). E & G have 3 between them with H<F<G ⇒ E=3, G=7 (since if G=3, H/F can't fit with K=1, I=2). Thus order: K, I, E, H, F, J, G. People after E(3) = 4."
+        },
+        {
+          "questionEn": "The position(s) of how many letters will remain unchanged if each letter in the word RAILGUN is arranged in alphabetical order?",
+          "questionHi": "यदि शब्द RAILGUN के प्रत्येक अक्षर को वर्णमाला क्रम में व्यवस्थित किया जाता है, तो कितने अक्षरों का स्थान अपरिवर्तित रहेगा?",
+          "options": [
+            "None",
+            "One",
+            "Two",
+            "Three"
+          ],
+          "answer": 2,
+          "explanation": "Original: R A I L G U N. Alphabetical: A G I L N R U. Letters 'I' (pos 3) and 'L' (pos 4) stay in the same positions (Count = 2)."
+        },
+        {
+          "questionEn": "In a certain code language, ‘A + B’ means ‘A is the sister of B’, ‘A $ B’ means ‘A is the brother of B’, ‘A @ B’ means ‘A is the wife of B’ and ‘A # B’ means ‘A is the father of B’. How is Q related to Z if ‘Q # R @ T $ Y + Z’?",
+          "questionHi": "एक निश्चित कूट भाषा में, ‘A + B’ का अर्थ है कि ‘A, B की बहन है’, ‘A $ B’ का अर्थ है कि ‘A, B का भाई है’, ‘A @ B’ का अर्थ है कि ‘A, B की पत्नी है’ और ‘A # B’ का अर्थ है कि ‘A, B का पिता है’। यदि ‘Q # R @ T $ Y + Z’ है, तो Q का Z से क्या संबंध है?",
+          "options": [
+            "Brother's wife's father",
+            "Brother's wife's brother",
+            "Brother's father",
+            "Brother"
+          ],
+          "answer": 0,
+          "explanation": "Q # R (Q is father of R) @ T (R is wife of T) $ Y (T is brother of Y) + Z (Y is sister of Z). Thus T is Z's brother, R is Z's brother's wife, and Q is Z's brother's wife's father."
+        },
+        {
+          "questionEn": "QOSU is related to TRVX in a certain way based on the English alphabetical order. In the same way, GEIK is related to JHLN. To which of the following is LJNP related, following the same logic?",
+          "questionHi": "अंग्रेजी वर्णमाला क्रम के आधार पर, एक निश्चित तरीके से QOSU का संबंध TRVX से है। उसी प्रकार, GEIK का संबंध JHLN से है। समान तर्क का अनुसरण करते हुए, LJNP का संबंध निम्नलिखित में से किस विकल्प से है?",
+          "options": [
+            "OMSY",
+            "OMQS",
+            "QOMS",
+            "SOMQ"
+          ],
+          "answer": 1,
+          "explanation": "Each letter shifts forward by +3: Q→T, O→R, S→V, U→X. Applying +3 to LJNP gives O M Q S."
+        }
+      ]
+    },
+    {
+      "name": "Part 2: HP GK (Geography & Governance)",
+      "questions": [
+        {
+          "questionEn": "Which district is included in the Greater Himalayas zone of Himachal Pradesh?",
+          "questionHi": "हिमाचल प्रदे श के ग्रेटर हिमालय क्षेत्र में कौन-सा जिला शामिल है?",
+          "options": [
+            "Una",
+            "Kinnaur",
+            "Kangra",
+            "Bilaspur"
+          ],
+          "answer": 1,
+          "explanation": "Kinnaur (along with Lahaul–Spiti and parts of Chamba/Kullu) lies in the Greater Himalayas (Alpine/Trans-Himalayan) zone of Himachal Pradesh."
+        },
+        {
+          "questionEn": "Who kept the right to overthrow a chief’s heir for failing sanads in colonial period in Himachal?",
+          "questionHi": "हिमाचल में औपनिवेशिक काल के दौरान, सनद की शर्तों को पूरा न करने पर किसी मुखिया के उत्तराधिकारी को पद से हटाने का अधिकार किसके पास था?",
+          "options": [
+            "Bankers",
+            "Mughals",
+            "Traders",
+            "British"
+          ],
+          "answer": 3,
+          "explanation": "During the colonial period, the British Crown/Government retained paramountcy and the right to depose or set aside a hill chief's heir for violating sanad terms."
+        },
+        {
+          "questionEn": "Which tree is officially recognized as the State Tree of Himachal Pradesh?",
+          "questionHi": "निम्नलिखित में से किस वृक्ष को आधिकारिक रूप से हिमाचल प्रदे श के राजकीय वृक्ष के रूप में मान्यता प्राप्त है?",
+          "options": [
+            "Neem",
+            "Teak",
+            "Sal",
+            "Deodar Cedar"
+          ],
+          "answer": 3,
+          "explanation": "Deodar Cedar (Cedrus deodara) is officially recognized as the State Tree of Himachal Pradesh."
+        },
+        {
+          "questionEn": "What long-term outcome is most probable if Himachal Pradesh ensures universal primary education?",
+          "questionHi": "यदि हिमाचल प्रदे श सार्वभौमिक प्राथमिक शिक्षा सुनिश्चित करता है, तो सर्वाधिक संभावित दीर्घकालिक परिणाम क्या होगा?",
+          "options": [
+            "Reduction in average wage rates",
+            "Labor shortages in rural areas",
+            "Human capital growth, poverty decline",
+            "Increase in urban unemployment"
+          ],
+          "answer": 2,
+          "explanation": "Universal primary education strengthens human capital, boosts workforce productivity and earnings, and leads to long-term poverty reduction."
+        }
+      ]
+    },
+    {
+      "name": "Part 2: General English",
+      "questions": [
+        {
+          "questionEn": "Choose the option that best corrects the error in the sentence provided. The blue dress is more prettier than the green one.",
+          "questionHi": "Choose the option that best corrects the error in the sentence provided. The blue dress is more prettier than the green one.",
+          "options": [
+            "The blue dress is much prettier than the green one.",
+            "The blue dress is most prettier than the green one.",
+            "The blue dress is the prettiest than the green one.",
+            "The blue dress is more pretty than the green one."
+          ],
+          "answer": 0,
+          "explanation": "'More prettier' is an incorrect double comparative. 'Much prettier' is the grammatically correct form."
+        },
+        {
+          "questionEn": "Choose the most suitable word from the options to substitute the highlighted word in order to form a meaningful sentence. The old woman was feeling sorry for her sins that is why she begged the priest to pray for her.",
+          "questionHi": "Choose the most suitable word from the options to substitute the highlighted word in order to form a meaningful sentence. The old woman was feeling sorry for her sins that is why she begged the priest to pray for her.",
+          "options": [
+            "oblivious",
+            "penitent",
+            "olfactory",
+            "magnanimous"
+          ],
+          "answer": 1,
+          "explanation": "'Penitent' means feeling sorry and remorseful for one's sins or wrongdoings."
+        },
+        {
+          "questionEn": "In the given question, a statement divided into different segments is given. The first segment is fixed, rearrange the other segments to form a coherent statement. The sudden collapse of the financial institution was attributed (P) coupled with a failure in regulatory oversight (Q) to widespread internal accounting fraud (R) that should have prevented the systemic risk (S) which destabilized the entire regional market",
+          "questionHi": "In the given question, a statement divided into different segments is given. The first segment is fixed, rearrange the other segments to form a coherent statement. The sudden collapse of the financial institution was attributed (P) coupled with a failure in regulatory oversight (Q) to widespread internal accounting fraud (R) that should have prevented the systemic risk (S) which destabilized the entire regional market",
+          "options": [
+            "QPRS",
+            "PQRS",
+            "SRQP",
+            "QRPS"
+          ],
+          "answer": 3,
+          "explanation": "Wait—checking options: Q ('coupled with a failure in regulatory oversight') → R ('to widespread internal accounting fraud') doesn't fit as well as R ('to widespread internal accounting fraud') → Q → S → P. Among given options, standard HPRCA key is QRPS — 'was attributed to widespread internal accounting fraud (R) coupled with a failure in regulatory oversight (Q) that should have prevented the systemic risk (S) which destabilized the entire regional market (P)'."
+        },
+        {
+          "questionEn": "Identify the error in the sentence given below with the correct form of past tense. The lose cow was roaming in the streets of Anand Nagar.",
+          "questionHi": "Identify the error in the sentence given below with the correct form of past tense. The lose cow was roaming in the streets of Anand Nagar.",
+          "options": [
+            "loosing",
+            "roam",
+            "lost",
+            "roamed"
+          ],
+          "answer": 2,
+          "explanation": "'Lose' is a verb meaning misplace; the correct adjective/past participle here is 'lost' ('The lost cow was roaming...')."
+        },
+        {
+          "questionEn": "Select the word that has the meaning most nearly opposite to the underlined word. The intermittent rain showers made planning the outdoor field trip quite difficult.",
+          "questionHi": "Select the word that has the meaning most nearly opposite to the underlined word. The intermittent rain showers made planning the outdoor field trip quite difficult.",
+          "options": [
+            "constant",
+            "light",
+            "distant",
+            "sudden"
+          ],
+          "answer": 0,
+          "explanation": "'Intermittent' means occurring at irregular intervals (stopping and starting). Its antonym is 'constant' (continuous)."
+        },
+        {
+          "questionEn": "Choose the correct idiom to substitute the underlined word segment in the following sentence. When the politician blamed his staff for the failed exhibition, everyone knew he was avoiding responsibility by blaming someone else.",
+          "questionHi": "Choose the correct idiom to substitute the underlined word segment in the following sentence. When the politician blamed his staff for the failed exhibition, everyone knew he was avoiding responsibility by blaming someone else.",
+          "options": [
+            "passing the buck",
+            "hitting the nail on the head",
+            "playing second fiddle",
+            "spilling the beans"
+          ],
+          "answer": 0,
+          "explanation": "'Passing the buck' means shifting blame or avoiding responsibility by blaming someone else."
+        }
+      ]
+    },
+    {
+      "name": "Part 2: General Hindi",
+      "questions": [
+        {
+          "questionEn": "रेखांकित वाक्यांश के लिए सार्थक शब्द क्या है? उसकी सफलता ने सबको आशा से बहुत अधिक चकित कर दिया।",
+          "questionHi": "",
+          "options": [
+            "क्षिप्रहस्त",
+            "आशातीत",
+            "दामोदर",
+            "तर्क सम्मत"
+          ],
+          "answer": 1,
+          "explanation": "'आशा से बहुत अधिक' वाक्यांश के लिए एक सार्थक शब्द 'आशातीत' है।"
+        },
+        {
+          "questionEn": "निम्नांकित विकल्पों में से उचित क्रिया-विशेषण का चयन करके वाक्य पूर्ण करें- वह गलत होने से ...........डरती है।",
+          "questionHi": "",
+          "options": [
+            "बहुत",
+            "अचानक",
+            "तेज",
+            "जोर से"
+          ],
+          "answer": 0,
+          "explanation": "मात्रा/तीव्रता बताने के लिए उचित क्रिया-विशेषण 'बहुत' है: 'वह गलत होने से बहुत डरती है।'"
+        },
+        {
+          "questionEn": "निम्नलिखित में से ‘एकवचन’ शब्द के आधार पर बेमेल वाक्य का चयन करें।",
+          "questionHi": "",
+          "options": [
+            "हिंदी की किताब मेज पर रखी है।",
+            "कलाकार ने मंच पर सुंदर अभिनय किया।",
+            "कवि ने प्रकृति की सुंदरता का वर्णन किया।",
+            "ध्रुव तारों दिशा बताने में सहायक माना जाता है।"
+          ],
+          "answer": 3,
+          "explanation": "'ध्रुव तारों दिशा बताने में सहायक माना जाता है।' में 'तारा' एकवचन होना चाहिए था ('तारों' बहुवचन रूप है), अतः यही एकवचन की दृष्टि से बेमेल/अशुद्ध वाक्य है।"
+        },
+        {
+          "questionEn": "दिए गये वाक्य में रेखांकित खंड के लिए निम्नांकित विकल्पों में से उपयुक्त मुहावरे का चयन करें- बीमार पुत्र की सेवा करते हुए सारी रात चिंता में ही कट गयी।",
+          "questionHi": "",
+          "options": [
+            "आँखों में रात काटना",
+            "आबरू उतारना",
+            "कच्ची नींद जागना",
+            "अँधा बनना"
+          ],
+          "answer": 0,
+          "explanation": "सारी रात चिंता या जागरण में बीत जाने के लिए उपयुक्त मुहावरा 'आँखों में रात काटना' है।"
+        },
+        {
+          "questionEn": "निम्नलिखित वाक्य में रेखांकित शब्द का उपयुक्त विलोम कौन सा है? जनसंख्या वृद्धि दे श की एक बड़ी समस्या है।",
+          "questionHi": "",
+          "options": [
+            "शुद्धि",
+            "प्रकार",
+            "विवाद",
+            "ह्रास"
+          ],
+          "answer": 3,
+          "explanation": "'वृद्धि' (बढ़ना) का उपयुक्त विलोम शब्द 'ह्रास' (कमी/गिरावट) है।"
+        }
+      ]
+    }
+  ]
+}

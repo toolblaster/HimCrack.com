@@ -1,0 +1,1487 @@
+{
+  "title": "HPRCA JOA IT 2026 — 29 Sept Shift 2",
+  "exam": "HP JOA IT",
+  "slug": "hp-joa-it-mock",
+  "date": "2026-09-29",
+  "shift": "Shift 2",
+  "totalQuestions": 120,
+  "durationMinutes": 120,
+  "negativeMarking": 0,
+  "sections": [
+    {
+      "name": "Part 1: Computer & IT",
+      "questions": [
+        {
+          "questionEn": "Which characteristic of a computer allows it to perform multiple types of tasks?",
+          "questionHi": "कंप्यूटर की कौन-सी विशेषता उसे कई प्रकार के कार्य निष्पादित करने में सक्षम बनाती है?",
+          "options": [
+            "Versatility",
+            "Diligence",
+            "Speed",
+            "Memory"
+          ],
+          "answer": 0,
+          "explanation": "Versatility is the computer characteristic that enables it to perform completely different types of tasks (calculations, word processing, graphics, gaming, etc.) effortlessly."
+        },
+        {
+          "questionEn": "A student wants to collaborate with classmates on a group project without meeting in person. Which computer application feature is most relevant to this need?",
+          "questionHi": "एक विद्यार्थी सहपाठियों से व्यक्तिगत रूप से मिले बिना एक समूह प्रोजेक्ट पर उनके साथ सहयोग करना चाहता है। इस आवश्यकता के लिए कौन-सा कंप्यूटर ऐप्लिकेशन फीचर सबसे प्रासंगिक है?",
+          "options": [
+            "Video streaming with subtitles",
+            "Real-time document editing with shared access",
+            "Email attachments for sending files",
+            "Calendar reminders for upcoming deadlines"
+          ],
+          "answer": 1,
+          "explanation": "Real-time document editing with shared access (e.g., Google Docs, Office 365) lets teammates collaborate simultaneously online without meeting in person."
+        },
+        {
+          "questionEn": "Why do hybrid computers use both analog and digital components in their architecture?",
+          "questionHi": "हाइब्रिड कंप्यूटर अपने आर्किटे क्चर में एनालॉग और डिजिटल दोनों प्रकार के घटकों का उपयोग क्यों करते हैं?",
+          "options": [
+            "To reduce overall system cost by simplifying design",
+            "To increase hardware speed without improving accuracy",
+            "To store large amounts of data without processing it",
+            "To process real-time continuous data and perform precise calculations"
+          ],
+          "answer": 3,
+          "explanation": "Hybrid computers combine analog components (to capture real-time continuous physical signals) with digital components (to perform precise computation and storage)."
+        },
+        {
+          "questionEn": "In which area does digital computer outperform analog computer?",
+          "questionHi": "डिजिटल कंप्यूटर किस क्षेत्र में एनालॉग कंप्यूटर से बेहतर प्रदर्शन करता है?",
+          "options": [
+            "Signal amplification",
+            "Data encryption",
+            "Continuous measurement",
+            "Graph plotting"
+          ],
+          "answer": 1,
+          "explanation": "Digital computers excel at discrete, exact logical and cryptographic operations such as data encryption, whereas analog computers specialize in continuous measurement."
+        },
+        {
+          "questionEn": "Consider a library wanting to track book borrowing patterns. According to the strict definition of a computer, which implementation is most appropriate?",
+          "questionHi": "एक ऐसे पुस्तकालय पर विचार कीजिए जो पुस्तक लेने और वापस करने के पैटर्न को ट्रैक करना चाहता है। कंप्यूटर की कठोर परिभाषा के अनुसार, कौन-सा कार्यान्वयन सबसे उपयुक्त है?",
+          "options": [
+            "A manual register for recording names and dates",
+            "Barcode stickers on books for identification",
+            "A computerized system that logs borrow/return dates and generates trend reports for librarians",
+            "A digital wall clock for displaying the time in the library"
+          ],
+          "answer": 2,
+          "explanation": "A strict computer system accepts input (borrow/return dates), processes/stores it, and generates meaningful output (trend reports for librarians)."
+        },
+        {
+          "questionEn": "A research team wants to design a system that can instantly measure physical phenomena and convert the results into digital data for further computation. What is the primary challenge that a hybrid computer is designed to solve in this context?",
+          "questionHi": "एक शोध दल एक ऐसा सिस्टम डिजाइन करना चाहता है जो भौतिक घटनाओं को तुरंत माप सके और आगे की गणना के लिए परिणामों को डिजिटल डेटा में परिवर्तित कर सके। इस संदर्भ में हाइब्रिड कंप्यूटर किस प्राथमिक चुनौती को हल करने के लिए डिजाइन किया जाता है?",
+          "options": [
+            "Maximizing digital storage capacity for analog data.",
+            "Increasing the speed of analog computers alone.",
+            "Integrating analog signal measurement with digital data processing.",
+            "Networking analog and digital computers without integration."
+          ],
+          "answer": 2,
+          "explanation": "Hybrid computers bridge the gap between measuring continuous analog physical phenomena and processing those measurements digitally."
+        },
+        {
+          "questionEn": "Which of the following is an input device that converts real-world visuals into digital data for computers?",
+          "questionHi": "निम्नलिखित में से कौन-सा एक इनपुट डिवाइस, रियल-वर्ल्ड विजुअल (real-world visuals) को कंप्यूटर के लिए डिजिटल डेटा में परिवर्तित करता है?",
+          "options": [
+            "Printer",
+            "Speaker",
+            "Webcam",
+            "Monitor"
+          ],
+          "answer": 2,
+          "explanation": "A webcam is an input device that captures real-world video/visual scenes and converts them into digital data for a computer."
+        },
+        {
+          "questionEn": "A student is comparing different secondary storage devices for a high-performance computer. Which characteristic typically distinguishes an SSD from a traditional hard disk drive?",
+          "questionHi": "एक स्टूडेंट हाई-परफॉर्मेंस कंप्यूटर के लिए अलग-अलग सेकें डरी स्टोरेज डिवाइस की तुलना कर रहा है। कौन-सी विशेषता आम तौर पर SSD को ट्रेडिशनल हार्ड डिस्क ड्राइव से पृथक करती है?",
+          "options": [
+            "SSDs use spinning disks",
+            "SSDs always have higher storage capacity",
+            "SSDs consume more energy",
+            "SSDs have no moving parts"
+          ],
+          "answer": 3,
+          "explanation": "Solid-State Drives (SSDs) use flash memory chips with zero moving parts, unlike traditional HDDs that rely on spinning magnetic platters and mechanical read/write heads."
+        },
+        {
+          "questionEn": "In a typical video conferencing setup, which input device is essential for transmitting the user’s voice to remote participants?",
+          "questionHi": "एक विशिष्ट वीडियो कॉन्फ्रें सिंग सेटअप में, उपयोगकर्ता की आवाज (voice) को दूरस्थ प्रतिभागियों तक प्रेषित करने के लिए कौन-सा इनपुट डिवाइस आवश्यक है?",
+          "options": [
+            "Microphone",
+            "Printer",
+            "Keyboard",
+            "Webcam"
+          ],
+          "answer": 0,
+          "explanation": "A microphone is the audio input device that captures and transmits the user's voice to remote participants during a video conference."
+        },
+        {
+          "questionEn": "Why would a school administration office likely choose a laser printer over an inkjet printer for its main office tasks?",
+          "questionHi": "स्कू ल प्रशासन कार्यालय अपने मुख्य कार्यालय के कार्यों के लिए इंकजेट प्रिंटर (inkjet printer) की तुलना में लेजर प्रिंटर (laser printer) का चयन क्यों करेगा?",
+          "options": [
+            "Laser printers are better for printing color photos than inkjet printers",
+            "Laser printers require less maintenance than inkjet printers",
+            "Laser printers can print more pages per minute and handle higher monthly volumes efficiently",
+            "Laser printers have lower energy consumption than inkjet printers"
+          ],
+          "answer": 2,
+          "explanation": "Laser printers offer higher print speeds (PPM) and handle heavy monthly duty cycles far more efficiently and economically than inkjet printers for office text documents."
+        },
+        {
+          "questionEn": "A student claims that increasing the number of bytes in memory improves the computer’s ability to store more complex data. How accurate is this statement, and why?",
+          "questionHi": "एक छात्र का दावा है कि मेमोरी में बाइट् स की संख्या बढ़ाने से कंप्यूटर की अधिक जटिल डेटा को संग्रहीत करने की क्षमता में सुधार होता है। यह कथन कितना यथार्थ है, और क्यों?",
+          "options": [
+            "The statement is accurate because more bytes allow storage of larger and more complex data types.",
+            "The statement is inaccurate because fewer bytes are better for complex data.",
+            "The statement is inaccurate because bytes do not affect data complexity.",
+            "The statement is accurate because more bytes decrease data complexity."
+          ],
+          "answer": 0,
+          "explanation": "More bytes provide greater memory capacity, allowing a computer to store larger datasets and more complex data structures/media types simultaneously."
+        },
+        {
+          "questionEn": "Which of the following file format is commonly used to store scanned text documents?",
+          "questionHi": "निम्नलिखित में से किस फाइल फॉर्मेट का उपयोग सामान्यतः स्कै न किए गए टे क्स्ट डॉक्यूमेंट को स्टोर करने के लिए किया जाता है?",
+          "options": [
+            "MP3",
+            "TXT",
+            "PDF",
+            "WAV"
+          ],
+          "answer": 2,
+          "explanation": "PDF (Portable Document Format) is the standard format used to store and preserve the layout of scanned text documents across devices."
+        },
+        {
+          "questionEn": "Which type of keyboard would be most suitable for a graphic designer who requires both portability and customizable function keys?",
+          "questionHi": "एक ऐसे ग्राफिक डिजाइनर के लिए किस प्रकार का कीबोर्ड सबसे उपयुक्त होगा, जिसे सुवाह्यता (portability) और कस्टमाइजेबल फंक्शन कुंजी (customizable function keys), दोनों की आवश्‍यकता हो?",
+          "options": [
+            "A foldable membrane keyboard with basic features",
+            "A standard wired keyboard with numeric keypad",
+            "A compact wireless keyboard with programmable keys",
+            "A full-sized mechanical gaming keyboard with RGB lighting"
+          ],
+          "answer": 2,
+          "explanation": "A compact wireless keyboard with programmable keys satisfies both portability and customizable shortcut/function-key requirements for graphic design work."
+        },
+        {
+          "questionEn": "Which statement most precisely differentiates the operational interaction mechanism of a light pen from that of a mouse in computer input systems?",
+          "questionHi": "कौन-सा कथन कंप्यूटर इनपुट सिस्टम में लाइट पेन और माउस की कार्यप्रणाली के बीच सबसे परिशुद्ध रूप से विभेद करता है?",
+          "options": [
+            "A mouse directly touches the display surface for selection",
+            "A light pen interacts directly with screen light emissions",
+            "A mouse can only be used for typing",
+            "A light pen performs processing operations internally"
+          ],
+          "answer": 1,
+          "explanation": "A light pen detects light emitted directly from the display screen (historically CRT screens) using a light-sensitive cell, unlike a mouse which tracks desk movement."
+        },
+        {
+          "questionEn": "What is the main purpose of distributing software as shareware?",
+          "questionHi": "सॉफ्टवेयर को शेयरवेयर के रूप में वितरित करने का मुख्य उद्देश्य क्या है?",
+          "options": [
+            "To advertise other software products",
+            "To provide software for free forever",
+            "To allow open-source development",
+            "To let users evaluate before buying"
+          ],
+          "answer": 3,
+          "explanation": "Shareware is distributed free initially for a limited trial period or feature set so users can evaluate it before deciding to purchase a license."
+        },
+        {
+          "questionEn": "Why is computer software essential for operating modern digital devices such as smartphones and laptops?",
+          "questionHi": "स्मार्टफोन और लैपटॉप जैसे आधुनिक डिजिटल डिवाइस को संचालित करने के लिए कंप्यूटर सॉफ़्टवेयर क्यों आवश्यक है?",
+          "options": [
+            "It enables devices to perform specific tasks and manage hardware resources",
+            "It provides power to the system for operation",
+            "It connects hardware parts through physical cables",
+            "It allows devices to store files and images"
+          ],
+          "answer": 0,
+          "explanation": "Software provides the programmed instructions that manage hardware resources and enable digital devices to carry out useful tasks."
+        },
+        {
+          "questionEn": "Which of the following best describes a 'site license' in computer software installation?",
+          "questionHi": "कंप्यूटर सॉफ्टवेयर इंस्टॉलेशन में 'साइट लाइसेंस' का सर्वोत्तम वर्णन निम्नलिखित में से कौन-सा है?",
+          "options": [
+            "A license for unlimited use worldwide",
+            "A license for a single device at many locations",
+            "A license for only one user on one computer",
+            "A license that allows multiple installations at a single location"
+          ],
+          "answer": 3,
+          "explanation": "A site license authorizes an organization (such as a school or office) to install and use software on multiple computers at a single physical location/campus."
+        },
+        {
+          "questionEn": "Which is best explanation of the difference between hardware and software in a computer system?",
+          "questionHi": "कंप्यूटर सिस्टम में हार्डवेयर और सॉफ्टवेयर के बीच के अंतर का सर्वोत्तम स्पष्टीकरण कौन-सा है?",
+          "options": [
+            "Both hardware and software are part of the operating system only.",
+            "Hardware includes physical devices, while software refers to programs and instructions.",
+            "Hardware is only used for storage devices, while software controls only input devices.",
+            "Software is always visible to the user, but hardware operates in the background."
+          ],
+          "answer": 1,
+          "explanation": "Hardware consists of the tangible physical components of a computer, while software comprises the intangible programs and instructions executed by the hardware."
+        },
+        {
+          "questionEn": "If a computer's system software is malfunctioning, what is a likely consequence?",
+          "questionHi": "यदि किसी कंप्यूटर का सिस्टम सॉफ़्टवेयर ठीक से कार्य नहीं कर रहा है, तो इसका क्या परिणाम हो सकता है?",
+          "options": [
+            "Both hardware and application programs may not function correctly",
+            "Only the application programs will fail to start",
+            "Only the internet connection will be lost",
+            "Only hardware devices will stop responding"
+          ],
+          "answer": 0,
+          "explanation": "System software (such as the operating system and device drivers) bridges hardware and applications; if it malfunctions, both may fail to operate properly."
+        },
+        {
+          "questionEn": "Which scenario shows the need for software in automation?",
+          "questionHi": "निम्नलिखित में से कौन-सा परिदृश्य, ऑटोमेशन में सॉफ्टवेयर की आवश्यकता को दर्शाता है?",
+          "options": [
+            "Scheduling tasks to run without user input",
+            "Adding new hardware pieces",
+            "Changing power sources",
+            "Performing device repairs"
+          ],
+          "answer": 0,
+          "explanation": "Software enables automation by scheduling and executing tasks automatically without requiring continuous manual user intervention."
+        },
+        {
+          "questionEn": "Which best reflects the critical difference in data processing between hardware and software during high-volume financial transactions?",
+          "questionHi": "कौन-सा विकल्प बड़े-पैमाने पर वित्तीय लेनदे न के दौरान हार्डवेयर और सॉफ्टवेयर के बीच डेटा प्रोसेसिंग में महत्वपूर्ण अंतर को सर्वोत्तम रूप से दर्शाता है?",
+          "options": [
+            "Software stores transaction logs physically while hardware manages encryption",
+            "Software algorithms ensure transaction accuracy while hardware provides processing speed",
+            "Hardware verifies the logic of each transaction before software execution",
+            "Hardware and software both provide equal security for all transaction steps"
+          ],
+          "answer": 1,
+          "explanation": "In high-volume financial processing, software algorithms enforce accuracy and business logic while hardware provides the raw computational speed to execute them."
+        },
+        {
+          "questionEn": "Which statement best distinguishes hardware from software in a computer system?",
+          "questionHi": "कौन-सा कथन कंप्यूटर सिस्टम में हार्डवेयर को सॉफ्टवेयर से सर्वोत्तम रूप से विभेदित करता है?",
+          "options": [
+            "Hardware and software are both physical and perform identical functions.",
+            "Hardware refers to physical components, while software consists of instructions executed by the hardware.",
+            "Hardware manages all programs, while software is only used for storage.",
+            "Hardware is only responsible for networking, while software is only responsible for graphics."
+          ],
+          "answer": 1,
+          "explanation": "Hardware refers to physical components (CPU, RAM, disk), whereas software consists of the coded instructions executed by that hardware."
+        },
+        {
+          "questionEn": "In multitasking, how does the operating system manage multiple tasks?",
+          "questionHi": "मल्टीटास्किं ग (multitasking) में, ऑपरेटिंग सिस्टम एकाधिक टास्क को कैसे मैनेज करता है?",
+          "options": [
+            "By running all tasks in sequence",
+            "By assigning memory only",
+            "By allocating CPU time to each task",
+            "By prioritizing only one task"
+          ],
+          "answer": 2,
+          "explanation": "In multitasking, the operating system rapidly allocates slices of CPU time to each active task so multiple programs appear to run concurrently."
+        },
+        {
+          "questionEn": "Which of the following is a Linux distribution?",
+          "questionHi": "निम्नलिखित में से कौन-सा एक लिनक्स डिस्ट्रिब्यूशन (Linux distribution) है?",
+          "options": [
+            "Ubuntu",
+            "Solaris",
+            "macOS",
+            "Windows 10"
+          ],
+          "answer": 0,
+          "explanation": "Ubuntu is one of the most popular open-source Linux distributions. Solaris is Unix-based, while macOS and Windows 10 are proprietary OSes."
+        },
+        {
+          "questionEn": "How does changing file permissions impact file management within an operating system?",
+          "questionHi": "ऑपरेटिंग सिस्टम के भीतर फाइल परमिशन बदलने (file permissions) से फाइल मैनेजमेंट पर क्या प्रभाव पड़ता है?",
+          "options": [
+            "It controls who can read, modify, or execute the file",
+            "It organizes files into subfolders",
+            "It creates backup copies automatically",
+            "It duplicates files in different locations"
+          ],
+          "answer": 0,
+          "explanation": "File permissions (read, write/modify, execute) control which users or groups are allowed to access, edit, or run a file."
+        },
+        {
+          "questionEn": "When a multitasking operating system allocates CPU time to each application, what technique is most commonly used to switch between active processes?",
+          "questionHi": "जब एक मल्टीटास्किं ग ऑपरेटिंग सिस्टम प्रत्येक एप्लीकेशन के लिए CPU टाइम नियत करता है, तो एक्टिव प्रोसेसों के बीच स्विच करने के लिए सामान्यतः किस तकनीक का उपयोग किया जाता है?",
+          "options": [
+            "Spooling",
+            "Time slicing",
+            "Buffering",
+            "Paging"
+          ],
+          "answer": 1,
+          "explanation": "Time slicing (time-quantum scheduling) assigns each active process a brief CPU time slot before switching to the next process."
+        },
+        {
+          "questionEn": "Which scenario best demonstrates a limitation of the Recycle Bin utility in file recovery?",
+          "questionHi": "निम्नलिखित में से कौन-सा परिदृश्य, फ़ाइल रिकवरी में रिसाइकल बिन की उपयोगिता की सीमा को सर्वोत्तम रूप से निरूपित करता है?",
+          "options": [
+            "A user deletes a file using Shift+Delete and is unable to restore it from the Recycle Bin.",
+            "A user accidentally deletes a file and restores it from the Recycle Bin.",
+            "A user finds a corrupted file in the Recycle Bin and cannot open it.",
+            "A user moves a file to a different drive and cannot find it in the Recycle Bin."
+          ],
+          "answer": 0,
+          "explanation": "Files deleted permanently using Shift+Delete bypass the Recycle Bin entirely and therefore cannot be restored through it."
+        },
+        {
+          "questionEn": "A user wants to customize which system icons appear on the Windows taskbar. Which built-in utility should they access to make these changes?",
+          "questionHi": "एक उपयोगकर्ता, विंडोज टास्कबार (Windows taskbar) पर दिखने वाले सिस्टम आइकन को कस्टमाइज करना चाहता है। इन परिवर्तनों को करने के लिए उसे किस बिल्ट-इन यूटिलिटी को एक्सेस करना चाहिए?",
+          "options": [
+            "Control Panel",
+            "Action Center",
+            "Taskbar Settings",
+            "File Explorer"
+          ],
+          "answer": 2,
+          "explanation": "In Windows, Taskbar Settings lets users directly customize which system icons (clock, volume, network, battery) appear on the taskbar."
+        },
+        {
+          "questionEn": "Which option in MS Word aligns text evenly between the left and right margins of a paragraph?",
+          "questionHi": "एमएस वर्ड में कौन-सा ऑप्शन, पैराग्राफ के बाएं और दाएं मार्जिन्‍स के बीच टे क्स्ट को समान रूप से संरखि े त करता है?",
+          "options": [
+            "Justify Alignment",
+            "Right Alignment",
+            "Left Alignment",
+            "Center Alignment"
+          ],
+          "answer": 0,
+          "explanation": "Justify alignment distributes text evenly between the left and right margins, creating clean straight edges on both sides of a paragraph."
+        },
+        {
+          "questionEn": "If a user wants to diversify word usage in a formal report using MS Word, how can the Thesaurus tool help in this scenario?",
+          "questionHi": "यदि कोई उपयोगकर्ता एमएस वर्ड का उपयोग करके किसी औपचारिक रिपोर्ट (formal report) में शब्दों के उपयोग में विविधता लाना चाहता है, तो थिसॉरस टू ल (Thesaurus tool) इस परिदृश्य में किस प्रकार सहायता कर सकता है?",
+          "options": [
+            "It checks the document for spelling errors",
+            "It rephrases entire sentences",
+            "It suggests synonyms to replace overused words",
+            "It automatically corrects grammar mistakes"
+          ],
+          "answer": 2,
+          "explanation": "MS Word's Thesaurus suggests synonyms (and antonyms) to help diversify vocabulary and replace overused words."
+        },
+        {
+          "questionEn": "What is the main function of the Thesaurus tool in Microsoft Word?",
+          "questionHi": "माइक्रोसॉफ्ट वर्ड में थिसॉरस टू ल (Thesaurus tool) का मुख्य कार्य क्या है?",
+          "options": [
+            "It changes the font style of the text",
+            "It checks for grammatical errors in sentences",
+            "It counts the number of words in the document",
+            "It suggests synonyms for selected words"
+          ],
+          "answer": 3,
+          "explanation": "The primary function of the Thesaurus tool in MS Word is to suggest synonyms for a selected word."
+        },
+        {
+          "questionEn": "Which Page Setup feature in Microsoft Word allows you to adjust the space between the text and the edge of the page?",
+          "questionHi": "माइक्रोसॉफ्ट वर्ड (Microsoft Word) में कौन-सा पेज सेटअप फ़ीचर, टे क्स्ट और पेज के किनारे के बीच के स्‍पेस को एडजस्ट करने की सुविधा दे ता है?",
+          "options": [
+            "Columns",
+            "Margins",
+            "Orientation",
+            "Size"
+          ],
+          "answer": 1,
+          "explanation": "Margins control the blank space separating the main document text from the top, bottom, left, and right edges of the page."
+        },
+        {
+          "questionEn": "A user wants to open a recent document in MS Word but cannot find it listed in the 'Recent Documents' section. What is the most efficient way to open it?",
+          "questionHi": "एक उपयोगकर्ता एमएस वर्ड में रिसेंट डॉक्यूमेंट को ओपन करना चाहता है, लेकिन उसे 'Recent Documents' सेक्शन में वह डॉक्यूमेंट नहीं मिल रहा है। उसे ओपन करने का सबसे कुशल तरीका क्या है?",
+          "options": [
+            "Search for the document title in the search bar",
+            "Create a new document and import content",
+            "Use the Open command and browse to the file location",
+            "Check the clipboard for document content"
+          ],
+          "answer": 2,
+          "explanation": "Using File → Open (Ctrl+O) and browsing directly to the file's folder location is the most reliable and direct way to open a document missing from Recent Documents."
+        },
+        {
+          "questionEn": "When you select an entire column and right-click, which of the following actions can you perform?",
+          "questionHi": "जब आप पूरा कॉलम सेलेक्‍ट करते हैं और राइट-क्लिक करते हैं, तो आप निम्नलिखित में से कौन-सी क्रिया (action) कर सकते हैं?",
+          "options": [
+            "Row height",
+            "Sort ascending",
+            "Hide column",
+            "Insert row"
+          ],
+          "answer": 2,
+          "explanation": "Right-clicking a selected column header in Excel offers column-specific operations such as Hide (column), Insert Column, Delete Column, and Column Width."
+        },
+        {
+          "questionEn": "What is the meaning of a Workbook in Microsoft Excel (2019 or later)?",
+          "questionHi": "माइक्रोसॉफ्ट एक्सेल (2019 या बाद के वर्जन) में वर्क बुक का क्या अर्थ है?",
+          "options": [
+            "A mathematical formula only",
+            "A collection of one or more worksheets",
+            "A chart used for visualization of data",
+            "An area in the active worksheet"
+          ],
+          "answer": 1,
+          "explanation": "In Microsoft Excel, a Workbook is a file (.xlsx) that serves as a collection of one or more individual worksheets (tabs)."
+        },
+        {
+          "questionEn": "A data analyst working in Microsoft Excel has the following dataset [Month: Row2=Jan, Row3=Feb, Row4=Mar, Row5=Apr, Row6=May, Row7=Jun | Region: Row2=East, Row3=West, Row4=East, Row5=West, Row6=East, Row7=West | Sales: Row2=5000, Row3=7000, Row4=6000, Row5=8000, Row6=5500, Row7=7500]. The analyst wants to calculate the average sales for only the “East” region using an Excel formula. Which formula is correct?",
+          "questionHi": "माइक्रोसॉफ्ट एक्सेल में काम कर रहे एक डेटा विश्लेषक के पास उपरोक्त डेटासेट है। विश्लेषक केवल “East” क्षेत्र के लिए औसत बिक्री (average sales) की गणना करना चाहता है। कौन-सा एक्सेल फ़ॉर्मूला सही है?",
+          "options": [
+            "=AVERAGE(C2:C7, B2:B7=\"East\")",
+            "=SUMIF(B2:B7,\"East\",C2:C7)/COUNT(B2:B7)",
+            "=AVERAGEIF(C2:C7,\"East\",B2:B7)",
+            "=AVERAGEIF(B2:B7,\"East\",C2:C7)"
+          ],
+          "answer": 3,
+          "explanation": "From the Excel table (A2:C7), =AVERAGEIF(B2:B7,\"East\",C2:C7) checks Region (B2:B7) for \"East\" and averages the corresponding Sales (C2:C7): (5000 + 6000 + 5500) / 3 = 5500."
+        },
+        {
+          "questionEn": "A financial analyst needs to summarize survey results in Excel to understand the distribution of employee satisfaction levels across multiple departments. Which statistical function would be most appropriate to quickly count the number of responses in each satisfaction category?",
+          "questionHi": "एक वित्तीय विश्लेषक को कई विभागों में कर्मचारियों के संतुष्टि स्तर (employee satisfaction levels) के बंटन को समझने के लिए एक्सेल में सर्वेक्षण परिणामों को सारांशित करना है। प्रत्येक संतुष्टि श्रेणी में उत्तरों की संख्या (number of responses) को शीघ्रता से गिनने के लिए कौन-सा सांख्यिकीय फ़ं क्शन सबसे उपयुक्त होगा?",
+          "options": [
+            "AVERAGEIF",
+            "MAXIFS",
+            "SUMIF",
+            "COUNTIF"
+          ],
+          "answer": 3,
+          "explanation": "COUNTIF counts the number of cells within a range that meet a specified condition, making it ideal for tallying responses per satisfaction category."
+        },
+        {
+          "questionEn": "A teacher wants to calculate total marks of students stored in cells B2 to B6. Which formula should be used in Microsoft Excel (2019 or later)?",
+          "questionHi": "एक शिक्षक सेल B2 से सेल B6 में स्टोर किए गए विद्यार्थियों के कुल अंकों की गणना करना चाहता है। माइक्रोसॉफ्ट एक्सेल (2019 या उसके बाद के वर्जन) में किस फ़ॉर्मूले का उपयोग किया जाना चाहिए?",
+          "options": [
+            "=TOTAL(B2:B6)",
+            "=SUM(B2:B6)",
+            "=COUNT(B2:B6)",
+            "=AVG(B2:B6)"
+          ],
+          "answer": 1,
+          "explanation": "=SUM(B2:B6) is the standard Excel formula to add all numeric values in the cell range B2 through B6."
+        },
+        {
+          "questionEn": "When printing handouts in MS PowerPoint, which setting lets you choose how many slides appear on each printed page?",
+          "questionHi": "एमएस पावरपॉइंट में हैंडआउट प्रिंट करते समय, कौन-सी सेटिंग आपको यह चयन करने दे ती है कि प्रत्येक प्रिंटे ड पेज पर कितनी स्लाइड दिखाई दें?",
+          "options": [
+            "Slides per page",
+            "Print Layout",
+            "Collate",
+            "Color Mode"
+          ],
+          "answer": 0,
+          "explanation": "When printing handouts in MS PowerPoint, the Slides per page setting (1, 2, 3, 4, 6, or 9) specifies how many slides print on each sheet."
+        },
+        {
+          "questionEn": "Which of the following actions best ensures that your changes to a PowerPoint presentation are not lost after editing?",
+          "questionHi": "निम्नलिखित में से कौन-सी क्रिया यह सुनिश्चित करती है कि आपकी पॉवरप्वाइंट प्रेजेंटे शन में किए गए आपके परिवर्तन एडिटिंग के बाद लुप्त न हों?",
+          "options": [
+            "Using the Save command from the File menu",
+            "Closing the file without saving changes",
+            "Selecting Slide Sorter view while working",
+            "Choosing Print Preview before exiting"
+          ],
+          "answer": 0,
+          "explanation": "Using the Save command (Ctrl+S or File → Save) writes your latest edits to disk so changes are not lost when closing PowerPoint."
+        },
+        {
+          "questionEn": "A business analyst wants to highlight trends in sales over four quarters. How do tables enhance the ability to detect such trends compared to plain text?",
+          "questionHi": "एक व्यावसायिक विश्लेषक चार तिमाहियों में बिक्री की प्रवृत्तियों (trends) को स्पष्ट करना चाहता है। प्लेन टे क्स्ट की तुलना में, टे बल ऐसी प्रवृत्तियों का पता लगाने की क्षमता को कैसे बेहतर बनाती हैं?",
+          "options": [
+            "Tables arrange data visually for straightforward comparison",
+            "Tables split data into multiple slides",
+            "Tables make all numbers bold for emphasis",
+            "Tables replace numbers with icons"
+          ],
+          "answer": 0,
+          "explanation": "Tables organize numeric values into aligned rows and columns, making side-by-side comparison and quarterly trend detection far clearer than plain text."
+        },
+        {
+          "questionEn": "Which view should you choose in MS PowerPoint to practice delivering your presentation with all animations and timings as they will appear to your audience?",
+          "questionHi": "प्रेजेंटे शन का अभ्यास करने के लिए एमएस पॉवरप्वाइंट में किस व्यू (view) का चयन करना चाहिए ताकि सभी एनिमेशन और टाइमिंग वैसे ही दिखें जैसे दर्शकों को दिखाई देंगे?",
+          "options": [
+            "Slide Show View",
+            "Normal View",
+            "Reading View",
+            "Slide Sorter View"
+          ],
+          "answer": 0,
+          "explanation": "Slide Show View (F5) runs the presentation full-screen with all animations, transitions, and timings exactly as the audience will see it."
+        },
+        {
+          "questionEn": "Which feature is most useful for removing unwanted outer portions of an image in Microsoft PowerPoint (Version 2019 or later)?",
+          "questionHi": "माइक्रोसॉफ्ट पावरपॉइंट (2019 या उसके बाद के वर्जन) में, किसी इमेज के अवांछित बाहरी हिस्सों को हटाने के लिए कौन-सा फीचर सबसे उपयोगी है?",
+          "options": [
+            "Hyperlink",
+            "Transition",
+            "Crop",
+            "Animation Painter"
+          ],
+          "answer": 2,
+          "explanation": "The Crop tool in MS PowerPoint trims away unwanted outer borders or areas of an inserted image."
+        },
+        {
+          "questionEn": "In search engine systems, algorithms are used to organize and present information retrieved from the web. What is the main purpose of ranking in search engines?",
+          "questionHi": "सर्च इंजन सिस्टम में, वेब से प्राप्त जानकारी को व्यवस्थित और प्रस्तुत करने के लिए एल्गोरिदम (algorithm) का उपयोग किया जाता है। सर्च इंजन में रैंकिंग का मुख्य प्रयोजन क्या है?",
+          "options": [
+            "To permanently remove low-quality web pages from the index",
+            "To arrange search results based on their relevance to the query",
+            "To restrict access to websites flagged as unsafe by users",
+            "To store and manage user login credentials securely"
+          ],
+          "answer": 1,
+          "explanation": "Search engine ranking algorithms order indexed web pages so the most relevant and authoritative results appear highest for a user's query."
+        },
+        {
+          "questionEn": "Which type of software does Google Chrome belong to?",
+          "questionHi": "गूगल क्रोम किस प्रकार के सॉफ्टवेयर से संबंधित है?",
+          "options": [
+            "Spreadsheet software",
+            "Web browser",
+            "Antivirus software",
+            "Operating system"
+          ],
+          "answer": 1,
+          "explanation": "Google Chrome is a web browser used to access, render, and navigate websites on the World Wide Web."
+        },
+        {
+          "questionEn": "Which scenario best demonstrates the use of a recommendation algorithm on a social media platform?",
+          "questionHi": "कौन-सा परिदृश्य सोशल मीडिया प्लेटफॉर्म पर रिकमेंडेशन एल्गोरिथ्म (recommendation algorithm) के उपयोग को सर्वोत्तम रूप से प्रदर्शित करता है?",
+          "options": [
+            "A user is shown completely random posts",
+            "A user only sees the latest posts in order",
+            "A user sees videos similar to ones they watched previously",
+            "A user receives security alerts about login attempts"
+          ],
+          "answer": 2,
+          "explanation": "Recommendation algorithms analyze viewing history and engagement to suggest videos or posts similar to what the user previously watched."
+        },
+        {
+          "questionEn": "Which of the following best describes the main function of a router in a computer network?",
+          "questionHi": "निम्नलिखित में से कौन-सा विकल्प कंप्यूटर नेटवर्क में राउटर के मुख्य कार्य का सर्वोत्तम वर्णन करता है?",
+          "options": [
+            "It amplifies and regenerates weak signals to extend a network's physical range",
+            "It filters and forwards frames to devices within a single local network using MAC addresses",
+            "It provides wireless connectivity by broadcasting a signal for nearby devices to join",
+            "It forwards data packets between different networks using IP addresses"
+          ],
+          "answer": 3,
+          "explanation": "A router operates at Layer 3 (Network layer), inspecting destination IP addresses to forward data packets between different networks."
+        },
+        {
+          "questionEn": "What is the primary purpose of Microsoft Edge software?",
+          "questionHi": "माइक्रोसॉफ्ट एज सॉफ्टवेयर का प्राथमिक उद्देश्य क्या है?",
+          "options": [
+            "To create databases only",
+            "To edit videos professionally",
+            "To format hard disks",
+            "To browse the Internet"
+          ],
+          "answer": 3,
+          "explanation": "Microsoft Edge is a web browser designed for browsing the Internet and displaying web pages."
+        },
+        {
+          "questionEn": "How do search engines provide relevant results to users’ queries efficiently?",
+          "questionHi": "सर्च इंजन, यूज़र की क्वेरीज़ हेतु दक्षतापूर्वक प्रासंगिक परिणाम कैसे प्रदान करते हैं?",
+          "options": [
+            "They use algorithms to match user queries with indexed web content quickly.",
+            "They randomly display web pages regardless of user input.",
+            "They rely only on user feedback to decide what to show.",
+            "They display only paid advertisements as search results."
+          ],
+          "answer": 0,
+          "explanation": "Search engines pre-index web content and run ranking algorithms to quickly match user queries with the most relevant indexed pages."
+        },
+        {
+          "questionEn": "A university must support both real-time video conferencing and large file transfers. Which combination of ISP factors best meets these needs?",
+          "questionHi": "किसी विश्वविद्यालय के पास रीयल-टाइम वीडियो कॉन्फ्रें सिंग और बड़ी फाइल ट्रांसफ़र करने, दोनों की सुविधा दोनों होनी चाहिए। ISP कारकों का कौन-सा संयोजन इन आवश्यकताओं को सर्वोत्तम रूप से पूरा करता है?",
+          "options": [
+            "Strong reliability and low cost",
+            "High bandwidth and strong reliability",
+            "Low cost and 24/7 customer support",
+            "High bandwidth and extensive customer support"
+          ],
+          "answer": 1,
+          "explanation": "Real-time video conferencing and large file transfers require high bandwidth (speed/throughput) combined with strong reliability (minimal downtime/packet loss)."
+        },
+        {
+          "questionEn": "Which type of modem technology is most appropriate for providing high-speed broadband access in urban environments?",
+          "questionHi": "शहरी परिवेशों में उच्च-गति ब्रॉडबैंड एक्सेस प्रदान करने के लिए कौन-सी मॉडेम टे क्नोलॉजी सर्वाधिक उपयुक्त है?",
+          "options": [
+            "DSL modem",
+            "Dial-up modem",
+            "Cable modem",
+            "Satellite modem"
+          ],
+          "answer": 2,
+          "explanation": "Cable modems use existing coaxial broadband infrastructure in urban areas to deliver high-speed broadband Internet access."
+        },
+        {
+          "questionEn": "Which of the following best describes a digital footprint?",
+          "questionHi": "निम्नलिखित में से कौन-सा, डिजिटल फ़ु टप्रिंट (digital footprint) का सर्वोत्तम वर्णन करता है?",
+          "options": [
+            "A list of login credentials for different websites",
+            "Files stored on a computer from downloaded content",
+            "A printed copy of your internet browsing history",
+            "The record of online activities left by a user on the internet"
+          ],
+          "answer": 3,
+          "explanation": "A digital footprint is the trail of online data and activities left behind by a user across websites, social media, and internet services."
+        },
+        {
+          "questionEn": "Which practice is most effective for maintaining strong password security?",
+          "questionHi": "पासवर्ड की प्रबल सुरक्षा बनाए रखने के लिए कौन-सा अभ्यास सबसे प्रभावी है?",
+          "options": [
+            "Choosing passwords based on personal information",
+            "Using a unique password for each account",
+            "Using the same password for all accounts",
+            "Writing passwords on paper"
+          ],
+          "answer": 1,
+          "explanation": "Using a unique password for every account prevents credential-stuffing attacks where one data breach compromises multiple accounts."
+        },
+        {
+          "questionEn": "Which statement about antivirus software is TRUE?",
+          "questionHi": "एंटीवायरस सॉफ्टवेयर के संबंध में निम्न में से कौन-सा कथन सत्य है?",
+          "options": [
+            "Antivirus software helps detect and remove malware",
+            "Antivirus cannot scan the local computer without Internet connection",
+            "Antivirus guarantees complete protection from all cyber attacks",
+            "Antivirus can permanently prevent hacking in every situation"
+          ],
+          "answer": 0,
+          "explanation": "Antivirus software scans files and memory to detect, quarantine, and remove malware such as viruses, trojans, and spyware."
+        },
+        {
+          "questionEn": "A company wants to secure its online transactions using digital payment methods. Which practice best protects customer data when integrating UPI, net banking, and e-wallet systems?",
+          "questionHi": "एक कंपनी डिजिटल भुगतान विधियों का उपयोग करके अपने ऑनलाइन लेनदे न को सुरक्षित रखना चाहती है। UPI, नेट बैंकिंग और ई-वॉलेट सिस्टम को एकीकृत करते समय कौन-सा अभ्यास ग्राहक डेटा को सर्वोत्तम रूप से सुरक्षित करता है?",
+          "options": [
+            "Encrypting all customer data without additional authentication",
+            "Using a single password for all payment systems",
+            "Implementing multi-factor authentication for each payment method",
+            "Disabling transaction alerts to avoid information leaks"
+          ],
+          "answer": 2,
+          "explanation": "Multi-factor authentication (MFA/OTP/biometrics) adds a vital second verification step across UPI, net banking, and e-wallet transactions to protect customer accounts."
+        },
+        {
+          "questionEn": "Which of the following best describes a robust password creation policy?",
+          "questionHi": "निम्नलिखित में से कौन-सा विकल्प एक मज़बूत पासवर्ड (robust password creation) बनाने की नीति का सर्वोत्तम वर्णन करता है?",
+          "options": [
+            "Relies solely on user awareness training programs",
+            "Allows users to use simple phrases if they are long",
+            "Requires minimum length, complexity, and prohibits reuse of previous passwords",
+            "Requires users to change passwords every 10 days only"
+          ],
+          "answer": 2,
+          "explanation": "A robust password policy enforces minimum length, character complexity, and blocks reuse of previous passwords."
+        },
+        {
+          "questionEn": "Which digits are used in the decimal number system?",
+          "questionHi": "डेसिमल संख्या प्रणाली में किन अंकों का उपयोग किया जाता है?",
+          "options": [
+            "0 to 7",
+            "0 to 10",
+            "0 to 9",
+            "0 to 15"
+          ],
+          "answer": 2,
+          "explanation": "The decimal (base-10) number system uses the ten digits 0 through 9."
+        },
+        {
+          "questionEn": "Which combination of basic logic gates can be used to construct a NAND gate?",
+          "questionHi": "बेसिक लॉजिक गेट के किस संयोजन का उपयोग NAND गेट बनाने के लिए किया जा सकता है?",
+          "options": [
+            "Two OR gates in sequence",
+            "An AND gate followed by a NOT gate",
+            "An OR gate followed by a NOT gate",
+            "Two AND gates in sequence"
+          ],
+          "answer": 1,
+          "explanation": "A NAND (NOT-AND) gate outputs the inverse of an AND operation—constructed using an AND gate followed directly by a NOT gate."
+        },
+        {
+          "questionEn": "Which of the following best describes a key difference between a file system and a DBMS?",
+          "questionHi": "निम्नलिखित में से कौन-सा विकल्प फ़ाइल सिस्टम और DBMS के बीच एक मुख्य अंतर का सर्वोत्‍तम वर्णन करता है?",
+          "options": [
+            "A file system and DBMS cannot be used by multiple users.",
+            "A file system and DBMS are only used for storing images.",
+            "A file system stores data as files, while a DBMS manages data with structured tables.",
+            "Both file system and DBMS use tables to store data."
+          ],
+          "answer": 2,
+          "explanation": "A file system stores unstructured data as individual files, whereas a DBMS organizes and manages data in structured tables with schema, constraints, and query support."
+        },
+        {
+          "questionEn": "Which logical operator in SQL is most suitable for selecting records where either one of multiple conditions may be true?",
+          "questionHi": "SQL में कौन-सा तर्क संगत संकारक (logical operator) उन रिकॉर्ड के चयन के लिए सबसे उपयुक्त है जहां कई शर्तों में से कोई एक शर्त सत्‍य हो सकती है?",
+          "options": [
+            "AND",
+            "OR",
+            "BETWEEN",
+            "NOT"
+          ],
+          "answer": 1,
+          "explanation": "In SQL, the OR logical operator returns rows where at least one of the specified conditions evaluates to TRUE."
+        },
+        {
+          "questionEn": "How does a DBMS maintain data consistency when multiple users access the same data?",
+          "questionHi": "जब कई यूजर समान डेटा को एक्सेस करते हैं, तो DBMS डेटा कंसिस्टेंसी (data consistency) को किस प्रकार बनाए रखता है?",
+          "options": [
+            "It processes changes only in batches",
+            "It relies on user coordination to avoid errors",
+            "It allows random updates by each user",
+            "It uses transaction management and concurrency control"
+          ],
+          "answer": 3,
+          "explanation": "A DBMS preserves consistency under multi-user access through transaction management (ACID properties) and concurrency control mechanisms such as locking."
+        },
+        {
+          "questionEn": "Which of the following statements is FALSE about MySQL?",
+          "questionHi": "MySQL के बारे में निम्नलिखित में से कौन-सा कथन असत्‍य है?",
+          "options": [
+            "MySQL cannot support multiple users",
+            "MySQL can store and retrieve data efficiently",
+            "MySQL supports SQL queries",
+            "MySQL is a Relational Database Management System"
+          ],
+          "answer": 0,
+          "explanation": "MySQL IS a multi-user Relational Database Management System (RDBMS) that supports concurrent client connections; stating it cannot support multiple users is FALSE."
+        },
+        {
+          "questionEn": "A company plans to upgrade its database hardware without affecting its existing applications or logical data structures. Which feature of DBMS allows such changes to occur seamlessly?",
+          "questionHi": "एक कंपनी अपने वर्तमान एप्लिकेशन या लॉजिकल डेटा स्ट्रक्चर को प्रभावित किए बिना अपने डेटाबेस हार्डवेयर को अपग्रेड करने की योजना बना रही है। DBMS का कौन-सा फीचर, सुचारु रूप से ऐसे परिवर्तन करने की सुविधा दे ता है?",
+          "options": [
+            "Logical data independence",
+            "Data integrity",
+            "Physical data independence",
+            "Data abstraction"
+          ],
+          "answer": 2,
+          "explanation": "Physical data independence allows hardware upgrades or changes to physical storage organization without requiring changes to the logical schema or applications."
+        },
+        {
+          "questionEn": "Which feature of a Database Management System (DBMS) most directly helps in maintaining data consistency across multiple users?",
+          "questionHi": "डेटाबेस मैनेजमेंट सिस्टम (DBMS) का कौन-सा फीचर एकाधिक उपयोगकर्ताओं के बीच डेटा कंसिस्टेंसी (data consistency) बनाए रखने में सर्वाधिक सहायक है?",
+          "options": [
+            "Distributed data storage",
+            "Concurrency Control",
+            "Automated backup",
+            "Manual file handling"
+          ],
+          "answer": 1,
+          "explanation": "Concurrency control coordinates simultaneous read/write transactions by multiple users so data remains consistent and free from update conflicts."
+        },
+        {
+          "questionEn": "Which control structure is commonly used to make decisions in web programming?",
+          "questionHi": "वेब प्रोग्रामिंग में निर्णय लेने के लिए सामान्यतः किस कंट्रोल स्ट्रक्चर का उपयोग किया जाता है?",
+          "options": [
+            "while loop",
+            "if statement",
+            "for loop",
+            "function declaration"
+          ],
+          "answer": 1,
+          "explanation": "The if statement (conditional control structure) evaluates a boolean condition to make branching decisions in web programming."
+        },
+        {
+          "questionEn": "What will be the output of the following PHP code? <?php for($i = 1; $i <= 5; $i++) { if($i == 3) { continue; } echo $i . \" \"; } ?>",
+          "questionHi": "निम्नलिखित PHP कोड का आउटपुट क्या होगा? <?php for($i = 1; $i <= 5; $i++) { if($i == 3) { continue; } echo $i . \" \"; } ?>",
+          "options": [
+            "12345",
+            "1245",
+            "345",
+            "12"
+          ],
+          "answer": 1,
+          "explanation": "The loop prints $i from 1 to 5 with spaces, skipping $i == 3 due to continue → output is '1 2 4 5 ' (option B: 1245)."
+        },
+        {
+          "questionEn": "Which operator is used for string concatenation in PHP?",
+          "questionHi": "PHP में स्ट्रिंग संशृंखलन (string concatenation) के लिए किस ऑपरेटर का उपयोग किया जाता है?",
+          "options": [
+            ".",
+            "+",
+            "&",
+            "::"
+          ],
+          "answer": 0,
+          "explanation": "In PHP, the dot operator (.) is used to concatenate (join) two strings together."
+        },
+        {
+          "questionEn": "A web designer wants to structure a document so that the main title is the most prominent, while subsection titles decrease in importance and size. Which approach would best ensure proper hierarchy and accessibility using HTML heading tags?",
+          "questionHi": "एक वेब डिज़ाइनर किसी डॉक्यूमेंट को इस तरह से व्यवस्थित करना चाहता है कि मुख्य शीर्षक सर्वाधिक प्रमुख हो, जबकि सब-सेक्शन के शीर्षक महत्व और आकार में घटते क्रम में हों। HTML हेडिंग टै ग का उपयोग करते हुए उचित पदानुक्रम और एक्सेसिबिलिटी सुनिश्चित करने के लिए कौन-सा उपागम सर्वोत्तम होगा?",
+          "options": [
+            "<h6>Main Title</h6> <h5>Section Title</h5> <h4>Subsection Title</h4>",
+            "<head>Main Title</head> <heading>Section Title</heading> <title>Subsection Title</title>",
+            "<h1>Main Title</h1> <h2>Section Title</h2> <h3>Subsection Title</h3>",
+            "<p1>Main Title</p1> <p2>Section Title</p2> <p3>Subsection Title</p3>"
+          ],
+          "answer": 2,
+          "explanation": "HTML headings should follow semantic hierarchy from largest/most important <h1> down to <h2> and <h3> for proper structure and accessibility."
+        },
+        {
+          "questionEn": "In a web-based menu system, a switch statement is used to route users to different pages. What is a potential risk if break statements are omitted between cases?",
+          "questionHi": "वेब-आधारित मेनू सिस्टम में, यूजरों को विभिन्न पेजों पर रूट करने के लिए 'स्विच स्टेटमेंट' का उपयोग किया जाता है। यदि 'केस' के बीच 'ब्रेक स्टेटमेंट' को छोड़ दिया जाए, तो संभावित जोखिम क्या होगा?",
+          "options": [
+            "The switch statement terminates immediately after the first case",
+            "All subsequent case blocks will execute until a break or end of switch is reached",
+            "The default case will always execute if no break is present",
+            "No case will match, so nothing is executed"
+          ],
+          "answer": 1,
+          "explanation": "Omitting break in a switch statement causes fall-through behavior: execution continues through all subsequent case blocks until a break or the closing brace is reached."
+        },
+        {
+          "questionEn": "Which of the following statements about loops in PHP is FALSE?",
+          "questionHi": "PHP में लूप के संबंध में निम्नलिखित में से कौन-सा कथन असत्य है?",
+          "options": [
+            "do-while loop executes at least once",
+            "for loop cannot contain break statement",
+            "for loop can contain initialization, condition, and update",
+            "while loop checks condition before execution"
+          ],
+          "answer": 1,
+          "explanation": "A for loop CAN contain a break statement to exit the loop early; claiming it cannot is FALSE."
+        }
+      ]
+    },
+    {
+      "name": "Part 1: Quantitative Aptitude & DI",
+      "questions": [
+        {
+          "questionEn": "A shopkeeper sells 4 kg of apples at ₹30 per kg and another 4 kg at ₹50 per kg. Find the weighted average price per kg (in ₹) of the apples sold.",
+          "questionHi": "एक दुकानदार ₹30 प्रति kg की दर से 4 kg सेब और ₹50 प्रति kg की दर से अन्य 4 kg सेब बेचता है। बेचे गए सेबों का भारित औसत मूल्य (₹ में) ज्ञात कीजिए।",
+          "options": [
+            "20",
+            "50",
+            "30",
+            "40"
+          ],
+          "answer": 3,
+          "explanation": "Weighted average = (4 × 30 + 4 × 50) / (4 + 4) = (120 + 200) / 8 = 320 / 8 = ₹40 per kg."
+        },
+        {
+          "questionEn": "Mohan invested ₹1320 at 3% per annum simple interest in a bank. What amount (in ₹) will he get after 3 years?",
+          "questionHi": "मोहन ने एक बैंक में 3% वार्षिक साधारण ब्याज की दर पर ₹1320 का निवेश किया। 3 वर्ष बाद उसे कितनी राशि (₹ में) प्राप्त होगी?",
+          "options": [
+            "1438.80",
+            "1448.80",
+            "1458.80",
+            "1468.80"
+          ],
+          "answer": 0,
+          "explanation": "SI = (P × R × T) / 100 = (1320 × 3 × 3) / 100 = 11880 / 100 = ₹118.80. Total amount = 1320 + 118.80 = ₹1,438.80."
+        },
+        {
+          "questionEn": "The difference between the compound interest and the simple interest on a sum for 2 years at 10% per annum is ₹40. Find the sum (in ₹).",
+          "questionHi": "यदि किसी धनराशि पर 10% वार्षिक दर से 2 वर्ष का चक्रवृद्धि ब्याज और साधारण ब्याज में अंतर ₹40 है, तो वह धनराशि (₹ में) ज्ञात कीजिए।",
+          "options": [
+            "6000",
+            "2000",
+            "4000",
+            "5000"
+          ],
+          "answer": 2,
+          "explanation": "For 2 years, CI − SI = P × (R/100)² ⇒ 40 = P × (10/100)² = P × 0.01 ⇒ P = 40 / 0.01 = ₹4,000."
+        },
+        {
+          "questionEn": "The following bar graphs show the number of laptops sold by five companies in two different years, 2024 and 2025 [2024: A=120, B=140, C=100, D=160, E=180 | 2025: A=150, B=180, C=130, D=200, E=210]. How many more laptops did Company D sell in 2025 compared to Company C in 2024?",
+          "questionHi": "निम्नलिखित बार ग्राफ़ पांच कंपनियों द्वारा दो भिन्न वर्षों 2024 और 2025 में बेचे गए लैपटॉप की संख्या को दर्शाते हैं [2024: A=120, B=140, C=100, D=160, E=180 | 2025: A=150, B=180, C=130, D=200, E=210]। वर्ष 2025 में कंपनी D ने वर्ष 2024 में कंपनी C की तुलना में कितने अधिक लैपटॉप बेचे?",
+          "options": [
+            "80",
+            "90",
+            "100",
+            "110"
+          ],
+          "answer": 2,
+          "explanation": "From the bar graphs: Company D sold 200 laptops in 2025; Company C sold 100 laptops in 2024. Difference = 200 − 100 = 100."
+        },
+        {
+          "questionEn": "Simplify: √[(14.6)² − (5.6)²] ÷ [(0.16)² + 0.16 × 20.04]",
+          "questionHi": "सरल कीजिए: √[(14.6)² − (5.6)²] ÷ [(0.16)² + 0.16 × 20.04]",
+          "options": [
+            "0.16",
+            "7.5",
+            "30",
+            "20.2"
+          ],
+          "answer": 1,
+          "explanation": "Numerator: (14.6)² − (5.6)² = (14.6 − 5.6)(14.6 + 5.6) = 9 × 20.2 = 181.8. Denominator: (0.16)² + 0.16 × 20.04 = 0.16 × (0.16 + 20.04) = 0.16 × 20.2 = 3.232. Ratio = 181.8 / 3.232 = 9 / 0.16 = 56.25. √56.25 = 7.5."
+        },
+        {
+          "questionEn": "Simplify: [(55 ÷ 11) × {(80 ÷ 5) + (28 ÷ 8) × (10 − 2)}]",
+          "questionHi": "निम्न को सरल कीजिए: [(55 ÷ 11) × {(80 ÷ 5) + (28 ÷ 8) × (10 − 2)}]",
+          "options": [
+            "200",
+            "210",
+            "220",
+            "230"
+          ],
+          "answer": 2,
+          "explanation": "BODMAS: (55 ÷ 11) = 5; (80 ÷ 5) = 16; (28 ÷ 8) = 3.5; (10 − 2) = 8. Inside braces: 16 + 3.5 × 8 = 16 + 28 = 44. Final: 5 × 44 = 220."
+        },
+        {
+          "questionEn": "Sam's monthly income is ₹2000. He spends 25% of his monthly income on rent. What is his rent payment (in ₹)?",
+          "questionHi": "सैम की मासिक आय ₹2000 है। यदि वह किराए पर अपनी मासिक आय का 25% खर्च करता है, तो उसका किराया भुगतान (₹ में) कितना है?",
+          "options": [
+            "400",
+            "500",
+            "450",
+            "550"
+          ],
+          "answer": 1,
+          "explanation": "Rent = 25% of ₹2,000 = (25 / 100) × 2000 = ₹500."
+        },
+        {
+          "questionEn": "If a man were to sell his cycle for ₹1,494, he would lose 17%. At what price should he sell it to gain 17%?",
+          "questionHi": "यदि कोई व्यक्ति अपनी साइकिल ₹1,494 में बेचे, तो उसे 17% की हानि हहोगी। 17% का लाभ अर्जित करने के लिए उसे इसे किस कीमत पर बेचना चाहिए?",
+          "options": [
+            "₹1,706",
+            "₹1,806",
+            "₹2,106",
+            "₹2,906"
+          ],
+          "answer": 2,
+          "explanation": "CP = 1494 / 0.83 = ₹1,800. To gain 17%, SP = 1800 × 1.17 = ₹2,106."
+        },
+        {
+          "questionEn": "A retailer offers two successive discounts of 12% and K% on an item with a marked price of ₹2,500. If the final price of the item after two successive discounts is ₹2,068, find the value of K.",
+          "questionHi": "एक खुदरा विक्रे ता ₹2,500 अंकित मूल्य वाली वस्तु पर 12% और K% की दो क्रमिक छू ट प्रदान करता है। यदि दो क्रमिक छू ट के बाद वस्तु का अंतिम मूल्य ₹2,068 है, तो K का मान ज्ञात कीजिए।",
+          "options": [
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "answer": 1,
+          "explanation": "After 12% discount: 2500 × 0.88 = ₹2,200. Second discount = 2200 − 2068 = ₹132. K = (132 / 2200) × 100 = 6%."
+        },
+        {
+          "questionEn": "Amar started a business investing ₹45,000. After 3 months, Sayed joined him with a capital of ₹60,000. After another 6 months, Sheron joined them with a capital of ₹90,000. At the end of the year, they made a profit of ₹33,000. Find the share of Sheron.",
+          "questionHi": "अमर ने ₹45,000 का निवेश करके एक व्यवसाय शुरू किया। 3 महीने बाद, सैयद ₹60,000 की पूंजी के साथ उसी व्यवसाय से जुड़ जाता है। 6 महीने बाद, शेरॉन ₹90,000 की पूंजी के साथ उस व्यवसाय से जुड़ जाता है। वर्ष के अंत में, उन्हें ₹33,000 का लाभ प्राप्त होता है। लाभ में शेरॉन का हिस्सा ज्ञात कीजिए।",
+          "options": [
+            "₹11,000",
+            "₹12,000",
+            "₹14,000",
+            "₹6,600"
+          ],
+          "answer": 3,
+          "explanation": "Profit ratio = Amar (45k × 12) : Sayed (60k × 9) : Sheron (90k × 3) = 540 : 540 : 270 = 2 : 2 : 1. Sheron's share = (1/5) × ₹33,000 = ₹6,600."
+        },
+        {
+          "questionEn": "A can do a piece of work in 18 days. B can do this work in 42 days. A started the work alone. After how many days should B join him, so that the work is finished in 15 days?",
+          "questionHi": "A किसी कार्य को 18 दिनों में पूरा कर सकता है। B उसी कार्य को 42 दिनों में पूरा कर सकता है। A ने अकेले कार्य शुरू किया। B को कितने दिनों बाद A के साथ कार्य में शामिल होना चाहिए ताकि कार्य 15 दिनों में पूरा हो जाए?",
+          "options": [
+            "8",
+            "7",
+            "9",
+            "6"
+          ],
+          "answer": 0,
+          "explanation": "A works all 15 days, completing 15/18 = 5/6 of the work. Remaining 1/6 is done by B in (1/6) × 42 = 7 days. So B joins after 15 − 7 = 8 days."
+        },
+        {
+          "questionEn": "Train A leaves station X at 6:00 a.m. and travels towards station Y at 60 km/h. Another train B leaves station Y at 7:00 a.m. towards station X at 90 km/h. The distance between X and Y is 540 km. At what time do the two trains meet?",
+          "questionHi": "ट्रेन A, 6:00 a.m. पर स्टेशन X से निकलती है और 60 km/h की चाल से स्टेशन Y की ओर जाती है। एक अन्य ट्रेन B, 7:00 a.m. पर स्टेशन Y से निकलती है और 90 km/h की चाल से स्टेशन X की ओर जाती है। X और Y के बीच की दूरी 540 km है। दोनों ट्रेनें किस समय मिलेंगी?",
+          "options": [
+            "10:00 a.m.",
+            "10:06 a.m.",
+            "10:12 a.m.",
+            "10:30 a.m."
+          ],
+          "answer": 2,
+          "explanation": "At 7:00 a.m., A has travelled 60 km, leaving 540 − 60 = 480 km. Relative speed = 60 + 90 = 150 km/h. Time = 480 / 150 = 3.2 hrs = 3 hr 12 min. Meeting time = 7:00 + 3:12 = 10:12 a.m."
+        },
+        {
+          "questionEn": "Raman has ₹580 in the form of denominations of ₹20, ₹10 and ₹5. If the number of ₹10 coins is 3 more than twice the number of ₹20 coins and ₹5 coins is three times the number of ₹20 coins. Find the total number of coins Raman has.",
+          "questionHi": "रमन के पास ₹20, ₹10 और ₹5 मूल्यवर्ग के सिक्‍के हैं जिनका कुल मूल्‍य ₹580 हैं। यदि ₹10 के सिक्कों की संख्या ₹20 के सिक्कों के दोगुने से 3 अधिक है और ₹5 के सिक्कों की संख्या ₹20 के सिक्कों की संख्या की तीन गुनी है, तो रमन के पास सिक्कों की कुल संख्या ज्ञात कीजिए।",
+          "options": [
+            "44",
+            "55",
+            "63",
+            "78"
+          ],
+          "answer": 2,
+          "explanation": "Let ₹20 coins = x; ₹10 coins = 2x + 3; ₹5 coins = 3x. Value: 20x + 10(2x + 3) + 5(3x) = 580 ⇒ 55x + 30 = 580 ⇒ x = 10. Coins = 10 + 23 + 30 = 63."
+        },
+        {
+          "questionEn": "The perimeter of a rectangle is 50 cm and one of the sides is 12 cm, find the area of the rectangle.",
+          "questionHi": "एक आयत का परिमाप 50 cm है और एक भुजा 12 cm है, आयत का क्षेत्रफल ज्ञात कीजिए।",
+          "options": [
+            "156 cm²",
+            "148 cm²",
+            "164 cm²",
+            "154 cm²"
+          ],
+          "answer": 0,
+          "explanation": "Perimeter 2(l + b) = 50 ⇒ l + b = 25 cm. With l = 12 cm, b = 13 cm. Area = 12 × 13 = 156 cm²."
+        },
+        {
+          "questionEn": "A conical shape has a height of 24 cm and the radius of the base is 7 cm. If the cost to cover this conical shape is ₹29/cm², find the total cost to cover the curved surface area of this conical shape. [Use π = 22/7]",
+          "questionHi": "एक शंक्वाकार आकृति की ऊंचाई 24 cm है और आधार की त्रिज्या 7 cm है। यदि इसे कवर करने की लागत ₹29/cm² है, तो वक्र पृष्ठीय क्षेत्रफल को कवर करने की कुल लागत ज्ञात कीजिए। [π = 22/7 लीजिए]",
+          "options": [
+            "₹15,950",
+            "₹15,350",
+            "₹15,430",
+            "₹15,050"
+          ],
+          "answer": 0,
+          "explanation": "Slant height l = √(r² + h²) = √(7² + 24²) = √625 = 25 cm. Curved Surface Area = πrl = (22/7) × 7 × 25 = 550 cm². Cost = 550 × ₹29 = ₹15,950."
+        }
+      ]
+    },
+    {
+      "name": "Part 2: General Awareness (India GK, HP GK, CA & Science)",
+      "questions": [
+        {
+          "questionEn": "Which of the following correctly describes the constitutional requirement for parliamentary approval of a National Emergency under Article 352?",
+          "questionHi": "निम्नलिखित में से कौन-सा विकल्प, अनुच्छे द 352 के तहत राष्ट्रीय आपातकाल के संसदीय अनुमोदन के लिए संवैधानिक आवश्यकता का सही वर्णन करता है?",
+          "options": [
+            "Approval by both Houses within two months",
+            "Approval by both Houses within one month",
+            "Approval by Rajya Sabha within one month",
+            "Approval by Lok Sabha within six months"
+          ],
+          "answer": 1,
+          "explanation": "Under Article 352 of the Constitution (after the 44th Amendment, 1978), a Proclamation of National Emergency must be approved by both Houses of Parliament within one month from the date of its issue."
+        },
+        {
+          "questionEn": "Which of the following is a quantitative tool of monetary policy?",
+          "questionHi": "निम्नलिखित में से कौन-सा मौद्रिक नीति का एक मात्रात्मक उपकरण है?",
+          "options": [
+            "Moral suasion",
+            "Credit rationing",
+            "Bank rate",
+            "Margin requirement"
+          ],
+          "answer": 2,
+          "explanation": "Bank Rate is a quantitative (general) monetary policy tool used by the RBI to control overall credit supply. Moral suasion, credit rationing, and margin requirements are qualitative/selective tools."
+        },
+        {
+          "questionEn": "The Andaman and Nicobar groups are separated by the ________.",
+          "questionHi": "अंडमान और निकोबार द्वीप समूह ________ द्वारा पृथक होते हैं।",
+          "options": [
+            "Nine Degree Channel",
+            "Ten Degree Channel",
+            "Duncan Passage",
+            "Palk Strait"
+          ],
+          "answer": 1,
+          "explanation": "The Ten Degree Channel (along 10° N latitude) separates the Andaman Islands from the Nicobar Islands."
+        },
+        {
+          "questionEn": "Which of the following officials in the Mughal administration was responsible for revenue and financial administration?",
+          "questionHi": "मुगल प्रशासन में राजस्व और वित्तीय प्रशासन के लिए निम्नलिखित में से कौन-सा अधिकारी उत्तरदायी था?",
+          "options": [
+            "Subahdar",
+            "Diwan",
+            "Mir Bakshi",
+            "Qazi"
+          ],
+          "answer": 1,
+          "explanation": "In Mughal administration, the Diwan (Diwan-i-Ala) was the chief officer responsible for revenue assessment, collection, and financial administration."
+        },
+        {
+          "questionEn": "Hatu Peak, a famous tourist attraction, is located in which district of Himachal Pradesh?",
+          "questionHi": "हाटू शिखर (Hatu Peak), जो एक प्रसिद्ध पर्यटक स्थल है, हिमाचल प्रदे श के किस जिले में स्थित है?",
+          "options": [
+            "Kullu",
+            "Shimla",
+            "Kangra",
+            "Mandi"
+          ],
+          "answer": 1,
+          "explanation": "Hatu Peak (elevation ~3,400 m), near Narkanda, is a famous tourist attraction in Shimla district, Himachal Pradesh."
+        },
+        {
+          "questionEn": "Under which Act did Himachal Pradesh attain full statehood and become the 18th state of the Indian Union?",
+          "questionHi": "किस अधिनियम के अधीन हिमाचल प्रदे श को पूर्ण राज्य का दर्जा प्राप्त हुआ और वह भारतीय संघ का 18वां राज्य बना?",
+          "options": [
+            "Himachal Pradesh Statehood Act, 1971",
+            "State of Himachal Pradesh Act, 1970",
+            "Himachal Pradesh Reorganisation Act, 1970",
+            "States Reorganisation Act, 1971"
+          ],
+          "answer": 1,
+          "explanation": "Himachal Pradesh attained full statehood as the 18th state of the Indian Union on 25 January 1971 under the State of Himachal Pradesh Act, 1970."
+        },
+        {
+          "questionEn": "Which of the following is NOT an administrative division of Himachal Pradesh?",
+          "questionHi": "निम्नलिखित में से कौन-सा विकल्प हिमाचल प्रदे श का एक प्रशासनिक प्रभाग (administrative division) नहीं है?",
+          "options": [
+            "Kangra",
+            "Mandi",
+            "Shimla",
+            "Kullu"
+          ],
+          "answer": 3,
+          "explanation": "Himachal Pradesh has three administrative divisions: Kangra, Mandi, and Shimla. Kullu is a district within the Mandi division, not a separate division."
+        },
+        {
+          "questionEn": "In Himachal Pradesh, 3,316 farmers were trained from 2014-15 to 2021-22 under which scheme for the development of fruits, vegetables, mushrooms, spices, and flowers?",
+          "questionHi": "हिमाचल प्रदे श में, वर्ष 2014-15 से 2021-22 के बीच फलों, सब्जियों, मशरूम, मसालों और फूलों के विकास के लिए किस स्कीम के अंतर्गत 3,316 किसानों को प्रशिक्षण दिया गया था?",
+          "options": [
+            "Kisan Credit Card (KCC)",
+            "Pradhan Mantri Gram Sadak Yojana (PMGSY)",
+            "Mission for Integrated Development of Horticulture (MIDH)",
+            "Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA)"
+          ],
+          "answer": 2,
+          "explanation": "Under the Mission for Integrated Development of Horticulture (MIDH), 3,316 farmers in Himachal Pradesh were trained between 2014–15 and 2021–22 for horticulture development."
+        },
+        {
+          "questionEn": "Which among the following civilian awards was conferred on Malayalam cinema actor Mammootty in 2026?",
+          "questionHi": "2026 में मलयालम फिल्म अभिनेता मामूट्टी को निम्नलिखित में से कौन-सा नागरिक पुरस्कार प्रदान किया गया?",
+          "options": [
+            "Padma Bhushan",
+            "Bharat Ratna",
+            "Padma Shri",
+            "Padma Vibhushan"
+          ],
+          "answer": 0,
+          "explanation": "Veteran Malayalam cinema actor Mammootty was conferred the Padma Bhushan (India's third-highest civilian award) at the 2026 Padma Awards Investiture Ceremony (PIB, June 2026)."
+        },
+        {
+          "questionEn": "Which of the following Government of India schemes, extended until March 2030 in 2026, is specifically designed to integrate street vendors into the formal economy through collateral-free working-capital loans and incentives for digital transactions?",
+          "questionHi": "भारत सरकार की निम्नलिखित में से कौन-सी योजना, जिसे वर्ष 2026 में मार्च 2030 तक विस्तारित किया गया है, विशेष रूप से रेहड़ी-पटरी वालों (street vendors) को संपार्श्विक-मुक्त कार्यशील-पूंजीगत ऋण और डिजिटल लेन-दे न के लिए प्रोत्साहनों के माध्यम से औपचारिक अर्थव्यवस्था में एकीकृत करने के लिए अभिकल्पित की गई है?",
+          "options": [
+            "PM SVANidhi",
+            "PM Vishwakarma",
+            "PM JANMAN",
+            "PM Surya Ghar: Muft Bijli Yojana"
+          ],
+          "answer": 0,
+          "explanation": "PM SVANidhi (PM Street Vendor's AtmaNirbhar Nidhi), restructured and extended until 31 March 2030, provides collateral-free working-capital loans (₹15k, ₹25k, ₹50k tranches) and digital transaction incentives to street vendors."
+        },
+        {
+          "questionEn": "In January 2026, NITI Aayog released sectoral reports outlining pathways for the green transition of the cement, aluminium, and MSME sectors. The recommendations in these reports are primarily aimed at:",
+          "questionHi": "जनवरी 2026 में नीति आयोग ने सीमेंट, ऐलुमिनियम और MSME क्षेत्रों के हरित संक्रमण (green transition) के लिए मार्ग की रूपरेखा प्रस्तुत करने वाली वाली क्षेत्रीय रिपोर्ट जारी की। इन रिपोर्टों की अनुशंसाओं का मुख्य उद्देश्य _________________ है।",
+          "options": [
+            "Strengthening industrial growth through increased resource utilisation",
+            "Expanding manufacturing output through accelerated capacity creation",
+            "Promoting low-carbon and resource-efficient industrial development",
+            "Enhancing industrial competitiveness through greater production efficiency"
+          ],
+          "answer": 2,
+          "explanation": "NITI Aayog's January 2026 sectoral reports for cement, aluminium, and MSMEs outline decarbonization pathways aimed at promoting low-carbon and resource-efficient industrial development."
+        },
+        {
+          "questionEn": "In 2026, Geneva was prominently associated with negotiations aimed at strengthening which aspect of global governance?",
+          "questionHi": "2026 में, वैश्विक शासन के किस पहलू को सुदृढ़ करने के उद्देश्य से होने वाली वार्ताओं के साथ जिनेवा प्रमुखता से संबधि ं त था?",
+          "options": [
+            "Negotiating cooperative approaches to climate adaptation and environmental risk management",
+            "Strengthening international arrangements for pandemic preparedness and response",
+            "Developing collective frameworks for maritime security and freedom of navigation",
+            "Advancing multilateral coordination on strategic technology and supply-chain resilience"
+          ],
+          "answer": 1,
+          "explanation": "In 2026, Geneva (home to the WHO) was prominently associated with multilateral negotiations aimed at strengthening international arrangements for pandemic preparedness and response."
+        },
+        {
+          "questionEn": "Which structure is primarily responsible for the exchange of oxygen and carbon dioxide in the human lungs?",
+          "questionHi": "मानव फुप्फु स में ऑक्सीजन और कार्बन डाइऑक्साइड के विनिमय के लिए प्राथमिक रूप से कौन-सी संरचना उत्तरदायी है?",
+          "options": [
+            "Trachea",
+            "Bronchi",
+            "Alveoli",
+            "Diaphragm"
+          ],
+          "answer": 2,
+          "explanation": "Alveoli are the tiny thin-walled air sacs in the human lungs surrounded by capillaries where oxygen and carbon dioxide are exchanged by diffusion."
+        },
+        {
+          "questionEn": "Two heterozygous parents (Aa × Aa) are crossed. What is the probability that their offspring will have the recessive genotype aa?",
+          "questionHi": "यदि दो विषमयुग्मजी जनकों (Aa × Aa) का संकरण कराया जाए, तो उनकी संततियों में अप्रभावी जीनप्ररूप 'aa' होने की प्रायिकता क्या है?",
+          "options": [
+            "25%",
+            "50%",
+            "75%",
+            "100%"
+          ],
+          "answer": 0,
+          "explanation": "In a monohybrid cross Aa × Aa, the genotypes are AA (25%), Aa (50%), and aa (25%). Thus the probability of recessive genotype aa is 1/4 = 25%."
+        },
+        {
+          "questionEn": "Which of the following best describes the main difference between an element and a compound?",
+          "questionHi": "निम्नलिखित में से कौन-सा विकल्‍प, तत्व और यौगिक के बीच मुख्य अंतर का सबसे अच्छा वर्णन करता है?",
+          "options": [
+            "A compound consists of only one type of atom, while an element has two or more types of atoms.",
+            "Both are physical combinations of substances that retain their individual properties.",
+            "An element consists of only one type of atom, while a compound contains two or more types of atoms chemically combined.",
+            "Both are made of the same type of atom and cannot be separated by physical means."
+          ],
+          "answer": 2,
+          "explanation": "An element is composed of only one type of atom, whereas a compound contains two or more different types of atoms chemically combined in fixed proportions."
+        },
+        {
+          "questionEn": "How many equal intervals are there between the ice point and steam point on the Fahrenheit scale?",
+          "questionHi": "फारेनहाइट तापक्रम (Fahrenheit scale) पर हिमांक और भाप बिंदु के बीच कितने समान अंतराल होते हैं?",
+          "options": [
+            "212",
+            "100",
+            "273",
+            "180"
+          ],
+          "answer": 3,
+          "explanation": "On the Fahrenheit scale, the ice point is 32°F and the steam point is 212°F, giving 212 − 32 = 180 equal intervals."
+        }
+      ]
+    },
+    {
+      "name": "Part 2: Logical Reasoning",
+      "questions": [
+        {
+          "questionEn": "Mr. Rrr ranked 66th from the top and 9th from the bottom in his class. How many students are there in his class?",
+          "questionHi": "मिस्टर Rrr अपनी कक्षा में ऊपर से 66वें और नीचे से 9वें स्थान पर हैं। उनकी कक्षा में कुल कितने विद्यार्थी हैं?",
+          "options": [
+            "77",
+            "72",
+            "73",
+            "74"
+          ],
+          "answer": 3,
+          "explanation": "Total students = (Rank from top + Rank from bottom) − 1 = (66 + 9) − 1 = 74."
+        },
+        {
+          "questionEn": "Each letter in the word VOUCHSAFE is changed to the letter immediately succeeding it in the English alphabetical order, and then all the letters thus formed are arranged in alphabetical order. Which of the following letters will be third from the right in the new group of letters thus formed?",
+          "questionHi": "शब्द VOUCHSAFE के प्रत्येक अक्षर को अंग्रेजी वर्णानुक्रम में उसके ठीक बाद वाले अक्षर से बदल दिया जाता है और फिर इस प्रकार बने सभी अक्षरों को वर्णानुक्रम में व्यवस्थित किया जाता है। इस प्रकार बने नए अक्षर-समूह में निम्नलिखित में से कौन-सा अक्षर दाएं से तीसरा होगा?",
+          "options": [
+            "T",
+            "V",
+            "P",
+            "I"
+          ],
+          "answer": 0,
+          "explanation": "Shifting each letter of VOUCHSAFE forward by +1 gives: W, P, V, D, I, T, B, G, F. Sorting alphabetically: B, D, F, G, I, P, T, V, W. The 3rd letter from the right is T."
+        },
+        {
+          "questionEn": "In a certain code language, ‘media log poet’ is coded as 'av lz gh' and ‘camp poet bat’ is coded as ‘sn po lz’. How is ‘poet’ coded in that language?",
+          "questionHi": "एक निश्चित कूट भाषा में, ‘media log poet’ को 'av lz gh' के रूप में और ‘camp poet bat’ को ‘sn po lz’ के रूप में कूटबद्ध किया जाता है। उसी भाषा में ‘poet’ को किस प्रकार कूटबद्ध किया जाएगा?",
+          "options": [
+            "lz",
+            "av",
+            "gh",
+            "sn"
+          ],
+          "answer": 0,
+          "explanation": "The common word between 'media log poet' ('av lz gh') and 'camp poet bat' ('sn po lz') is 'poet', and the common code is 'lz'."
+        },
+        {
+          "questionEn": "Based on the English alphabetical order, three of the following four are alike in a certain way and thus form a group. Which is the one that does not belong to that group? (Note: The odd one out is not based on the number of consonants/vowels or their position in the letter cluster.)",
+          "questionHi": "अंग्रेजी वर्णानुक्रम के आधार पर, निम्नलिखित चार अक्षर-समूहों में से तीन किसी निश्चित तरीके से एकसमान हैं और इस प्रकार एक ग्रुप बनाते हैं। कौन-सा अक्षर-समूह, उस ग्रुप से संबधि ं त नहीं है? (नोटः असंगत अक्षर-समूह, व्यंजनों/स्वरों की संख्या या उनकी स्थिति पर आधारित नहीं है।)",
+          "options": [
+            "BAE",
+            "POS",
+            "IHL",
+            "JPO"
+          ],
+          "answer": 3,
+          "explanation": "Alphabetical positions show BAE (2,1,5), POS (16,15,19), and IHL (9,8,12) all follow the pattern (−1, +4). JPO (10,16,15) follows (+6, −1) and is the odd one out."
+        }
+      ]
+    },
+    {
+      "name": "Part 2: HP GK (Geography & Governance)",
+      "questions": [
+        {
+          "questionEn": "Which district in Himachal Pradesh has a climate described as humid subtropical with mild winter, moist all seasons and long hot summer?",
+          "questionHi": "हिमाचल प्रदे श के किस जिले की जलवायु को मृदु शीत, सभी ऋतुओं में नमी और लंबी तप्‍त ग्रीष्म के साथ आर्द्र उपोष्णकटिबंधीय के रूप में वर्णित किया गया है?",
+          "options": [
+            "Chamba",
+            "Bilaspur",
+            "Una",
+            "Shimla"
+          ],
+          "answer": 2,
+          "explanation": "Una district in the Shiwalik foothills of Himachal Pradesh has a humid subtropical climate with mild winters, moisture in all seasons, and long hot summers."
+        },
+        {
+          "questionEn": "Which of the following is a major food crop of Himachal Pradesh?",
+          "questionHi": "हिमाचल प्रदे श की मुख्य खाद्य फसल निम्नलिखित में से कौन-सी है?",
+          "options": [
+            "Wheat",
+            "Apple",
+            "Tea",
+            "Rubber"
+          ],
+          "answer": 0,
+          "explanation": "Wheat is one of the major food crops of Himachal Pradesh (along with maize and rice). Apple and tea are horticultural/cash crops."
+        },
+        {
+          "questionEn": "Who was the first Inspector General of Police (IGP) of Himachal Pradesh Police?",
+          "questionHi": "हिमाचल प्रदे श पुलिस के पहले पुलिस महानिरीक्षक (IGP) कौन थे?",
+          "options": [
+            "S.K. Sharma",
+            "S.R. Chaudhary",
+            "A.N. Verma",
+            "R.K. Singh"
+          ],
+          "answer": 1,
+          "explanation": "Sadhu Ram Chaudhary (S.R. Chaudhary) served as the first Inspector General of Police (IGP) of Himachal Pradesh Police."
+        },
+        {
+          "questionEn": "A Himachal Pradesh initiative that aims to cut indoor air pollution while advancing gender equity would be best represented by the scheme providing LPG connections.",
+          "questionHi": "हिमाचल प्रदे श की एक पहल जिसका उद्देश्य घरों के भीतर होने वाले वायु प्रदूषण को कम करना और साथ ही (gender) समानता को बढ़ावा दे ना है, उसे एलपीजी (LPG) कनेक्शन प्रदान करने वाली किस योजना द्वारा सर्वोत्‍तम रूप से दर्शाया जा सकता है?",
+          "options": [
+            "Himachal Grihini Suvidha Yojana",
+            "Mukhya Mantri Swavlamban Yojana",
+            "Prakritik Kheti Khushhal Kisan Yojana",
+            "Jan Manch for grievance redressal"
+          ],
+          "answer": 0,
+          "explanation": "Himachal Grihini Suvidha Yojana provides free LPG connections to rural households without gas connections, reducing indoor air pollution from firewood and advancing women's empowerment/gender equity."
+        }
+      ]
+    },
+    {
+      "name": "Part 2: General English",
+      "questions": [
+        {
+          "questionEn": "Select the most appropriate preposition to fill in the blank. He placed the vase carefully ________ the shelf to avoid breaking it.",
+          "questionHi": "Select the most appropriate preposition to fill in the blank. He placed the vase carefully ________ the shelf to avoid breaking it.",
+          "options": [
+            "in",
+            "on",
+            "between",
+            "over"
+          ],
+          "answer": 1,
+          "explanation": "The vase rests on the flat top surface of the shelf, so the correct preposition is 'on'."
+        },
+        {
+          "questionEn": "Select the option from the given alternatives that can be used as a one-word substitute for the given phrase. Speech delivered without preparation",
+          "questionHi": "Select the option from the given alternatives that can be used as a one-word substitute for the given phrase. Speech delivered without preparation",
+          "options": [
+            "Maiden speech",
+            "Extempore",
+            "Monologue",
+            "Rhetoric"
+          ],
+          "answer": 1,
+          "explanation": "An 'extempore' speech is one delivered on the spot without prior preparation. A 'maiden speech' is a speaker's very first speech."
+        },
+        {
+          "questionEn": "In the given question, a statement divided into different segments is given. The first segment is fixed, rearrange the other segments to form a coherent statement. Beneath the shattered bridge, / (P) weeds grew through cracks in the stone / (Q) the river murmured like a ghost / (R) its current carrying fragments of memory / (S) and the echo of footsteps long gone",
+          "questionHi": "In the given question, a statement divided into different segments is given. The first segment is fixed, rearrange the other segments to form a coherent statement. Beneath the shattered bridge, / (P) weeds grew through cracks in the stone / (Q) the river murmured like a ghost / (R) its current carrying fragments of memory / (S) and the echo of footsteps long gone",
+          "options": [
+            "QRPS",
+            "RPSQ",
+            "SRPQ",
+            "SPRQ"
+          ],
+          "answer": 0,
+          "explanation": "Logical sequence: 'Beneath the shattered bridge, (Q) the river murmured like a ghost, (R) its current carrying fragments of memory, (P) weeds grew through cracks in the stone, (S) and the echo of footsteps long gone' → QRPS."
+        },
+        {
+          "questionEn": "Convert the sentence into Future Continuous Tense. By next week, he will join the research team.",
+          "questionHi": "Convert the sentence into Future Continuous Tense. By next week, he will join the research team.",
+          "options": [
+            "By next week, he will be joining the research team.",
+            "By next week, he is going to join the research team.",
+            "By next week, he has joined the research team.",
+            "By next week, he will have joined the research team."
+          ],
+          "answer": 0,
+          "explanation": "Future Continuous Tense uses 'will be + V-ing': 'By next week, he will be joining the research team.'"
+        },
+        {
+          "questionEn": "Select the most appropriate synonym of the given word. Apposite",
+          "questionHi": "Select the most appropriate synonym of the given word. Apposite",
+          "options": [
+            "Inapplicable",
+            "Relevant",
+            "Pointless",
+            "Trivial"
+          ],
+          "answer": 1,
+          "explanation": "'Apposite' means apt, appropriate, or well-suited to the context—synonymous with 'Relevant'."
+        },
+        {
+          "questionEn": "In the following question, a statement has been given with highlighted text. You are required to replace the text with the correct proverb from the given alternatives. While addressing the team, the manager emphasized that remaining stagnant in one’s career is as harmful as declining in performance — if you don’t move forward, you eventually fall behind. He further advised them that continuous learning and improvement are essential to stay relevant in today’s competitive world.",
+          "questionHi": "In the following question, a statement has been given with highlighted text. You are required to replace the text with the correct proverb from the given alternatives. While addressing the team, the manager emphasized that remaining stagnant in one’s career is as harmful as declining in performance — if you don’t move forward, you eventually fall behind. He further advised them that continuous learning and improvement are essential to stay relevant in today’s competitive world.",
+          "options": [
+            "No pains, no gains.",
+            "Not to advance is to go back.",
+            "Slow and steady wins the race.",
+            "A rolling stone gathers no moss."
+          ],
+          "answer": 1,
+          "explanation": "The proverb 'Not to advance is to go back.' directly matches the idea that remaining stagnant in one's career causes you to fall behind."
+        }
+      ]
+    },
+    {
+      "name": "Part 2: General Hindi",
+      "questions": [
+        {
+          "questionEn": "निम्नलिखित वाक्यांश के लिए सार्थक शब्द का चयन कीजिए- “जिसका कोई शत्रु पैदा ही न हुआ हो”",
+          "questionHi": "",
+          "options": [
+            "अजातशत्रु",
+            "मृत्युंजय",
+            "मित्रोजय",
+            "शत्रुहीन"
+          ],
+          "answer": 0,
+          "explanation": "'जिसका कोई शत्रु पैदा ही न हुआ हो' वाक्यांश के लिए एक सार्थक शब्द 'अजातशत्रु' है।"
+        },
+        {
+          "questionEn": "निम्नलिखित में से किस वाक्य में कारक संबंधी त्रुटि नहीं है?",
+          "questionHi": "",
+          "options": [
+            "वह छत के ऊपर में बैठा है।",
+            "वह छत ऊपर बैठा है।",
+            "वह छत से बैठा है।",
+            "वह छत पर बैठा है।"
+          ],
+          "answer": 3,
+          "explanation": "'वह छत पर बैठा है।' अधिकरण कारक ('पर') के शुद्ध प्रयोग वाला सही वाक्य है। अन्य विकल्पों में कारक संबंधी त्रुटि है।"
+        },
+        {
+          "questionEn": "दिए गए वाक्यों में से वचन के आधार पर बेमेल वाक्य पहचानें -",
+          "questionHi": "",
+          "options": [
+            "लड़के ताली बजा रहे हैं।",
+            "सैनिक युद्ध लड़ रहा है।",
+            "भय से मेरे प्राण निकल गए।",
+            "लेखकवृंद निरंतर लिख रहे हैं।"
+          ],
+          "answer": 1,
+          "explanation": "'लड़के', 'प्राण' (नित्य बहुवचन) और 'लेखकवृंद' सभी बहुवचन वाक्य हैं, जबकि 'सैनिक युद्ध लड़ रहा है।' एकवचन वाक्य है — अतः यही बेमेल है।"
+        },
+        {
+          "questionEn": "जब कोई बच्चा बहुत शोर करता है तो माँ कहती है कि उसने .................................। उचित मुहावरे से वाक्य पूर्ण करें--",
+          "questionHi": "",
+          "options": [
+            "आसमान सिर पर उठा लिया है",
+            "ईंट से ईंट बजा दी है",
+            "मैदान मार लिया है",
+            "लोहे के चने चबवा दिये हैं"
+          ],
+          "answer": 0,
+          "explanation": "बहुत अधिक शोर करने के लिए उपयुक्त मुहावरा 'आसमान सिर पर उठा लेना' है: 'उसने आसमान सिर पर उठा लिया है।'"
+        },
+        {
+          "questionEn": "निम्नलिखित वाक्य में रेखांकित शब्द का पर्यायवाची है- 'भगवान से मेरी यह विनती है कि सब खुश रहें।'",
+          "questionHi": "",
+          "options": [
+            "आचरण",
+            "प्रार्थना",
+            "प्रपंच",
+            "आदर्श"
+          ],
+          "answer": 1,
+          "explanation": "'विनती' शब्द का सबसे उपयुक्त पर्यायवाची 'प्रार्थना' है।"
+        }
+      ]
+    }
+  ]
+}

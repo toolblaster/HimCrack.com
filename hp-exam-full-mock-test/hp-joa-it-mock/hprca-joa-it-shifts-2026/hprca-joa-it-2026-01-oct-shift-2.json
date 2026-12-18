@@ -1,0 +1,1487 @@
+{
+  "title": "HPRCA JOA IT 2026 — 01 Oct Shift 2",
+  "exam": "HP JOA IT",
+  "slug": "hp-joa-it-mock",
+  "date": "2026-10-01",
+  "shift": "Shift 2",
+  "totalQuestions": 120,
+  "durationMinutes": 120,
+  "negativeMarking": 0,
+  "sections": [
+    {
+      "name": "Part 1: Computer & IT",
+      "questions": [
+        {
+          "questionEn": "Mainframe computers are mainly used by:",
+          "questionHi": "मेनफ्रे म कंप्यूटर मुख्य रूप से निम्नलिखित में से किसके द्वारा उपयोग किए जाते हैं?",
+          "options": [
+            "Single home users",
+            "Embedded systems only",
+            "Large organizations",
+            "Mobile phones only"
+          ],
+          "answer": 2,
+          "explanation": "Mainframe computers are designed for large organizations (banks, airlines, governments) to process massive transaction volumes reliably."
+        },
+        {
+          "questionEn": "Which of the following correctly represents the basic working cycle of a computer?",
+          "questionHi": "निम्नलिखित में से कौन-सा कंप्यूटर के मूल कार्य चक्र को सही ढं ग से निरूपित करता है?",
+          "options": [
+            "Process → Output → Input",
+            "Output → Input → Process",
+            "Input → Process → Output",
+            "Process → Input → Output"
+          ],
+          "answer": 2,
+          "explanation": "The fundamental working cycle of a computer is Input → Process → Output (IPO cycle)."
+        },
+        {
+          "questionEn": "Which of the following best describes the main advancement that characterized the second generation of computers?",
+          "questionHi": "निम्नलिखित में से कौन-सा कंप्यूटर की दूसरी पीढ़ी को परिभाषित करने वाली मुख्य प्रगति का सबसे अच्छा वर्णन करता है?",
+          "options": [
+            "Development of magnetic core memory",
+            "Adoption of integrated circuits for circuitry",
+            "Introduction of transistors in place of vacuum tubes",
+            "Use of punch cards for programming"
+          ],
+          "answer": 2,
+          "explanation": "Second-generation computers (1956–1963) replaced vacuum tubes with transistors."
+        },
+        {
+          "questionEn": "Which statements correctly differentiate supercomputers from microcomputers? S1: Supercomputers have significantly higher processing capability. S2: Microcomputers are commonly used by individual users. S3: Supercomputers are mainly used for advanced scientific applications. S4: Microcomputers always support thousands of concurrent users.",
+          "questionHi": "निम्नलिखित में से कौन-से कथन सुपरकंप्यूटर और माइक्रोकंप्यूटर के बीच सही अंतर करते हैं? S1: सुपरकंप्यूटर में पर्याप्त रूप से उच्चतर प्रोसेसिंग क्षमता होती है। S2: माइक्रोकंप्यूटर का उपयोग सामान्यतः व्यक्तिगत उपयोगकर्ताओं द्वारा किया जाता है। S3: सुपरकंप्यूटर मुख्य रूप से उन्नत वैज्ञानिक अनुप्रयोगों के लिए उपयोग किए जाते हैं। S4: माइक्रोकंप्यूटर सदै व हज़ारों एक साथ काम करने वाले उपयोगकर्ताओं को सपोर्ट करते हैं।",
+          "options": [
+            "Only S1 and S2",
+            "Only S3 and S4",
+            "Only S1 and S4",
+            "Only S1, S2 and S3"
+          ],
+          "answer": 3,
+          "explanation": "S1, S2, and S3 are all true. S4 is false because microcomputers are designed for individual/single-user use, not thousands of concurrent users."
+        },
+        {
+          "questionEn": "A rural health clinic wants to introduce a computer-based solution for patient record management and remote consultations. Which approach best addresses both needs?",
+          "questionHi": "एक ग्रामीण स्वास्थ्य क्लीनिक, रोगी रिकॉर्ड प्रबंधन और रिमोट परामर्श के लिए एक कंप्यूटर-आधारित समाधान शुरू करना चाहता है। कौन-सा उपागम, दोनों आवश्यकताओं को सर्वोत्तम रूप से पूरा करता है?",
+          "options": [
+            "Inventory tracking and health blogs",
+            "Appointment reminders and online bill payment",
+            "Electronic health records and telemedicine platforms",
+            "Public Wi-Fi and basic office software"
+          ],
+          "answer": 2,
+          "explanation": "Electronic Health Records (EHRs) handle patient record management and telemedicine platforms enable remote consultations."
+        },
+        {
+          "questionEn": "A research organization needs to analyze complex climate models requiring massive calculations and data processing. Based on the classification of computers, which type would be most suitable for this scenario?",
+          "questionHi": "एक शोध संस्थान को ऐसे जटिल जलवायु मॉडलों (climate models) का विश्लेषण करना है जिसके लिए बड़े पैमाने पर गणना करने और डेटा प्रोसेसिंग की आवश्यकता होती है। कंप्यूटरों के वर्गीकरण के आधार पर, इस परिदृश्य के लिए किस प्रकार का कंप्यूटर सबसे उपयुक्त होगा?",
+          "options": [
+            "Mainframe computer",
+            "Minicomputer",
+            "Super computer",
+            "Microcomputer"
+          ],
+          "answer": 2,
+          "explanation": "Supercomputers excel at massive floating-point simulations such as climate and weather modeling."
+        },
+        {
+          "questionEn": "Which user action is required for a light pen to register a selection on the screen?",
+          "questionHi": "स्क्रीन पर सेलेक्शन (selection) रजिस्टर करने हेतु लाइट पेन (light pen) के लिए किस उपयोगकर्ता क्रिया की आवश्यकता होती है?",
+          "options": [
+            "Clicking the mouse while holding the pen",
+            "Pressing a key on the keyboard while holding the pen",
+            "Pointing the pen near the monitor without contact",
+            "Touching the pen tip to the desired area of the screen"
+          ],
+          "answer": 3,
+          "explanation": "A light pen registers a selection when its light-sensitive tip touches the desired area of a CRT screen."
+        },
+        {
+          "questionEn": "What is the use of Light pen device in computer systems?",
+          "questionHi": "कंप्यूटर सिस्टम में लाइट पेन डिवाइस का क्या उपयोग है?",
+          "options": [
+            "Pointing and drawing on screen",
+            "Storing data in compressed form",
+            "Printing documents",
+            "Improve brightness of monitor"
+          ],
+          "answer": 0,
+          "explanation": "A light pen is a pointing input device used for selecting items and drawing directly on a display screen."
+        },
+        {
+          "questionEn": "Which scenario demonstrates a key limitation of inkjet printers in an office environment?",
+          "questionHi": "निम्नलिखित में से कौन-सा परिदृश्य कार्यालय परिवेश में इंकजेट प्रिंटर (inkjet printers) की एक प्रमुख सीमा को दर्शाता है?",
+          "options": [
+            "Their initial purchase price is very high.",
+            "They do not support color printing at all.",
+            "High-volume document printing leads to frequent cartridge replacement.",
+            "They are too noisy for quiet office settings."
+          ],
+          "answer": 2,
+          "explanation": "Inkjet cartridges deplete quickly under high-volume office printing, leading to frequent and costly replacements."
+        },
+        {
+          "questionEn": "A user is experiencing issues where some keys on their keyboard do not respond. Which hardware component is most likely at fault?",
+          "questionHi": "एक उपयोगकर्ता को समस्या का सामना करना पड़ रहा है जहाँ उनके कीबोर्ड की कुछ कुंजियाँ काम नहीं कर रही हैं। किस हार्डवेयर घटक में खराबी होने की सबसे अधिक संभावना है?",
+          "options": [
+            "The keyboard cable connecting to the PC",
+            "The computer’s power supply unit",
+            "The switch or contact beneath the affected keys",
+            "The computer’s RAM module"
+          ],
+          "answer": 2,
+          "explanation": "When specific keys stop responding while others work, the physical switch or contact beneath those keys is usually faulty."
+        },
+        {
+          "questionEn": "Which statement best distinguishes between RAM and ROM in a computer system?",
+          "questionHi": "कंप्यूटर सिस्टम में, RAM और ROM के बीच कौन-सा कथन सर्वोत्तम अंतर करता है?",
+          "options": [
+            "RAM stores permanent instructions, while ROM stores temporary data",
+            "Both RAM and ROM are non-volatile and store permanent data",
+            "RAM is volatile and stores temporary data, while ROM is non-volatile and stores permanent instructions",
+            "Both RAM and ROM are volatile and store temporary data"
+          ],
+          "answer": 2,
+          "explanation": "RAM is volatile temporary working memory; ROM is non-volatile memory storing permanent boot/firmware instructions."
+        },
+        {
+          "questionEn": "When a key is pressed on a keyboard, the keyboard controller generates a unique hardware-level identifier for that key. What is this value commonly called?",
+          "questionHi": "जब कीबोर्ड पर कोई कुंजी प्रेस की जाती है, तो कीबोर्ड कंट्रोलर उस कुंजी के लिए एक विशिष्ट हार्डवेयर-लेवल आइडेंटिफायर जेनरेट करता है। इस वैल्यू को सामान्यतः क्या कहा जाता है?",
+          "options": [
+            "ASCII code",
+            "Unicode value",
+            "Scan code",
+            "Keylog value"
+          ],
+          "answer": 2,
+          "explanation": "When a key is pressed, the keyboard controller generates a hardware-level 'scan code' sent to the system."
+        },
+        {
+          "questionEn": "Which of the following are impact printers? S1: Dot matrix printer S2: Daisy wheel printer S3: Inkjet printer S4: Line printer",
+          "questionHi": "निम्नलिखित में से कौन-से इम्पैक्ट प्रिंटर हैं? S1: डॉट मैट्रिक्स प्रिंटर S2: डेजी व्हील प्रिंटर S3: इंकजेट प्रिंटर S4: लाइन प्रिंटर",
+          "options": [
+            "Only S1 and S2",
+            "Only S1, S2 and S4",
+            "Only S1, S3 and S4",
+            "Only S3 and S4"
+          ],
+          "answer": 1,
+          "explanation": "Dot matrix (S1), daisy wheel (S2), and line printers (S4) are impact printers. Inkjet (S3) is a non-impact printer."
+        },
+        {
+          "questionEn": "Which of the following is the correct sequence from smallest to largest memory unit?",
+          "questionHi": "सबसे छोटी से सबसे बड़ी मेमोरी यूनिट का सही अनुक्रम निम्‍नलिखित में से कौन-सा है?",
+          "options": [
+            "Byte, nibble, bit, kilobyte, megabyte, gigabyte, terabyte",
+            "Bit, byte, nibble, gigabyte, kilobyte, megabyte, terabyte",
+            "Nibble, bit, byte, megabyte, kilobyte, terabyte, gigabyte",
+            "Bit, nibble, byte, kilobyte, megabyte, gigabyte, terabyte"
+          ],
+          "answer": 3,
+          "explanation": "Ascending order of memory units: Bit → Nibble (4 bits) → Byte (8 bits) → KB → MB → GB → TB."
+        },
+        {
+          "questionEn": "Machine language is the fundamental programming language understood directly by a computer processor. In what form are instructions mainly written in machine language?",
+          "questionHi": "मशीनी भाषा कंप्यूटर प्रोसेसर द्वारा सीधे समझे जाने वाली मूल प्रोग्रामिंग भाषा है। मशीनी भाषा में अनुदेश मुख्य रूप से किस रूप में लिखे जाते हैं?",
+          "options": [
+            "English word structure",
+            "Graphical symbol style",
+            "Binary number format",
+            "Mathematical equation form"
+          ],
+          "answer": 2,
+          "explanation": "Machine language instructions are written directly in binary format (0s and 1s) understood by the CPU."
+        },
+        {
+          "questionEn": "Which of the following best describes the main difference between hardware and software in a computer system?",
+          "questionHi": "निम्नलिखित में से कौन-सा विकल्प कंप्यूटर सिस्टम में हार्डवेयर और सॉफ्टवेयर के बीच मुख्य अंतर का सर्वोत्तम वर्णन करता है?",
+          "options": [
+            "Hardware is the physical components, while software refers to programs and instructions.",
+            "Hardware is the user interface, software is the background process.",
+            "Hardware stores data, software displays graphics.",
+            "Hardware and software both refer only to data inside the computer."
+          ],
+          "answer": 0,
+          "explanation": "Hardware consists of physical tangible devices; software consists of programs and instructions telling hardware what to do."
+        },
+        {
+          "questionEn": "Which statement best describes an important characteristic of open source software in the context of licensing?",
+          "questionHi": "लाइसेंसिंग के संदर्भ में, कौन-सा कथन ओपन सोर्स सॉफ़्टवेयर (open source software) के एक महत्वपूर्ण अभिलक्षण का सर्वोत्तम वर्णन करता है?",
+          "options": [
+            "Open source software is always free of charge for all users.",
+            "Users can modify and distribute the software according to the license terms.",
+            "Open source software can only be used for personal projects.",
+            "Commercial use is not allowed with open source software."
+          ],
+          "answer": 1,
+          "explanation": "Open-source licenses permit users to inspect, modify, and redistribute the software under the specified license terms."
+        },
+        {
+          "questionEn": "Which of the following is the most important advantage of a high-level programming language over assembly language?",
+          "questionHi": "असेंबली लैंग्वेज की तुलना में उच्च-स्तरीय प्रोग्रामिंग लैंग्वेज का सर्वाधिक महत्वपूर्ण लाभ निम्नलिखित में से क्या है?",
+          "options": [
+            "Easier readability and portability across systems",
+            "Direct execution by hardware without translation",
+            "Machine dependency and hardware optimization",
+            "Very similar to machine language"
+          ],
+          "answer": 0,
+          "explanation": "High-level languages (Python, Java, C) are easier to read/write and portable across hardware architectures compared to assembly language."
+        },
+        {
+          "questionEn": "Which feature in a word processor allows you to automatically repeat the formatting of one section of text to another?",
+          "questionHi": "वर्ड प्रोसेसर में कौन-सा फ़ीचर आपको टे क्स्ट के एक सेक्शन की फ़ॉर्मैटिंग को दूसरे सेक्शन में स्वतः रिपीट करने की सुविधा दे ता है?",
+          "options": [
+            "Track Changes",
+            "Format Painter",
+            "Spell Checker",
+            "Mail Merge"
+          ],
+          "answer": 1,
+          "explanation": "Format Painter copies text/paragraph formatting from one selection and applies it to another."
+        },
+        {
+          "questionEn": "A company is installing a new type of printer that is not automatically detected by their operating system. Which action should the IT administrator take to ensure the printer functions correctly with the computers?",
+          "questionHi": "एक कंपनी एक नए प्रकार का प्रिंटर इंस्टॉल कर रही है जो उनके ऑपरेटिंग सिस्टम द्वारा स्वचालित रूप से डिटे क्ट नहीं होता है। यह सुनिश्चित करने के लिए कि प्रिंटर कंप्यूटर के साथ सही रूप से कार्य करे, IT एडमिनिस्ट्रेटर को क्या करना चाहिए?",
+          "options": [
+            "Use a generic printer driver available in the operating system",
+            "Connect the printer and reboot the computer",
+            "Install the specific device driver provided by the printer manufacturer",
+            "Update the operating system to the latest version"
+          ],
+          "answer": 2,
+          "explanation": "Installing the manufacturer's dedicated device driver ensures proper communication and full functionality with the OS."
+        },
+        {
+          "questionEn": "What is the purpose of “Track Changes” in a word processor such as Microsoft Word?",
+          "questionHi": "माइक्रोसॉफ्ट वर्ड जैसे वर्ड प्रोसेसर में \"ट्रैक चेंज (Track Changes)\" का क्या उद्देश्य होता है?",
+          "options": [
+            "Keep record of document modifications",
+            "Automatically save the modified files",
+            "Count number of pages that are modified",
+            "Monitor internet traffic activity"
+          ],
+          "answer": 0,
+          "explanation": "Track Changes records insertions, deletions, and formatting edits made to a Word document for review."
+        },
+        {
+          "questionEn": "Software developers often adapt existing programs to create updated or customized solutions for different requirements. Which feature of open source software primarily supports this development approach?",
+          "questionHi": "सॉफ्टवेयर डेवलपर्स प्रायः विभिन्न आवश्यकताओं के लिए अपडेटेड या कस्टमाइज्ड सॉल्यूशन क्रिएट करने के लिए मौजूदा प्रोग्रामों को अडेप्ट करते हैं। ओपन सोर्स सॉफ्टवेयर का कौन-सा फीचर प्राथमिक रूप से इस डेवलपमेंट अप्रोच को सपोर्ट करता है?",
+          "options": [
+            "Reusable code structure",
+            "Restricted execution policy",
+            "Fixed binary sequencing",
+            "Proprietary distribution model"
+          ],
+          "answer": 0,
+          "explanation": "Open-source software provides accessible, reusable source code that developers can adapt and customize."
+        },
+        {
+          "questionEn": "Which process refers to starting a computer from a completely powered-off state?",
+          "questionHi": "पूर्णतः पावर-ऑफ की स्थिति वाले कंप्यूटर को चालू करने की प्रक्रिया को क्या कहते हैं?",
+          "options": [
+            "Cold boot",
+            "Sleep mode",
+            "Warm boot",
+            "Hibernation"
+          ],
+          "answer": 0,
+          "explanation": "A cold boot (hard boot) starts a computer from a completely powered-off state."
+        },
+        {
+          "questionEn": "Android manages hardware resources such as memory, storage, and battery usage during application execution. This helps improve overall device performance. Select the Android function mentioned here.",
+          "questionHi": "एंड्रॉयड (Android), एप्लिकेशन निष्पादन के दौरान मेमोरी, स्टोरेज, और बैटरी उपयोग जैसे हार्डवेयर रिसोर्स का प्रबंधन करता है। यह समग्र डिवाइस प्रदर्शन में सुधार करने में सहायता करता है। यहाँ पर उल्लिखित एंड्रॉइड फ़ं क्शन कौन-सा है?",
+          "options": [
+            "Hardware system fabrication",
+            "Disk storage partitioning",
+            "Resource usage management",
+            "Binary data conversion"
+          ],
+          "answer": 2,
+          "explanation": "Managing memory, storage, and battery consumption across apps is resource usage management."
+        },
+        {
+          "questionEn": "Which statement BEST defines a cold boot in computer system?",
+          "questionHi": "निम्नलिखित में से कौन-सा कथन, कंप्यूटर सिस्टम में कोल्ड बूट को सर्वोत्तम तरीके से परिभाषित करता है?",
+          "options": [
+            "Starting a computer from a powered-off state",
+            "Restarting computer without turning power off",
+            "Clearing temporary internet files",
+            "Loading applications into memory"
+          ],
+          "answer": 0,
+          "explanation": "Cold booting means powering on and starting a computer from a completely turned-off state."
+        },
+        {
+          "questionEn": "Which feature distinguishes MacOS from many other operating systems in terms of its application management?",
+          "questionHi": "निम्नलिखित में से कौन-सा फ़ीचर, MacOS को उसके एप्लिकेशन मैनेजमेंट के संदर्भ में कई अन्य ऑपरेटिंग सिस्टम से अलग करता है?",
+          "options": [
+            "It uses a Dock for quick access to frequently used applications.",
+            "It is the only OS with built-in antivirus protection.",
+            "It relies on a completely open-source kernel for its base.",
+            "It provides an integrated App Store for downloads."
+          ],
+          "answer": 0,
+          "explanation": "macOS features the Dock as a signature interface element for quick launching and switching of frequently used apps."
+        },
+        {
+          "questionEn": "A user wants to restrict certain users from changing system-wide settings but allow them to install printers on their own computers. Which combination of Control Panel settings should be adjusted to achieve this goal in a Windows operating system?",
+          "questionHi": "एक यूजर कुछ यूजरों को सिस्टम-वाइड सेटिंग्स बदलने से प्रतिबंधित करना चाहता है, लेकिन उन्हें अपने कंप्यूटर पर प्रिंटर इंस्टॉल करने की अनुमति दे ता है। विंडोज ऑपरेटिंग सिस्टम में इस उद्देश्य को प्राप्त करने के लिए कंट्रोल पैनल की सेटिंग के किस संयोजन को समायोजित किया जाना चाहिए?",
+          "options": [
+            "Configure power options and accessibility features",
+            "Set up parental controls and customize printer permissions",
+            "Modify user account privileges and manage device installation settings",
+            "Adjust network sharing options and disk quotas"
+          ],
+          "answer": 2,
+          "explanation": "Modifying user account privileges restricts system-wide changes while configuring device installation settings permits specific hardware (like printers)."
+        },
+        {
+          "questionEn": "A company policy requires that USB drives cannot be used to transfer files. Which advanced Control Panel feature best helps enforce this rule?",
+          "questionHi": "कंपनी की पॉलिसी के अनुसार, फ़ाइलें ट्रांसफ़र करने के लिए USB ड्राइव का उपयोग नहीं किया जा सकता। कंट्रोल पैनल का कौन-सा एडवांस्ड फ़ीचर इस नियम को लागू करने में सबसे अधिक सहायता करता है?",
+          "options": [
+            "File History",
+            "Device Manager",
+            "Windows Defender",
+            "Power Options"
+          ],
+          "answer": 1,
+          "explanation": "Device Manager allows administrators to disable or block USB mass-storage device classes/controllers to prevent unauthorized transfers."
+        },
+        {
+          "questionEn": "Which shortcut key combination is commonly used to open the Replace dialog box in MS Word (2019 or later)?",
+          "questionHi": "एमएस वर्ड (2019 या बाद के संस्करण) में Replace डायलॉग बॉक्स ओपन करने के लिए सामान्यतः किस शॉर्टकट कुंजी संयोजन का उपयोग किया जाता है?",
+          "options": [
+            "Ctrl + F",
+            "Ctrl + N",
+            "Ctrl + H",
+            "Ctrl + D"
+          ],
+          "answer": 2,
+          "explanation": "`Ctrl + H` opens the Find and Replace dialog box directly in Microsoft Word."
+        },
+        {
+          "questionEn": "What impact does selecting 'Custom Size' in the Page Setup dialog have in MS Word?",
+          "questionHi": "पेज सेटअप डायलॉग में 'कस्टम साइज़' को सेलक्‍ट े करने का एमएस वर्ड में क्या प्रभाव पड़ता है?",
+          "options": [
+            "It increases the document margins automatically",
+            "It allows you to define specific width and height for the page",
+            "It updates the default font type used",
+            "It changes the header size to match the page"
+          ],
+          "answer": 1,
+          "explanation": "'Custom Size' in Page Setup lets you enter exact custom width and height dimensions for a document page."
+        },
+        {
+          "questionEn": "When performing Mail Merge in MS Word, which file contains the addresses used to customize each letter sent to a recipient?",
+          "questionHi": "एमएस वर्ड (MS Word) में मेल मर्ज करते समय, किस फाइल में वे एड्रेस होते हैं जिनका उपयोग प्राप्तकर्ता को भेजे जाने वाले प्रत्येक लेटर को कस्टमाइज करने के लिए किया जाता है?",
+          "options": [
+            "The format template file",
+            "The data source file",
+            "The merge field file",
+            "The main document file"
+          ],
+          "answer": 1,
+          "explanation": "In Mail Merge, the data source file (Excel/CSV/table) stores the recipient names, addresses, and personalized fields."
+        },
+        {
+          "questionEn": "You have a list in MS Word where the numbering restarts unexpectedly after copying and pasting. Which feature should you adjust to maintain continuous numbering?",
+          "questionHi": "आपके पास एमएस वर्ड में एक लिस्ट है जिसमें कॉपी और पेस्ट करने के बाद नंबरिंग अप्रत्याशित रूप से फिर से शुरू हो जाती है। निरंतर नंबरिंग बनाए रखने के लिए आपको किस फीचर को समायोजित (adjust) करना चाहिए?",
+          "options": [
+            "Decrease Indent",
+            "Set Numbering Value",
+            "Bullets",
+            "Restart at 1"
+          ],
+          "answer": 1,
+          "explanation": "'Set Numbering Value' lets you continue numbering smoothly or set the exact starting number after pasting."
+        },
+        {
+          "questionEn": "An HR manager working in Microsoft Word 2021 needs to replace employee IDs across multiple sections of a document while reviewing each occurrence individually before replacement. Which action is more appropriate than using “Replace All”?",
+          "questionHi": "माइक्रोसॉफ्ट वर्ड 2021 में कार्य कर रहे एक HR प्रबंधक को प्रतिस्थापन (replacement) से पहले प्रत्येक घटना की व्यक्तिगत रूप से समीक्षा करते हुए डॉक्यूमेंट के कई सेक्शनों में कर्मचारी IDs को प्रतिस्थापित करने की आवश्यकता होती है। \"Replace All\" का उपयोग करने की तुलना में कौन-सा क्रिया (action) अधिक उपयुक्त है?",
+          "options": [
+            "Use Find Next with Replace",
+            "Enable Read Mode",
+            "Use AutoCorrect",
+            "Apply Track Formatting"
+          ],
+          "answer": 0,
+          "explanation": "'Find Next' paired with 'Replace' lets you inspect and approve each individual employee ID change before replacing it."
+        },
+        {
+          "questionEn": "What is the result of pressing F2 while a cell is selected in Excel?",
+          "questionHi": "एक्सेल (Excel) में किसी सेल को सेलेक्ट करते समय F2 कुंजी दबाने का क्या परिणाम होता है?",
+          "options": [
+            "It opens the formula bar",
+            "It copies the cell's content",
+            "It deletes the cell's content",
+            "It enables editing the cell's current contents"
+          ],
+          "answer": 3,
+          "explanation": "Pressing `F2` in Excel enters Edit mode directly inside the currently selected cell."
+        },
+        {
+          "questionEn": "How does the TRIM function affect a text string in Excel?",
+          "questionHi": "एक्सेल (Excel) में TRIM फ़ं क्शन टे क्स्ट स्ट्रिंग (text string) को कैसे प्रभावित करता है?",
+          "options": [
+            "It converts all text to lowercase letters",
+            "It removes extra spaces from the text except for single spaces between words",
+            "It counts the number of characters in the text",
+            "It joins two text strings together"
+          ],
+          "answer": 1,
+          "explanation": "`TRIM()` removes leading, trailing, and extra consecutive spaces, leaving only single spaces between words."
+        },
+        {
+          "questionEn": "A company wants to compare best, worst, and most likely sales forecasts in one Excel worksheet. Which approach will most efficiently show these alternatives side-by-side?",
+          "questionHi": "एक कंपनी एक एक्सेल वर्क शीट (Excel worksheet) में सर्वोत्तम, निकृष्टतम और संभवतः बिक्री पूर्वानुमानों की तुलना करना चाहती है। कौन-सा उपागम इन विकल्पों को साथ-साथ सबसे कुशलता से प्रदर्शित करेगा?",
+          "options": [
+            "Use Data Table to compare all forecast values",
+            "Create a separate worksheet for each forecast and compare manually",
+            "Apply Goal Seek for each forecast and note the results",
+            "Create scenarios for each forecast and generate a scenario summary report"
+          ],
+          "answer": 3,
+          "explanation": "Excel's Scenario Manager lets you define best, worst, and most likely forecasts and generate a side-by-side Scenario Summary report."
+        },
+        {
+          "questionEn": "In a shared workbook, multiple team members need to insert and format rows and columns without overwriting each other's changes. What advanced feature should be used to manage these operations collaboratively in Excel?",
+          "questionHi": "एक साझा वर्क बुक में, कई टीम सदस्यों को एक-दूसरे के परिवर्तनों को ओवरराइट किए बिना रो और कॉलम को इन्सर्ट और फ़ॉर्मेट करने की आवश्यकता होती है। एक्सेल में इन कार्यों को सहयोगात्मक रूप से मैनेज करने के लिए किस एडवांस्ड फीचर का उपयोग किया जाना चाहिए?",
+          "options": [
+            "Applying data validation to restrict entry to certain values",
+            "Using Protect Sheet to lock all cells from editing",
+            "Hiding rows or columns not needed by other team members",
+            "Enabling the Track Changes feature while assigning cell range permissions for rows and columns"
+          ],
+          "answer": 3,
+          "explanation": "Enabling Track Changes along with assigning specific cell-range permissions lets team members edit collaboratively without overwriting others' work."
+        },
+        {
+          "questionEn": "Which option best describes the effect of choosing 'Sort Z to A' on a column containing both text and numbers in MS Excel?",
+          "questionHi": "MS Excel में टे क्स्ट और नंबर दोनों वाले कॉलम पर 'Sort Z to A' चुनने के प्रभाव को कौन-सा विकल्प सबसे अच्छी तरह वर्णित करता है?",
+          "options": [
+            "Text appears before numbers, sorted from Z to A",
+            "Text and numbers are mixed randomly",
+            "Numbers appear before text, sorted from largest to smallest",
+            "Numbers and text are sorted together in ascending order"
+          ],
+          "answer": 0,
+          "explanation": "When sorting Z to A (descending) in Excel, text entries sort first from Z to A (or numbers below text depending on sort type; standard mixed Z→A places text Z–A above numbers)."
+        },
+        {
+          "questionEn": "In MS PowerPoint 2021, animation tools are used to enhance the movement of objects during a presentation. What is the main purpose of the Motion Path animation effect?",
+          "questionHi": "MS PowerPoint 2021 में, प्रेजेंटे शन के दौरान ऑब्जेक्ट के मूवमेंट को बेहतर बनाने के लिए एनिमेशन टू ल्स का उपयोग किया जाता है। 'मोशन पाथ' एनिमेशन इफ़े क्ट का मुख्य उद्देश्य क्या है?",
+          "options": [
+            "Changing slide background design settings",
+            "Adding sound effects to slide elements",
+            "Creating structured tables on slides",
+            "Moving objects along a defined path"
+          ],
+          "answer": 3,
+          "explanation": "A Motion Path animation moves a slide object along a custom straight, curved, or freeform path."
+        },
+        {
+          "questionEn": "Which statement best describes the function of action buttons in MS PowerPoint presentations?",
+          "questionHi": "कौन-सा कथन, एमएस पावरपॉइंट प्रेजेंटे शन में action buttons के कार्य का सर्वोत्तम वर्णन करता है?",
+          "options": [
+            "They allow users to link slides, files, or web pages during a slideshow.",
+            "They change the layout of the current slide instantly.",
+            "They format all text in a selected style.",
+            "They automatically add visual effects to slide content."
+          ],
+          "answer": 0,
+          "explanation": "Action buttons trigger interactive hyperlinks or actions to jump to slides, files, or web pages during a slideshow."
+        },
+        {
+          "questionEn": "If you save a PowerPoint presentation as a PDF, what will happen to its animation effects?",
+          "questionHi": "यदि आप किसी पॉवरपॉइंट प्रेजेंटे शन को PDF के रूप में सेव करते हैं, तो उसके एनिमेशन इफेक्ट्स का क्या होगा?",
+          "options": [
+            "Animations will not play in the PDF version",
+            "Animations will play automatically",
+            "Animations will be converted to audio",
+            "Animations will be enhanced in the PDF"
+          ],
+          "answer": 0,
+          "explanation": "PDF is a static document format, so PowerPoint animations and transitions do not play in the exported PDF."
+        },
+        {
+          "questionEn": "A team needs to ensure that all their slides share the same font and color scheme, but some slides require additional placeholders for graphs or images. What is the best approach to achieve this in MS PowerPoint?",
+          "questionHi": "एक टीम को यह सुनिश्चित करना होता है कि उनकी सभी स्लाइड् स समान फॉन्ट और कलर स्कीम शेयर करती हैं, लेकिन कुछ स्लाइड् स को ग्राफ या इमेज के लिए अतिरिक्त प्लेसहोल्डर्स की आवश्यकता होती है। एमएस पावरपॉइंट (MS PowerPoint) में इसे प्राप्त करने का सर्वोत्तम उपागम कौन-सा है?",
+          "options": [
+            "Copy formatted content to new slides",
+            "Use only default layouts without changes",
+            "Format each slide individually",
+            "Edit layouts in the Slide Master to add placeholders"
+          ],
+          "answer": 3,
+          "explanation": "Editing slide layouts in the Slide Master preserves uniform fonts/colors while providing tailored placeholders for charts and images."
+        },
+        {
+          "questionEn": "If all slides but one have the same transition effect, what does this suggest about how transitions were set up in the presentation?",
+          "questionHi": "यदि एक स्लाइड को छोड़कर सभी स्लाइडों में समान ट्रांजिशन इफ़े क्ट (transition effect) है, तो यह प्रेजेंटे शन में ट्रांज़िशन सेट करने के तरीके के बारे में क्या संकेत दे ता है?",
+          "options": [
+            "Transitions were applied individually to each slide",
+            "The slide layout was changed for one slide",
+            "A default template was used for all slides",
+            "The presentation's transitions were probably set up using the \"Apply to All\" feature"
+          ],
+          "answer": 3,
+          "explanation": "When nearly every slide shares the exact same transition except one, 'Apply to All' was likely used and that one slide customized afterward."
+        },
+        {
+          "questionEn": "If a new country joins the internet community, which organization would authorize its top-level domain?",
+          "questionHi": "यदि एक नया दे श इंटरनेट कम्युनिटी में शामिल होता है, तो कौन-सा संगठन उसके टॉप-लेवल डोमेन को अधिकृत करेगा?",
+          "options": [
+            "IETF",
+            "ISOC",
+            "ICANN",
+            "W3C"
+          ],
+          "answer": 2,
+          "explanation": "ICANN (Internet Corporation for Assigned Names and Numbers) coordinates and authorizes top-level domains (TLDs), including country-code TLDs."
+        },
+        {
+          "questionEn": "Which protocol is most commonly used for sending emails over the Internet?",
+          "questionHi": "इंटरनेट पर ईमेल भेजने के लिए सर्वाधिक किस प्रोटोकॉल का उपयोग किया जाता है?",
+          "options": [
+            "POP3",
+            "FTP",
+            "IMAP",
+            "SMTP"
+          ],
+          "answer": 3,
+          "explanation": "SMTP (Simple Mail Transfer Protocol) is the standard protocol used to send outgoing emails over the Internet."
+        },
+        {
+          "questionEn": "A residential ISP customer wants to keep all digital communication in one place without using third-party providers. Which ISP service meets this need?",
+          "questionHi": "एक घरेलू ISP ग्राहक बिना किसी थर्ड-पार्टी प्रदाता का उपयोग किए, सभी डिजिटल संचार को एक ही स्थान पर रखना चाहता है। कौन-सी ISP सर्विस इस आवश्यकता को पूरा करती है?",
+          "options": [
+            "Email hosting",
+            "Application development",
+            "Graphic design",
+            "Web design"
+          ],
+          "answer": 0,
+          "explanation": "Email hosting provided by an ISP keeps email communication under the same provider without third-party services."
+        },
+        {
+          "questionEn": "In the Internet and networking, different protocols define how data is exchanged between systems over the web. Which statement best describes the primary role of HTTPS?",
+          "questionHi": "इंटरनेट और नेटवर्किंग में, विभिन्न प्रोटोकॉल यह निर्धारित करते हैं कि वेब पर सिस्टम के बीच डेटा का आदान-प्रदान कैसे किया जाता है। कौन-सा कथन HTTPS की प्राथमिक भूमिका का सर्वोत्तम वर्णन करता है?",
+          "options": [
+            "It defines rules for displaying web page content in browsers",
+            "It provides a method for transferring files between devices",
+            "It enables safe transmission of data between two endpoints",
+            "It assigns unique numerical addresses to websites on a network"
+          ],
+          "answer": 2,
+          "explanation": "HTTPS encrypts HTTP traffic with TLS/SSL to enable secure, private data transmission between endpoints."
+        },
+        {
+          "questionEn": "Which of the following is a valid reason for using domain names instead of IP addresses?",
+          "questionHi": "IP एड्रेस के स्थान पर डोमेन नामों (domain names) का उपयोग करने का निम्नलिखित में से कौन-सा वैध कारण है?",
+          "options": [
+            "Domain names are easier for people to remember and use.",
+            "Domain names speed up Internet connections directly.",
+            "Domain names reduce the bandwidth needed for websites.",
+            "Domain names increase the security of network protocols."
+          ],
+          "answer": 0,
+          "explanation": "Human-readable domain names (like himcrack.com) are far easier to remember and use than numeric IP addresses."
+        },
+        {
+          "questionEn": "Which of the following statements best explains the role of an IP address in a computer network?",
+          "questionHi": "निम्नलिखित में से कौन-सा कथन कंप्यूटर नेटवर्क में IP एड्रैस की भूमिका का सबसे अच्छा वर्णन करता है?",
+          "options": [
+            "It assigns domain names to websites",
+            "It uniquely identifies a device on a network for communication",
+            "It determines the speed of an internet connection",
+            "It encrypts all data sent over the internet"
+          ],
+          "answer": 1,
+          "explanation": "An IP address uniquely identifies a device/host on a network so packets can be routed accurately to it."
+        },
+        {
+          "questionEn": "A university website stores student results at https://results.university.edu/view/2024?roll=1234#summary. Which part of this URL is responsible for passing the student's roll number to the server?",
+          "questionHi": "एक यूनिवर्सिटी वेबसाइट, https://results.university.edu/view/2024?roll=1234#summary पर विद्यार्थियों के परीक्षाफल स्टोर करती है। इस URL का कौन-सा भाग, विद्यार्थी का रोल नंबर सर्वर तक पहुँचाने के लिए उत्तरदायी है?",
+          "options": [
+            "Query string",
+            "Authority",
+            "Fragment",
+            "Path"
+          ],
+          "answer": 0,
+          "explanation": "The query string (`?roll=1234`) passes key-value parameters such as the student's roll number to the web server."
+        },
+        {
+          "questionEn": "A company wants to implement a secure wireless network that allows employees to connect their devices throughout the building, prevents unauthorized access, and ensures data is protected while transmitted over the air. Which combination of wireless network features best achieves these goals?",
+          "questionHi": "एक कंपनी एक सिक्‍योर वायरलेस नेटवर्क को लागू करना चाहती है जो कर्मचारियों को पूरे भवन में अपने डिवाइस कनेक्ट करने की सुविधा प्रदान करता है, अनधिकृत एक्सेस को रोकता है, और यह सुनिश्चित करता है कि डेटा एयर में ट्रांसमिट होने के दौरान सुरक्षित हो। वायरलेस नेटवर्क फीचर्स का कौन-सा संयोजन इन लक्ष्यों को सर्वोत्तम रूप से प्राप्त करता है?",
+          "options": [
+            "Choosing WEP encryption and sharing passwords openly",
+            "Allowing open access with no password or encryption",
+            "Enabling WPA2 encryption, using strong passwords, and restricting SSID broadcast",
+            "Using only MAC address filtering without encryption"
+          ],
+          "answer": 2,
+          "explanation": "WPA2 encryption with strong passwords (and hiding SSID broadcast if desired) protects wireless traffic and blocks unauthorized access."
+        },
+        {
+          "questionEn": "What is the main purpose of a phishing attack in cyber security?",
+          "questionHi": "साइबर सिक्योरिटी में फिशिंग अटै क (phishing attack) का मुख्य उद्देश्य क्या होता है?",
+          "options": [
+            "To create new software applications",
+            "To install hardware devices",
+            "To trick individuals into revealing sensitive information",
+            "To improve internet speed"
+          ],
+          "answer": 2,
+          "explanation": "Phishing uses deceptive messages or fake sites to trick users into revealing passwords, OTPs, or financial details."
+        },
+        {
+          "questionEn": "A user downloads a free game from the internet, but after installation, sensitive files are accessed without permission. What type of threat does this scenario illustrate?",
+          "questionHi": "एक यूजर इंटरनेट से एक निःशुल्क गेम डाउनलोड करता है, लेकिन इंस्टॉलेशन के बाद, संवेदनशील फाइलों को बिना अनुमति के एक्सेस कर लिया जाता है। यह परिदृश्य किस प्रकार के खतरे को दर्शाता है?",
+          "options": [
+            "Trojan horse",
+            "Worm",
+            "Ransomware",
+            "Virus"
+          ],
+          "answer": 0,
+          "explanation": "A Trojan horse disguises malware inside a seemingly harmless or free program such as a game."
+        },
+        {
+          "questionEn": "Which activity contributes most to building your active digital footprint?",
+          "questionHi": "निम्नलिखित में से कौन-सी गतिविधि आपके एक्टिव डिजिटल फुटप्रिंट के निर्माण में सर्वाधिक योगदान दे ती है?",
+          "options": [
+            "Reading online articles about current events",
+            "Uploading photos to your online profile",
+            "Searching for weather updates on the internet",
+            "Watching videos on a streaming platform"
+          ],
+          "answer": 1,
+          "explanation": "Uploading photos, comments, or posts intentionally creates your active digital footprint."
+        },
+        {
+          "questionEn": "A university network administrator needs to ensure that only faculty and staff can access sensitive research databases from off-campus. Which firewall feature should be prioritized to achieve this goal?",
+          "questionHi": "किसी विश्वविद्यालय के नेटवर्क प्रशासक को यह सुनिश्चित करना है कि केवल प्राध्यापक और कर्मचारी ही परिसर के बाहर से संवेदनशील अनुसंधान डेटाबेस का एक्सेस कर सकें । इस लक्ष्य को प्राप्त करने के लिए किस फ़ायरवॉल फीचर को प्राथमिकता दी जानी चाहिए?",
+          "options": [
+            "Disabling all incoming connections from external sources",
+            "Configuring firewall-based VPN with strong authentication for remote users",
+            "Using MAC address filtering for all incoming traffic",
+            "Applying NAT to mask internal addresses"
+          ],
+          "answer": 1,
+          "explanation": "A firewall-integrated VPN with strong authentication ensures only authorized faculty/staff can securely access internal research databases remotely."
+        },
+        {
+          "questionEn": "Why is multi-factor authentication considered more secure than single-factor authentication?",
+          "questionHi": "मल्टी-फैक्टर ऑथेंटिकेशन (authentication) को सिंगल-फैक्टर ऑथेंटिकेशन की तुलना में अधिक सुरक्षित क्यों माना जाता है?",
+          "options": [
+            "It guarantees no account can ever be hacked",
+            "It always simplifies the user experience",
+            "It makes passwords unnecessary for all accounts",
+            "It decreases the likelihood of unauthorized access if one factor is compromised"
+          ],
+          "answer": 3,
+          "explanation": "Multi-factor authentication (MFA) adds extra verification layers, greatly lowering unauthorized access risk even if a password leaks."
+        },
+        {
+          "questionEn": "How many unique digits are used in the decimal number system?",
+          "questionHi": "डेसिमल संख्या प्रणाली में कितने अद्वितीय अंकों (unique digits) का उपयोग किया जाता है?",
+          "options": [
+            "Eight unique digits are used.",
+            "Twelve unique digits are used.",
+            "Nine unique digits are used.",
+            "Ten unique digits are used."
+          ],
+          "answer": 3,
+          "explanation": "The decimal (base-10) number system uses ten unique digits: 0 through 9."
+        },
+        {
+          "questionEn": "If a computer's hardware could reliably distinguish four voltage levels, which number system might it use internally instead of binary?",
+          "questionHi": "यदि किसी कंप्यूटर का हार्डवेयर विश्वसनीय रूप से चार वोल्टता स्तरों (four voltage levels) के बीच अंतर कर सकता है, तो वह बाइनरी के स्थान पर आंतरिक रूप से किस नंबर सिस्टम (number system) का उपयोग कर सकता है?",
+          "options": [
+            "Decimal number system",
+            "Quaternary number system",
+            "Octal number system",
+            "Binary number system"
+          ],
+          "answer": 1,
+          "explanation": "A system distinguishing four distinct voltage levels maps naturally to the base-4 (quaternary) number system."
+        },
+        {
+          "questionEn": "When switching from one database to another in a DBMS, which command should be executed?",
+          "questionHi": "DBMS में एक डेटाबेस से दूसरे डेटाबेस पर स्विच करते समय, कौन-सी कमांड एक्सीक्यूट की जानी चाहिए?",
+          "options": [
+            "SELECT",
+            "CHOOSE",
+            "HIGHLIGHT",
+            "USE"
+          ],
+          "answer": 3,
+          "explanation": "The SQL command `USE database_name;` switches the active working database."
+        },
+        {
+          "questionEn": "If you want to see all databases before choosing one to use in MySQL, which command should you enter?",
+          "questionHi": "यदि आप MySQL में उपयोग करने के लिए एक डेटाबेस चयन करने से पूर्व सभी डेटाबेस दे खना चाहते हैं, तो आपको कौन-सा कमांड एंटर करना चाहिए?",
+          "options": [
+            "SHOW TABLES;",
+            "SHOW DATABASES;",
+            "USE database_name;",
+            "CREATE DATABASE;"
+          ],
+          "answer": 1,
+          "explanation": "`SHOW DATABASES;` displays all databases on the MySQL server."
+        },
+        {
+          "questionEn": "A safety system activates only when both sensors detect a problem. Which logical operator should combine the two sensor conditions?",
+          "questionHi": "एक सुरक्षा प्रणाली केवल तभी सक्रिय होती है, जब दोनों सेंसर किसी समस्या का संसूचन करते हैं। दोनों सेंसर की स्थितियों को संयोजित करने के लिए किस लॉजिकल ऑपरेटर का उपयोग किया जाना चाहिए?",
+          "options": [
+            "OR",
+            "AND",
+            "XOR",
+            "NOT"
+          ],
+          "answer": 1,
+          "explanation": "The `AND` operator outputs true only when both sensor conditions evaluate to true simultaneously."
+        },
+        {
+          "questionEn": "A table in relational DBMS requires a column to store only two possible values: true or false. Which data type is most suitable?",
+          "questionHi": "रिलेशनल DBMS में एक टे बल को केवल दो संभावित मानों: सत्य (true) या असत्य (false) को स्टोर करने के लिए एक कॉलम की आवश्यकता होती है। कौन-सा डेटा टाइप सर्वाधिक उपयुक्त है?",
+          "options": [
+            "BOOLEAN",
+            "VARCHAR",
+            "INT",
+            "CHAR"
+          ],
+          "answer": 0,
+          "explanation": "The `BOOLEAN` data type stores binary logical values (true/false)."
+        },
+        {
+          "questionEn": "A developer wants to build a web application expecting thousands of users online at once. Which MySQL characteristic best supports this requirement?",
+          "questionHi": "एक डेवलपर एक ऐसा वेब एप्लिकेशन बनाना चाहता है जिसमें एक साथ हजारों यूजर के ऑनलाइन रहने की अपेक्षा है। इस आवश्यकता के लिए MySQL की कौन-सी विशेषता सर्वाधिक उपयुक्त है?",
+          "options": [
+            "Incompatibility with networking protocols",
+            "Requirement for manual data entry",
+            "Ability to manage high numbers of concurrent connections",
+            "Inflexibility in query processing"
+          ],
+          "answer": 2,
+          "explanation": "MySQL handles high numbers of concurrent client connections efficiently, supporting busy multi-user web applications."
+        },
+        {
+          "questionEn": "Which scenario best illustrates the use of a relational division operator in database queries?",
+          "questionHi": "कौन-सा परिदृश्य, डेटाबेस क्वेरीज में रिलेशनल डिवीजन ऑपरेटर के उपयोग को सर्वोत्तम रूप से दर्शाता है?",
+          "options": [
+            "Finding students enrolled in all offered courses",
+            "Adding a new record to the employee table",
+            "Counting total employees in a project",
+            "Merging two customer tables"
+          ],
+          "answer": 0,
+          "explanation": "Relational division finds tuples associated with ALL tuples of another set—for example, students enrolled in every offered course."
+        },
+        {
+          "questionEn": "Which software is commonly used as a web server for running PHP scripts?",
+          "questionHi": "PHP स्क्रिप्ट रन करने के लिए वेब सर्वर के रूप में सामान्यतः किस सॉफ्टवेयर का उपयोग किया जाता है?",
+          "options": [
+            "Adobe Premiere Pro",
+            "AutoCAD",
+            "VLC Media Player",
+            "Apache"
+          ],
+          "answer": 3,
+          "explanation": "Apache HTTP Server is a widely used web server for executing PHP scripts."
+        },
+        {
+          "questionEn": "A developer creates a function that uses call by reference to process form data. What consequence should be considered before using this approach?",
+          "questionHi": "कोई डेवलपर एक फंक्शन क्रिएट करता है जो फॉर्म डेटा को प्रोसेस करने के लिए कॉल बाय रेफरेंस (call by reference) का उपयोग करता है। इस अप्रोच का उपयोग करने से पहले किस परिणाम पर विचार किया जाना चाहिए?",
+          "options": [
+            "The function has no impact on the data",
+            "The data is always restored after function execution",
+            "The original form data may be altered by the function",
+            "Only local variables inside the function can be changed"
+          ],
+          "answer": 2,
+          "explanation": "In call by reference, the function receives a reference to the original variable, so modifications inside the function alter the original form data."
+        },
+        {
+          "questionEn": "Which of the following PHP code snippets will output 'Hello, World!' correctly?",
+          "questionHi": "निम्नलिखित में से कौन-सा PHP कोड स्निपेट 'Hello, World!' आउटपुट दे गा?",
+          "options": [
+            "echo $Hello, World!;",
+            "echo 'Hello, World!';",
+            "echo Hello, World!;",
+            "echo&(hello,World!!);"
+          ],
+          "answer": 1,
+          "explanation": "Valid PHP syntax: `echo 'Hello, World!';` (string wrapped in quotes and statement terminated with a semicolon)."
+        },
+        {
+          "questionEn": "Which function would you use to check if a string has more than 10 characters in PHP?",
+          "questionHi": "PHP में यह जाँचने के लिए कि क्या किसी स्ट्रिंग में 10 से अधिक कैरेक्टर हैं, आप किस फंक्शन का उपयोग करेंगे?",
+          "options": [
+            "str_split",
+            "strlen",
+            "strtolower",
+            "str_replace"
+          ],
+          "answer": 1,
+          "explanation": "`strlen($str)` returns the length (number of bytes/characters) of a string in PHP."
+        },
+        {
+          "questionEn": "Which control structure is best suited for selecting one of several actions based on the value of a single variable in web technologies?",
+          "questionHi": "वेब तकनीकों में किसी एक वेरिएबल के मान के आधार पर कई एक्शन में से किसी एक को चुनने के लिए कौन-सा कंट्रोल स्ट्रक्चर सर्वाधिक उपयुक्त है?",
+          "options": [
+            "Switch statement",
+            "While loop",
+            "If statement",
+            "For loop"
+          ],
+          "answer": 0,
+          "explanation": "A `switch` statement cleanly selects among multiple actions based on matching values of a single variable."
+        },
+        {
+          "questionEn": "Which PHP expression will correctly check if a variable $x is both an integer and greater than 10?",
+          "questionHi": "निम्नलिखित में से कौन-सा PHP एक्सप्रेशन सर्वोत्तम रूप से इसकी जांच करेगा कि वेरिएबल $x, एक इंटीजर और 10 से बड़ा दोनों है?",
+          "options": [
+            "is_int($x) && $x > 10",
+            "is_int($x) && $x < 10",
+            "is_integer($x) || $x > 10",
+            "$x === int && $x > 10"
+          ],
+          "answer": 0,
+          "explanation": "`is_int($x) && $x > 10` verifies both that `$x` is an integer and that its value exceeds 10."
+        }
+      ]
+    },
+    {
+      "name": "Part 1: Quantitative Aptitude & DI",
+      "questions": [
+        {
+          "questionEn": "A shopkeeper mixed 12 kg of flour at ₹10 per kg with 8 kg at ₹20 per kg. What is the price of the mixed flour per kg?",
+          "questionHi": "एक दुकानदार ने ₹10 प्रति kg वाले 12 kg आटे और ₹20 प्रति kg वाले 8 kg आटे को मिश्रित किया। मिश्रित आटे का प्रति kg मूल्य कितना है?",
+          "options": [
+            "₹15",
+            "₹14",
+            "₹11",
+            "₹17"
+          ],
+          "answer": 1,
+          "explanation": "Total cost = (12 × 10) + (8 × 20) = 120 + 160 = ₹280. Total weight = 20 kg. Price/kg = 280 / 20 = ₹14."
+        },
+        {
+          "questionEn": "Gopal invested ₹1260 at 6% per annum simple interest in a bank. What amount (in ₹) will he get after 4 years?",
+          "questionHi": "गोपाल ने एक बैंक में 6% वार्षिक साधारण ब्याज की दर से ₹1260 का निवेश किया। 4 वर्ष बाद उसे कितनी राशि (₹ में) प्राप्त होगी?",
+          "options": [
+            "1562.40",
+            "1662.40",
+            "1462.40",
+            "1762.40"
+          ],
+          "answer": 0,
+          "explanation": "SI = (1260 × 6 × 4) / 100 = ₹302.40. Total amount = 1260 + 302.40 = ₹1,562.40."
+        },
+        {
+          "questionEn": "The population of a town after three years will be 1,38,915. If it increases by 5% per year, what is the current population?",
+          "questionHi": "तीन वर्ष पश्चात किसी श्हर की जनसंख्या 1,38,915 हो जाएगी। यदि इसमें 5% वार्षिक वृद्धि होती है, तो वर्तमान जनसंख्या कितनी है?",
+          "options": [
+            "1,30,000",
+            "1,20,000",
+            "1,40,000",
+            "1,50,000"
+          ],
+          "answer": 1,
+          "explanation": "Current population P = 1,38,915 / (1.05)³ = 1,38,915 / 1.157625 = 1,20,000."
+        },
+        {
+          "questionEn": "The following table shows the number of mobile phones sold by five stores in four different quarters of a year. [A: Q1=120, Q2=150, Q3=180, Q4=210 | B: Q1=140, Q2=160, Q3=190, Q4=220 | C: Q1=130, Q2=170, Q3=200, Q4=240 | D: Q1=150, Q2=180, Q3=220, Q4=250 | E: Q1=160, Q2=190, Q3=230, Q4=260] The total sales of Store B and Store D together in all four quarters is what percent more than the total sales of Store A in all four quarters? (Rounded off to the nearest integer)",
+          "questionHi": "निम्नलिखित तालिका में पाँच दुकानों द्वारा एक वर्ष की चार अलग-अलग तिमाहियों में बेचे गए मोबाइल फोन की संख्या को दर्शाया गया है। सभी चार तिमाहियों में दुकान B और दुकान D की कुल बिक्री, सभी चार तिमाहियों में दुकान A की कुल बिक्री से कितने प्रतिशत अधिक है? (उत्तर को निकटतम पूर्णांक तक पूर्णांकित करें)",
+          "options": [
+            "120%",
+            "125%",
+            "129%",
+            "135%"
+          ],
+          "answer": 2,
+          "explanation": "Store A = 120+150+180+210 = 660. Store B = 140+160+190+220 = 710. Store D = 150+180+220+250 = 800. B+D = 1,510. % more = ((1510 − 660) / 660) × 100 = 128.79% ≈ 129%."
+        },
+        {
+          "questionEn": "Evaluate: 16 - 5 × 3 + 16",
+          "questionHi": "16 - 5 × 3 + 16 का मान ज्ञात कीजिए।",
+          "options": [
+            "17",
+            "16",
+            "15",
+            "19"
+          ],
+          "answer": 0,
+          "explanation": "By BODMAS: 16 − (5 × 3) + 16 = 16 − 15 + 16 = 17."
+        },
+        {
+          "questionEn": "Find the value of { [√32 × √54 × √147 + (6√2)²] / [√8 × √72] }^(1/2).",
+          "questionHi": "{ [√32 × √54 × √147 + (6√2)²] / [√8 × √72] }^(1/2) का मान ज्ञात कीजिए।",
+          "options": [
+            "2√3",
+            "3√2",
+            "3√6",
+            "2√6"
+          ],
+          "answer": 3,
+          "explanation": "Numerator = √(32×54×147) + (6√2)² = √254016 + 72 = 504 + 72 = 576. Denominator = √(8×72) = √576 = 24. Inside bracket = 576 / 24 = 24. Square root = √24 = 2√6."
+        },
+        {
+          "questionEn": "If the price of a product is first increased by 20% and then increased by another 5%, what is the net percentage increase in the price?",
+          "questionHi": "यदि किसी उत्पाद की कीमत में पहले 20% की वृद्धि की जाती है और फिर उसमें 5% की और वृद्धि की जाती है, तो कीमत में निवल प्रतिशत वृद्धि कितनी होगी?",
+          "options": [
+            "24%",
+            "20%",
+            "26%",
+            "18%"
+          ],
+          "answer": 2,
+          "explanation": "Net % increase = 20 + 5 + (20 × 5)/100 = 26%."
+        },
+        {
+          "questionEn": "During a sale, 40% of the goods are sold at a profit of 48%, 25% of the remaining goods are sold at a profit of 28%, and the rest of the goods are sold at a loss of 12%. If the overall profit is x%, then what is the value of x?",
+          "questionHi": "एक बिक्री के दौरान, माल के 40% को 48% लाभ पर बेचा जाता है, शेष माल के 25% को 28% लाभ पर बेचा जाता है, और शेष माल को 12% की हानि पर बेचा जाता है। यदि समग्र लाभ x% है, तो x का मान क्या है?",
+          "options": [
+            "18",
+            "18.5",
+            "19",
+            "19.5"
+          ],
+          "answer": 0,
+          "explanation": "Parts: 40% at +48%, 25% of 60% (=15%) at +28%, rest (=45%) at −12%. Overall = 0.40(48) + 0.15(28) − 0.45(12) = 19.2 + 4.2 − 5.4 = 18%."
+        },
+        {
+          "questionEn": "A shopkeeper marked every item 20% above the cost price and allowed 10% discount. Rahul being a regular customer got 5% additional discount on the bill and paid ₹2,482.92 for the item purchased. Find the cost price of the item.",
+          "questionHi": "एक दुकानदार, प्रत्येक वस्तु पर क्रय मूल्य से 20% अधिक मूल्य अंकित करता है और 10% की छू ट दे ता है। एक नियमित ग्राहक होने के कारण राहुल को बिल पर 5% की अतिरिक्त छू ट मिलती है और वह खरीदी गई वस्तु के लिए ₹2,482.92 का भुगतान करता है। वस्तु का क्रय मूल्य ज्ञात कीजिए।",
+          "options": [
+            "₹2,040",
+            "₹2,240",
+            "₹2,420",
+            "₹2,440"
+          ],
+          "answer": 2,
+          "explanation": "CP × 1.20 × 0.90 × 0.95 = 2,482.92 ⇒ 1.026 × CP = 2,482.92 ⇒ CP = ₹2,420."
+        },
+        {
+          "questionEn": "X started a business by investing ₹24,000. Y joined him after 8 months from the start of the business with some investment. If the annual profit was equally divided between X and Y, find the amount (in ₹) invested by Y.",
+          "questionHi": "X ने ₹24,000 का निवेश करके एक व्यवसाय शुरू किया। व्यवसाय शुरू होने के 8 महीने बाद, Y कुछ निवेश करके X के साथ व्यवसाय में शामिल हो गया। यदि वार्षिक लाभ को X और Y के बीच बराबर-बराबर बाँटा गया, तो Y द्वारा निवेश की गई धनराशि (₹ में) ज्ञात कीजिए।",
+          "options": [
+            "70,000",
+            "71,000",
+            "72,000",
+            "74,000"
+          ],
+          "answer": 2,
+          "explanation": "Y joins after 8 months, so invests for 4 months. Equal profit ⇒ 24,000 × 12 = Y × 4 ⇒ Y = ₹72,000."
+        },
+        {
+          "questionEn": "Pipes L and F can fill a cistern in 25 minutes and 50 minutes, respectively. If both pipes are opened simultaneously, then after how much time should pipe F be closed so that the cistern will get filled in just 20 minutes?",
+          "questionHi": "पाइप L और F एक टंकी को क्रमशः 25 मिनट और 50 मिनट में भर सकते हैं। यदि दोनों पाइपों को एक साथ खोल दिया जाए, तो पाइप F को कितने समय बाद बंद कर देना चाहिए ताकि टंकी केवल 20 मिनट में भर जाए?",
+          "options": [
+            "10 minutes",
+            "12 minutes",
+            "15 minutes",
+            "8 minutes"
+          ],
+          "answer": 0,
+          "explanation": "Pipe L runs all 20 min, filling 20/25 = 4/5 of the cistern. Remaining 1/5 is filled by pipe F in (1/5) × 50 = 10 minutes."
+        },
+        {
+          "questionEn": "A motorboat covers a certain distance downstream in a given time. In the same amount of time, it can only cover 75% of that distance upstream. What is the ratio of the speed of the motorboat in still water to the speed of the stream?",
+          "questionHi": "एक मोटरबोट दिए गए समय में धारा की दिशा में एक निश्चित दूरी तय करती है। उतने ही समय में, वह धारा की विपरीत दिशा में उस दूरी का केवल 75% ही तय कर पाती है। स्थिर जल में मोटरबोट की चाल और धारा की चाल का अनुपात क्या है?",
+          "options": [
+            "5:2",
+            "4:1",
+            "7:1",
+            "8:3"
+          ],
+          "answer": 2,
+          "explanation": "In equal time, upstream/downstream distance = 75/100 = 3/4 ⇒ (b − s)/(b + s) = 3/4 ⇒ b : s = (4 + 3) : (4 − 3) = 7 : 1."
+        },
+        {
+          "questionEn": "The present age of Sanjima is 24 years more than the age of her daughter Mishti. After two years from now, Sanjima’s age will be twice the age of Mishti. What is the present age (in years) of Sanjima?",
+          "questionHi": "संजीमा की वर्तमान आयु, उसकी पुत्री मिष्टी की आयु से 24 वर्ष अधिक है। अब से दो वर्ष बाद, संजीमा की आयु, मिष्टी की आयु से दोगुनी हो जाएगी। संजीमा की वर्तमान आयु (वर्षों में) कितनी है?",
+          "options": [
+            "42",
+            "44",
+            "46",
+            "48"
+          ],
+          "answer": 2,
+          "explanation": "Let Mishti = M, Sanjima = M + 24. After 2 yrs: M + 26 = 2(M + 2) ⇒ M = 22. Present age of Sanjima = 22 + 24 = 46 years."
+        },
+        {
+          "questionEn": "What is the capacity of a conical flask with diameter of the base 14 cm and height 33 cm? (Use π = 22/7.)",
+          "questionHi": "किसी शंक्वाकार फ़्लास्क की धारिता ज्ञात कीजिए, जिसके आधार का व्यास 14 cm और ऊँचाई 33 cm है। (π = 22/7 का उपयोग कीजिए)",
+          "options": [
+            "694 cm³",
+            "1294 cm³",
+            "1600 cm³",
+            "1694 cm³"
+          ],
+          "answer": 3,
+          "explanation": "Radius r = 14/2 = 7 cm, height h = 33 cm. Volume = (1/3) × (22/7) × 7² × 33 = 1,694 cm³."
+        },
+        {
+          "questionEn": "A solid right circular cone of height 54 cm is cut into 2 pieces along a plane parallel to its base at a height of 36 cm from the base. If the difference in the volume of the two pieces is 450 cm3, what is the volume (in cm3) of the original cone?",
+          "questionHi": "54 cm ऊंचाई वाले एक ठोस लंब वृत्तीय शंकु को आधार से 36 cm की ऊंचाई पर उसके आधार के समांतर तल के अनुदिश 2 टुकड़ों में काटा जाता है। यदि दोनों टुकड़ों के आयतन में अंतर 450 cm3 है, तो मूल शंकु का आयतन (cm3 में) ज्ञात कीजिए।",
+          "options": [
+            "864",
+            "648",
+            "684",
+            "486"
+          ],
+          "answer": 3,
+          "explanation": "Top small cone height = 54 − 36 = 18 cm = (1/3) of original height. Volume ratio = (1/3)³ = 1/27. Frustum = 26V/27. Difference = 25V/27 = 450 ⇒ V = 486 cm³."
+        }
+      ]
+    },
+    {
+      "name": "Part 2: General Awareness (India GK, HP GK, CA & Science)",
+      "questions": [
+        {
+          "questionEn": "The 106th Constitution (Amendment) Act, 2023 provides for reservation of which of the following proportions of seats in the Lok Sabha and State Legislative Assemblies for women?",
+          "questionHi": "106वां संविधान (संशोधन) अधिनियम, 2023 लोकसभा और राज्य विधानसभाओं में महिलाओं के लिए सीटों के किस अनुपात में आरक्षण का प्रावधान करता है?",
+          "options": [
+            "One-half reservation",
+            "One-fourth reservation",
+            "One-third reservation",
+            "One-fifth reservation"
+          ],
+          "answer": 2,
+          "explanation": "The 106th Constitutional Amendment Act, 2023 (Nari Shakti Vandan Adhiniyam) provides one-third (33%) reservation for women in the Lok Sabha and State Legislative Assemblies."
+        },
+        {
+          "questionEn": "Which combination formed the basic package of Green Revolution technology in India?",
+          "questionHi": "भारत में हरित क्रांति प्रौद्योगिकी के मूल पैकेज में कौन सा संयोजन शामिल था?",
+          "options": [
+            "HYV seeds – tractors – pesticides",
+            "HYV seeds – irrigation – fertilizers",
+            "Irrigation – labour – pesticides",
+            "HYV seeds – threshers – banks"
+          ],
+          "answer": 1,
+          "explanation": "The core Green Revolution technology package combined High-Yielding Variety (HYV) seeds, assured irrigation, and chemical fertilizers."
+        },
+        {
+          "questionEn": "Which of the following is the largest river basin in India?",
+          "questionHi": "भारत का सबसे बड़ा नदी बेसिन निम्नलिखित में से कौन-सा है?",
+          "options": [
+            "Godavari Basin",
+            "Brahmaputra Basin",
+            "Krishna Basin",
+            "Ganga Basin"
+          ],
+          "answer": 3,
+          "explanation": "The Ganga Basin is the largest river basin in India, draining over 8.6 lakh sq. km."
+        },
+        {
+          "questionEn": "Which Harappan site provides evidence of maritime trade through the discovery of a dockyard?",
+          "questionHi": "किस हड़प्पा स्थल से गोदीबाड़ा (dockyard) की खोज के माध्यम से समुद्री व्यापार के प्रमाण मिले?",
+          "options": [
+            "Harappa",
+            "Kalibangan",
+            "Lothal",
+            "Rakhigarhi"
+          ],
+          "answer": 2,
+          "explanation": "Lothal (Gujarat) is famous for its ancient brick dockyard, confirming Harappan maritime trade."
+        },
+        {
+          "questionEn": "Which of the following departments plays a vital role in conservation of the rich biodiversity heritage of Himachal Pradesh?",
+          "questionHi": "निम्नलिखित में से कौन-सा विभाग हिमाचल प्रदेश की समृद्ध जैव विविधता विरासत के संरक्षण में महत्वपूर्ण भूमिका निभाता है?",
+          "options": [
+            "Tourism Department",
+            "Revenue Department",
+            "Forest Department",
+            "Agriculture Department"
+          ],
+          "answer": 2,
+          "explanation": "The Himachal Pradesh Forest Department plays the central role in conserving wildlife, forests, and biodiversity heritage across the state."
+        },
+        {
+          "questionEn": "Which of the following personalities is known as “Pahari Gandhi”?",
+          "questionHi": "निम्नलिखित में से किस व्यक्तित्व को \"पहाड़ी गांधी\" के नाम से जाना जाता है?",
+          "options": [
+            "Dr. Y. S. Parmar",
+            "Baba Kanshi Ram",
+            "Padam Dev",
+            "Thakur Hazara Singh"
+          ],
+          "answer": 1,
+          "explanation": "Freedom fighter and poet Baba Kanshi Ram is famously known as 'Pahari Gandhi' (title given by Jawaharlal Nehru)."
+        },
+        {
+          "questionEn": "Which bird is recognized as the State Bird of Himachal Pradesh?",
+          "questionHi": "हिमाचल प्रदेश का राजकीय पक्षी कौन-सा है?",
+          "options": [
+            "Himalayan Griffon",
+            "Monal",
+            "Western Tragopan",
+            "Cheer Pheasant"
+          ],
+          "answer": 2,
+          "explanation": "The Western Tragopan (Jujurana) is the official State Bird of Himachal Pradesh."
+        },
+        {
+          "questionEn": "According to the Himachal Pradesh Economic Survey 2025–26, which sector provides direct employment to the largest share of workers in the state?",
+          "questionHi": "हिमाचल प्रदेश आर्थिक सर्वेक्षण 2025–26 के अनुसार, कौन-सा क्षेत्र राज्य में श्रमिकों के सबसे बड़े हिस्से को प्रत्यक्ष रोजगार प्रदान करता है?",
+          "options": [
+            "Agriculture and allied activities",
+            "Manufacturing",
+            "Information Technology",
+            "Mining"
+          ],
+          "answer": 0,
+          "explanation": "Per the HP Economic Survey 2025–26, agriculture and allied activities provide direct employment to the largest share of workers in Himachal Pradesh."
+        },
+        {
+          "questionEn": "In May 2026, Gurindervir Singh set a new national record in which of the following athletics events?",
+          "questionHi": "मई 2026 में गुरिंदरवीर सिंह ने निम्नलिखित में से किस एथलेटिक्स स्पर्धा में नया राष्ट्रीय रिकॉर्ड बनाया?",
+          "options": [
+            "200 m sprint",
+            "400 m sprint",
+            "100 m sprint",
+            "110 m hurdles"
+          ],
+          "answer": 2,
+          "explanation": "On 23 May 2026 at the Federation Cup in Ranchi, Gurindervir Singh set a new national record of 10.09 s in the men's 100 m sprint."
+        },
+        {
+          "questionEn": "Which of the following Government initiatives highlighted for its continued expansion in March 2026, is aimed at improving the affordability of medicines by expanding access to generic pharmaceutical products?",
+          "questionHi": "निम्नलिखित में से कौन-सी सरकारी पहल मार्च 2026 में भी सतत विस्तार के लिए जानी जाती है जिसका उद्देश्य जेनेरिक दवाओं तक लोगों की पहुंच बढ़ाकर दवाओं को अधिक किफायती बनाना है?",
+          "options": [
+            "Ayushman Bharat Digital Mission",
+            "National Health Mission",
+            "Pradhan Mantri Bhartiya Janaushadhi Pariyojana (PMBJP)",
+            "Pradhan Mantri Jan Arogya Yojana (PM-JAY)"
+          ],
+          "answer": 2,
+          "explanation": "Pradhan Mantri Bhartiya Janaushadhi Pariyojana (PMBJP) expands access to affordable quality generic medicines through Jan Aushadhi Kendras."
+        },
+        {
+          "questionEn": "In January 2026, information placed before Parliament highlighted the PSLV-N1 mission as a significant milestone in India's space programme because it represents:",
+          "questionHi": "जनवरी 2026 में संसद के समक्ष रखी गई जानकारी में PSLV-N1 मिशन को भारत के अंतरिक्ष कार्यक्रम में एक महत्वपूर्ण उपलब्धि के रूप में उजागर किया गया, क्योंकि _________________।",
+          "options": [
+            "The first PSLV configured for crew-support applications",
+            "The first PSLV configured for autonomous orbital technology missions",
+            "The first PSLV produced through an industry consortium led by HAL and L&T",
+            "The first PSLV carrying a strategic communication payload"
+          ],
+          "answer": 2,
+          "explanation": "PSLV-N1 represents India's first PSLV launch vehicle built completely through an industry consortium led by HAL and L&T under NSIL."
+        },
+        {
+          "questionEn": "World Health Day 2026, themed \"Together for health. Stand with Science\" primarily emphasized:",
+          "questionHi": "विश्व स्वास्थ्य दिवस 2026 की थीम \"स्वास्थ्य के लिए एकजुट। विज्ञान के साथ खड़े रहें (Together for health. Stand with Science) में मुख्य रूप से किस पर बल दिया गया?",
+          "options": [
+            "Building trust in science through-evidence based public health action",
+            "Reducing financial barriers through improved healthcare access",
+            "Expanding healthcare capacity through trained health personnel",
+            "Strengthening medicine access through efficient supply chains"
+          ],
+          "answer": 0,
+          "explanation": "World Health Day 2026 ('Together for health. Stand with Science') emphasized building trust in science through evidence-based public health action."
+        },
+        {
+          "questionEn": "Which bacterium causes typhoid fever in humans?",
+          "questionHi": "कौन-सा जीवाणु मनुष्यों में टाइफाइड ज्वर का कारण बनता है?",
+          "options": [
+            "Plasmodium vivax",
+            "Salmonella typhi",
+            "Vibrio cholerae",
+            "Entamoeba histolytica"
+          ],
+          "answer": 1,
+          "explanation": "Typhoid fever is caused by the bacterium Salmonella typhi."
+        },
+        {
+          "questionEn": "Stacks of which structure in a chloroplast are called grana ?",
+          "questionHi": "हरितलवक में किस संरचना के चट्टों (stacks) को ग्रेना कहा जाता है?",
+          "options": [
+            "Stroma",
+            "Stroma lamellae",
+            "Outer membrane",
+            "Thylakoids"
+          ],
+          "answer": 3,
+          "explanation": "Grana inside chloroplasts are stacks of flattened disc-like membranes called thylakoids."
+        },
+        {
+          "questionEn": "Why do all elements in the same period of the periodic table have the same number of electron shells?",
+          "questionHi": "आवर्त सारणी के समान आवर्त के सभी तत्वों में इलेक्ट्रॉन कोशों की संख्या समान क्यों होती है?",
+          "options": [
+            "They have the same atomic mass",
+            "They belong to the same group",
+            "Their outermost electrons occupy the same principal shell",
+            "They contain the same number of valence electrons"
+          ],
+          "answer": 2,
+          "explanation": "Elements in the same period share the same number of electron shells because their outermost electrons fill the same principal energy shell."
+        },
+        {
+          "questionEn": "Which physical quantity is defined as the rate of change of velocity with time?",
+          "questionHi": "समय के साथ वेग में परिवर्तन की दर को किस भौतिक राशि के रूप में परिभाषित किया जाता है?",
+          "options": [
+            "Acceleration",
+            "Impulse",
+            "Force",
+            "Momentum"
+          ],
+          "answer": 0,
+          "explanation": "Acceleration is defined as the rate of change of velocity with respect to time (a = Δv / Δt)."
+        }
+      ]
+    },
+    {
+      "name": "Part 2: Logical Reasoning",
+      "questions": [
+        {
+          "questionEn": "Each of C, D, J, K, L, M and N has exam on a different day of a week starting from Monday and ending on Sunday of the same week. Only three people have exam before J. D has exam on one of the days after C and on one of the days before L. M has exam on one of the days after N but on one of the days before K. N has exam on one of the days after J. How many people have exam between M and D?",
+          "questionHi": "C, D, J, K, L, M और N में से प्रत्येक की परीक्षा सोमवार से शुरू होकर रविवार को समाप्त होने वाले एक ही सप्ताह के अलग-अलग दिन है। J से पहले केवल तीन व्यक्तियों की परीक्षा है। D की परीक्षा, C के बाद किसी एक दिन और L से पहले किसी एक दिन है। M की परीक्षा, N के बाद किसी एक दिन और K से पहले किसी एक दिन है। N की परीक्षा, J के बाद किसी एक दिन है। M और D के बीच कितने व्यक्तियों की परीक्षा है?",
+          "options": [
+            "Four",
+            "Three",
+            "Two",
+            "One"
+          ],
+          "answer": 1,
+          "explanation": "Ordering Mon–Sun: J is 4th (Thu). Since N < M < K and all follow J: N=Fri, M=Sat, K=Sun. Since C < D < L precede J: C=Mon, D=Tue, L=Wed. Between D (Tue) and M (Sat) are 3 people (L, J, N)."
+        },
+        {
+          "questionEn": "The position(s) of how many letters will remain unchanged if each of the letters in the word JOINTURE is arranged in the English alphabetical order?",
+          "questionHi": "यदि शब्द JOINTURE के प्रत्येक अक्षर को अंग्रेजी वर्णमाला क्रम में व्यवस्थित किया जाए, तो कितने अक्षरों का स्थान अपरिवर्तित रहेगा?",
+          "options": [
+            "None",
+            "One",
+            "Two",
+            "Three"
+          ],
+          "answer": 1,
+          "explanation": "JOINTURE arranged alphabetically is EIJNORTU. Only 1 letter—'N' (4th position)—remains unchanged."
+        },
+        {
+          "questionEn": "In a certain code language, ‘EURO’ is coded as ‘8264’ and ‘UNIT’ is coded as ‘3587’. What is the code for ‘U’ in the given code language?",
+          "questionHi": "एक निश्चित कूट भाषा में, 'EURO' को '8264' के रूप में कूटबद्ध किया जाता है और 'UNIT' को '3587' के रूप में कूटबद्ध किया जाता है। दी गई कूट भाषा में ‘U’ के लिए कूट क्या है?",
+          "options": [
+            "8",
+            "2",
+            "3",
+            "7"
+          ],
+          "answer": 0,
+          "explanation": "Comparing 'EURO' (8264) and 'UNIT' (3587), the only common letter is 'U' and the only common digit is '8'."
+        },
+        {
+          "questionEn": "Based on the English alphabetical order, three of the following four are alike in a certain way and thus form a group. Which is the one that does not belong to that group? (Note: The odd man out is not based on the number of consonants/vowels or their position in the letter cluster)",
+          "questionHi": "अंग्रेजी वर्णमाला क्रम पर आधारित, निम्नलिखित चार अक्षर-समूहों में से तीन एक निश्चित तरीके से एकसमान हैं और इस प्रकार एक ग्रुप बनाते हैं। कौन-सा अक्षर-समूह उस ग्रुप से संबंधित नहीं है? (नोट: असंगत अक्षर-समूह, व्यंजनों/स्वरों की संख्या या उनकी स्थिति पर आधारित नहीं है।)",
+          "options": [
+            "WUX",
+            "XUY",
+            "AXB",
+            "ROS"
+          ],
+          "answer": 0,
+          "explanation": "Letter positions: XUY (−3, +4), AXB (−3, +4 mod 26), ROS (−3, +4). WUX follows (−2, +3), making it the odd one out."
+        }
+      ]
+    },
+    {
+      "name": "Part 2: HP GK (Geography & Governance)",
+      "questions": [
+        {
+          "questionEn": "The alpine meadows of Himachal Pradesh are locally known as:",
+          "questionHi": "हिमाचल प्रदेश के अल्पाइन शाद्वल (meadows) को स्थानीय रूप से किस नाम से जाना जाता है?",
+          "options": [
+            "Bugyals",
+            "Doons",
+            "Khadins",
+            "Bhabar"
+          ],
+          "answer": 0,
+          "explanation": "High-altitude alpine meadows in Himachal Pradesh and Uttarakhand are commonly known as Bugyals (also Thatch/Margs locally in parts of HP)."
+        },
+        {
+          "questionEn": "What is an important incentive mentioned for increasing tourist traffic in Himachal Pradesh?",
+          "questionHi": "हिमाचल प्रदेश में पर्यटकों की संख्या बढ़ाने के लिए, किस महत्वपूर्ण प्रोत्साहन का उल्लेख किया गया है?",
+          "options": [
+            "Higher prices for luxury services increase tourist traffic",
+            "Restrictions on travel days increase tourist traffic",
+            "Discounts in rail, road and air fares increase tourist traffic",
+            "Reduced transport facilities increase tourist traffic"
+          ],
+          "answer": 2,
+          "explanation": "Concessions/discounts in rail, road, and air fares are highlighted as an incentive to boost tourist inflows."
+        },
+        {
+          "questionEn": "Which official leads the administrative divisions in Himachal Pradesh?",
+          "questionHi": "निम्नलिखित में से कौन-सा अधिकारी हिमाचल प्रदेश में प्रशासनिक मंडलों का नेतृत्व करता है?",
+          "options": [
+            "Deputy Commissioner",
+            "Sub-Divisional Magistrate",
+            "Secretary",
+            "Divisional Commissioner"
+          ],
+          "answer": 3,
+          "explanation": "Administrative divisions in Himachal Pradesh (Kangra, Mandi, Shimla) are headed by a Divisional Commissioner."
+        },
+        {
+          "questionEn": "Under Himachal Pradesh’s industrial policy, micro enterprises receive a 5% interest subsidy on working capital loans for three years. If a unit borrows ₹8 lakhs at 11% interest, what effective rate applies after subsidy?",
+          "questionHi": "हिमाचल प्रदेश की औद्योगिक नीति के अनुसार, सूक्ष्म उद्यमों को कार्यशील पूंजी ऋण पर तीन वर्षों के लिए 5% ब्याज सब्सिडी दी जाती है। यदि कोई इकाई 11% ब्याज पर ₹8 लाख उधार लेती है, तो सब्सिडी के पश्चात प्रभावी दर कितनी होगी?",
+          "options": [
+            "8% per annum",
+            "16% per annum",
+            "5% per annum",
+            "6% per annum"
+          ],
+          "answer": 3,
+          "explanation": "Effective interest rate = Original rate (11%) − Subsidy (5%) = 6% per annum."
+        }
+      ]
+    },
+    {
+      "name": "Part 2: General English",
+      "questions": [
+        {
+          "questionEn": "Select the most suitable option to fill in the blank in the given sentence. This isn't your pen; it's ___________.",
+          "questionHi": "",
+          "options": [
+            "her",
+            "herself",
+            "hers",
+            "him"
+          ],
+          "answer": 2,
+          "explanation": "Possessive pronoun needed to stand alone after 'it's': 'hers'."
+        },
+        {
+          "questionEn": "Select the option from the given alternatives that can be used as a one-word substitute for the given phrase. A person speaking many languages",
+          "questionHi": "",
+          "options": [
+            "Orator",
+            "Narrator",
+            "Polyglot",
+            "Playwright"
+          ],
+          "answer": 2,
+          "explanation": "A person who speaks many languages is called a 'polyglot'."
+        },
+        {
+          "questionEn": "Parts of a sentence are given below in jumbled order. Arrange the parts in the correct order to form a meaningful sentence. must / below/ not /of /age/ the/ years/ eighteen/ children/ drive/ the/",
+          "questionHi": "",
+          "options": [
+            "The children of years eighteen must drive the not age below.",
+            "Below the eighteen years children of the age must not drive.",
+            "The children below the age of eighteen years must not drive.",
+            "Not drive the children below the age of eighteen years must."
+          ],
+          "answer": 2,
+          "explanation": "Grammatically correct order: 'The children below the age of eighteen years must not drive.'"
+        },
+        {
+          "questionEn": "Select the option that expresses the given sentence in the simple future form. The flowers are dying without care.",
+          "questionHi": "",
+          "options": [
+            "The flowers will be dying without care.",
+            "The flowers will die without care.",
+            "The flowers might die without care.",
+            "The flowers would die without care."
+          ],
+          "answer": 1,
+          "explanation": "Simple future tense structure is `will + base verb`: 'The flowers will die without care.'"
+        },
+        {
+          "questionEn": "Select the most appropriate ANTONYM of the given word. Vigilant",
+          "questionHi": "",
+          "options": [
+            "Watchful",
+            "Alert",
+            "Careless",
+            "Attentive"
+          ],
+          "answer": 2,
+          "explanation": "'Vigilant' means watchful and alert; its antonym is 'careless'."
+        },
+        {
+          "questionEn": "Select the most appropriate proverb to substitute the highlighted segment in the given sentence: On social media, everyone seems happy and fulfilled, but we know that appearances can be misleading.",
+          "questionHi": "",
+          "options": [
+            "beauty is only skin deep",
+            "the grass is greener on the other side",
+            "all that glitters is not gold",
+            "every dog has its day"
+          ],
+          "answer": 2,
+          "explanation": "'All that glitters is not gold' captures the idea that outward appearances can be misleading."
+        }
+      ]
+    },
+    {
+      "name": "Part 2: General Hindi",
+      "questions": [
+        {
+          "questionEn": "'जो अचानक हो' वाक्यांश के लिए प्रयुक्त होने वाला शब्द कौन-सा है?",
+          "questionHi": "",
+          "options": [
+            "आकस्मिक",
+            "अनिवार्य",
+            "तात्कालिक",
+            "अन्यान्य"
+          ],
+          "answer": 0,
+          "explanation": "'जो अचानक हो' वाक्यांश के लिए एक सार्थक शब्द 'आकस्मिक' है।"
+        },
+        {
+          "questionEn": "दिए गए विकल्पों में से कारक-चिह्न के प्रयोग की दृष्टि से शुद्ध वाक्य चुनें -",
+          "questionHi": "",
+          "options": [
+            "बादशाह ने संगमरमर से ताजमहल बनवाया।",
+            "बादशाह का संगमरमर ने ताजमहल बनवाया।",
+            "बादशाह ने संगमरमर के लिए ताजमहल बनवाया।",
+            "बादशाह से संगमरमर को ताजमहल बनवाया।"
+          ],
+          "answer": 0,
+          "explanation": "सही करण कारक ('से') वाला शुद्ध वाक्य: 'बादशाह ने संगमरमर से ताजमहल बनवाया।'"
+        },
+        {
+          "questionEn": "दिए गए विकल्पों में से वचन की दृष्टि से बेमेल वाक्य चुनिए।",
+          "questionHi": "",
+          "options": [
+            "भीड़ सड़क पर एकत्र हो गई।",
+            "सोना बहुत महँगा हो गया है।",
+            "वर्षा होने लगी हैं।",
+            "दूध उबल गया।"
+          ],
+          "answer": 2,
+          "explanation": "'वर्षा होने लगी हैं।' में वचन अशुद्धि है ('हैं' बहुवचन क्रिया गलत है); शुद्ध रूप 'वर्षा होने लगी है।' होगा।"
+        },
+        {
+          "questionEn": "निम्नलिखित वाक्य के रेखांकित अंश से किस लोकोक्ति की अभिव्यंजना हो रही है? \"परीक्षा की तैयारी कर रहा था कि अचानक बुखार आ गया, अचानक ये विपत्ति कहाँ से आ गई?\"",
+          "questionHi": "",
+          "options": [
+            "इधर कुआँ उधर खाई",
+            "आ बैल मुझे मार",
+            "इधर न उधर, यह बला किधर",
+            "खोदा पहाड़ निकली चुहिया"
+          ],
+          "answer": 2,
+          "explanation": "अचानक अनचाही विपत्ति आ जाने के भाव को लोकोक्ति 'इधर न उधर, यह बला किधर' व्यक्त करती है।"
+        },
+        {
+          "questionEn": "निम्नलिखित वाक्य में रेखांकित शब्द का विलोम है- 'हमें दूषित भोजन खाने से बचना चाहिए।'",
+          "questionHi": "",
+          "options": [
+            "दानव",
+            "दूर",
+            "दूरदर्शी",
+            "स्वच्छ"
+          ],
+          "answer": 3,
+          "explanation": "'दूषित' (गंदा/खराब) का सही विलोम शब्द 'स्वच्छ' है।"
+        }
+      ]
+    }
+  ]
+}
