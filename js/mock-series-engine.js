@@ -415,7 +415,15 @@
                 { testId: 'hprca-joa-it-shifts-2026/hprca-joa-it-2026-01-oct-shift-1', title: 'HPRCA JOA IT 2026 — 01 Oct Shift 1', qs: 120, mins: 120, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: false },
                 { testId: 'hprca-joa-it-shifts-2026/hprca-joa-it-2026-01-oct-shift-2', title: 'HPRCA JOA IT 2026 — 01 Oct Shift 2', qs: 120, mins: 120, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: false }
             ],
-            pyps: [],
+            pyps: [
+                { testId: 'hpgkdata.joa-it-pyp-2022-1000', title: 'HPSSC JOA IT PC-1000 Official Paper (09 Oct 2022)', qs: 200, mins: 120, pos: '+0.5', neg: '0', tag: 'OFFICIAL PYP', isFree: false },
+                { testId: 'hpgkdata.joa-it-pyp-2022-939', title: 'HPSSSB JOA IT PC-939 Official Paper (24 Apr 2022)', qs: 200, mins: 120, pos: '+0.5', neg: '0', tag: 'OFFICIAL PYP', isFree: false },
+                { testId: 'hpgkdata.joa-it-pyp-2021-dec', title: 'HPSSSB JOA IT PC-903 Official Paper (19 Dec 2021)', qs: 170, mins: 120, pos: '+0.5', neg: '0', tag: 'OFFICIAL PYP', isFree: false },
+                { testId: 'hpgkdata.joa-it-pyp-2021-817', title: 'HPSSSB JOA IT PC-817 Official Paper (21 Mar 2021)', qs: 170, mins: 120, pos: '+0.5', neg: '0', tag: 'OFFICIAL PYP', isFree: false },
+                { testId: 'hpgkdata.joa-it-pyp-2018', title: 'HPSSSB JOA IT Official Paper (23 Dec 2018)', qs: 170, mins: 120, pos: '+0.5', neg: '0', tag: 'OFFICIAL PYP', isFree: false },
+                { testId: 'hpgkdata.joa-it-pyp-2017', title: 'HPSSSB JOA IT Official Paper (2017)', qs: 100, mins: 120, pos: '+1', neg: '0', tag: 'OFFICIAL PYP', isFree: false },
+                { testId: 'hpgkdata.joa-it-pyp-2015', title: 'HPSSSB JOA IT Official Paper (2015)', qs: 200, mins: 120, pos: '+1', neg: '0', tag: 'OFFICIAL PYP', isFree: false }
+            ],
             mockPdfs: Array.from({ length: 10 }, (_, idx) => {
                 const num = idx + 1;
                 return {
@@ -484,7 +492,57 @@
                     storagePath: 'premium_mocks/hp-joa-it-mock/hprca-joa-it-shift-pdf/hprca-joa-it-2026-01-oct-shift-2.pdf'
                 }
             ],
-            pypPdfs: [],
+            pypPdfs: [
+                {
+                    title: 'HPSSC JOA IT PC-1000 Official Paper — 09 Oct 2022 (Solved PDF)',
+                    meta: '200 Qs • Series-C • Bilingual + Answer Key & Explanations',
+                    tag: 'PRO PDF',
+                    category: 'pyp',
+                    storagePath: 'premium_mocks/hp-joa-it-mock/hp-joa-it-pyp-pdf/joa-it-pyp-2022-1000-official.pdf'
+                },
+                {
+                    title: 'HPSSSB JOA IT PC-939 Official Paper — 24 Apr 2022 (Solved PDF)',
+                    meta: '200 Qs • Series-A • Bilingual + Answer Key & Explanations',
+                    tag: 'PRO PDF',
+                    category: 'pyp',
+                    storagePath: 'premium_mocks/hp-joa-it-mock/hp-joa-it-pyp-pdf/joa-it-pyp-2022-939-official.pdf'
+                },
+                {
+                    title: 'HPSSSB JOA IT PC-903 Official Paper — 19 Dec 2021 (Solved PDF)',
+                    meta: '170 Qs • Series-C • Bilingual + Answer Key & Explanations',
+                    tag: 'PRO PDF',
+                    category: 'pyp',
+                    storagePath: 'premium_mocks/hp-joa-it-mock/hp-joa-it-pyp-pdf/joa-it-pyp-2021-dec-official.pdf'
+                },
+                {
+                    title: 'HPSSSB JOA IT PC-817 Official Paper — 21 Mar 2021 (Solved PDF)',
+                    meta: '170 Qs • Series-B • Bilingual + Answer Key & Explanations',
+                    tag: 'PRO PDF',
+                    category: 'pyp',
+                    storagePath: 'premium_mocks/hp-joa-it-mock/hp-joa-it-pyp-pdf/joa-it-pyp-2021-817-official.pdf'
+                },
+                {
+                    title: 'HPSSSB JOA IT Official Paper — 23 Dec 2018 (Solved PDF)',
+                    meta: '170 Qs • Series-A • Bilingual + Answer Key & Explanations',
+                    tag: 'PRO PDF',
+                    category: 'pyp',
+                    storagePath: 'premium_mocks/hp-joa-it-mock/hp-joa-it-pyp-pdf/joa-it-pyp-2018-official.pdf'
+                },
+                {
+                    title: 'HPSSSB JOA IT Official Paper — 2017 (Solved PDF)',
+                    meta: '100 Qs • Series-A • Bilingual + Answer Key & Explanations',
+                    tag: 'PRO PDF',
+                    category: 'pyp',
+                    storagePath: 'premium_mocks/hp-joa-it-mock/hp-joa-it-pyp-pdf/joa-it-pyp-2017-official.pdf'
+                },
+                {
+                    title: 'HPSSSB JOA IT Official Paper — 2015 (Solved PDF)',
+                    meta: '200 Qs • Series-B • Bilingual + Answer Key & Explanations',
+                    tag: 'PRO PDF',
+                    category: 'pyp',
+                    storagePath: 'premium_mocks/hp-joa-it-mock/hp-joa-it-pyp-pdf/joa-it-pyp-2015-official.pdf'
+                }
+            ],
             relatedSeries: [
                 { slug: 'hp-patwari-mock', title: 'HP Patwari', comingSoon: false },
                 { slug: 'hp-police-constable-mock', title: 'HP Police Constable', comingSoon: false },
