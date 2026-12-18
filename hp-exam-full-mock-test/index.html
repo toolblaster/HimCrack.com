@@ -395,12 +395,15 @@
         }
         [data-theme="dark"] .divider-tag { color: #60a5fa; background: #1e293b; border-color: #3b82f6; }
 
-        /* SERIES GRID (3-COLUMN) */
+        /* SERIES GRID (3-COLUMN DESKTOP, 2-COLUMN TABLET, 1-COLUMN MOBILE) */
         .series-grid {
             display: grid;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
+            grid-template-columns: repeat(3, minmax(0, 1fr));
             gap: 14px;
             width: 100%;
+        }
+        @media (max-width: 1023px) {
+            .series-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
         }
         @media (max-width: 767px) {
             .series-grid { grid-template-columns: 1fr; }
