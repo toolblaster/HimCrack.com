@@ -125,7 +125,8 @@
             relatedSeries: [
                 { slug: 'hp-police-constable-mock', title: 'HP Police Constable', comingSoon: false },
                 { slug: 'hp-hrtc-conductor-mock', title: 'HP HRTC Conductor', comingSoon: false },
-                { slug: 'hp-panchayat-secretary', title: 'HP Panchayat Secretary', comingSoon: false }
+                { slug: 'hp-panchayat-secretary', title: 'HP Panchayat Secretary', comingSoon: false },
+                { slug: 'hp-joa-it-mock', title: 'HP JOA IT', comingSoon: false }
             ]
         },
 
@@ -231,7 +232,8 @@
             relatedSeries: [
                 { slug: 'hp-patwari-mock', title: 'HP Patwari', comingSoon: false },
                 { slug: 'hp-hrtc-conductor-mock', title: 'HP HRTC Conductor', comingSoon: false },
-                { slug: 'hp-panchayat-secretary', title: 'HP Panchayat Secretary', comingSoon: false }
+                { slug: 'hp-panchayat-secretary', title: 'HP Panchayat Secretary', comingSoon: false },
+                { slug: 'hp-joa-it-mock', title: 'HP JOA IT', comingSoon: false }
             ]
         },
 
@@ -305,7 +307,8 @@
             relatedSeries: [
                 { slug: 'hp-patwari-mock', title: 'HP Patwari', comingSoon: false },
                 { slug: 'hp-police-constable-mock', title: 'HP Police Constable', comingSoon: false },
-                { slug: 'hp-panchayat-secretary', title: 'HP Panchayat Secretary', comingSoon: false }
+                { slug: 'hp-panchayat-secretary', title: 'HP Panchayat Secretary', comingSoon: false },
+                { slug: 'hp-joa-it-mock', title: 'HP JOA IT', comingSoon: false }
             ]
         },
 
@@ -376,7 +379,117 @@
             relatedSeries: [
                 { slug: 'hp-patwari-mock', title: 'HP Patwari', comingSoon: false },
                 { slug: 'hp-police-constable-mock', title: 'HP Police Constable', comingSoon: false },
-                { slug: 'hp-hrtc-conductor-mock', title: 'HP HRTC Conductor', comingSoon: false }
+                { slug: 'hp-hrtc-conductor-mock', title: 'HP HRTC Conductor', comingSoon: false },
+                { slug: 'hp-joa-it-mock', title: 'HP JOA IT', comingSoon: false }
+            ]
+        },
+
+        'hp-joa-it-mock': {
+            headerTitle: 'JOA IT Mock',
+            breadcrumbName: 'JOA IT Series',
+            badgeText: 'HP JOA IT Series',
+            heroTitle: 'HP JOA IT Full Mock Test Series',
+            heroDesc: 'Practice HPRCA 2026 pattern 120-question bilingual mock tests and official 2026 CBT shift papers covering Computer & IT, Quant & DI, GK, Science, Reasoning, English & Hindi.',
+            iconClass: 'fa-solid fa-laptop-code',
+            thirdPill: { icon: 'fa-solid fa-check-double', text: 'No Negative Marking' },
+            simulatorDesc: 'HPRCA CBT layout with question palette & mark-for-review.',
+            mocks: Array.from({ length: 10 }, (_, idx) => {
+                const num = idx + 1;
+                return {
+                    testId: `hpgkdata.joa-it-mock-test-${num}`,
+                    title: `HP JOA IT Full Mock Test ${num}`,
+                    qs: 120,
+                    mins: 120,
+                    pos: '+1',
+                    neg: '0',
+                    isFree: num === 1
+                };
+            }),
+            shifts: [
+                { testId: 'hprca-joa-it-shifts-2026/hprca-joa-it-2026-28-sept-shift-1', title: 'HPRCA JOA IT 2026 — 28 Sept Shift 1', qs: 120, mins: 120, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: true },
+                { testId: 'hprca-joa-it-shifts-2026/hprca-joa-it-2026-28-sept-shift-2', title: 'HPRCA JOA IT 2026 — 28 Sept Shift 2', qs: 120, mins: 120, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: true },
+                { testId: 'hprca-joa-it-shifts-2026/hprca-joa-it-2026-29-sept-shift-1', title: 'HPRCA JOA IT 2026 — 29 Sept Shift 1', qs: 120, mins: 120, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: false },
+                { testId: 'hprca-joa-it-shifts-2026/hprca-joa-it-2026-29-sept-shift-2', title: 'HPRCA JOA IT 2026 — 29 Sept Shift 2', qs: 120, mins: 120, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: false },
+                { testId: 'hprca-joa-it-shifts-2026/hprca-joa-it-2026-30-sept-shift-1', title: 'HPRCA JOA IT 2026 — 30 Sept Shift 1', qs: 120, mins: 120, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: false },
+                { testId: 'hprca-joa-it-shifts-2026/hprca-joa-it-2026-30-sept-shift-2', title: 'HPRCA JOA IT 2026 — 30 Sept Shift 2', qs: 120, mins: 120, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: false },
+                { testId: 'hprca-joa-it-shifts-2026/hprca-joa-it-2026-01-oct-shift-1', title: 'HPRCA JOA IT 2026 — 01 Oct Shift 1', qs: 120, mins: 120, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: false },
+                { testId: 'hprca-joa-it-shifts-2026/hprca-joa-it-2026-01-oct-shift-2', title: 'HPRCA JOA IT 2026 — 01 Oct Shift 2', qs: 120, mins: 120, pos: '+1', neg: '0', tag: 'NEW 2026', isFree: false }
+            ],
+            pyps: [],
+            mockPdfs: Array.from({ length: 10 }, (_, idx) => {
+                const num = idx + 1;
+                return {
+                    title: `HP JOA IT Full Mock Test ${num} (Solved PDF)`,
+                    meta: '120 Qs • Bilingual + Answer Key & Explanations',
+                    tag: 'PRO PDF',
+                    category: 'mock',
+                    storagePath: `premium_mocks/hp-joa-it-mock/hp-joa-it-mocks-pdf/joa-it-mock-test-${num}.pdf`
+                };
+            }),
+            shiftPdfs: [
+                {
+                    title: 'HPRCA HP JOA IT 2026 — 28 Sept Shift 1 (Solved PDF)',
+                    meta: '120 Qs • Bilingual + Answer Key & Explanations',
+                    tag: 'PRO PDF',
+                    category: 'shift',
+                    storagePath: 'premium_mocks/hp-joa-it-mock/hprca-joa-it-shift-pdf/hprca-joa-it-2026-28-sept-shift-1.pdf'
+                },
+                {
+                    title: 'HPRCA HP JOA IT 2026 — 28 Sept Shift 2 (Solved PDF)',
+                    meta: '120 Qs • Bilingual + Answer Key & Explanations',
+                    tag: 'PRO PDF',
+                    category: 'shift',
+                    storagePath: 'premium_mocks/hp-joa-it-mock/hprca-joa-it-shift-pdf/hprca-joa-it-2026-28-sept-shift-2.pdf'
+                },
+                {
+                    title: 'HPRCA HP JOA IT 2026 — 29 Sept Shift 1 (Solved PDF)',
+                    meta: '120 Qs • Bilingual + Answer Key & Explanations',
+                    tag: 'PRO PDF',
+                    category: 'shift',
+                    storagePath: 'premium_mocks/hp-joa-it-mock/hprca-joa-it-shift-pdf/hprca-joa-it-2026-29-sept-shift-1.pdf'
+                },
+                {
+                    title: 'HPRCA HP JOA IT 2026 — 29 Sept Shift 2 (Solved PDF)',
+                    meta: '120 Qs • Bilingual + Answer Key & Explanations',
+                    tag: 'PRO PDF',
+                    category: 'shift',
+                    storagePath: 'premium_mocks/hp-joa-it-mock/hprca-joa-it-shift-pdf/hprca-joa-it-2026-29-sept-shift-2.pdf'
+                },
+                {
+                    title: 'HPRCA HP JOA IT 2026 — 30 Sept Shift 1 (Solved PDF)',
+                    meta: '120 Qs • Bilingual + Answer Key & Explanations',
+                    tag: 'PRO PDF',
+                    category: 'shift',
+                    storagePath: 'premium_mocks/hp-joa-it-mock/hprca-joa-it-shift-pdf/hprca-joa-it-2026-30-sept-shift-1.pdf'
+                },
+                {
+                    title: 'HPRCA HP JOA IT 2026 — 30 Sept Shift 2 (Solved PDF)',
+                    meta: '120 Qs • Bilingual + Answer Key & Explanations',
+                    tag: 'PRO PDF',
+                    category: 'shift',
+                    storagePath: 'premium_mocks/hp-joa-it-mock/hprca-joa-it-shift-pdf/hprca-joa-it-2026-30-sept-shift-2.pdf'
+                },
+                {
+                    title: 'HPRCA HP JOA IT 2026 — 01 Oct Shift 1 (Solved PDF)',
+                    meta: '120 Qs • Bilingual + Answer Key & Explanations',
+                    tag: 'PRO PDF',
+                    category: 'shift',
+                    storagePath: 'premium_mocks/hp-joa-it-mock/hprca-joa-it-shift-pdf/hprca-joa-it-2026-01-oct-shift-1.pdf'
+                },
+                {
+                    title: 'HPRCA HP JOA IT 2026 — 01 Oct Shift 2 (Solved PDF)',
+                    meta: '120 Qs • Bilingual + Answer Key & Explanations',
+                    tag: 'PRO PDF',
+                    category: 'shift',
+                    storagePath: 'premium_mocks/hp-joa-it-mock/hprca-joa-it-shift-pdf/hprca-joa-it-2026-01-oct-shift-2.pdf'
+                }
+            ],
+            pypPdfs: [],
+            relatedSeries: [
+                { slug: 'hp-patwari-mock', title: 'HP Patwari', comingSoon: false },
+                { slug: 'hp-police-constable-mock', title: 'HP Police Constable', comingSoon: false },
+                { slug: 'hp-hrtc-conductor-mock', title: 'HP HRTC Conductor', comingSoon: false },
+                { slug: 'hp-panchayat-secretary', title: 'HP Panchayat Secretary', comingSoon: false }
             ]
         }
     };
@@ -745,12 +858,14 @@
             { slug: 'hp-patwari-mock', title: 'HP Patwari', comingSoon: false },
             { slug: 'hp-police-constable-mock', title: 'HP Police Constable', comingSoon: false },
             { slug: 'hp-hrtc-conductor-mock', title: 'HP HRTC Conductor', comingSoon: false },
-            { slug: 'hp-panchayat-secretary', title: 'HP Panchayat Secretary', comingSoon: false }
+            { slug: 'hp-panchayat-secretary', title: 'HP Panchayat Secretary', comingSoon: false },
+            { slug: 'hp-joa-it-mock', title: 'HP JOA IT', comingSoon: false }
         ];
-        const relatedHtml = allExamStripItems.map(item => {
-            if (item.slug === examSlug) {
-                return `<a href="#" class="part-pill-btn active">${item.title}</a>`;
-            }
+        const relatedItems = (Array.isArray(config.relatedSeries) && config.relatedSeries.length
+            ? config.relatedSeries.filter(item => item.slug !== examSlug)
+            : allExamStripItems.filter(item => item.slug !== examSlug)
+        ).slice(0, 4);
+        const relatedHtml = relatedItems.map(item => {
             if (item.comingSoon) {
                 return `<span class="part-pill-btn soon">${item.title} <span class="soon-tag">Soon</span></span>`;
             }
