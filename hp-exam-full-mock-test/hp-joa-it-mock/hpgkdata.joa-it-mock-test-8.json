@@ -1,0 +1,1482 @@
+{
+  "title": "HP JOA IT — Full Mock Test 8 (HPRCA 2026 Pattern)",
+  "durationMinutes": 120,
+  "maxMarks": 120,
+  "sections": [
+    {
+      "name": "Part 1: Computer & IT",
+      "questions": [
+        {
+          "questionEn": "Which type of computer is specifically designed to process vast scientific simulations like weather forecasting and molecular modeling?",
+          "questionHi": "मौसम पूर्वानुमान और आणविक मॉडलिंग जैसे विशाल वैज्ञानिक सिमुलेशन के लिए विशेष रूप से कौन-सा कंप्यूटर डिज़ाइन किया जाता है?",
+          "options": [
+            "Microcomputer",
+            "Supercomputer",
+            "Embedded Controller",
+            "Thin Client"
+          ],
+          "answer": 1,
+          "explanation": "Supercomputers achieve petaflops/exaflops of parallel compute for climate, physics, and genome simulations."
+        },
+        {
+          "questionEn": "Which CPU register holds the memory address of the NEXT instruction to be fetched and executed?",
+          "questionHi": "कौन-सा CPU रजिस्टर अगली फ़ेच और निष्पादित की जाने वाली निर्देश (instruction) का मेमोरी पता रखता है?",
+          "options": [
+            "Accumulator",
+            "Program Counter (PC)",
+            "Memory Buffer Register",
+            "Stack Pointer"
+          ],
+          "answer": 1,
+          "explanation": "The Program Counter increments after each fetch (or updates on jumps/branches) to point to the next instruction."
+        },
+        {
+          "questionEn": "Which storage interface connects modern high-speed SSDs directly over PCIe lanes for multi-GB/s speeds?",
+          "questionHi": "कौन-सा स्टोरेज इंटरफ़ेस मल्टी-GB/s गति के लिए आधुनिक SSD को सीधे PCIe लेन से जोड़ता है?",
+          "options": [
+            "IDE / PATA",
+            "NVMe",
+            "SATA III",
+            "USB 2.0"
+          ],
+          "answer": 1,
+          "explanation": "NVMe (Non-Volatile Memory Express) eliminates legacy SATA bottlenecks by communicating directly over PCIe."
+        },
+        {
+          "questionEn": "Which input device converts handwritten drawings or stylus strokes directly into digital coordinates on a PC?",
+          "questionHi": "कौन-सा इनपुट डिवाइस हस्तलिखित चित्रों या स्टाइलस स्ट्रोक को सीधे PC पर डिजिटल निर्देशांकों में बदलता है?",
+          "options": [
+            "Thermal Printer",
+            "OMR Reader",
+            "Digitizer / Graphics Tablet",
+            "Plotter"
+          ],
+          "answer": 2,
+          "explanation": "Graphics tablets detect pressure-sensitive stylus motion for CAD, illustration, and digital signatures."
+        },
+        {
+          "questionEn": "What is the main advantage of SRAM (Static RAM) over DRAM (Dynamic RAM)?",
+          "questionHi": "DRAM (डायनामिक RAM) की तुलना में SRAM (स्टैटिक RAM) का मुख्य लाभ क्या है?",
+          "options": [
+            "Faster access speed and needs no periodic refreshing",
+            "Larger physical capacity on motherboards",
+            "Much cheaper per gigabyte",
+            "Retains data without power"
+          ],
+          "answer": 0,
+          "explanation": "SRAM uses flip-flop circuits instead of capacitors, making it ideal for ultra-fast CPU caches."
+        },
+        {
+          "questionEn": "What is the full form of 'OCR' in document digitization?",
+          "questionHi": "दस्तावेज़ डिजिटलीकरण में 'OCR' का पूर्ण रूप क्या है?",
+          "options": [
+            "Optical Character Recognition",
+            "Online Code Reader",
+            "Open Card Registry",
+            "Output Control Register"
+          ],
+          "answer": 0,
+          "explanation": "OCR converts scanned images of printed or typed text into searchable, editable digital text."
+        },
+        {
+          "questionEn": "Which display specification describes the number of times per second a monitor redraws the image on screen?",
+          "questionHi": "कौन-सा डिस्प्ले विनिर्देश बताता है कि मॉनिटर प्रति सेकंड स्क्रीन पर छवि को कितनी बार पुनः खींचता (redraw) है?",
+          "options": [
+            "DPI",
+            "Refresh Rate (Hz)",
+            "Color Depth",
+            "Aspect Ratio"
+          ],
+          "answer": 1,
+          "explanation": "Refresh rate is measured in Hertz (e.g., 60 Hz, 120 Hz, 144 Hz); higher values yield smoother motion."
+        },
+        {
+          "questionEn": "Which tiny battery on a motherboard keeps the CMOS real-time clock and BIOS settings alive when the PC is unplugged?",
+          "questionHi": "PC अनप्लग होने पर मदरबोर्ड की कौन-सी छोटी बैटरी CMOS रियल-टाइम क्लॉक और BIOS सेटिंग्स को जीवित रखती है?",
+          "options": [
+            "AA Alkaline Cell",
+            "Lead-Acid Battery",
+            "UPS Cell",
+            "CR2032 Coin-Cell Battery"
+          ],
+          "answer": 3,
+          "explanation": "A standard 3V CR2032 lithium coin cell powers the CMOS clock and stored configuration."
+        },
+        {
+          "questionEn": "What does 'Hot-Swapping' mean in server hardware?",
+          "questionHi": "सर्वर हार्डवेयर में 'हॉट-स्वैपिंग' (Hot-Swapping) का क्या अर्थ है?",
+          "options": [
+            "Overheating a CPU intentionally",
+            "Rebooting into Safe Mode",
+            "Formatting a USB stick twice",
+            "Replacing a drive or power supply while the system remains powered ON"
+          ],
+          "answer": 3,
+          "explanation": "Hot-swappable RAID drives and redundant PSUs can be replaced with zero system downtime."
+        },
+        {
+          "questionEn": "Which printer uses heat-sensitive paper and is widely used for ATM slips and retail billing receipts?",
+          "questionHi": "कौन-सा प्रिंटर हीट-सेंसिटिव पेपर का उपयोग करता है और ATM स्लिप तथा रिटेल बिलिंग रसीदों के लिए व्यापक रूप से प्रयुक्त होता है?",
+          "options": [
+            "Thermal Printer",
+            "Laser Printer",
+            "Inkjet Printer",
+            "Plotter"
+          ],
+          "answer": 0,
+          "explanation": "Thermal printers require no ink or toner ribbons; heated pins darken coated receipt paper directly."
+        },
+        {
+          "questionEn": "In operating systems, what is the 'Critical Section' problem?",
+          "questionHi": "ऑपरेटिंग सिस्टम में 'क्रिटिकल सेक्शन' समस्या क्या होती है?",
+          "options": [
+            "Slow network Wi-Fi",
+            "A hard disk running out of space",
+            "Monitor brightness turning off",
+            "Ensuring only one process accesses shared mutable data at a time"
+          ],
+          "answer": 3,
+          "explanation": "Mutexes, semaphores, and monitors enforce mutual exclusion inside critical sections to prevent race conditions."
+        },
+        {
+          "questionEn": "Which CPU scheduling algorithm can suffer from 'Convoy Effect' when a long CPU-bound process arrives first?",
+          "questionHi": "जब कोई लंबा CPU-बाउंड प्रोसेस पहले आ जाता है, तो कौन-सा CPU शेड्यूलिंग एल्गोरिथ्म 'कॉनवॉय इफेक्ट' से प्रभावित हो सकता है?",
+          "options": [
+            "Shortest Remaining Time First",
+            "Multilevel Queue",
+            "First-Come, First-Served (FCFS)",
+            "Round Robin"
+          ],
+          "answer": 2,
+          "explanation": "In non-preemptive FCFS, short processes stuck behind one huge job wait excessively, inflating average wait time."
+        },
+        {
+          "questionEn": "What is the role of the 'TLB' (Translation Lookaside Buffer) in virtual memory management?",
+          "questionHi": "वर्चुअल मेमोरी प्रबंधन में 'TLB' (ट्रांसलेशन लुकअसाइड बफ़र) की क्या भूमिका होती है?",
+          "options": [
+            "Controls USB charging",
+            "Caches recent virtual-to-physical page translations for fast lookup",
+            "Filters spam emails",
+            "Compresses user PDF files"
+          ],
+          "answer": 1,
+          "explanation": "The TLB is an ultra-fast associative cache inside the MMU that avoids extra RAM page-table reads."
+        },
+        {
+          "questionEn": "In Linux, which symbol ('|') sends the standard output of one command directly as the input of the next command?",
+          "questionHi": "Linux में कौन-सा चिह्न ('|') एक कमांड के स्टैंडर्ड आउटपुट को सीधे अगले कमांड के इनपुट के रूप में भेजता है?",
+          "options": [
+            "Ampersand (&)",
+            "Pipe (|)",
+            "Semicolon (;)",
+            "Caret (^)"
+          ],
+          "answer": 1,
+          "explanation": "Piping lets users chain small tools cleanly, e.g., ls -l | grep '.pdf'."
+        },
+        {
+          "questionEn": "Which Linux command displays the first 10 lines of a file by default?",
+          "questionHi": "कौन-सा Linux कमांड डिफ़ॉल्ट रूप से किसी फ़ाइल की पहली 10 पंक्तियाँ प्रदर्शित करता है?",
+          "options": [
+            "head",
+            "cat",
+            "tail",
+            "rm"
+          ],
+          "answer": 0,
+          "explanation": "head -n 20 file.txt prints the first 20 lines; without -n it prints the first 10."
+        },
+        {
+          "questionEn": "Which Linux command permanently removes a file from the command line?",
+          "questionHi": "कौन-सा Linux कमांड कमांड लाइन से किसी फ़ाइल को स्थायी रूप से हटा देता है?",
+          "options": [
+            "mv",
+            "rm",
+            "cp",
+            "pwd"
+          ],
+          "answer": 1,
+          "explanation": "rm deletes files (without sending them to a graphical Recycle Bin); use rm -i for interactive confirmation."
+        },
+        {
+          "questionEn": "What is 'Dual-Booting' on a personal computer?",
+          "questionHi": "पर्सनल कंप्यूटर पर 'डुअल-बूटिंग' का क्या अर्थ है?",
+          "options": [
+            "Installing two operating systems and choosing one at startup",
+            "Using two keyboards together",
+            "Connecting two monitors",
+            "Saving backups on two USB drives"
+          ],
+          "answer": 0,
+          "explanation": "A bootloader such as GRUB lets the user pick between e.g. Windows and Linux every time the PC starts."
+        },
+        {
+          "questionEn": "Which utility compresses multiple files into a single archive on Windows without installing third-party software?",
+          "questionHi": "बिना कोई थर्ड-पार्टी सॉफ़्टवेयर इंस्टॉल किए Windows पर कई फ़ाइलों को एकल आर्काइव में कौन-सी यूटिलिटी कंप्रेस करती है?",
+          "options": [
+            "Snipping Tool",
+            "Sticky Notes",
+            "ZIP (Compressed Folder)",
+            "Paint"
+          ],
+          "answer": 2,
+          "explanation": "Windows includes built-in support for creating and extracting .zip archives."
+        },
+        {
+          "questionEn": "What is 'Internal Fragmentation' in fixed-size memory block allocation?",
+          "questionHi": "फिक्स्ड-साइज़ मेमोरी ब्लॉक एलोकेशन में 'इंटरनल फ़्रैगमेंटेशन' क्या होता है?",
+          "options": [
+            "Unused wasted space inside an allocated block larger than needed",
+            "Corrupted font file",
+            "Two routers with the same IP",
+            "Broken cable pins"
+          ],
+          "answer": 0,
+          "explanation": "When a 4 KB page holds only a 1 KB process slice, the remaining 3 KB inside that page is wasted internal fragmentation."
+        },
+        {
+          "questionEn": "Which file system was designed specifically by Microsoft for high-capacity flash drives and SD cards (>32 GB) without NTFS overhead?",
+          "questionHi": "Microsoft द्वारा बड़ी क्षमता वाले फ़्लैश ड्राइव और SD कार्ड (>32 GB) के लिए बिना NTFS ओवरहेड के कौन-सा फ़ाइल सिस्टम बनाया गया?",
+          "options": [
+            "FAT16",
+            "ext2",
+            "FAT32",
+            "exFAT"
+          ],
+          "answer": 3,
+          "explanation": "exFAT removes FAT32's 4 GB single-file limit and works natively across Windows and macOS."
+        },
+        {
+          "questionEn": "In MS Word, which shortcut key opens the Print Preview / Print panel?",
+          "questionHi": "MS Word में प्रिंट प्रीव्यू / प्रिंट पैनल खोलने की शॉर्टकट कुंजी क्या है?",
+          "options": [
+            "Ctrl + O",
+            "Ctrl + P",
+            "Ctrl + W",
+            "Ctrl + S"
+          ],
+          "answer": 1,
+          "explanation": "Ctrl + P opens the Print dialog across Office, browsers, and PDF viewers."
+        },
+        {
+          "questionEn": "Which MS Word feature highlights spelling mistakes with a wavy RED underline?",
+          "questionHi": "कौन-सी MS Word सुविधा वर्तनी (spelling) की त्रुटियों को लाल लहराती रेखा से रेखांकित करती है?",
+          "options": [
+            "Spell Check",
+            "WordArt",
+            "AutoCorrect",
+            "Mail Merge"
+          ],
+          "answer": 0,
+          "explanation": "Red wavy underlines mark unrecognized spellings; blue double/wavy lines mark grammar/style suggestions."
+        },
+        {
+          "questionEn": "What does 'Orientation' refer to in MS Word Page Setup?",
+          "questionHi": "MS Word पेज सेटअप में 'ओरिएंटेशन' (Orientation) का क्या अर्थ है?",
+          "options": [
+            "Font color theme",
+            "Line spacing ratio",
+            "Portrait (vertical) or Landscape (horizontal) layout",
+            "Number of copies printed"
+          ],
+          "answer": 2,
+          "explanation": "Portrait is taller than it is wide (default); Landscape is wider than it is tall."
+        },
+        {
+          "questionEn": "Which MS Word shortcut selects the entire document text at once?",
+          "questionHi": "MS Word में पूरे दस्तावेज़ के टेक्स्ट को एक साथ चुनने का शॉर्टकट क्या है?",
+          "options": [
+            "Ctrl + Shift + S",
+            "Ctrl + D",
+            "Ctrl + A",
+            "Ctrl + E"
+          ],
+          "answer": 2,
+          "explanation": "Ctrl + A selects all content in the active document body."
+        },
+        {
+          "questionEn": "In MS Word, what is a 'Macro'?",
+          "questionHi": "MS Word में 'मैक्रो' (Macro) क्या होता है?",
+          "options": [
+            "A virus scanner",
+            "A footnote citation",
+            "A large paper size",
+            "A recorded sequence of commands/keystrokes to automate repetitive tasks"
+          ],
+          "answer": 3,
+          "explanation": "Macros (often written in VBA) let users replay multi-step formatting or editing routines with one click or shortcut."
+        },
+        {
+          "questionEn": "In MS Excel, which function finds the LARGEST numeric value in a selected range?",
+          "questionHi": "कौन-सा MS Excel फ़ंक्शन चयनित रेंज में सबसे बड़ा संख्यात्मक मान ढूँढ़ता है?",
+          "options": [
+            "=TOP()",
+            "=MAX()",
+            "=HIGH()",
+            "=BIG()"
+          ],
+          "answer": 1,
+          "explanation": "=MAX(A1:A20) returns the maximum numeric entry; =MIN() returns the smallest."
+        },
+        {
+          "questionEn": "Which MS Excel function removes extra leading, trailing, and duplicate internal spaces from text?",
+          "questionHi": "कौन-सा MS Excel फ़ंक्शन टेक्स्ट से अतिरिक्त शुरुआती, अंतिम और दोहरे आंतरिक स्पेस हटा देता है?",
+          "options": [
+            "=STRIP()",
+            "=CLEAN()",
+            "=CUT()",
+            "=TRIM()"
+          ],
+          "answer": 3,
+          "explanation": "TRIM keeps single spaces between words while removing unnecessary surrounding/repeated spaces."
+        },
+        {
+          "questionEn": "What does =LOWER('SHIMLA') return in MS Excel?",
+          "questionHi": "MS Excel में =LOWER('SHIMLA') क्या लौटाता है?",
+          "options": [
+            "sHIMLA",
+            "SHIMLA",
+            "Shimla",
+            "shimla"
+          ],
+          "answer": 3,
+          "explanation": "LOWER converts every uppercase letter in the text string to lowercase."
+        },
+        {
+          "questionEn": "Which MS Excel feature allows locking a cell's input to a dropdown list of allowed choices?",
+          "questionHi": "कौन-सी MS Excel सुविधा किसी सेल के इनपुट को अनुमत विकल्पों की ड्रॉपडाउन सूची तक सीमित करती है?",
+          "options": [
+            "Format Painter",
+            "Word Wrap",
+            "AutoSum",
+            "Data Validation"
+          ],
+          "answer": 3,
+          "explanation": "Data Validation → List restricts entry values to predefined choices, preventing typos."
+        },
+        {
+          "questionEn": "In MS Excel, what is the default name of the first worksheet inside a new workbook?",
+          "questionHi": "नई MS Excel वर्कबुक के अंदर पहली वर्कशीट का डिफ़ॉल्ट नाम क्या होता है?",
+          "options": [
+            "Book1",
+            "Tab1",
+            "Page1",
+            "Sheet1"
+          ],
+          "answer": 3,
+          "explanation": "Workbooks default to 'Book1' while the first worksheet tab is named 'Sheet1'."
+        },
+        {
+          "questionEn": "Which MS Excel chart type displays parts-to-whole percentages as circular slices?",
+          "questionHi": "कौन-सा MS Excel चार्ट प्रकार पूर्ण (whole) के हिस्से के रूप में प्रतिशत को गोलाकार स्लाइस में दिखाता है?",
+          "options": [
+            "Pie Chart",
+            "Line Chart",
+            "Waterfall Chart",
+            "Scatter Plot"
+          ],
+          "answer": 0,
+          "explanation": "Pie charts show proportional share across a small number of categories summing to 100%."
+        },
+        {
+          "questionEn": "Which MS Excel formula sums values in B1:B10 ONLY where the corresponding cells in A1:A10 equal 'Shimla'?",
+          "questionHi": "कौन-सा MS Excel फ़ॉर्मूला B1:B10 के मानों को केवल तभी जोड़ता है जब A1:A10 में संबंधित सेल 'Shimla' हों?",
+          "options": [
+            "=SUMIF(A1:A10,'Shimla',B1:B10)",
+            "=IFSUM(B1:B10)",
+            "=COUNTIF(A1:A10,'Shimla')",
+            "=SUM(A1:A10,'Shimla',B1:B10)"
+          ],
+          "answer": 0,
+          "explanation": "SUMIF(range, criteria, sum_range) conditionally totals values meeting the specified criterion."
+        },
+        {
+          "questionEn": "In MS PowerPoint, which key starts the Slide Show from the FIRST slide?",
+          "questionHi": "MS PowerPoint में पहली (FIRST) स्लाइड से स्लाइड शो शुरू करने की शॉर्टकट कुंजी क्या है?",
+          "options": [
+            "F7",
+            "F12",
+            "F2",
+            "F5"
+          ],
+          "answer": 3,
+          "explanation": "F5 plays from slide 1; Shift + F5 plays from the currently selected slide."
+        },
+        {
+          "questionEn": "Which MS PowerPoint feature lets you apply a consistent color palette, fonts, and effects across every slide in one click?",
+          "questionHi": "कौन-सी MS PowerPoint सुविधा एक क्लिक में सभी स्लाइड्स पर एक समान रंग पैलेट, फ़ॉन्ट और प्रभाव लागू करने देती है?",
+          "options": [
+            "Audio Trim",
+            "Themes (Design tab)",
+            "Comments",
+            "Spell Check"
+          ],
+          "answer": 1,
+          "explanation": "Themes bundle curated typography, color schemes, and background styling."
+        },
+        {
+          "questionEn": "Which MS PowerPoint object type lets you insert visual diagrams like Org Charts, Cycle Diagrams, and Pyramids?",
+          "questionHi": "कौन-सा MS PowerPoint ऑब्जेक्ट प्रकार ऑर्ग चार्ट, साइकिल डायग्राम और पिरामिड जैसे विज़ुअल आरेख जोड़ने देता है?",
+          "options": [
+            "PivotChart",
+            "Drop Cap",
+            "SmartArt",
+            "WordArt"
+          ],
+          "answer": 2,
+          "explanation": "SmartArt converts bulleted hierarchies or processes into clean vector diagrams."
+        },
+        {
+          "questionEn": "In PowerPoint, which handout option gives attendees small slide thumbnails alongside blank lines for writing notes?",
+          "questionHi": "PowerPoint में कौन-सा हैंडआउट विकल्प उपस्थित लोगों को स्लाइड थंबनेल के बगल में नोट्स लिखने के लिए खाली पंक्तियाँ देता है?",
+          "options": [
+            "Full Page Slides",
+            "9 slides per page",
+            "Outline View",
+            "3 slides per page"
+          ],
+          "answer": 3,
+          "explanation": "Printing '3 Slides' automatically places lined note-taking space next to each thumbnail."
+        },
+        {
+          "questionEn": "Which network category spans a city or metropolitan area (such as a municipal fiber network)?",
+          "questionHi": "कौन-सी नेटवर्क श्रेणी एक पूरे शहर या महानगरीय क्षेत्र (जैसे नगर निगम फ़ाइबर नेटवर्क) में फैली होती है?",
+          "options": [
+            "PAN",
+            "SAN",
+            "MAN",
+            "LAN"
+          ],
+          "answer": 2,
+          "explanation": "MAN (Metropolitan Area Network) covers a city; LAN covers a building/campus; WAN spans countries."
+        },
+        {
+          "questionEn": "Which OSI layer is responsible for logical IP addressing and routing packets across networks?",
+          "questionHi": "कौन-सी OSI लेयर लॉजिकल IP एड्रेसिंग और विभिन्न नेटवर्क के बीच पैकेट रूटिंग के लिए ज़िम्मेदार है?",
+          "options": [
+            "Data Link Layer",
+            "Transport Layer",
+            "Physical Layer",
+            "Network Layer"
+          ],
+          "answer": 3,
+          "explanation": "Layer 3 (Network) handles IPv4/IPv6 addressing and path selection via routers."
+        },
+        {
+          "questionEn": "Which protocol is used by web browsers to fetch webpages securely over TCP port 443?",
+          "questionHi": "वेब ब्राउज़र द्वारा TCP पोर्ट 443 पर सुरक्षित रूप से वेबपेज लाने के लिए किस प्रोटोकॉल का उपयोग किया जाता है?",
+          "options": [
+            "HTTP",
+            "Telnet",
+            "FTP",
+            "HTTPS"
+          ],
+          "answer": 3,
+          "explanation": "HTTPS wraps HTTP traffic inside TLS encryption on TCP port 443."
+        },
+        {
+          "questionEn": "Which networking command on Windows displays a computer's IP address, subnet mask, and default gateway?",
+          "questionHi": "Windows पर कौन-सा नेटवर्किंग कमांड कंप्यूटर का IP पता, सबनेट मास्क और डिफ़ॉल्ट गेटवे दिखाता है?",
+          "options": [
+            "ipconfig",
+            "format",
+            "dir",
+            "chkdsk"
+          ],
+          "answer": 0,
+          "explanation": "ipconfig (ipconfig /all for MAC and DNS details) shows active network adapter configuration."
+        },
+        {
+          "questionEn": "What is 'Bandwidth' in data communication?",
+          "questionHi": "डेटा संचार में 'बैंडविड्थ' (Bandwidth) का क्या अर्थ है?",
+          "options": [
+            "Physical length of an Ethernet cable",
+            "Maximum rate of data transfer across a communication link",
+            "Number of USB ports on a laptop",
+            "Size of the hard disk"
+          ],
+          "answer": 1,
+          "explanation": "Bandwidth is measured in bits per second (bps, Mbps, Gbps)."
+        },
+        {
+          "questionEn": "Which protocol resolves a human-readable domain name (like himcrack.com) into an IP address?",
+          "questionHi": "कौन-सा प्रोटोकॉल मानव-पठनीय डोमेन नाम (जैसे himcrack.com) को IP पते में बदलता है?",
+          "options": [
+            "SMTP",
+            "ARP",
+            "DHCP",
+            "DNS"
+          ],
+          "answer": 3,
+          "explanation": "DNS (Domain Name System) acts as the phonebook of the internet."
+        },
+        {
+          "questionEn": "Which transmission mode allows data to flow in BOTH directions simultaneously (e.g., a telephone call)?",
+          "questionHi": "कौन-सा ट्रांसमिशन मोड एक ही समय में दोनों दिशाओं में डेटा प्रवाहित होने देता है (जैसे टेलीफ़ोन कॉल)?",
+          "options": [
+            "Simplex",
+            "Broadcast only",
+            "Full-Duplex",
+            "Half-Duplex"
+          ],
+          "answer": 2,
+          "explanation": "Full-duplex allows simultaneous send/receive; half-duplex (walkie-talkie) alternates; simplex is one-way."
+        },
+        {
+          "questionEn": "Which class of IPv4 address starts with the first octet ranging from 192 to 223?",
+          "questionHi": "किस IPv4 एड्रेस क्लास का पहला ऑक्टेट 192 से 223 के बीच होता है?",
+          "options": [
+            "Class A",
+            "Class B",
+            "Class C",
+            "Class D"
+          ],
+          "answer": 2,
+          "explanation": "Class A: 1–126, Class B: 128–191, Class C: 192–223 (default mask 255.255.255.0)."
+        },
+        {
+          "questionEn": "What does the 'Confidentiality' pillar of the CIA triad in cybersecurity protect?",
+          "questionHi": "साइबर सुरक्षा के CIA त्रय (triad) में 'गोपनीयता' (Confidentiality) स्तंभ किसकी रक्षा करता है?",
+          "options": [
+            "Keeping fonts identical",
+            "Keeping sensitive data hidden from unauthorized access",
+            "Ensuring power backup stays online",
+            "Making webpages load faster"
+          ],
+          "answer": 1,
+          "explanation": "CIA stands for Confidentiality (privacy/encryption), Integrity (no tampering), and Availability (uptime)."
+        },
+        {
+          "questionEn": "What is 'Adware'?",
+          "questionHi": "'एडवेयर' (Adware) क्या होता है?",
+          "options": [
+            "An encrypted USB key",
+            "An enterprise antivirus engine",
+            "Software that automatically displays unwanted advertisements",
+            "A RAID backup controller"
+          ],
+          "answer": 2,
+          "explanation": "Adware injects pop-ups or banners to generate ad revenue, often slowing browsers and tracking habits."
+        },
+        {
+          "questionEn": "Which security device/software acts as a barrier filtering incoming and outgoing network traffic based on rules?",
+          "questionHi": "कौन-सा सुरक्षा उपकरण/सॉफ़्टवेयर नियमों के आधार पर इनकमिंग और आउटगोइंग नेटवर्क ट्रैफ़िक को फ़िल्टर करता है?",
+          "options": [
+            "Repeater",
+            "Firewall",
+            "Scanner",
+            "Modem"
+          ],
+          "answer": 1,
+          "explanation": "Firewalls enforce allow/deny policies across IP addresses, ports, and protocols."
+        },
+        {
+          "questionEn": "What is 'Patch Management' in IT security?",
+          "questionHi": "IT सुरक्षा में 'पैच मैनेजमेंट' का क्या अर्थ है?",
+          "options": [
+            "Regularly testing and applying software updates to fix vulnerabilities",
+            "Backing up Excel charts",
+            "Replacing keyboards annually",
+            "Painting server cabinets"
+          ],
+          "answer": 0,
+          "explanation": "Timely patching closes known security holes before attackers can exploit them."
+        },
+        {
+          "questionEn": "Which type of attack sends forged emails pretending to come from a trusted bank to steal login credentials?",
+          "questionHi": "लॉगिन क्रेडेंशियल चुराने के लिए किसी विश्वसनीय बैंक के नाम से नकली ईमेल भेजने वाला हमला क्या कहलाता है?",
+          "options": [
+            "Virtualization",
+            "Spooling",
+            "Defragmentation",
+            "Phishing"
+          ],
+          "answer": 3,
+          "explanation": "Phishing relies on deceptive links and fake login pages to harvest passwords and OTPs."
+        },
+        {
+          "questionEn": "What is a 'Rootkit'?",
+          "questionHi": "'रूटकिट' (Rootkit) क्या होता है?",
+          "options": [
+            "A network cable tester",
+            "A legitimate Linux installer",
+            "Stealth malware designed to hide its presence with privileged access",
+            "A BIOS clock battery"
+          ],
+          "answer": 2,
+          "explanation": "Rootkits subvert OS internals to conceal malicious files, processes, and backdoors from detection."
+        },
+        {
+          "questionEn": "Why should organizations store at least one backup copy 'offline' (air-gapped)?",
+          "questionHi": "संगठनों को कम से कम एक बैकअप कॉपी 'ऑफ़लाइन' (air-gapped) क्यों रखनी चाहिए?",
+          "options": [
+            "To make printers faster",
+            "To reduce screen glare",
+            "So ransomware cannot encrypt or delete the backup remotely",
+            "To boost CPU clock speed"
+          ],
+          "answer": 2,
+          "explanation": "Offline backups follow the 3-2-1 rule and guarantee clean recovery after destructive ransomware attacks."
+        },
+        {
+          "questionEn": "Which encryption standard (symmetric block cipher) is widely adopted by governments worldwide for securing classified data?",
+          "questionHi": "दुनिया भर की सरकारों द्वारा गोपनीय डेटा को सुरक्षित करने के लिए कौन-सा सिमेट्रिक ब्लॉक सिफर व्यापक रूप से अपनाया जाता है?",
+          "options": [
+            "BASE64",
+            "ASCII",
+            "UTF-8",
+            "AES"
+          ],
+          "answer": 3,
+          "explanation": "AES (Advanced Encryption Standard, 128/192/256-bit keys) is the global benchmark for symmetric encryption."
+        },
+        {
+          "questionEn": "What is the binary equivalent of decimal number 156?",
+          "questionHi": "दशमलव संख्या 156 का बाइनरी समतुल्य क्या है?",
+          "options": [
+            "10011000",
+            "10011100",
+            "10101100",
+            "10011110"
+          ],
+          "answer": 1,
+          "explanation": "128 + 16 + 8 + 4 = 156 → 10011100₂."
+        },
+        {
+          "questionEn": "What is the octal equivalent of binary number 111001?",
+          "questionHi": "बाइनरी संख्या 111001 का ऑक्टल समतुल्य क्या है?",
+          "options": [
+            "61",
+            "71",
+            "72",
+            "65"
+          ],
+          "answer": 1,
+          "explanation": "Group into 3 bits: 111 = 7, 001 = 1 → 71₈."
+        },
+        {
+          "questionEn": "What is the decimal equivalent of hexadecimal number A5?",
+          "questionHi": "हेक्साडेसिमल संख्या A5 का दशमलव समतुल्य क्या है?",
+          "options": [
+            "155",
+            "160",
+            "165",
+            "175"
+          ],
+          "answer": 2,
+          "explanation": "10×16 + 5 = 160 + 5 = 165."
+        },
+        {
+          "questionEn": "What is the 2's complement of the 8-bit binary number 01010110?",
+          "questionHi": "8-बिट बाइनरी संख्या 01010110 का 2's कॉम्प्लिमेंट क्या है?",
+          "options": [
+            "10101001",
+            "10101010",
+            "10101100",
+            "01011010"
+          ],
+          "answer": 1,
+          "explanation": "Invert bits (10101001) and add 1 → 10101010."
+        },
+        {
+          "questionEn": "Which logic gate outputs HIGH (1) ONLY when ALL inputs are LOW (0)?",
+          "questionHi": "कौन-सा लॉजिक गेट तभी HIGH (1) आउटपुट देता है जब उसके सभी इनपुट LOW (0) हों?",
+          "options": [
+            "AND",
+            "XOR",
+            "OR",
+            "NOR"
+          ],
+          "answer": 3,
+          "explanation": "NOR is the complement of OR; it outputs 1 exclusively when every input is 0."
+        },
+        {
+          "questionEn": "How many bits are required to represent 64 distinct states in binary?",
+          "questionHi": "बाइनरी में 64 अलग-अलग स्थितियों (states) को दर्शाने के लिए कितने बिट्स की आवश्यकता होती है?",
+          "options": [
+            "4",
+            "5",
+            "6",
+            "8"
+          ],
+          "answer": 2,
+          "explanation": "Since 2⁶ = 64, exactly 6 bits encode 64 unique patterns (0–63)."
+        },
+        {
+          "questionEn": "What does the ASCII code value 65 represent?",
+          "questionHi": "ASCII कोड मान 65 किस अक्षर को दर्शाता है?",
+          "options": [
+            "'A'",
+            "'a'",
+            "'0'",
+            "'Z'"
+          ],
+          "answer": 0,
+          "explanation": "Uppercase 'A' is 65 (through 'Z'=90); lowercase 'a' starts at 97."
+        },
+        {
+          "questionEn": "Which character encoding standard can represent emojis and scripts from almost every world language including Hindi?",
+          "questionHi": "कौन-सा कैरेक्टर एन्कोडिंग मानक हिंदी सहित दुनिया की लगभग हर भाषा की लिपियों और इमोजी को दर्शा सकता है?",
+          "options": [
+            "BCD",
+            "UTF-8 (Unicode)",
+            "EBCDIC",
+            "ASCII"
+          ],
+          "answer": 1,
+          "explanation": "UTF-8 is backward-compatible with ASCII and encodes all 1M+ Unicode code points."
+        },
+        {
+          "questionEn": "Which SQL clause filters individual rows BEFORE grouping or aggregation occurs?",
+          "questionHi": "ग्रुपिंग या एग्रीगेशन होने से पहले कौन-सा SQL क्लॉज़ व्यक्तिगत पंक्तियों को फ़िल्टर करता है?",
+          "options": [
+            "GROUP BY",
+            "WHERE",
+            "HAVING",
+            "ORDER BY"
+          ],
+          "answer": 1,
+          "explanation": "WHERE filters base rows prior to GROUP BY; HAVING filters grouped summaries afterward."
+        },
+        {
+          "questionEn": "Which database anomaly occurs when deleting the last record of a department accidentally erases the department's own metadata?",
+          "questionHi": "जब किसी विभाग के अंतिम रिकॉर्ड को हटाने से अनजाने में उस विभाग का अपना मेटाडेटा भी मिट जाए, तो इसे कौन-सी विसंगति कहते हैं?",
+          "options": [
+            "Deletion Anomaly",
+            "Update Anomaly",
+            "Insertion Anomaly",
+            "Syntax Anomaly"
+          ],
+          "answer": 0,
+          "explanation": "Normalization separates entities into distinct tables to eliminate insertion, update, and deletion anomalies."
+        },
+        {
+          "questionEn": "Which SQL operator matches a pattern using wildcards such as '%' and '_'?",
+          "questionHi": "कौन-सा SQL ऑपरेटर '%' और '_' जैसे वाइल्डकार्ड का उपयोग करके पैटर्न का मिलान करता है?",
+          "options": [
+            "BETWEEN",
+            "EXISTS",
+            "IN",
+            "LIKE"
+          ],
+          "answer": 3,
+          "explanation": "WHERE name LIKE 'Sh%' matches names starting with 'Sh'."
+        },
+        {
+          "questionEn": "In DBMS, which index structure is most commonly used to speed up range queries on sorted keys?",
+          "questionHi": "DBMS में सॉर्ट की गई कुंजियों (keys) पर रेंज क्वेरी को तेज़ करने के लिए किस इंडेक्स संरचना का सबसे अधिक उपयोग होता है?",
+          "options": [
+            "Stack",
+            "B+ Tree",
+            "Queue",
+            "Circular Array"
+          ],
+          "answer": 1,
+          "explanation": "B+ Trees store all row pointers in linked leaf nodes, making range scans exceptionally fast."
+        },
+        {
+          "questionEn": "Which HTML tag defines the largest (top-level) heading on a webpage?",
+          "questionHi": "कौन-सा HTML टैग वेबपेज पर सबसे बड़े (शीर्ष-स्तरीय) शीर्षक को परिभाषित करता है?",
+          "options": [
+            "<h1>",
+            "<head>",
+            "<title>",
+            "<h6>"
+          ],
+          "answer": 0,
+          "explanation": "<h1> represents the main heading, scaling down semantically through <h6>."
+        },
+        {
+          "questionEn": "Which CSS property makes text bold?",
+          "questionHi": "कौन-सी CSS प्रॉपर्टी टेक्स्ट को बोल्ड (मोटा) बनाती है?",
+          "options": [
+            "font-weight: bold",
+            "text-decoration: bold",
+            "text-align: bold",
+            "font-style: bold"
+          ],
+          "answer": 0,
+          "explanation": "font-weight controls thickness (normal, bold, or numeric values 100–900)."
+        },
+        {
+          "questionEn": "Which JavaScript keyword declares a block-scoped variable whose binding CANNOT be reassigned?",
+          "questionHi": "कौन-सा JavaScript कीवर्ड ब्लॉक-स्कोप्ड वेरिएबल घोषित करता है जिसे पुनः असाइन नहीं किया जा सकता?",
+          "options": [
+            "let",
+            "var",
+            "const",
+            "static"
+          ],
+          "answer": 2,
+          "explanation": "const prevents reassignment of the identifier within its block scope."
+        },
+        {
+          "questionEn": "In Python, what does bool(0) return?",
+          "questionHi": "Python में bool(0) क्या लौटाता है?",
+          "options": [
+            "Error",
+            "True",
+            "0",
+            "False"
+          ],
+          "answer": 3,
+          "explanation": "Zero, empty strings, empty lists, and None evaluate to False in Python."
+        },
+        {
+          "questionEn": "Which programming language is primarily used to add interactive behavior directly inside web browsers?",
+          "questionHi": "वेब ब्राउज़र के भीतर सीधे इंटरैक्टिव व्यवहार जोड़ने के लिए मुख्य रूप से किस प्रोग्रामिंग भाषा का उपयोग किया जाता है?",
+          "options": [
+            "SQL",
+            "JavaScript",
+            "C",
+            "COBOL"
+          ],
+          "answer": 1,
+          "explanation": "JavaScript executes natively in every modern web browser to manipulate the DOM and handle events."
+        },
+        {
+          "questionEn": "What does 'API' stand for in modern software integration?",
+          "questionHi": "आधुनिक सॉफ़्टवेयर एकीकरण में 'API' का पूर्ण रूप क्या है?",
+          "options": [
+            "Advanced Print Integration",
+            "Application Programming Interface",
+            "Automated Packet Index",
+            "Active Protocol Input"
+          ],
+          "answer": 1,
+          "explanation": "APIs define standardized contracts allowing distinct software systems to exchange data cleanly."
+        }
+      ]
+    },
+    {
+      "name": "Part 1: Quantitative Aptitude & DI",
+      "questions": [
+        {
+          "questionEn": "The average of 4 consecutive odd numbers is 20. What is the smallest of these numbers?",
+          "questionHi": "4 क्रमागत विषम संख्याओं का औसत 20 है। इनमें से सबसे छोटी संख्या क्या है?",
+          "options": [
+            "15",
+            "17",
+            "19",
+            "21"
+          ],
+          "answer": 1,
+          "explanation": "The four consecutive odd numbers around 20 are 17, 19, 21, 23. Smallest = 17."
+        },
+        {
+          "questionEn": "Find the simple interest on ₹7,500 at 8% per annum for 2.5 years.",
+          "questionHi": "₹7,500 पर 8% वार्षिक ब्याज दर से 2.5 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+          "options": [
+            "₹1,200",
+            "₹1,400",
+            "₹1,500",
+            "₹1,600"
+          ],
+          "answer": 2,
+          "explanation": "SI = (7,500 × 8 × 2.5) / 100 = ₹1,500."
+        },
+        {
+          "questionEn": "What is the difference between compound interest and simple interest on ₹10,000 at 6% per annum for 2 years?",
+          "questionHi": "₹10,000 पर 6% वार्षिक दर से 2 वर्षों के चक्रवृद्धि ब्याज और साधारण ब्याज का अंतर क्या है?",
+          "options": [
+            "₹30",
+            "₹36",
+            "₹42",
+            "₹48"
+          ],
+          "answer": 1,
+          "explanation": "Difference for 2 years = P × (R/100)² = 10,000 × (0.06)² = ₹36."
+        },
+        {
+          "questionEn": "The table shows laptops repaired at four service units across Q1–Q4. What is the average number of laptops repaired in Q2 across all four units? [Unit 1: Q1=40, Q2=55, Q3=48, Q4=62 | Unit 2: Q1=35, Q2=45, Q3=52, Q4=58 | Unit 3: Q1=50, Q2=60, Q3=44, Q4=66 | Unit 4: Q1=30, Q2=40, Q3=46, Q4=54]",
+          "questionHi": "तालिका Q1–Q4 के दौरान चार सेवा इकाइयों में मरम्मत किए गए लैपटॉप दर्शाती है। सभी चार इकाइयों में Q2 में मरम्मत किए गए लैपटॉप का औसत क्या है? [Unit 1: Q1=40, Q2=55, Q3=48, Q4=62 | Unit 2: Q1=35, Q2=45, Q3=52, Q4=58 | Unit 3: Q1=50, Q2=60, Q3=44, Q4=66 | Unit 4: Q1=30, Q2=40, Q3=46, Q4=54]",
+          "options": [
+            "45",
+            "48",
+            "50",
+            "52"
+          ],
+          "answer": 2,
+          "explanation": "Q2 total = 55 + 45 + 60 + 40 = 200. Average = 200 / 4 = 50."
+        },
+        {
+          "questionEn": "A can do a piece of work in 10 days and B can do it in 15 days. In how many days will they complete it together?",
+          "questionHi": "A किसी कार्य को 10 दिनों में और B उसे 15 दिनों में कर सकता है। दोनों मिलकर उसे कितने दिनों में पूरा करेंगे?",
+          "options": [
+            "8 days",
+            "6 days",
+            "7 days",
+            "5 days"
+          ],
+          "answer": 1,
+          "explanation": "1/10 + 1/15 = 5/30 = 1/6 job/day → 6 days."
+        },
+        {
+          "questionEn": "Find the LCM of 8, 12, and 18.",
+          "questionHi": "8, 12 और 18 का लघुत्तम समापवर्त्य (LCM) ज्ञात कीजिए।",
+          "options": [
+            "36",
+            "48",
+            "72",
+            "96"
+          ],
+          "answer": 2,
+          "explanation": "8=2³, 12=2²×3, 18=2×3². LCM = 2³×3² = 72."
+        },
+        {
+          "questionEn": "When a number is increased by 20%, it becomes 180. What is the original number?",
+          "questionHi": "जब किसी संख्या में 20% की वृद्धि की जाती है, तो वह 180 हो जाती है। मूल संख्या क्या है?",
+          "options": [
+            "140",
+            "145",
+            "150",
+            "160"
+          ],
+          "answer": 2,
+          "explanation": "Original = 180 / 1.20 = 150."
+        },
+        {
+          "questionEn": "An article costing ₹450 is sold at a 10% loss. What is the selling price?",
+          "questionHi": "₹450 क्रय मूल्य वाली एक वस्तु 10% हानि पर बेची जाती है। विक्रय मूल्य क्या है?",
+          "options": [
+            "₹395",
+            "₹400",
+            "₹405",
+            "₹415"
+          ],
+          "answer": 2,
+          "explanation": "SP = 450 × 0.90 = ₹405."
+        },
+        {
+          "questionEn": "An item with a marked price of ₹2,500 is sold for ₹2,125. What is the discount percentage?",
+          "questionHi": "₹2,500 अंकित मूल्य वाली एक वस्तु ₹2,125 में बेची जाती है। छूट प्रतिशत क्या है?",
+          "options": [
+            "12%",
+            "15%",
+            "18%",
+            "20%"
+          ],
+          "answer": 1,
+          "explanation": "Discount = ₹375. Discount % = (375 / 2,500) × 100 = 15%."
+        },
+        {
+          "questionEn": "Find x if x : 12 = 15 : 20.",
+          "questionHi": "यदि x : 12 = 15 : 20 हो, तो x का मान ज्ञात कीजिए।",
+          "options": [
+            "6",
+            "8",
+            "9",
+            "10"
+          ],
+          "answer": 2,
+          "explanation": "x = (12 × 15) / 20 = 9."
+        },
+        {
+          "questionEn": "A cyclist covers 54 km in 3 hours. What is the cyclist's speed in m/s?",
+          "questionHi": "एक साइकिल चालक 3 घंटे में 54 km की दूरी तय करता है। उसकी गति m/s में क्या है?",
+          "options": [
+            "4 m/s",
+            "5 m/s",
+            "6 m/s",
+            "8 m/s"
+          ],
+          "answer": 1,
+          "explanation": "Speed = 54 / 3 = 18 km/h = 18 × (5/18) = 5 m/s."
+        },
+        {
+          "questionEn": "A boat goes 18 km upstream in 3 hours. If the speed of the stream is 2 km/h, what is the boat's speed in still water?",
+          "questionHi": "एक नाव धारा के प्रतिकूल 18 km की दूरी 3 घंटे में तय करती है। यदि धारा की गति 2 km/h है, तो शांत जल में नाव की गति क्या है?",
+          "options": [
+            "8 km/h",
+            "7 km/h",
+            "6 km/h",
+            "10 km/h"
+          ],
+          "answer": 0,
+          "explanation": "Upstream speed = 18 / 3 = 6 km/h. Still-water speed = 6 + 2 = 8 km/h."
+        },
+        {
+          "questionEn": "Solve for x: 5x − 8 = 3x + 12",
+          "questionHi": "x के लिए हल कीजिए: 5x − 8 = 3x + 12",
+          "options": [
+            "6",
+            "8",
+            "10",
+            "12"
+          ],
+          "answer": 2,
+          "explanation": "2x = 20 → x = 10."
+        },
+        {
+          "questionEn": "Find the area of a square whose diagonal measures 10 cm.",
+          "questionHi": "10 cm विकर्ण वाले एक वर्ग का क्षेत्रफल ज्ञात कीजिए।",
+          "options": [
+            "40 cm²",
+            "50 cm²",
+            "64 cm²",
+            "100 cm²"
+          ],
+          "answer": 1,
+          "explanation": "Area = d² / 2 = 100 / 2 = 50 cm²."
+        },
+        {
+          "questionEn": "What is the volume of a cuboid measuring 8 cm × 5 cm × 4 cm?",
+          "questionHi": "8 cm × 5 cm × 4 cm माप वाले घनाभ (cuboid) का आयतन कितना है?",
+          "options": [
+            "120 cm³",
+            "140 cm³",
+            "160 cm³",
+            "180 cm³"
+          ],
+          "answer": 2,
+          "explanation": "Volume = l × b × h = 8 × 5 × 4 = 160 cm³."
+        }
+      ]
+    },
+    {
+      "name": "Part 2: General Awareness (India GK, HP GK, CA & Science)",
+      "questions": [
+        {
+          "questionEn": "Which Article of the Indian Constitution provides for the proclamation of a Financial Emergency?",
+          "questionHi": "भारतीय संविधान का कौन-सा अनुच्छेद वित्तीय आपातकाल की उद्घोषणा का प्रावधान करता है?",
+          "options": [
+            "Article 352",
+            "Article 356",
+            "Article 360",
+            "Article 368"
+          ],
+          "answer": 2,
+          "explanation": "Article 352 = National Emergency, Article 356 = President's Rule, Article 360 = Financial Emergency."
+        },
+        {
+          "questionEn": "Who was the Chairman of the Drafting Committee of the Constituent Assembly of India?",
+          "questionHi": "भारत की संविधान सभा की प्रारूप समिति (Drafting Committee) के अध्यक्ष कौन थे?",
+          "options": [
+            "Jawaharlal Nehru",
+            "Dr. B. R. Ambedkar",
+            "Sardar Patel",
+            "Dr. Rajendra Prasad"
+          ],
+          "answer": 1,
+          "explanation": "Dr. B. R. Ambedkar chaired the 7-member Drafting Committee appointed on 29 August 1947."
+        },
+        {
+          "questionEn": "Which is the highest peak in peninsular India?",
+          "questionHi": "प्रायद्वीपीय भारत की सबसे ऊँची चोटी कौन-सी है?",
+          "options": [
+            "Mahendragiri",
+            "Doddabetta",
+            "Anamudi",
+            "Guru Shikhar"
+          ],
+          "answer": 2,
+          "explanation": "Anamudi (2,695 m) in Kerala's Eravikulam National Park is the highest peak in South India."
+        },
+        {
+          "questionEn": "Which apex bank provides refinancing support specifically for agriculture and rural development in India?",
+          "questionHi": "कौन-सा शीर्ष बैंक भारत में कृषि और ग्रामीण विकास के लिए पुनर्वित्त सहायता प्रदान करता है?",
+          "options": [
+            "EXIM Bank",
+            "NHB",
+            "NABARD",
+            "SIDBI"
+          ],
+          "answer": 2,
+          "explanation": "NABARD (established 1982) leads rural credit and agricultural development financing."
+        },
+        {
+          "questionEn": "Which famous heritage railway line in Himachal Pradesh is a UNESCO World Heritage Site?",
+          "questionHi": "हिमाचल प्रदेश की कौन-सी प्रसिद्ध हेरिटेज रेलवे लाइन यूनेस्को विश्व धरोहर स्थल है?",
+          "options": [
+            "Una–Amb Andaura",
+            "Pathankot–Joginder Nagar",
+            "Kangra Valley Railway",
+            "Kalka–Shimla Railway"
+          ],
+          "answer": 3,
+          "explanation": "The narrow-gauge Kalka–Shimla Railway (opened 1903, 102+ tunnels) was inscribed by UNESCO in 2008."
+        },
+        {
+          "questionEn": "Where is the 'Indian Institute of Advanced Study' (formerly Viceregal Lodge) located?",
+          "questionHi": "'भारतीय उच्च अध्ययन संस्थान' (पूर्व में वाइसरीगल लॉज) कहाँ स्थित है?",
+          "options": [
+            "Mandi",
+            "Dharamshala",
+            "Kullu",
+            "Shimla"
+          ],
+          "answer": 3,
+          "explanation": "Located on Observatory Hill in Shimla, it opened as IIAS in October 1965."
+        },
+        {
+          "questionEn": "Which district of Himachal Pradesh is famous for the historic 'Chaurasi Temple' complex?",
+          "questionHi": "हिमाचल प्रदेश का कौन-सा जिला ऐतिहासिक 'चौरासी मंदिर' परिसर के लिए प्रसिद्ध है?",
+          "options": [
+            "Mandi",
+            "Chamba (Bharmour)",
+            "Bilaspur",
+            "Kangra"
+          ],
+          "answer": 1,
+          "explanation": "The 84 ancient temples (Chaurasi complex) stand in Bharmour, Chamba district."
+        },
+        {
+          "questionEn": "Which mountain pass links Lahaul valley in HP with Zanskar valley in Ladakh?",
+          "questionHi": "कौन-सा पर्वतीय दर्रा हिमाचल की लाहौल घाटी को लद्दाख की ज़ांस्कर घाटी से जोड़ता है?",
+          "options": [
+            "Jalori Pass",
+            "Shipki La",
+            "Chanshal Pass",
+            "Shingo La"
+          ],
+          "answer": 3,
+          "explanation": "Shingo La (5,091 m) connects Darcha in Lahaul to Padum in Zanskar."
+        },
+        {
+          "questionEn": "What was the theme of the 18th BRICS Summit hosted by India in New Delhi on 12–13 September 2026?",
+          "questionHi": "12–13 सितंबर 2026 को भारत द्वारा नई दिल्ली में आयोजित 18वें BRICS शिखर सम्मेलन की थीम क्या थी?",
+          "options": [
+            "Green Trade and Peace",
+            "Digital Growth for All",
+            "One Earth, One Family, One Future",
+            "Building for Resilience, Innovation, Cooperation and Sustainability"
+          ],
+          "answer": 3,
+          "explanation": "Per the BRICS New Delhi Declaration (PIB, 12 Sep 2026), India's 2026 Presidency adopted this exact theme."
+        },
+        {
+          "questionEn": "Who served as the Chief Election Commissioner of India in 2026 (launching the ECINET platform)?",
+          "questionHi": "वर्ष 2026 में भारत के मुख्य चुनाव आयुक्त (जिन्होंने ECINET प्लेटफॉर्म लॉन्च किया) कौन थे?",
+          "options": [
+            "Shri Gyanesh Kumar",
+            "Shri Rajiv Kumar",
+            "Shri Sushil Chandra",
+            "Dr. Vivek Joshi"
+          ],
+          "answer": 0,
+          "explanation": "Per PIB (Sep/Dec 2026), Shri Gyanesh Kumar served as CEC alongside ECs Dr. S. S. Sandhu and Dr. Vivek Joshi."
+        },
+        {
+          "questionEn": "What was the theme for International Day for Biological Diversity 2026 (22 May 2026)?",
+          "questionHi": "अंतरराष्ट्रीय जैव विविधता दिवस 2026 (22 मई 2026) की थीम क्या थी?",
+          "options": [
+            "Be Part of the Plan",
+            "Harmony with Nature",
+            "Acting Locally for Global Impact",
+            "Save Forests Save Life"
+          ],
+          "answer": 2,
+          "explanation": "Per PIB (22 May 2026), India marked the day under the theme 'Acting Locally for Global Impact'."
+        },
+        {
+          "questionEn": "According to PIB (November 2026), how many notified Biosphere Reserves does India have in total (with 13 UNESCO-recognised)?",
+          "questionHi": "PIB (नवंबर 2026) के अनुसार, भारत में कुल कितने अधिसूचित बायोस्फीयर रिज़र्व हैं (जिनमें से 13 यूनेस्को द्वारा मान्यता प्राप्त हैं)?",
+          "options": [
+            "14",
+            "16",
+            "18",
+            "22"
+          ],
+          "answer": 2,
+          "explanation": "Per the International Day for Biosphere Reserves PIB backgrounder (2 Nov 2026), India has 18 notified Biosphere Reserves (13 UNESCO-listed)."
+        },
+        {
+          "questionEn": "Which vitamin is essential for proper blood clotting in the human body?",
+          "questionHi": "मानव शरीर में रक्त का थक्का जमने (blood clotting) के लिए कौन-सा विटामिन आवश्यक है?",
+          "options": [
+            "Vitamin C",
+            "Vitamin A",
+            "Vitamin B1",
+            "Vitamin K"
+          ],
+          "answer": 3,
+          "explanation": "Vitamin K enables hepatic synthesis of clotting factors including prothrombin."
+        },
+        {
+          "questionEn": "Which planet in our Solar System is known for rotating on its side (axial tilt ~98°)?",
+          "questionHi": "हमारे सौरमंडल का कौन-सा ग्रह अपनी धुरी पर लगभग 98° झुका होने के कारण करवट से घूमता हुआ प्रतीत होता है?",
+          "options": [
+            "Jupiter",
+            "Uranus",
+            "Venus",
+            "Mars"
+          ],
+          "answer": 1,
+          "explanation": "Uranus has an extreme axial tilt of ~97.8°, causing extreme seasonal swings."
+        },
+        {
+          "questionEn": "What is the SI unit of pressure?",
+          "questionHi": "दाब (pressure) का SI मात्रक क्या है?",
+          "options": [
+            "Pascal",
+            "Tesla",
+            "Joule",
+            "Newton"
+          ],
+          "answer": 0,
+          "explanation": "One Pascal (Pa) equals one Newton per square metre (1 N/m²)."
+        },
+        {
+          "questionEn": "Which acid is naturally present in lemons and oranges?",
+          "questionHi": "नींबू और संतरे में प्राकृतिक रूप से कौन-सा अम्ल पाया जाता है?",
+          "options": [
+            "Acetic acid",
+            "Lactic acid",
+            "Tartaric acid",
+            "Citric acid"
+          ],
+          "answer": 3,
+          "explanation": "Citrus fruits contain citric acid; vinegar has acetic acid; curd has lactic acid."
+        }
+      ]
+    },
+    {
+      "name": "Part 2: Logical Reasoning",
+      "questions": [
+        {
+          "questionEn": "Find the next number in the series: 10, 13, 18, 25, 34, ?",
+          "questionHi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 10, 13, 18, 25, 34, ?",
+          "options": [
+            "41",
+            "43",
+            "45",
+            "47"
+          ],
+          "answer": 2,
+          "explanation": "Differences increase by 2 each step: +3, +5, +7, +9, +11 → 34 + 11 = 45."
+        },
+        {
+          "questionEn": "Find the odd one out: 8, 27, 64, 81",
+          "questionHi": "निम्नलिखित में से विषम (odd one out) चुनिए: 8, 27, 64, 81",
+          "options": [
+            "8",
+            "27",
+            "64",
+            "81"
+          ],
+          "answer": 3,
+          "explanation": "8 (2³), 27 (3³), and 64 (4³) are perfect cubes; 81 (9²) is not a cube."
+        },
+        {
+          "questionEn": "If an analog clock shows 9:15, what time appears in a vertical mirror?",
+          "questionHi": "यदि एक एनालॉग घड़ी में 9:15 बजे हैं, तो लंबवत दर्पण में क्या समय दिखाई देगा?",
+          "options": [
+            "2:35",
+            "2:45",
+            "3:15",
+            "3:45"
+          ],
+          "answer": 1,
+          "explanation": "Mirror time = 11:60 − 9:15 = 2:45."
+        },
+        {
+          "questionEn": "A person walks 9 km South, then turns right and walks 12 km West. How far is the person from the starting point?",
+          "questionHi": "एक व्यक्ति 9 km दक्षिण चलता है, फिर दाएँ मुड़कर 12 km पश्चिम चलता है। वह प्रारंभिक बिंदु से कितनी दूरी पर है?",
+          "options": [
+            "21 km",
+            "13 km",
+            "18 km",
+            "15 km"
+          ],
+          "answer": 3,
+          "explanation": "Shortest distance = √(9² + 12²) = √(81 + 144) = √225 = 15 km."
+        }
+      ]
+    },
+    {
+      "name": "Part 2: HP GK (Geography & Governance)",
+      "questions": [
+        {
+          "questionEn": "Which river in Himachal Pradesh originates from the Bara Shigri glacier area (confluence of Chandra and Bhaga at Tandi)?",
+          "questionHi": "हिमाचल प्रदेश की कौन-सी नदी तांडी में चंद्रा और भागा के संगम से बनती है?",
+          "options": [
+            "Ravi",
+            "Sutlej",
+            "Chenab",
+            "Beas"
+          ],
+          "answer": 2,
+          "explanation": "Chandra and Bhaga rivers merge at Tandi in Lahaul to form the Chandrabhaga (Chenab)."
+        },
+        {
+          "questionEn": "Which district in Himachal Pradesh is home to the 'Kalatop Khajjiar Sanctuary'?",
+          "questionHi": "हिमाचल प्रदेश के किस जिले में 'कालाटॉप खज्जियार अभयारण्य' स्थित है?",
+          "options": [
+            "Chamba",
+            "Kullu",
+            "Shimla",
+            "Mandi"
+          ],
+          "answer": 0,
+          "explanation": "Khajjiar (nicknamed 'Mini Switzerland of India') lies near Dalhousie in Chamba district."
+        },
+        {
+          "questionEn": "What is the minimum age to contest an election to the Himachal Pradesh Vidhan Sabha?",
+          "questionHi": "हिमाचल प्रदेश विधानसभा का चुनाव लड़ने के लिए न्यूनतम आयु कितनी है?",
+          "options": [
+            "21 years",
+            "30 years",
+            "25 years",
+            "35 years"
+          ],
+          "answer": 2,
+          "explanation": "Under Article 173, a candidate for State Legislative Assembly must be at least 25 years old."
+        },
+        {
+          "questionEn": "Which historic town of Mandi district is famous as 'Chhoti Kashi' for its dozens of ancient stone temples?",
+          "questionHi": "मंडी जिले का कौन-सा ऐतिहासिक नगर अपने दर्जनों प्राचीन पत्थर के मंदिरों के कारण 'छोटी काशी' के नाम से प्रसिद्ध है?",
+          "options": [
+            "Sarkaghat",
+            "Jogindernagar",
+            "Sundernagar",
+            "Mandi Town"
+          ],
+          "answer": 3,
+          "explanation": "Mandi town lies along the Beas river and boasts over 80 ancient stone temples including Bhootnath."
+        }
+      ]
+    },
+    {
+      "name": "Part 2: General English",
+      "questions": [
+        {
+          "questionEn": "Choose the correct synonym of 'Fragile'.",
+          "questionHi": "",
+          "options": [
+            "Delicate",
+            "Brave",
+            "Rigid",
+            "Sturdy"
+          ],
+          "answer": 0,
+          "explanation": "'Fragile' means easily broken or damaged — synonymous with 'Delicate'."
+        },
+        {
+          "questionEn": "Choose the correct antonym of 'Ancient'.",
+          "questionHi": "",
+          "options": [
+            "Historic",
+            "Modern",
+            "Old",
+            "Classic"
+          ],
+          "answer": 1,
+          "explanation": "'Ancient' refers to the distant past; its opposite is 'Modern'."
+        },
+        {
+          "questionEn": "One-word substitution: 'One who speaks many languages'.",
+          "questionHi": "",
+          "options": [
+            "Monologue",
+            "Polyglot",
+            "Cynic",
+            "Novice"
+          ],
+          "answer": 1,
+          "explanation": "A 'polyglot' knows and uses several languages."
+        },
+        {
+          "questionEn": "Fill in the blank: The clerk complied _______ the officer's instructions.",
+          "questionHi": "",
+          "options": [
+            "with",
+            "over",
+            "at",
+            "into"
+          ],
+          "answer": 0,
+          "explanation": "The verb 'comply' always takes the preposition 'with'."
+        },
+        {
+          "questionEn": "Choose the correctly spelt word.",
+          "questionHi": "",
+          "options": [
+            "Definatly",
+            "Definetely",
+            "Definitely",
+            "Definately"
+          ],
+          "answer": 2,
+          "explanation": "'Definitely' contains 'finite' in the middle."
+        },
+        {
+          "questionEn": "Meaning of the idiom 'A piece of cake':",
+          "questionHi": "",
+          "options": [
+            "A birthday party",
+            "Something very easy to do",
+            "An unfair decision",
+            "A costly dessert"
+          ],
+          "answer": 1,
+          "explanation": "'A piece of cake' describes an effortlessly simple task."
+        }
+      ]
+    },
+    {
+      "name": "Part 2: General Hindi",
+      "questions": [
+        {
+          "questionEn": "'जिसका कोई अंत न हो' वाक्यांश के लिए एक शब्द है:",
+          "questionHi": "",
+          "options": [
+            "अंतिम",
+            "ससीम",
+            "नश्वर",
+            "अनंत"
+          ],
+          "answer": 3,
+          "explanation": "जिसका अंत न हो उसे 'अनंत' कहा जाता है।"
+        },
+        {
+          "questionEn": "निम्नलिखित में से 'अश्रु' का तद्भव रूप कौन-सा है?",
+          "questionHi": "",
+          "options": [
+            "नेत्र",
+            "आँसू",
+            "नयन",
+            "जल"
+          ],
+          "answer": 1,
+          "explanation": "'अश्रु' तत्सम शब्द है और इसका तद्भव रूप 'आँसू' है।"
+        },
+        {
+          "questionEn": "'सूर्योदय' का सही संधि-विच्छेद है:",
+          "questionHi": "",
+          "options": [
+            "सूर्य + उदय",
+            "सुर + उदय",
+            "सूर्या + उदय",
+            "सूर्य + ओदय"
+          ],
+          "answer": 0,
+          "explanation": "सूर्य + उदय = सूर्योदय (गुण स्वर संधि: अ + उ = ओ)।"
+        },
+        {
+          "questionEn": "निम्नलिखित में से शुद्ध वर्तनी वाला शब्द चुनिए:",
+          "questionHi": "",
+          "options": [
+            "प्रदर्शनी",
+            "प्रदर्शिनी",
+            "प्रदर्सनी",
+            "परदर्शनी"
+          ],
+          "answer": 0,
+          "explanation": "शुद्ध वर्तनी 'प्रदर्शनी' है (न कि प्रदर्शिनी)।"
+        },
+        {
+          "questionEn": "'ईद का चाँद होना' मुहावरे का सही अर्थ क्या है?",
+          "questionHi": "",
+          "options": [
+            "बहुत सुंदर होना",
+            "क्रोधित होना",
+            "बहुत दिनों बाद दिखाई देना",
+            "चुपचाप चले जाना"
+          ],
+          "answer": 2,
+          "explanation": "'ईद का चाँद होना' का अर्थ बहुत समय के बाद दर्शन होना है।"
+        }
+      ]
+    }
+  ]
+}
