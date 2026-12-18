@@ -1,0 +1,2442 @@
+{
+  "title": "HPSSC JOA IT 2015 Official Paper (C-276/2015/Series-B)",
+  "exam": "HP JOA IT",
+  "slug": "joa-it-pyp-2015",
+  "date": "2015",
+  "shift": "C-276/2015/Series-B",
+  "totalQuestions": 200,
+  "durationMinutes": 120,
+  "negativeMarking": 0,
+  "sections": [
+    {
+      "name": "COMPUTER & IT — PART I (Q1–63)",
+      "questions": [
+        {
+          "questionEn": "In C++ a function contained within a class is called",
+          "questionHi": "C++ में एक फलन (फंक्शन) जो किसी वर्ग के अन्तर्गत निहित हो कहलाता है",
+          "options": [
+            "a member function",
+            "an operator",
+            "a class function",
+            "a method"
+          ],
+          "answer": 0,
+          "explanation": "In C++, a function declared inside a class is known as a member function (also called a method in OOP terminology)."
+        },
+        {
+          "questionEn": "The fields in a class of a C++ program are by default",
+          "questionHi": "किसी C++ प्रोग्राम के एक वर्ग में क्षेत्र पहले से ही होते हैं",
+          "options": [
+            "protected",
+            "public",
+            "private",
+            "None of these"
+          ],
+          "answer": 2,
+          "explanation": "In C++, class members (fields and functions) are private by default (unlike struct members, which are public)."
+        },
+        {
+          "questionEn": "Which language is used to create macros in Excel ?",
+          "questionHi": "एक्सेल में मेक्रोस के निर्माण के लिए कौन सी लेंग्वेज प्रयुक्त की जाती है ?",
+          "options": [
+            "Visual Basic",
+            "C",
+            "Visual C++",
+            "Java"
+          ],
+          "answer": 0,
+          "explanation": "Excel macros are created using Visual Basic for Applications (VBA)."
+        },
+        {
+          "questionEn": "In C, Modulus operator is used to get",
+          "questionHi": "C में माडुलस ऑपरेटर का उपयोग किया जाता है",
+          "options": [
+            "Quotient of two numbers",
+            "Remainder of two numbers",
+            "Addition of two numbers",
+            "All of the above"
+          ],
+          "answer": 1,
+          "explanation": "The modulus operator (%) returns the remainder after integer division of two numbers."
+        },
+        {
+          "questionEn": "The fastest sorting techniques/algorithm is",
+          "questionHi": "तीव्रतम छँटाई तकनीक/एलगरिथ्म है",
+          "options": [
+            "Selection Sort",
+            "Bubble Sort",
+            "Merge Sort",
+            "Quick Sort"
+          ],
+          "answer": 3,
+          "explanation": "Quick Sort has an average-case time complexity of O(n log n) with very low constant overhead, making it the fastest in practice among the listed options."
+        },
+        {
+          "questionEn": "A function in C using pointers can return",
+          "questionHi": "C में एक फलन पोइन्टर्स का उपयोग करते हुए वापस देता है",
+          "options": [
+            "Only one value",
+            "Multiple values",
+            "Does not return anything",
+            "None of the above"
+          ],
+          "answer": 1,
+          "explanation": "Although a C return statement returns only one value, passing pointers (call by reference) allows a function to modify and effectively return multiple values."
+        },
+        {
+          "questionEn": "Array is a collection of",
+          "questionHi": "एरे एक संग्रहण है",
+          "options": [
+            "Similar types of element",
+            "Different types of element",
+            "Header files",
+            "In-built functions"
+          ],
+          "answer": 0,
+          "explanation": "An array stores a homogeneous collection of elements of the same data type in contiguous memory locations."
+        },
+        {
+          "questionEn": "When we pass array to a function that is passed as a",
+          "questionHi": "जब हम किसी फलन में एरे पास करते हैं तो वह इस प्रकार से पास होती है",
+          "options": [
+            "Pass by value",
+            "Pass by reference/address",
+            "Pass by constant",
+            "Array can't be passed to a function"
+          ],
+          "answer": 1,
+          "explanation": "In C/C++, passing an array to a function passes the base address (pointer) of its first element — i.e., pass by reference/address."
+        },
+        {
+          "questionEn": "The hardware which blocks the breach of security is called",
+          "questionHi": "वह हार्डवेयर जो सुरक्षा भंग को बाधित करता है, कहलाता है",
+          "options": [
+            "Fire-table",
+            "Fire-wall",
+            "Fire-window",
+            "None of the above"
+          ],
+          "answer": 1,
+          "explanation": "A firewall (hardware or software) monitors and filters incoming and outgoing network traffic to block unauthorized access."
+        },
+        {
+          "questionEn": "BIOS is",
+          "questionHi": "BIOS है",
+          "options": [
+            "Basic Input Output System",
+            "Basic Input Output Sense",
+            "Bad Input Output System",
+            "None of the above"
+          ],
+          "answer": 0,
+          "explanation": "BIOS stands for Basic Input Output System, firmware stored on ROM that initializes hardware during booting."
+        },
+        {
+          "questionEn": "A small word processing program available in accessories is called",
+          "questionHi": "एक छोटा वर्ड-प्रोसेसिंग प्रोग्राम जो उपसाधनों में उपलब्ध हो, कहलाता है",
+          "options": [
+            "Word Perfect",
+            "Word Star",
+            "Word Pad",
+            "Word Processor"
+          ],
+          "answer": 2,
+          "explanation": "WordPad is a built-in basic word processing program included under Windows Accessories."
+        },
+        {
+          "questionEn": "Linux is a",
+          "questionHi": "Linux है एक",
+          "options": [
+            "Firmware",
+            "Slackware",
+            "Freeware",
+            "Hardware"
+          ],
+          "answer": 2,
+          "explanation": "Linux is a free, open-source operating system kernel; among the given choices, Freeware is the closest match."
+        },
+        {
+          "questionEn": "For phone dialer, what extra equipment you need to have in your computer ?",
+          "questionHi": "फोन डायलर के लिए आपको अपने कम्प्यूटर में किस अतिरिक्त उपकरण की आवश्यकता है ?",
+          "options": [
+            "Mouse",
+            "Printer",
+            "Modem",
+            "None of these"
+          ],
+          "answer": 2,
+          "explanation": "A modem (modulator-demodulator) is required to connect a computer to a telephone line for dialing."
+        },
+        {
+          "questionEn": "Repeaters operate in which layer of the OSI model ?",
+          "questionHi": "पुनरावर्तक OSI मॉडल के किस लेयर में परिचालन करते हैं ?",
+          "options": [
+            "Physical layer",
+            "Data link layer",
+            "Network layer",
+            "Transport"
+          ],
+          "answer": 0,
+          "explanation": "A repeater regenerates and amplifies raw electrical/optical signals at Layer 1 (Physical layer) of the OSI model."
+        },
+        {
+          "questionEn": "Flow Chart is a technique to represent",
+          "questionHi": "फ्लो चार्ट निम्न को दर्शाने की एक तकनीक है :",
+          "options": [
+            "Actual programme",
+            "Flow of the programme",
+            "Symbolic representation",
+            "None of the above"
+          ],
+          "answer": 1,
+          "explanation": "A flowchart graphically represents the step-by-step control flow of a program or algorithm."
+        },
+        {
+          "questionEn": "YACC is a",
+          "questionHi": "YACC है",
+          "options": [
+            "LR parser",
+            "Parser generator",
+            "Compile and go linker",
+            "Code optimiser"
+          ],
+          "answer": 1,
+          "explanation": "YACC ('Yet Another Compiler-Compiler') is a parser generator tool that produces LALR(1) parsers."
+        },
+        {
+          "questionEn": "What is the switch that is used to make sure that the COPY command copied files correctly ?",
+          "questionHi": "कोपी कमांड ने फाइलों को सही रूप में कोपी कर लिया है इसके सुनिश्चयन के लिए कौन सी स्विच प्रयोग की जाती है ?",
+          "options": [
+            "/A",
+            "/C",
+            "/S",
+            "/V"
+          ],
+          "answer": 3,
+          "explanation": "In MS-DOS, `COPY /V` verifies that newly copied files are written correctly to the destination."
+        },
+        {
+          "questionEn": "What will be the output of the command PROMPT $L$P$G ?",
+          "questionHi": "PROMPT $L$P$G कमांड का आउटपुट क्या होगा ?",
+          "options": [
+            "<C:\\>",
+            "<>",
+            "<C:\\",
+            "C:\\>"
+          ],
+          "answer": 0,
+          "explanation": "In DOS PROMPT syntax: `$L` = `<`, `$P` = current drive and path (`C:\\`), `$G` = `>`, yielding `<C:\\>`."
+        },
+        {
+          "questionEn": "Which of the following do you use to search a file in MS-DOS ?",
+          "questionHi": "MS-DOS में एक फाइल सर्च करने के लिए आप निम्न में से क्या प्रयोग करेंगे ?",
+          "options": [
+            "dir/d",
+            "dir/ad",
+            "dir/s",
+            "dir/a"
+          ],
+          "answer": 2,
+          "explanation": "`dir /s` searches for files across the current directory and all its subdirectories."
+        },
+        {
+          "questionEn": "What is the size limitation of MS-DOS file name and extension ?",
+          "questionHi": "MS-DOS फाइल नाम तथा विस्तार की आमाप सीमा क्या है ?",
+          "options": [
+            "8, 3",
+            "255, 3",
+            "3, 8",
+            "255, 8"
+          ],
+          "answer": 0,
+          "explanation": "MS-DOS follows the 8.3 filename convention: up to 8 characters for the filename and up to 3 for the extension."
+        },
+        {
+          "questionEn": "What is the command to create a new directory in MS-DOS ?",
+          "questionHi": "MS-DOS में एक नई डायरेक्टरी बनाने के लिए कमांड क्या है ?",
+          "options": [
+            "CD",
+            "MC",
+            "MCD",
+            "MD"
+          ],
+          "answer": 3,
+          "explanation": "`MD` (or `MKDIR`, Make Directory) creates a new directory in MS-DOS."
+        },
+        {
+          "questionEn": "What is the command to erase a file from the disk ?",
+          "questionHi": "डिस्क से एक फाइल को मिटाने के लिए कौन सा कमांड प्रयुक्त होता है ?",
+          "options": [
+            "Erase",
+            "Del",
+            "delete",
+            "rd"
+          ],
+          "answer": 1,
+          "explanation": "`DEL` is the standard internal MS-DOS command to delete files (`RD` removes empty directories)."
+        },
+        {
+          "questionEn": "Which of the following is not an internal MS-DOS command ?",
+          "questionHi": "निम्नलिखित में से क्या MS-DOS का एक आंतरिक कमांड नहीं है ?",
+          "options": [
+            "type",
+            "edit",
+            "dir",
+            "copy"
+          ],
+          "answer": 1,
+          "explanation": "`EDIT` is an external DOS command (`EDIT.COM`), whereas `type`, `dir`, and `copy` are internal commands inside `COMMAND.COM`."
+        },
+        {
+          "questionEn": "Which is not displayed by \"CHKDSK\" command ?",
+          "questionHi": "\"CHKDSK\" कमांड के द्वारा क्या प्रदर्शित नहीं होता है ?",
+          "options": [
+            "Storage capacity of the disk",
+            "Number of hidden files",
+            "Free space in the disk",
+            "Number of executable files"
+          ],
+          "answer": 3,
+          "explanation": "CHKDSK displays disk capacity, free space, and hidden/user file counts, but does not count executable files specifically."
+        },
+        {
+          "questionEn": "Which external command file is required to use \"format\" command ?",
+          "questionHi": "\"फार्मेट\" कमांड का उपयोग करने हेतु किस बाहरी कमांड फाइल की आवश्यकता होती है ?",
+          "options": [
+            "format.exe",
+            "format.com",
+            "format.sys",
+            "format.hlp"
+          ],
+          "answer": 1,
+          "explanation": "In MS-DOS, the external file required to execute the FORMAT command is `format.com`."
+        },
+        {
+          "questionEn": "What is the full form of DOS ?",
+          "questionHi": "DOS का पूर्ण स्वरूप क्या है ?",
+          "options": [
+            "Digital Office Systems",
+            "Disk Operating System",
+            "Data Organization Software",
+            "None of the above"
+          ],
+          "answer": 1,
+          "explanation": "DOS stands for Disk Operating System."
+        },
+        {
+          "questionEn": "Which command do you use to display the contents of a file ?",
+          "questionHi": "किसी फाइल की अन्तर्वस्तु को प्रदर्शित करने के लिए आप किस कमांड का प्रयोग करेंगे ?",
+          "options": [
+            "dir",
+            "type",
+            "edit",
+            "copy"
+          ],
+          "answer": 1,
+          "explanation": "The `TYPE` command displays the text contents of a file on the screen in MS-DOS."
+        },
+        {
+          "questionEn": "Which command do you use to list all the files and folders whose name contains EST from second character ?",
+          "questionHi": "सभी फाइलों तथा फोल्डरों जिनके नामों में दूसरे कैरेक्टर से EST निहित हो, को सूचीबद्ध करने के लिए आप किस कमांड का प्रयोग करेंगे ?",
+          "options": [
+            "dir *est",
+            "dir ?est",
+            "dir ?est*",
+            "dir est"
+          ],
+          "answer": 2,
+          "explanation": "`?` matches any single first character, `est` matches characters 2–4, and `*` matches any remaining characters."
+        },
+        {
+          "questionEn": "In MS-Word function of 'Ctrl+X' is",
+          "questionHi": "MS-Word में 'Ctrl+X' का कार्य है",
+          "options": [
+            "Delete selected text",
+            "Copy selected text",
+            "Undelete deleted file",
+            "Save file"
+          ],
+          "answer": 0,
+          "explanation": "`Ctrl+X` cuts (removes/deletes from current location and places on clipboard) the selected text."
+        },
+        {
+          "questionEn": "Which of the following command is used to display the list of files and directories starting with 'C' ?",
+          "questionHi": "'C' से आरम्भ होने वाली फाइलों तथा डायरेक्टरियों की सूची को प्रदर्शित करने के लिए निम्न में से किस कमांड को उपयोग में लाया जाता है ?",
+          "options": [
+            "dir ?c",
+            "dir c*",
+            "dir c?",
+            "dir c"
+          ],
+          "answer": 1,
+          "explanation": "`dir c*` uses the wildcard `*` to match all files and directories whose names start with 'C'."
+        },
+        {
+          "questionEn": "Which of the following command is used to copy all the files stored in floppy disk into the DATA directory of hard disk (c drive) ?",
+          "questionHi": "फ्लॉपी डिस्क में संग्रहित सभी फाइलों को हार्ड डिस्क की (सी-ड्राईव) डेटा डायरेक्टरी में कॉपी करने के लिए निम्नलिखित में से किस कमांड का उपयोग किया जाता है ?",
+          "options": [
+            "copy A:\\*.* C:",
+            "copy A:\\*.* c:\\data",
+            "copy A: C:",
+            "copy A:\\data C:"
+          ],
+          "answer": 1,
+          "explanation": "`copy A:\\*.* c:\\data` copies all files (`*.*`) from the floppy drive (`A:\\`) to the `data` directory on `C:`."
+        },
+        {
+          "questionEn": "What is the function of \"Ctrl+C\" in DOS ?",
+          "questionHi": "DOS में \"Ctrl+C\" का क्या कार्य है ?",
+          "options": [
+            "Breaks execution of command",
+            "Copies the selected text",
+            "Saves a file",
+            "Undelete the deleted file"
+          ],
+          "answer": 0,
+          "explanation": "In MS-DOS, `Ctrl+C` (or `Ctrl+Break`) sends a break signal to terminate the currently executing command or batch file."
+        },
+        {
+          "questionEn": "What happens when you type \"CD\\\" and press \"Enter\" key ?",
+          "questionHi": "आप \"CD\\\" टाइप कर \"Enter\" को दबाएँ तो क्या होता है ?",
+          "options": [
+            "Returns to the parent directory",
+            "Enters into a subdirectory",
+            "Returns to the root directory",
+            "Displays current directory"
+          ],
+          "answer": 2,
+          "explanation": "`CD\\` changes the working directory directly back to the root directory of the current drive (`CD..` moves to parent directory)."
+        },
+        {
+          "questionEn": "What type of OS is MS - DOS ?",
+          "questionHi": "MS - DOS किस प्रकार की OS (परिचालन प्रणाली) है ?",
+          "options": [
+            "Single User, GUI",
+            "Multi User, GUI",
+            "Single User, CUI",
+            "Multi User, CUI"
+          ],
+          "answer": 2,
+          "explanation": "MS-DOS is a Single User, Character/Command User Interface (CUI) operating system."
+        },
+        {
+          "questionEn": "In which of the two network layers, the sliding window protocol is used for flow control ?",
+          "questionHi": "निम्न दो नेटवर्क लेयरों में से किसमें स्लाइडिंग विन्डो प्रोटोकॉल का प्रयोग फ्लो नियंत्रण के लिए होता है ?",
+          "options": [
+            "Physical and Network",
+            "Network and Transport",
+            "Physical and Data-Link",
+            "Data-Link and Transport"
+          ],
+          "answer": 3,
+          "explanation": "Sliding window flow control is implemented at both the Data-Link layer (e.g., HDLC, Go-Back-N) and the Transport layer (e.g., TCP)."
+        },
+        {
+          "questionEn": "Which of the following protocols provides the highest throughput ?",
+          "questionHi": "निम्न में से कौन सा प्रोटोकॉल उच्चतम प्रवाह-क्षमता (throughput) प्रदान करता है ?",
+          "options": [
+            "ALOHA",
+            "Slotted ALOHA",
+            "CSMA",
+            "CSMA/CD"
+          ],
+          "answer": 3,
+          "explanation": "CSMA/CD detects collisions early and aborts jammed transmissions, providing higher effective throughput than ALOHA (18.4%), Slotted ALOHA (36.8%), or basic CSMA."
+        },
+        {
+          "questionEn": "Which of the following IEEE standards regulates the Bluetooth communication ?",
+          "questionHi": "निम्नलिखित IEEE मानकों में से कौन सा ब्लूटूथ संचार का नियमन करता है ?",
+          "options": [
+            "802.11",
+            "802.15.1",
+            "802.3",
+            "802.14.1"
+          ],
+          "answer": 1,
+          "explanation": "IEEE 802.15.1 defines the Bluetooth wireless personal area network (WPAN) standard."
+        },
+        {
+          "questionEn": "The unlicensed bands of radio spectrum are generally referred to as ____ band.",
+          "questionHi": "रेडियो स्पेक्ट्रम के अनुज्ञाविहीन बैंड्स सामान्यतः ____ बैंड से संदर्भित किये जाते हैं ।",
+          "options": [
+            "ISM",
+            "CSMA",
+            "SIFS",
+            "Wi-Fi"
+          ],
+          "answer": 0,
+          "explanation": "ISM stands for Industrial, Scientific, and Medical radio bands, which are unlicensed."
+        },
+        {
+          "questionEn": "Which of the following is an connectionless unreliable transport-layer protocol in TCP/IP ?",
+          "questionHi": "TCP/IP में निम्न से क्या एक सम्पर्कहीन अविश्वसनीय परिवहन लेयर प्रोटोकॉल है ?",
+          "options": [
+            "TCP",
+            "IP",
+            "UDP",
+            "ICMP"
+          ],
+          "answer": 2,
+          "explanation": "UDP (User Datagram Protocol) is a connectionless, unreliable, low-overhead Transport layer protocol."
+        },
+        {
+          "questionEn": "Which of the following is the well-known port for telnet ?",
+          "questionHi": "निम्नलिखित में से क्या टेलनेट के लिए सुपरिचित पोर्ट है ?",
+          "options": [
+            "23",
+            "24",
+            "26",
+            "74"
+          ],
+          "answer": 0,
+          "explanation": "Telnet uses TCP well-known port 23."
+        },
+        {
+          "questionEn": "Which of the following protocols is used to shape bursty traffic into fixed-rate traffic ?",
+          "questionHi": "निम्नलिखित में से किस प्रोटोकाल का उपयोग किसी अनियंत्रित आवागमन (ट्राफिक) को निश्चित दर आवागमन का स्वरूप देने में किया जाता है ?",
+          "options": [
+            "Go-Back-N ARQ",
+            "Sliding Window",
+            "Manchester",
+            "Leaky Bucket"
+          ],
+          "answer": 3,
+          "explanation": "The Leaky Bucket algorithm smooths bursty network traffic into a steady, fixed-rate output stream."
+        },
+        {
+          "questionEn": "Which of the following table keys allow duplicate values in a relation ?",
+          "questionHi": "निम्नलिखित टेबल-की में से कौन संबंध में द्वितीयक मूल्य अनुमत करता है ?",
+          "options": [
+            "Primary",
+            "Foreign",
+            "Candidate",
+            "Alternate"
+          ],
+          "answer": 1,
+          "explanation": "A Foreign Key references a primary key in another table and may contain duplicate and NULL values."
+        },
+        {
+          "questionEn": "What is animation ?",
+          "questionHi": "एनीमेशन क्या है ?",
+          "options": [
+            "A special visual or effect to text or an object",
+            "A cartoon",
+            "Moving from one slide to another",
+            "None of the above"
+          ],
+          "answer": 0,
+          "explanation": "In PowerPoint, animation applies visual effects or motion to individual text or objects on a slide (moving between slides is a transition)."
+        },
+        {
+          "questionEn": "What does \"apply design template\" do ?",
+          "questionHi": "\"विनियोग अभिकल्प साँचा\" क्या करता है ?",
+          "options": [
+            "Changes the content of the slide",
+            "Adds functionality to the slide",
+            "Changes the look of the slide without changing the content",
+            "None of the above"
+          ],
+          "answer": 2,
+          "explanation": "Applying a design template updates the visual theme, colors, and formatting of slides without altering their content."
+        },
+        {
+          "questionEn": "What is timing used for ?",
+          "questionHi": "निम्न के लिए कालसमंजन क्या है ?",
+          "options": [
+            "Tracking changes",
+            "Keep track of the time you spent on designing the slide",
+            "To adjust the time a slide will be displayed before another takes its place",
+            "All of the above"
+          ],
+          "answer": 2,
+          "explanation": "Slide timing controls how long each slide stays on screen before advancing automatically during a slideshow."
+        },
+        {
+          "questionEn": "How can you stop a slide show ?",
+          "questionHi": "आप एक स्लाइड-शो को कैसे रोक सकते हैं ?",
+          "options": [
+            "Press the right arrow",
+            "Press Escape",
+            "Press the left arrow",
+            "Press the down arrow"
+          ],
+          "answer": 1,
+          "explanation": "Pressing the `Esc` (Escape) key immediately ends a PowerPoint slide show."
+        },
+        {
+          "questionEn": "How can you move a slide in slide sorter view ?",
+          "questionHi": "आप किसी स्लाइड शोर्टर व्यू में एक स्लाइड को कैसे चलाएँगे ?",
+          "options": [
+            "You can't",
+            "Rename",
+            "Click and drag",
+            "None of the above"
+          ],
+          "answer": 2,
+          "explanation": "In Slide Sorter view, slides can be rearranged simply by clicking and dragging them to the new position."
+        },
+        {
+          "questionEn": "What do you do to start the slide show ?",
+          "questionHi": "आप स्लाइड शो आरम्भ करने के लिए क्या करेंगे ?",
+          "options": [
+            "Click on Go",
+            "Turn on transition",
+            "Click on the Slide Show icon",
+            "All of the above"
+          ],
+          "answer": 2,
+          "explanation": "Clicking the Slide Show icon (or pressing `F5`) starts the presentation."
+        },
+        {
+          "questionEn": "Which key on the keyboard can be used to view Slide Show ?",
+          "questionHi": "स्लाइड शो देखने के लिए की-बोर्ड की किस 'की' का उपयोग किया जा सकता है ?",
+          "options": [
+            "F1",
+            "F2",
+            "F5",
+            "F10"
+          ],
+          "answer": 2,
+          "explanation": "`F5` launches the slide show from the first slide (`Shift+F5` from the current slide)."
+        },
+        {
+          "questionEn": "Which view in PowerPoint can be used to enter Speaker Comments ?",
+          "questionHi": "वाचक/वक्ता की टिप्पणी प्रवेशित करने के लिए पावरपोइंट में कौन सा व्यू उपयोग किया जा सकता है ?",
+          "options": [
+            "Normal",
+            "Slide Show",
+            "Slide Sorter",
+            "Notes Page view"
+          ],
+          "answer": 3,
+          "explanation": "Notes Page view provides a dedicated area beneath each slide for entering speaker notes and comments."
+        },
+        {
+          "questionEn": "The boxes that are displayed to indicate that the text, pictures or objects are placed in it is called ____.",
+          "questionHi": "वे बॉक्स जिनका यह सूचित करने हेतु प्रदर्शित किया जाता है कि अवतरण, पिक्चर्स या वस्तुएँ इनमें रखी गई हैं, कहलाते हैं ____ ।",
+          "options": [
+            "Place-holder",
+            "Auto Text",
+            "Text box",
+            "Word Art"
+          ],
+          "answer": 0,
+          "explanation": "Placeholders are pre-formatted dashed containers on PowerPoint slide layouts that hold text, images, or charts."
+        },
+        {
+          "questionEn": "Which of the following is an example for Automatic Text formatting ?",
+          "questionHi": "स्वचालित टेक्स्ट फार्मेंटिंग के लिए निम्न में से क्या एक उदाहरण है ?",
+          "options": [
+            "Underlining Hyperlink",
+            "Adjusting extra space",
+            "Replacing two-s with a hyphen",
+            "All of the above"
+          ],
+          "answer": 3,
+          "explanation": "AutoFormat automatically handles hyperlink formatting, spacing adjustments, and replacing double hyphens (`--`) with dashes."
+        },
+        {
+          "questionEn": "The spelling dialog box can be involved by choosing spelling from ____ menu.",
+          "questionHi": "____ मेनू से स्पेलिंग पसंद करके स्पेलिंग डायलॉग बॉक्स को समाहित किया जा सकता है ।",
+          "options": [
+            "insert",
+            "file",
+            "tools",
+            "view"
+          ],
+          "answer": 2,
+          "explanation": "In classic Microsoft Office (e.g., Office 2003), Spelling & Grammar is accessed via the `Tools` menu."
+        },
+        {
+          "questionEn": "Which key do you press to check spelling ?",
+          "questionHi": "स्पेलिंग की सत्यता प्रमाणित करने के लिए आप किस की को दबाएँगे ?",
+          "options": [
+            "F3",
+            "F5",
+            "F7",
+            "F9"
+          ],
+          "answer": 2,
+          "explanation": "`F7` launches the Spell Check dialog across Microsoft Office applications."
+        },
+        {
+          "questionEn": "Which pane would be used to enter a speaker's information about what can be said about each slide ?",
+          "questionHi": "प्रत्येक स्लाइड के विषय में कहीं जाने वाली वक्ता की सूचना को प्रदर्शित करने के लिए किस फलक (Pane) का उपयोग करेंगे ?",
+          "options": [
+            "Outline pane",
+            "Speaker's pane",
+            "Notes pane",
+            "Slide pane"
+          ],
+          "answer": 2,
+          "explanation": "The Notes pane in Normal view lets the presenter enter speaker notes for each slide."
+        },
+        {
+          "questionEn": "PowerPoint presentation is a collection of ____.",
+          "questionHi": "पॉवरपोइंट प्रस्तुति एक संकलन है ____ ।",
+          "options": [
+            "Slides and Handouts",
+            "Speaker's notes",
+            "Outlines",
+            "All of the above"
+          ],
+          "answer": 3,
+          "explanation": "A PowerPoint presentation file stores slides, handouts, speaker notes, and outlines together."
+        },
+        {
+          "questionEn": "The arrangement of elements such as Title and subtitle text, pictures, tables etc. is called ____.",
+          "questionHi": "शीर्षक, उप-शीर्षक अवतरण, पिक्चर्स, टेबल्स इत्यादि जैसे तत्वों का व्यवस्थापन कहलाता है ____ ।",
+          "options": [
+            "Layout",
+            "Presentation",
+            "Design",
+            "Scheme"
+          ],
+          "answer": 0,
+          "explanation": "A Slide Layout defines the positioning and arrangement of placeholders for titles, subtitles, images, and tables."
+        },
+        {
+          "questionEn": "A File which contains readymade styles that can be used for a presentation is called ____.",
+          "questionHi": "प्रस्तुति के लिए उपयोग की जा सकने वाली फाइल जिसमें रेडीमेड स्टाइल होती है, कहलाती है ____ ।",
+          "options": [
+            "Auto Style",
+            "Template",
+            "Wizard",
+            "Pre-formatting"
+          ],
+          "answer": 1,
+          "explanation": "A Template file (`.pot` / `.potx`) contains predefined styles, layouts, and backgrounds for reuse."
+        },
+        {
+          "questionEn": "The maximum Zoom percentage in Microsoft PowerPoint is ____.",
+          "questionHi": "माईक्रोसॉफ्ट पॉवरपोइंट में अधिकतम जूम प्रतिशतता है ____ ।",
+          "options": [
+            "100%",
+            "200%",
+            "400%",
+            "500%"
+          ],
+          "answer": 2,
+          "explanation": "Maximum zoom level in Microsoft PowerPoint is 400% (500% in MS Word)."
+        },
+        {
+          "questionEn": "After choosing a predefined template, which option has to be chosen to change the background colour ?",
+          "questionHi": "एक पूर्व निर्धारित टेम्पलेट को पसंद करने के पश्चात, पृष्ठभूमि के रंग में परिवर्तन करने हेतु कौन सा विकल्प पसंद किया जाना चाहिए ?",
+          "options": [
+            "Design Template",
+            "Colour Scheme",
+            "Animation Scheme",
+            "Colour Effects"
+          ],
+          "answer": 1,
+          "explanation": "In classic PowerPoint, `Colour Scheme` changes the background and accent colors of a predefined template."
+        },
+        {
+          "questionEn": "To insert new slide in the current Presentation, we can choose",
+          "questionHi": "वर्तमान प्रस्तुति में नई स्लाइड दाखिल करने हेतु हम पसंद कर सकते हैं :",
+          "options": [
+            "Ctrl+M",
+            "Ctrl+N",
+            "Ctrl+O",
+            "Ctrl+F"
+          ],
+          "answer": 0,
+          "explanation": "`Ctrl+M` inserts a new slide in the current presentation (`Ctrl+N` creates a new presentation)."
+        },
+        {
+          "questionEn": "To open the existing presentation, press",
+          "questionHi": "विद्यमान प्रस्तुति को ओपन करने के लिए दबाएँ",
+          "options": [
+            "Ctrl+L",
+            "Ctrl+N",
+            "Ctrl+A",
+            "Ctrl+O"
+          ],
+          "answer": 3,
+          "explanation": "`Ctrl+O` opens an existing presentation."
+        },
+        {
+          "questionEn": "Slides can have",
+          "questionHi": "स्लाइडों में हो सकता है :",
+          "options": [
+            "title, text, graphs",
+            "drawn objects, shapes",
+            "clipart, drawn art, visual",
+            "Any of the above"
+          ],
+          "answer": 3,
+          "explanation": "PowerPoint slides support text, graphs, drawn shapes, clipart, images, audio, and video."
+        }
+      ]
+    },
+    {
+      "name": "COMPUTER & IT — PART II (Q64–113)",
+      "questions": [
+        {
+          "questionEn": "Which of the following bit patterns represents (–26)₁₀ in 2's complement notation ?",
+          "questionHi": "2 के पूरक संकेतन में निम्न में से कौन सा बिट पैटर्न (–26)₁₀ का प्रतिनिधित्व करता है ?",
+          "options": [
+            "10011010",
+            "00011010",
+            "11100110",
+            "11100101"
+          ],
+          "answer": 2,
+          "explanation": "+26 = 00011010₂; 1's complement = 11100101₂; adding 1 gives 2's complement = 11100110₂."
+        },
+        {
+          "questionEn": "In which of the following encoding methods for integers, only one bit in the code group changes for any two consecutive numbers ?",
+          "questionHi": "पूर्णांकों के लिए निम्न में से वह कोडीकरण विधि जिसमें कोड समूह का केवल एक बिट किन्हीं दो क्रमागत संख्याओं के लिए परिवर्तित होता है ?",
+          "options": [
+            "Excess-3",
+            "Gray",
+            "BCD",
+            "ASCII"
+          ],
+          "answer": 1,
+          "explanation": "Gray code (reflected binary code) is a unit-distance code where consecutive values differ by only 1 bit."
+        },
+        {
+          "questionEn": "Which of the following Boolean algebra expressions represents the De'Morgan theorem ?",
+          "questionHi": "निम्नलिखित में से कौन सा बुलीय बीजगणितीय समीकरण डी'मोरगन प्रमेय का प्रतिनिधित्व करता है ?",
+          "options": [
+            "(a + b)' = a' + b'",
+            "(a + b)' = a' · b'",
+            "(a + b)' = (a · b)'",
+            "(a + b)' = a + b"
+          ],
+          "answer": 1,
+          "explanation": "De Morgan's first theorem states that `(a + b)' = a' · b'` (and the second states `(a · b)' = a' + b'`)."
+        },
+        {
+          "questionEn": "What logic function is realized by the logic diagram having two AND gates fed by (x, y) and (y, z) going into a NOR gate with output o ?",
+          "questionHi": "निम्न लॉजिक आकृति (दो AND गेट्स x·y और y·z एक NOR गेट में जा रहे हैं) से क्या लॉजिक फलन हासिल होता है ?",
+          "options": [
+            "o = (x + y) (y + z)",
+            "o = (x · y) + (y · z)",
+            "o = ((x · y) + (y · z))'",
+            "o = ((x + y) · (y + z))'"
+          ],
+          "answer": 2,
+          "explanation": "The two AND gates produce `(x · y)` and `(y · z)`, and the NOR gate inverts their OR: `o = ((x · y) + (y · z))'`."
+        },
+        {
+          "questionEn": "Which of the following logic gates is considered as universal gate ?",
+          "questionHi": "निम्न में से कौन सा लॉजिक द्वार यूनिवर्सल गेट माना जाता है ?",
+          "options": [
+            "XOR",
+            "NOR",
+            "AND",
+            "NOT"
+          ],
+          "answer": 1,
+          "explanation": "Both NAND and NOR are universal gates because any Boolean function can be implemented using only them."
+        },
+        {
+          "questionEn": "Which of the following CPU components is responsible to generate timing and control signals for executing an instruction ?",
+          "questionHi": "निम्न CPU अवयवों में से कौन किसी निर्देश को कार्यान्वित करने के लिए टाइमिंग तथा नियंत्रण संकेतों को उत्पन्न करने हेतु जवाबदार है ?",
+          "options": [
+            "Arithmetic Unit",
+            "Logic Unit",
+            "Control Unit",
+            "Instruction Pointer"
+          ],
+          "answer": 2,
+          "explanation": "The Control Unit (CU) coordinates CPU operations by generating timing and control signals."
+        },
+        {
+          "questionEn": "Which of the following is a standard for representing floating-point numbers in computer's memory ?",
+          "questionHi": "कम्प्यूटर मेमोरी में फ्लोटिंग पॉइंट संख्याओं को प्रदर्शित करने में निम्न में से कौन सा एक मानक है ?",
+          "options": [
+            "2's complement",
+            "IEEE-754",
+            "Unicode",
+            "Gray code"
+          ],
+          "answer": 1,
+          "explanation": "IEEE-754 is the universal standard for floating-point representation and arithmetic (32-bit single and 64-bit double precision)."
+        },
+        {
+          "questionEn": "What will be the speedup factor of a pipeline organization with k segments for executing n jobs if n >> k ?",
+          "questionHi": "यदि n >> k हो, तो n जॉब्स को सम्पादित करने के लिए k खण्डों वाले पाइपलाइन संगठन का त्वरण कारक कौन सा होगा ?",
+          "options": [
+            "= k",
+            "= n",
+            "= nk",
+            "= n/k"
+          ],
+          "answer": 0,
+          "explanation": "Speedup S = (n × k) / (k + n - 1). When n >> k, this approaches k."
+        },
+        {
+          "questionEn": "Consider the following statements about RISC architecture: S1: Relatively fewer instructions. S2: Single cycle instruction execution. S3: A large variety of instruction modes.",
+          "questionHi": "RISC आर्किटेक्चर के विषय में निम्न कथनों पर विचार कीजिए : S1: सापेक्षतः कमतर निर्देश S2: एकल चक्र निर्देश कार्यान्वयन S3: निर्देश प्रणालियों की एक बड़ी विविधता",
+          "options": [
+            "S1 and S2 are correct.",
+            "S1 and S3 are correct.",
+            "S2 and S3 are correct.",
+            "All statements are correct."
+          ],
+          "answer": 0,
+          "explanation": "RISC features a small instruction set and single-cycle execution with few addressing modes (not a large variety)."
+        },
+        {
+          "questionEn": "What is a strobe that is used in asynchronous transfer of data between any two independent devices ?",
+          "questionHi": "स्ट्रोब क्या है जो कोई दो असंबद्ध युक्तियों के मध्य डेटा के अतुल्यकालिक अंतरण में प्रयुक्त होता है ?",
+          "options": [
+            "An intermediate agent",
+            "A temporary memory",
+            "A pulse signal",
+            "A communication path"
+          ],
+          "answer": 2,
+          "explanation": "In asynchronous I/O transfer, a strobe is a single control pulse signal indicating when data is ready on the bus."
+        },
+        {
+          "questionEn": "Which of the following memories used in a computer system, is content addressable ?",
+          "questionHi": "निम्न में से कौन सी मेमोरी कम्प्यूटर प्रणाली में प्रयुक्त होती है, जो कन्टेन्ट एड्रेसबल है ?",
+          "options": [
+            "Random Access Memory (RAM)",
+            "Cache Memory",
+            "Associative Memory",
+            "Auxiliary Memory"
+          ],
+          "answer": 2,
+          "explanation": "Associative memory, also called Content Addressable Memory (CAM), searches stored data by content rather than by address."
+        },
+        {
+          "questionEn": "With which of the following storage media would you associate the terms \"land\" and \"pit\" ?",
+          "questionHi": "निम्नलिखित में से किस संग्रहण माध्यम के साथ आप \"लैंड\" तथा \"पिट\" पदों को संबद्ध करेंगे ?",
+          "options": [
+            "Hard Disk",
+            "CD-ROM",
+            "Magnetic Tape",
+            "Solid-state Disk"
+          ],
+          "answer": 1,
+          "explanation": "Optical discs such as CD-ROM store binary data using microscopic reflective flat areas (lands) and recessed depressions (pits)."
+        },
+        {
+          "questionEn": "Which of the following is not a printer specification ?",
+          "questionHi": "निम्न में से क्या प्रिंटर का विनिर्देश नहीं है ?",
+          "options": [
+            "DPI",
+            "PPM",
+            "Tray capacity",
+            "RPM"
+          ],
+          "answer": 3,
+          "explanation": "RPM (Revolutions Per Minute) measures rotational speed of hard disk platters or motors, not printers."
+        },
+        {
+          "questionEn": "What control structure is represented by the flowchart section: i=1 → condition (i<=10) → True: f=f*i, i=i+1 (loop back) / False: exit ?",
+          "questionHi": "फ्लो चार्ट सेक्शन (i=1 → i<=10 → True: f=f*i, i=i+1 लूप / False: बाहर) के द्वारा कौन सी नियंत्रण संरचना प्रदर्शित की जाती है ?",
+          "options": [
+            "Simple if statement",
+            "For loop",
+            "Switch ... case statement",
+            "Do ... while loop"
+          ],
+          "answer": 1,
+          "explanation": "Initialization (`i=1`), entry-controlled condition check (`i<=10`), body execution, and increment (`i=i+1`) represent a `For` loop."
+        },
+        {
+          "questionEn": "If x is a 1-D array of type int having 10 elements and y is a pointer to an int, then which of the following assignment statement is correct in 'C' ?",
+          "questionHi": "यदि x एक 10 तत्वों वाला int प्रकार का 1-D एरे है और y int का एक पॉइंटर हो, तो 'C' में निम्न में से कौन नियतन कथन सही है ?",
+          "options": [
+            "x = y;",
+            "y = x;",
+            "y = x[0];",
+            "x = y[0];"
+          ],
+          "answer": 1,
+          "explanation": "In C, an array name `x` decays to a pointer to its first element (`&x[0]`), so assigning `y = x;` is valid."
+        },
+        {
+          "questionEn": "If x=10 and y=12, then what will be the value returned by the following 'C' expression : 2+x/3 - 3+y/5 ?",
+          "questionHi": "यदि x=10 तथा y=12 हो, तो निम्न 'C' व्यंजक के द्वारा कौन सा मूल्य हासिल होगा ? 2+x/3 - 3+y/5",
+          "options": [
+            "0",
+            "1",
+            "4",
+            "3"
+          ],
+          "answer": 2,
+          "explanation": "Using integer division: `x/3 = 10/3 = 3`, `y/5 = 12/5 = 2`. So `2 + 3 - 3 + 2 = 4`."
+        },
+        {
+          "questionEn": "Which of the following is not a valid data type in 'C' ?",
+          "questionHi": "'C' में निम्न में से क्या एक वैध डेटा प्रकार नहीं है ?",
+          "options": [
+            "unsigned int",
+            "unsigned char",
+            "unsigned long int",
+            "unsigned float"
+          ],
+          "answer": 3,
+          "explanation": "In C, the `unsigned` modifier applies only to integral types (`char`, `int`, `long`), not floating-point types like `float`."
+        },
+        {
+          "questionEn": "What will be the output produced by the following statements in 'C' ? int a=20; printf(\"Hello%n\", &a); printf(\" %d\", a);",
+          "questionHi": "'C' में निम्न कथनों से उत्पन्न आउटपुट क्या होगा ? int a=20; printf(\"Hello%n\", &a); printf(\" %d\", a);",
+          "options": [
+            "Hello 5",
+            "Hello 20",
+            "Hello 10",
+            "Hello 0"
+          ],
+          "answer": 0,
+          "explanation": "The `%n` format specifier stores the number of characters printed so far into the variable pointed to by `&a`. Since `\"Hello\"` has 5 characters, `a` becomes 5, outputting `Hello 5`."
+        },
+        {
+          "questionEn": "Which of the following features is supported by C++ but not by Java ?",
+          "questionHi": "निम्न में से कौन सा लक्षण C++ द्वारा समर्थित है किन्तु JAVA के द्वारा नहीं ?",
+          "options": [
+            "Unsigned integers",
+            "Inheritance",
+            "Runtime polymorphism",
+            "Static class members"
+          ],
+          "answer": 0,
+          "explanation": "C++ supports `unsigned` primitive integer types, whereas Java does not (except `char`)."
+        },
+        {
+          "questionEn": "Which of the following features is supported by Java but not by C++ ?",
+          "questionHi": "निम्नलिखित कौन सा लक्षण JAVA द्वारा समर्थित है किन्तु C++ के द्वारा नहीं ?",
+          "options": [
+            "Operator overloading",
+            "Virtual machine",
+            "Object-orientation",
+            "Abstract classes"
+          ],
+          "answer": 1,
+          "explanation": "Java compiles to bytecode executed on the Java Virtual Machine (JVM), whereas C++ compiles directly to native machine code."
+        },
+        {
+          "questionEn": "What will be the prototype of the copy constructor of a class with name X in C++ ?",
+          "questionHi": "C++ में X नाम से किसी वर्ग का कोपी कन्स्ट्रक्टर का प्रोटोटाइप क्या होगा ?",
+          "options": [
+            "void X(const X&)",
+            "X(const X&)",
+            "void X(const X*)",
+            "X(const X*)"
+          ],
+          "answer": 1,
+          "explanation": "A copy constructor has no return type and takes a const reference to an object of the same class: `X(const X&)`."
+        },
+        {
+          "questionEn": "Which of the following is not a valid operator in Java ?",
+          "questionHi": "JAVA में निम्न से कौन सा एक वैध ऑपरेटर नहीं है ?",
+          "options": [
+            ">>",
+            ">>>",
+            "<<",
+            "<<<"
+          ],
+          "answer": 3,
+          "explanation": "Java has `<<` (left shift), `>>` (signed right shift), and `>>>` (unsigned right shift), but no `<<<` operator."
+        },
+        {
+          "questionEn": "If the name of a class is X, then which of the following class methods in Java is equivalent to a destructor function in C++ ?",
+          "questionHi": "यदि किसी वर्ग का नाम X है, तो निम्न में से JAVA की कौन सी वर्ग पद्धति C++ की विनाशक फलन के समतुल्य है ?",
+          "options": [
+            "~X()",
+            "X()",
+            "gc()",
+            "finalize()"
+          ],
+          "answer": 3,
+          "explanation": "Java's `finalize()` method (now deprecated in modern Java) is conceptually analogous to a C++ destructor for pre-garbage-collection cleanup."
+        },
+        {
+          "questionEn": "Which of the following data structures allows only sequential access to its elements in one direction ?",
+          "questionHi": "निम्नलिखित में से वह डेटा संरचना जो अपने अवयवों की एक दिशा में केवल क्रमागत प्रवेश की अनुमति देता है :",
+          "options": [
+            "Array",
+            "Linked-list",
+            "Doubly-linked list",
+            "Hash table"
+          ],
+          "answer": 1,
+          "explanation": "A singly linked list can only be traversed sequentially in one direction (from head to tail)."
+        },
+        {
+          "questionEn": "What is the height of a complete binary tree with n nodes ?",
+          "questionHi": "n-नोड्स वाले किसी पूर्ण द्विआधारी ट्री की ऊँचाई क्या है ?",
+          "options": [
+            "⌊log₂(n/2)⌋",
+            "⌊log₂(n+1) – 1⌋",
+            "⌊log₂(n/2) + 1⌋",
+            "⌊log₂(n–1) + 1⌋"
+          ],
+          "answer": 1,
+          "explanation": "Measuring height by edge count (single-node tree height = 0), a complete binary tree with n nodes has height `⌊log₂(n+1) – 1⌋` (or `⌊log₂(n)⌋`)."
+        },
+        {
+          "questionEn": "What will be the in-order traversal trace of the binary tree: Root A, Left child B (with right child D), Right child C (with left child E and right child F) ?",
+          "questionHi": "निम्न द्विआधारी ट्री (मूल A, बाएँ B जिसका दायाँ D, दाएँ C जिसके बाएँ E व दाएँ F) का इन-ऑर्डर ट्रावर्सल ट्रेस क्या होगा ?",
+          "options": [
+            "B A D E C F",
+            "A B D C E F",
+            "A B C D E F",
+            "B D A E C F"
+          ],
+          "answer": 3,
+          "explanation": "In-order traversal visits Left → Root → Right: subtree B gives `B D`, root is `A`, subtree C gives `E C F` → `B D A E C F`."
+        },
+        {
+          "questionEn": "Which of the following arrays does not represent a valid Max-Heap ?",
+          "questionHi": "निम्नलिखित में से कौन सा एरे किसी वैध मैक्स-हीप को व्यक्त नहीं करता है ?",
+          "options": [
+            "[15, 10, 12, 9, 7, 11, 7]",
+            "[7, 11, 7, 9, 10, 12, 15]",
+            "[15, 12, 10, 9, 7, 11, 7]",
+            "[7, 11, 7, 9, 12, 10, 15]"
+          ],
+          "answer": 2,
+          "explanation": "In a 1-indexed max-heap, parent >= children. In (A), 15>=10,12; 10>=9,7; 12>=11,7 (valid). In (C), node 10 has left child 11 (10 < 11, invalid). (Note: B and D also violate max-heap in this 2015 booklet.)"
+        },
+        {
+          "questionEn": "What is the time complexity of bubble sort algorithm ?",
+          "questionHi": "बबल शार्ट एलगोरिथ्म की समय जटिलता क्या है ?",
+          "options": [
+            "O(n log n)",
+            "O(n²)",
+            "O(log n)",
+            "O(n)"
+          ],
+          "answer": 1,
+          "explanation": "Bubble sort has average and worst-case time complexity of O(n²)."
+        },
+        {
+          "questionEn": "Which of the following sorting techniques uses divide-and-conquer strategy of problem solving ?",
+          "questionHi": "निम्न में से कौन सी सोर्टिंग तकनीक समस्या निवारण को विभाजित करो और जीतो रणनीति का उपयोग करती है ?",
+          "options": [
+            "Insertion sort",
+            "Merge sort",
+            "Heap sort",
+            "Bubble sort"
+          ],
+          "answer": 1,
+          "explanation": "Merge sort recursively divides the array into halves, sorts them, and merges them back — classic divide-and-conquer."
+        },
+        {
+          "questionEn": "How many comparisons will it take to successfully search the element 9 in the following array using binary search ? [3, 6, 9, 12, 15, 18, 21, 24, 27]",
+          "questionHi": "निम्नलिखित एरे [3, 6, 9, 12, 15, 18, 21, 24, 27] में द्विआधारी सर्च का उपयोग करते हुए, सफलतापूर्वक अवयव 9 को सर्च करने के लिए कितनी तुलनाएँ करनी पड़ेंगी ?",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": 2,
+          "explanation": "1st comparison: mid index 4 → 15 (9 < 15); 2nd: mid index 1 → 6 (9 > 6); 3rd: mid index 2 → 9 (found!). Total = 3 comparisons."
+        },
+        {
+          "questionEn": "Who amongst the following is known as the father of the Intel pentium chip ?",
+          "questionHi": "निम्न में से कौन इंटेल पेंटियम चिप के पिता के रूप में जाना जाता है ?",
+          "options": [
+            "Sabeer Bhatia",
+            "Vinod Khosla",
+            "Vinod Dham",
+            "Satya Nadella"
+          ],
+          "answer": 2,
+          "explanation": "Indian-American engineer Vinod Dham is widely known as the 'Father of the Pentium chip'."
+        },
+        {
+          "questionEn": "Who amongst the following gave the concept of stored program execution ?",
+          "questionHi": "निम्न में से किसने स्टोर्ड प्रोग्राम एक्जीक्यूशन का विचार प्रस्तुत किया ?",
+          "options": [
+            "Donald Knuth",
+            "Herman Hollerith",
+            "Allan Turing",
+            "John von Neumann"
+          ],
+          "answer": 3,
+          "explanation": "John von Neumann formalized the stored-program architecture where instructions and data share memory."
+        },
+        {
+          "questionEn": "Which of the following terms is used to describe the service models like SaaS, PaaS and IaaS ?",
+          "questionHi": "निम्नलिखित में से कौन से पदों का उपयोग SaaS, PaaS तथा IaaS जैसे सेवा मॉडलों की व्याख्या करने में होता है ?",
+          "options": [
+            "Cloud Computing",
+            "Distributed Computing",
+            "Parallel Computing",
+            "Peer-to-Peer Computing"
+          ],
+          "answer": 0,
+          "explanation": "SaaS, PaaS, and IaaS are the three core service models of Cloud Computing."
+        },
+        {
+          "questionEn": "A ____ is a website that consists of discrete posts in reverse-chronological order generally used for sharing information or as a discussion platform.",
+          "questionHi": "एक ____ एक वेबसाइट है जिसमें असंगत पोस्ट जो प्रतिवर्ती क्रोनोलॉजिकल क्रम (कालक्रमानुक्रम) में हैं, सामान्यतया सूचना के आदान-प्रदान के लिए या एक चर्चा के मंच के रूप में उपयोग की जाती है ।",
+          "options": [
+            "Really Simple Syndication",
+            "Phishing site",
+            "Portal",
+            "Blog"
+          ],
+          "answer": 3,
+          "explanation": "A blog (weblog) displays dated entries in reverse-chronological order (newest first)."
+        },
+        {
+          "questionEn": "Which of the following companies uses iOS as an operating platform for its range of mobile phones and tablets ?",
+          "questionHi": "निम्नलिखित में से कौन सी कंपनी अपनी मोबाइल फोन और टेबलेट श्रृंखला के लिए iOS का ऑपरेटिंग प्लेटफार्म के रूप में उपयोग करती है ?",
+          "options": [
+            "Google",
+            "Apple",
+            "BlackBerry",
+            "Nokia"
+          ],
+          "answer": 1,
+          "explanation": "Apple Inc. develops and uses iOS exclusively for its iPhone (and formerly iPod/early iPad) lineup."
+        },
+        {
+          "questionEn": "A ____ is a computer program that appears to be useful to a user, but it contains malicious code. It generally does not replicate.",
+          "questionHi": "____ एक कंप्यूटर प्रोग्राम है जो उपयोगकर्ता के लिए उपयोगी प्रतीत हो सकता है, परंतु इसमें दुर्भावपूर्ण कोड होता है । सामान्यतया यह प्रतिकृत नहीं होता है ।",
+          "options": [
+            "Virus",
+            "Worm",
+            "Trojan Horse",
+            "Key-logger"
+          ],
+          "answer": 2,
+          "explanation": "A Trojan Horse disguises itself as legitimate software and does not self-replicate."
+        },
+        {
+          "questionEn": "Which of the following CPU scheduling algorithms gives the best response time ?",
+          "questionHi": "निम्नलिखित में से कौन सा सीपीयू शेड्यूलिंग एल्गोरिथ्म उत्तम प्रतिक्रिया समय देता है ?",
+          "options": [
+            "First-Come First-Serve",
+            "Shortest-Job-First",
+            "Round-Robin",
+            "Priority Scheduling"
+          ],
+          "answer": 2,
+          "explanation": "Round-Robin scheduling gives every process a fixed time quantum, providing optimal response time in interactive systems."
+        },
+        {
+          "questionEn": "Which of the following CPU scheduling algorithms may cause starvation to occur ?",
+          "questionHi": "निम्नलिखित में से कौन सा सीपीयू शेड्यूलिंग एल्गोरिथ्म प्रकट होने में अप्राप्ति (स्टार्वेशन) कर सकता है ?",
+          "options": [
+            "First-Come First-Serve",
+            "Priority Scheduling",
+            "Round-Robin",
+            "None of the above"
+          ],
+          "answer": 1,
+          "explanation": "In Priority Scheduling, low-priority processes may wait indefinitely (starvation) if higher-priority processes keep arriving."
+        },
+        {
+          "questionEn": "Which of the following is a solution to the critical section problem ?",
+          "questionHi": "निम्नलिखित में से कौन सा क्रिटिकल सेक्शन समस्या का हल है ?",
+          "options": [
+            "Banker's algorithm",
+            "Aging",
+            "De-fragmentation",
+            "Semaphore"
+          ],
+          "answer": 3,
+          "explanation": "Semaphores provide mutual exclusion and process synchronization to solve the critical section problem."
+        },
+        {
+          "questionEn": "Which of the following is not a necessary condition leading to a deadlock situation ?",
+          "questionHi": "निम्नलिखित में से कौन सी किसी गतिरोध स्थिति की ओर ले जाने वाली आवश्यक परिस्थिति नहीं है ?",
+          "options": [
+            "Mutual exclusion",
+            "Critical section",
+            "No preemption",
+            "Circular wait"
+          ],
+          "answer": 1,
+          "explanation": "The four Coffman conditions for deadlock are Mutual Exclusion, Hold and Wait, No Preemption, and Circular Wait (not Critical Section)."
+        },
+        {
+          "questionEn": "What will be the maximum addressable memory limit of a system with 4-byte page table entries and 2 KB frame size ?",
+          "questionHi": "4-बाइट पेज टेबल एंट्रीज और 2 केबी फ्रेम साइज के साथ किसी सिस्टम की अधिकतम पतायोग्य स्मृति सीमा क्या होगी ?",
+          "options": [
+            "8 TB",
+            "4 TB",
+            "1 TB",
+            "512 GB"
+          ],
+          "answer": 0,
+          "explanation": "4-byte entry = 32 bits → 2³² frames. With 2 KB (2¹¹ bytes) frame size, max memory = 2³² × 2¹¹ = 2⁴³ bytes = 8 TB."
+        },
+        {
+          "questionEn": "In which of the OS functions, the phenomenon of thrashing occurs ?",
+          "questionHi": "किस OS फंक्शन में थ्रैशिंग की घटना उत्पन्न होती है ?",
+          "options": [
+            "CPU scheduling",
+            "Memory management",
+            "Virtual memory management",
+            "I/O management"
+          ],
+          "answer": 2,
+          "explanation": "Thrashing occurs in virtual memory management when the system spends more time swapping pages between RAM and disk than executing instructions."
+        },
+        {
+          "questionEn": "What is the Linux command to change permissions associated with a file ?",
+          "questionHi": "किसी फाइल से संबंधित अनुमति परिवर्तित करने के लिए क्या लिनक्स कमांड है ?",
+          "options": [
+            "chgrp",
+            "chmod",
+            "chown",
+            "ls"
+          ],
+          "answer": 1,
+          "explanation": "`chmod` (change mode) modifies read/write/execute permissions on Linux files and directories."
+        },
+        {
+          "questionEn": "Which of the following Linux directories contain the system configuration files ?",
+          "questionHi": "निम्नलिखित में से कौन सी लिनक्स डायरेक्टरी में सिस्टम कान्फिगरेशन फाइल्स होती है ?",
+          "options": [
+            "/proc",
+            "/etc",
+            "/var",
+            "/opt"
+          ],
+          "answer": 1,
+          "explanation": "The `/etc` directory stores host-specific system configuration files in Linux/Unix."
+        },
+        {
+          "questionEn": "How would you print the name of the current working directory in Linux terminal ?",
+          "questionHi": "लिनक्स टर्मिनल में करंट वर्किंग डायरेक्टरी का नाम आप किस प्रकार प्रिंट करेंगे ?",
+          "options": [
+            "ls",
+            "wd",
+            "cd",
+            "pwd"
+          ],
+          "answer": 3,
+          "explanation": "`pwd` (print working directory) outputs the absolute path of the current directory."
+        },
+        {
+          "questionEn": "What does GPL mean in free software world ?",
+          "questionHi": "मुक्त सोफ्टवेयर विश्व में GPL का क्या अर्थ है ?",
+          "options": [
+            "GNU Public License",
+            "GNU Programming License",
+            "GNU Protective License",
+            "GNU Private License"
+          ],
+          "answer": 0,
+          "explanation": "GPL stands for GNU General Public License (shortened here as GNU Public License)."
+        },
+        {
+          "questionEn": "Which of the following display types uses the pixel as the basic unit of drawing an image ?",
+          "questionHi": "निम्नलिखित में से कौन सा डिस्प्ले टाइप किसी इमेज की ड्राइंग की मूल इकाई के रूप में पिक्सेल का उपयोग करता है ?",
+          "options": [
+            "Random-Scan Displays",
+            "Vector-Scan Displays",
+            "Raster-Scan Displays",
+            "Calligraphic Displays"
+          ],
+          "answer": 2,
+          "explanation": "Raster-scan displays draw images row-by-row as a grid of pixels stored in a frame buffer."
+        },
+        {
+          "questionEn": "How will you set a default accept button on a Windows form in VB.Net ?",
+          "questionHi": "VB.Net में किसी विंडोज फॉर्म पर आप डिफॉल्ट एक्सेप्ट बटन कैसे सेट करेंगे ?",
+          "options": [
+            "By setting the Accept Button property of the button.",
+            "By setting the Accept Button property of the form.",
+            "By setting the Default Button property of the button.",
+            "By setting the Default Button property of the form."
+          ],
+          "answer": 1,
+          "explanation": "In VB.Net Windows Forms, setting the form's `AcceptButton` property binds that button to the Enter key."
+        },
+        {
+          "questionEn": "What is the name of the constructor in a VB.Net class ?",
+          "questionHi": "VB.Net क्लास में कंस्ट्रक्टर का नाम क्या है ?",
+          "options": [
+            "New",
+            "Init",
+            "Same as that of class",
+            "Constructor"
+          ],
+          "answer": 0,
+          "explanation": "In VB.Net, every class constructor is named `Sub New()`."
+        },
+        {
+          "questionEn": "How many different bit patterns can be generated by using 5 bits ?",
+          "questionHi": "5 बिट का उपयोग करते हुए कितने बिट पेटर्न बनाये जा सकते हैं ?",
+          "options": [
+            "5",
+            "10",
+            "16",
+            "32"
+          ],
+          "answer": 3,
+          "explanation": "With n bits, `2ⁿ` distinct bit patterns exist. For n = 5, `2⁵ = 32`."
+        }
+      ]
+    },
+    {
+      "name": "HIMACHAL PRADESH GK (Q114–125)",
+      "questions": [
+        {
+          "questionEn": "The book 'Himalayan District of Kullu and Lahaul-Spiti' is written by",
+          "questionHi": "'हिमालयन डिस्ट्रिक्ट ऑफ कुल्लू एण्ड लाहौल-स्पीति' पुस्तक के लेखक हैं",
+          "options": [
+            "Vikram Kayasth",
+            "Manmohan Singh",
+            "A.P.F. Harcourt",
+            "Norah Richard"
+          ],
+          "answer": 2,
+          "explanation": "A.P.F. Harcourt authored 'The Himalayan Districts of Kooloo, Lahoul, and Spiti' (1871)."
+        },
+        {
+          "questionEn": "The Government Ayurvedic college in Himachal is located at",
+          "questionHi": "हिमाचल में सरकारी आयुर्वेदिक कॉलेज स्थित है",
+          "options": [
+            "Jogindernagar",
+            "Paprola",
+            "Solan",
+            "Manali"
+          ],
+          "answer": 1,
+          "explanation": "Rajiv Gandhi Government Post Graduate Ayurvedic College is located at Paprola (Kangra district)."
+        },
+        {
+          "questionEn": "Kamrunag Lake is located in which of the following district ?",
+          "questionHi": "कामरूनाग झील निम्न में से किस जिले में स्थित है ?",
+          "options": [
+            "Mandi",
+            "Chamba",
+            "Kullu",
+            "Kinnaur"
+          ],
+          "answer": 0,
+          "explanation": "Kamrunag Lake is a high-altitude sacred lake situated in Mandi district, Himachal Pradesh."
+        },
+        {
+          "questionEn": "In which year 'Victoria Bridge' was constructed by Bijai Sen of Mandi on river Beas ?",
+          "questionHi": "ब्यास नदी पर मण्डी के विजय सेन के द्वारा 'विक्टोरिया ब्रिज' किस वर्ष निर्मित किया गया था ?",
+          "options": [
+            "1872",
+            "1869",
+            "1867",
+            "1877"
+          ],
+          "answer": 3,
+          "explanation": "Raja Bijai Sen of Mandi built the Victoria suspension bridge over the Beas river in 1877."
+        },
+        {
+          "questionEn": "Which of the following national highway passes through Solan city ?",
+          "questionHi": "निम्नलिखित में से कौन सा राष्ट्रीय राजमार्ग सोलन सिटी से होकर जाता है ?",
+          "options": [
+            "NH-7",
+            "NH-22",
+            "NH-11",
+            "NH-12"
+          ],
+          "answer": 1,
+          "explanation": "Historically NH-22 (now renamed NH-5, Chandigarh–Shimla Highway) passes through Solan city."
+        },
+        {
+          "questionEn": "The state bird of Himachal Pradesh is",
+          "questionHi": "हिमाचल प्रदेश का राजकीय पक्षी है",
+          "options": [
+            "Pigeon",
+            "Swan",
+            "Nightingale",
+            "Jajurana"
+          ],
+          "answer": 3,
+          "explanation": "The Western Tragopan, locally called Jajurana, is the state bird of Himachal Pradesh."
+        },
+        {
+          "questionEn": "Billing in Kangra district has become known for",
+          "questionHi": "कांगड़ा जिले का बिलिंग स्थल इसके लिए जाना जाता है",
+          "options": [
+            "River rafting",
+            "Mountaineering",
+            "Hang-gliding",
+            "Tea gardens"
+          ],
+          "answer": 2,
+          "explanation": "Bir-Billing in Kangra district is world-famous as a premier paragliding and hang-gliding destination."
+        },
+        {
+          "questionEn": "Headquarters of Lahaul administration is at",
+          "questionHi": "लाहौल प्रशासन का मुख्यालय है",
+          "options": [
+            "Kaza",
+            "Udaipur",
+            "Kalpa",
+            "Keylong"
+          ],
+          "answer": 3,
+          "explanation": "Keylong is the district headquarters of Lahaul & Spiti."
+        },
+        {
+          "questionEn": "The Rampur town is located on the banks of the river",
+          "questionHi": "रामपुर कस्बा किस नदी के तट पर अवस्थित है ?",
+          "options": [
+            "Satluj",
+            "Bhaba",
+            "Giri",
+            "Parbati"
+          ],
+          "answer": 0,
+          "explanation": "Rampur Bushahr in Shimla district lies along the left bank of the Satluj river."
+        },
+        {
+          "questionEn": "'Rishi Vashisht' temple is located near",
+          "questionHi": "'ऋषि वशिष्ट' का मंदिर निम्न के समीप अवस्थित है",
+          "options": [
+            "Bhunter",
+            "Manali",
+            "Bharmaur",
+            "Rohru"
+          ],
+          "answer": 1,
+          "explanation": "Vashisht village, famous for Rishi Vashisht temple and hot water springs, lies just outside Manali."
+        },
+        {
+          "questionEn": "Famous Nahar Singh temple is situated at",
+          "questionHi": "प्रसिद्ध नाहर सिंह का मंदिर स्थित है",
+          "options": [
+            "Mandi",
+            "Kullu",
+            "Rampur",
+            "Bilaspur"
+          ],
+          "answer": 3,
+          "explanation": "The historic Baba Nahar Singh temple is located in Bilaspur, Himachal Pradesh."
+        },
+        {
+          "questionEn": "Which of the following is not a man made lake ?",
+          "questionHi": "निम्नलिखित में से कौन सी मानव निर्मित झील नहीं है ?",
+          "options": [
+            "Govindsagar",
+            "Bhrigu",
+            "Pandoh",
+            "Ranjeet Singh Sagar"
+          ],
+          "answer": 1,
+          "explanation": "Bhrigu Lake (near Manali, Kullu) is a natural glacial lake; Gobindsagar, Pandoh, and Ranjit Sagar are man-made reservoirs."
+        }
+      ]
+    },
+    {
+      "name": "GENERAL SCIENCE & GENERAL KNOWLEDGE (Q126–155)",
+      "questions": [
+        {
+          "questionEn": "The deficiency of Vitamin A causes",
+          "questionHi": "विटामिन 'A' की अल्पता से उत्पन्न होता है",
+          "options": [
+            "night-blindness",
+            "hair fall",
+            "dysentery",
+            "scurvy"
+          ],
+          "answer": 0,
+          "explanation": "Vitamin A deficiency causes night-blindness (nyctalopia) and xerophthalmia."
+        },
+        {
+          "questionEn": "Ringworm is a disease caused by the",
+          "questionHi": "दाद की बीमारी उद्भवित होती है",
+          "options": [
+            "bacterial spores in the skin causing hair to fall out.",
+            "arbovirus making the hair fall out of the skin.",
+            "fungus that forms mycelia in the skin.",
+            "hairy bristles of the caterpillar of a moth."
+          ],
+          "answer": 2,
+          "explanation": "Ringworm (tinea) is a fungal skin infection caused by dermatophytes."
+        },
+        {
+          "questionEn": "Jaundice results from the malfunctioning of the",
+          "questionHi": "पीलिया की उत्पत्ति निम्न के दूषित कार्यचलन से होती है",
+          "options": [
+            "Kidney",
+            "Liver",
+            "Lungs",
+            "Stomach"
+          ],
+          "answer": 1,
+          "explanation": "Jaundice occurs when the liver fails to properly process bilirubin, turning skin and eyes yellow."
+        },
+        {
+          "questionEn": "The first surgical transplant of the human heart was performed by",
+          "questionHi": "मानव हृदय का पहला सर्जिकल प्रत्यारोपण किया था",
+          "options": [
+            "William de Vries",
+            "Gerhard Hansen",
+            "Joseph Lister",
+            "Christian Barnard"
+          ],
+          "answer": 3,
+          "explanation": "Dr. Christiaan Barnard performed the world's first human heart transplant in Cape Town in December 1967."
+        },
+        {
+          "questionEn": "Hydraulic brakes in automobiles work on",
+          "questionHi": "ऑटोमोबाइल्स में हाइड्रोलिक ब्रेक कार्य करते हैं",
+          "options": [
+            "Bernoulli's Principle",
+            "Poiseuille's Principle",
+            "Pascal's Principle",
+            "Archimede's Principle"
+          ],
+          "answer": 2,
+          "explanation": "Pascal's Law states that pressure applied to an enclosed fluid is transmitted equally in all directions."
+        },
+        {
+          "questionEn": "A substance that removes dirt and grease from surface is called",
+          "questionHi": "वह पदार्थ जो सतह से गंदगी और ग्रीस को बाहर निकाले, कहलाता है",
+          "options": [
+            "detergent",
+            "lubricant",
+            "bleaching agent",
+            "reducing agent"
+          ],
+          "answer": 0,
+          "explanation": "Detergents contain surfactants that lower surface tension and emulsify dirt and grease."
+        },
+        {
+          "questionEn": "Writs can be issued for the enforcement of Fundamental Rights by the",
+          "questionHi": "मूलभूत अधिकारों को प्रभावशील करने हेतु याचिकाएँ जारी की जा सकती हैं",
+          "options": [
+            "District Courts",
+            "President",
+            "The Supreme Court only",
+            "Both the Supreme Court and High Courts"
+          ],
+          "answer": 3,
+          "explanation": "Under Article 32 (Supreme Court) and Article 226 (High Courts), writs can be issued to enforce Fundamental Rights."
+        },
+        {
+          "questionEn": "To which of the following categories of Rights, does the Right to Property belong ?",
+          "questionHi": "निम्नलिखित किस वर्ग के अधिकारों में सम्पत्ति का अधिकार आता है ?",
+          "options": [
+            "Legal Right",
+            "Fundamental Right",
+            "Human Right",
+            "Natural Right"
+          ],
+          "answer": 0,
+          "explanation": "The 44th Constitutional Amendment Act (1978) removed Right to Property from Fundamental Rights and made it a legal/constitutional right under Article 300A."
+        },
+        {
+          "questionEn": "____ was described by Dr. Ambedkar as the \"Heart and Soul\" of the Constitution.",
+          "questionHi": "डॉ. अम्बेडकर ने ____ को संविधान का 'हृदय और आत्मा' व्याख्यायित किया था ।",
+          "options": [
+            "Right to Equality",
+            "Right against Exploitation",
+            "Right to Constitutional Remedies",
+            "Right to Freedom of Religion"
+          ],
+          "answer": 2,
+          "explanation": "Dr. B.R. Ambedkar called Article 32 (Right to Constitutional Remedies) the 'heart and soul' of the Indian Constitution."
+        },
+        {
+          "questionEn": "The minimum age prescribed for election as a member of Panchayat is",
+          "questionHi": "पंचायत के सदस्य के चुनाव के लिए निर्धारित न्यूनतम आयु है :",
+          "options": [
+            "25 years",
+            "18 years",
+            "21 years",
+            "30 years"
+          ],
+          "answer": 2,
+          "explanation": "Under Article 243F, the minimum age to contest Panchayat elections in India is 21 years."
+        },
+        {
+          "questionEn": "____ is known as the \"Coffee Bowl of the World\".",
+          "questionHi": "____ 'विश्व का कॉफी का कटोरा' से जाना जाता है ।",
+          "options": [
+            "Chile",
+            "Sri Lanka",
+            "Brazil",
+            "South Africa"
+          ],
+          "answer": 2,
+          "explanation": "Brazil is the world's largest coffee producer and is known as the 'Coffee Bowl of the World'."
+        },
+        {
+          "questionEn": "The Mars (planet) is also known as",
+          "questionHi": "मंगल ग्रह को निम्न से भी जाना जाता है :",
+          "options": [
+            "Evening Star",
+            "Morning Star",
+            "Blue Planet",
+            "Red Planet"
+          ],
+          "answer": 3,
+          "explanation": "Mars is called the Red Planet due to iron oxide (rust) on its surface."
+        },
+        {
+          "questionEn": "Palk strait separates",
+          "questionHi": "पाल्क जलडमरूमध्य पृथक करता है",
+          "options": [
+            "India and Sri Lanka",
+            "India and Pakistan",
+            "Pakistan and Iran",
+            "India and Malaysia"
+          ],
+          "answer": 0,
+          "explanation": "The Palk Strait separates Tamil Nadu (India) from Sri Lanka."
+        },
+        {
+          "questionEn": "Rabi crops are sown from",
+          "questionHi": "रबी की फसलें बोई जाती हैं",
+          "options": [
+            "January to March",
+            "June to July",
+            "March to May",
+            "October to November"
+          ],
+          "answer": 3,
+          "explanation": "Rabi crops (e.g., wheat, barley, mustard) are winter crops sown in October–November and harvested in March–April."
+        },
+        {
+          "questionEn": "____ is known as the city of lakes.",
+          "questionHi": "____ को झीलों का शहर कहा जाता है ।",
+          "options": [
+            "Kolkata",
+            "Hyderabad",
+            "Jaipur",
+            "Udaipur"
+          ],
+          "answer": 3,
+          "explanation": "Udaipur (Rajasthan) is famously known as the 'City of Lakes'."
+        },
+        {
+          "questionEn": "'Santosh Trophy' is associated with",
+          "questionHi": "'संतोष ट्रॉफी' का संबंध है",
+          "options": [
+            "Lawn Tennis",
+            "Cricket",
+            "Badminton",
+            "Football"
+          ],
+          "answer": 3,
+          "explanation": "The Santosh Trophy is India's premier inter-state national football championship."
+        },
+        {
+          "questionEn": "The name 'Baron Pierre de Coubertin' is associated with",
+          "questionHi": "'बेरोन पियरे डी कोबरतिन' का नाम जुड़ा है",
+          "options": [
+            "Music",
+            "Olympics",
+            "Literature",
+            "Architecture"
+          ],
+          "answer": 1,
+          "explanation": "Pierre de Coubertin founded the International Olympic Committee and revived the modern Olympic Games in 1896."
+        },
+        {
+          "questionEn": "'Yellow Revolution' is associated with",
+          "questionHi": "'पीली क्रांति' का संबंध है",
+          "options": [
+            "Mango Production",
+            "Potato Production",
+            "Banana Production",
+            "Oil-seeds production"
+          ],
+          "answer": 3,
+          "explanation": "The Yellow Revolution in India focused on increasing oilseed production (e.g., mustard, sunflower)."
+        },
+        {
+          "questionEn": "As per Census-2011, ____ has the lowest literacy rate in India.",
+          "questionHi": "2011- जनगणना के अनुसार भारत में ____ की साक्षरता दर सबसे कम है ।",
+          "options": [
+            "Madhya Pradesh",
+            "Chhattisgarh",
+            "Jharkhand",
+            "Bihar"
+          ],
+          "answer": 3,
+          "explanation": "According to Census 2011, Bihar had the lowest literacy rate in India (61.8%)."
+        },
+        {
+          "questionEn": "____ is not a Direct Tax.",
+          "questionHi": "____ एक प्रत्यक्ष कर नहीं है ।",
+          "options": [
+            "Income tax",
+            "Corporation tax",
+            "VAT",
+            "Stamp Duty"
+          ],
+          "answer": 2,
+          "explanation": "Value Added Tax (VAT) is an indirect tax levied on goods and services."
+        },
+        {
+          "questionEn": "The famous Indus Valley Civilization site 'Lothal' is located in",
+          "questionHi": "प्रसिद्ध सिंधु घाटी सभ्यता स्थल 'लोथल' अवस्थित है",
+          "options": [
+            "Pakistan",
+            "Gujarat",
+            "Rajasthan",
+            "Punjab State of India"
+          ],
+          "answer": 1,
+          "explanation": "Lothal, known for its ancient dockyard, is situated in Gujarat."
+        },
+        {
+          "questionEn": "____ is also known as 'Jaya Samhita'.",
+          "questionHi": "____ को 'जया संहिता' से भी जाना जाता है ।",
+          "options": [
+            "Ramayana",
+            "Mahabharata",
+            "Bhagvadgita",
+            "Rigveda"
+          ],
+          "answer": 1,
+          "explanation": "The earliest version of the Mahabharata was originally known as 'Jaya Samhita'."
+        },
+        {
+          "questionEn": "'Indica' is a famous book written by",
+          "questionHi": "'इंडिका' एक प्रसिद्ध पुस्तक है, जिसे लिखा है",
+          "options": [
+            "Chanakya",
+            "Herodotus",
+            "Megasthenese",
+            "Alexander, the great"
+          ],
+          "answer": 2,
+          "explanation": "Megasthenes, the Greek ambassador to Chandragupta Maurya's court, wrote 'Indica'."
+        },
+        {
+          "questionEn": "Who among the following rulers did not belong to Slave Dynasty ?",
+          "questionHi": "निम्न में से कौन सा शासक गुलाम वंश से नहीं था ?",
+          "options": [
+            "Qutubuddin Aibak",
+            "Mahmud Ghajnabi",
+            "Muhammad bin Tughlaq",
+            "Alauddin Khilji"
+          ],
+          "answer": 1,
+          "explanation": "Among these, only Qutubuddin Aibak belonged to the Slave Dynasty. (Official key in 2015 booklet: (B) Mahmud Ghajnabi, who was a Ghaznavid invader prior to the Delhi Sultanate.)"
+        },
+        {
+          "questionEn": "The reign of which Mughal Ruler is known as \"the Golden Age of the Mughal Empire\" ?",
+          "questionHi": "किस मुगल शासक के शासनकाल को \"मुगल साम्राज्य का स्वर्णयुग\" कहा जाता है ?",
+          "options": [
+            "Babur",
+            "Akbar",
+            "Shahjahan",
+            "Aurangzeb"
+          ],
+          "answer": 2,
+          "explanation": "Shah Jahan's reign is renowned as the Golden Age of Mughal architecture and empire."
+        },
+        {
+          "questionEn": "Which of the following movements of Mahatma Gandhi was associated with 'Salt Satyagraha' ?",
+          "questionHi": "महात्मा गांधी का निम्नलिखित में कौन सा आंदोलन 'नमक सत्याग्रह' से संबंधित था ?",
+          "options": [
+            "Non-Cooperation Movement",
+            "Dandi March",
+            "Champaran Satyagraha",
+            "Quit India Movement"
+          ],
+          "answer": 1,
+          "explanation": "The Dandi March (1930) launched the Salt Satyagraha and Civil Disobedience Movement."
+        },
+        {
+          "questionEn": "'World AIDS Day' is observed on ____ every year.",
+          "questionHi": "'विश्व एड्स दिवस' प्रति वर्ष ____ को मनाया जाता है ।",
+          "options": [
+            "8th March",
+            "11th July",
+            "1st December",
+            "5th September"
+          ],
+          "answer": 2,
+          "explanation": "World AIDS Day is observed globally on 1st December every year."
+        },
+        {
+          "questionEn": "Whose name is associated with famous book 'Gulliver's Travels' ?",
+          "questionHi": "प्रसिद्ध पुस्तक 'गुलिवर्स ट्रेवल्स' से किसका नाम संबद्ध है ?",
+          "options": [
+            "William Shakespeare",
+            "Jonathan Swift",
+            "Leo Tolstoy",
+            "Alexander Dumas"
+          ],
+          "answer": 1,
+          "explanation": "Jonathan Swift wrote the satirical novel 'Gulliver's Travels' (1726)."
+        },
+        {
+          "questionEn": "Headquarters of SAARC are located at",
+          "questionHi": "सार्क (SAARC) का मुख्यालय स्थित है",
+          "options": [
+            "Thimpu",
+            "Jakarta",
+            "Islamabad",
+            "Kathmandu"
+          ],
+          "answer": 3,
+          "explanation": "The SAARC Secretariat is headquartered in Kathmandu, Nepal."
+        },
+        {
+          "questionEn": "Who among the following has not played any role in the Hindi film 'PIKU' ?",
+          "questionHi": "निम्नलिखित में से किसने हिंदी फिल्म 'पीकू' में कोई भूमिका अदा नहीं की है ?",
+          "options": [
+            "Amitabh Bachchan",
+            "Irfan Khan",
+            "Deepika Padukone",
+            "R. Madhavan"
+          ],
+          "answer": 3,
+          "explanation": "Piku (2015) starred Amitabh Bachchan, Deepika Padukone, and Irrfan Khan; R. Madhavan was not in the film."
+        }
+      ]
+    },
+    {
+      "name": "GENERAL ENGLISH & HINDI (Q156–163)",
+      "questions": [
+        {
+          "questionEn": "A keeper of a museum or other collections",
+          "questionHi": "एक संग्रहालय या अन्य संग्रहों का रखवाला (One word substitution)",
+          "options": [
+            "Curater",
+            "Archaeologist",
+            "Steward",
+            "Historian"
+          ],
+          "answer": 0,
+          "explanation": "A Curator (printed as 'Curater' in booklet) is the keeper/custodian of a museum or art collection."
+        },
+        {
+          "questionEn": "Choose the correctly spelt word.",
+          "questionHi": "सही वर्तनी वाला शब्द चुनें।",
+          "options": [
+            "Sergeon",
+            "Sargaon",
+            "Surgen",
+            "Surgeon"
+          ],
+          "answer": 3,
+          "explanation": "The correct spelling is 'Surgeon'."
+        },
+        {
+          "questionEn": "The Government set ____ an inquiry.",
+          "questionHi": "उपयुक्त Preposition चुनें: The Government set ____ an inquiry.",
+          "options": [
+            "on",
+            "out",
+            "up",
+            "None of these"
+          ],
+          "answer": 2,
+          "explanation": "'Set up' is the correct phrasal verb meaning to establish or initiate an inquiry."
+        },
+        {
+          "questionEn": "The city was deprived ____ its water supply.",
+          "questionHi": "उपयुक्त Preposition चुनें: The city was deprived ____ its water supply.",
+          "options": [
+            "by",
+            "from",
+            "for",
+            "of"
+          ],
+          "answer": 3,
+          "explanation": "The verb 'deprived' is always followed by the preposition 'of'."
+        },
+        {
+          "questionEn": "'कपोत' का पर्यायवाची है",
+          "questionHi": "'कपोत' का पर्यायवाची शब्द चुनें।",
+          "options": [
+            "कपूत",
+            "खोपड़ी",
+            "बंदूक",
+            "कबूतर"
+          ],
+          "answer": 3,
+          "explanation": "'कपोत' का पर्यायवाची शब्द 'कबूतर' (पारावत) होता है।"
+        },
+        {
+          "questionEn": "शुद्ध शब्द है",
+          "questionHi": "निम्नलिखित में से शुद्ध वर्तनी वाला शब्द चुनें।",
+          "options": [
+            "जीतेंन्द्रिय",
+            "जितेन्द्रीय",
+            "जितोर्न्द्रिय",
+            "जितेन्द्रिय"
+          ],
+          "answer": 3,
+          "explanation": "सही वर्तनी 'जितेन्द्रिय' (जिसने इंद्रियों को जीत लिया हो) है।"
+        },
+        {
+          "questionEn": "'हितोपदेश' का सही संधि-विच्छेद है",
+          "questionHi": "'हितोपदेश' का सही संधि-विच्छेद चुनें।",
+          "options": [
+            "हित + ओपदेश",
+            "हित + ओपदेस",
+            "हितो + उपदेश",
+            "हित + उपदेश"
+          ],
+          "answer": 3,
+          "explanation": "'हित + उपदेश' में गुण स्वर संधि (अ + उ = ओ) से 'हितोपदेश' बनता है।"
+        },
+        {
+          "questionEn": "'उत्कर्ष' का विलोम है",
+          "questionHi": "'उत्कर्ष' का विलोम शब्द चुनें।",
+          "options": [
+            "गमन",
+            "अनाकर्ष",
+            "अपकर्ष",
+            "कर्कश"
+          ],
+          "answer": 2,
+          "explanation": "'उत्कर्ष' (उन्नति) का विलोम 'अपकर्ष' (पतन) होता है।"
+        }
+      ]
+    },
+    {
+      "name": "COMPUTER & IT — PART III (Q164–200)",
+      "questions": [
+        {
+          "questionEn": "UPS always at battery mode may be due to",
+          "questionHi": "UPS हमेशा बैटरी प्रणाली का होता है । इसका कारण है",
+          "options": [
+            "Power cord loose",
+            "Overload",
+            "Battery failure",
+            "Battery not fully charged"
+          ],
+          "answer": 0,
+          "explanation": "If the AC power cord is loose or unplugged, the UPS detects no mains power and continuously operates on battery mode."
+        },
+        {
+          "questionEn": "Which of the following mode can be used to define and use constant or set initial values of variables ?",
+          "questionHi": "निम्नलिखित में से कौन सी प्रणाली का उपयोग स्थिरांक को परिभाषित करने तथा प्रयोग करने या परिवर्त्यों के आरंभिक मानों को निश्चित करने के लिए किया जा सकता है ?",
+          "options": [
+            "Direct addressing",
+            "Immediate addressing",
+            "Relative addressing",
+            "Register addressing"
+          ],
+          "answer": 1,
+          "explanation": "In immediate addressing mode, the operand/constant value is embedded directly within the instruction itself."
+        },
+        {
+          "questionEn": "Which command customize the DOS system prompt as found convenient to the user ?",
+          "questionHi": "कौन सा कमांड डोस (DOS) प्रणाली प्रोम्प्ट को अभ्यस्त करता है कि वह उपयोगकर्ता के लिए सुविधाजनक लगे ?",
+          "options": [
+            "Date",
+            "CLS",
+            "Prompt",
+            "Time"
+          ],
+          "answer": 2,
+          "explanation": "The `PROMPT` command customizes the appearance of the DOS command prompt."
+        },
+        {
+          "questionEn": "In DOS, FIND command is used to search a",
+          "questionHi": "डोस (DOS) में FIND कमांड का प्रयोग सर्च करने में होता है",
+          "options": [
+            "Directory",
+            "File in a directory",
+            "Subdirectory",
+            "Text string in a file"
+          ],
+          "answer": 3,
+          "explanation": "The `FIND` command searches for a specific text string inside one or more files."
+        },
+        {
+          "questionEn": "In the following which define the pop-up menu ?",
+          "questionHi": "निम्नलिखित में से क्या पोप-अप मेनू को परिभाषित करता है ?",
+          "options": [
+            "Context-sensitive",
+            "Control-sensitive",
+            "Content-sensitive",
+            "Command-sensitive"
+          ],
+          "answer": 0,
+          "explanation": "A pop-up (right-click) menu is context-sensitive — its options change depending on what item is clicked."
+        },
+        {
+          "questionEn": "What is format specifier for printing unsigned long integer values ?",
+          "questionHi": "बिन-चिह्नित लम्बे पूर्णांक मानों को प्रिंट करने के लिए फोर्मेट स्पेसीफायर क्या है ?",
+          "options": [
+            "%Lf",
+            "%lu",
+            "%ld",
+            "%lf"
+          ],
+          "answer": 1,
+          "explanation": "In C, `%lu` is the format specifier for an `unsigned long int`."
+        },
+        {
+          "questionEn": "Which of the following is called compile time operator in 'C' language ?",
+          "questionHi": "'C' लेंग्वेज में निम्न में से क्या कम्पाइल टाइम ऑपरेटर कहलाता है ?",
+          "options": [
+            "Comma operator",
+            "Pointer operator",
+            "Member selection operator",
+            "Size of operator"
+          ],
+          "answer": 3,
+          "explanation": "The `sizeof` operator is evaluated at compile time (except for C99 variable-length arrays)."
+        },
+        {
+          "questionEn": "Which key combination is used for \"Soft Return\" command in MS Word ?",
+          "questionHi": "MS वर्ड में \"सोफ्ट रिटर्न\" कमांड के लिए कौन सा की संयोजन प्रयोग किया जाता है ?",
+          "options": [
+            "Ctrl+Enter",
+            "Shift+Enter",
+            "Alt+Enter",
+            "None of these"
+          ],
+          "answer": 1,
+          "explanation": "`Shift+Enter` inserts a soft return (line break within the same paragraph); `Ctrl+Enter` inserts a page break."
+        },
+        {
+          "questionEn": "Microsoft Office is a/an",
+          "questionHi": "माइक्रोसॉफ्ट ऑफिस है एक",
+          "options": [
+            "Custom Software",
+            "System Software",
+            "Application Software",
+            "Operating System"
+          ],
+          "answer": 2,
+          "explanation": "Microsoft Office is a suite of productivity application software."
+        },
+        {
+          "questionEn": "In MS Word tables, which key combination is used to insert a tab within a table cell ?",
+          "questionHi": "MS वर्ड सारणी में एक सारणी सेल के अन्तर्गत किसी टैब को सन्निविष्ट करने में कौन सा की संयोजन प्रयुक्त होता है ?",
+          "options": [
+            "Shift+Tab",
+            "Ctrl+Tab",
+            "Alt+Tab",
+            "Tab"
+          ],
+          "answer": 1,
+          "explanation": "Inside a Word table cell, `Tab` moves to the next cell, whereas `Ctrl+Tab` inserts an actual tab character."
+        },
+        {
+          "questionEn": "Which of the following is NOT a valid field switch in MS Word ?",
+          "questionHi": "MS वर्ड में निम्नलिखित में से क्या एक वैध क्षेत्र-स्विच नहीं है ?",
+          "options": [
+            "\\*",
+            "\\?",
+            "\\#",
+            "\\@"
+          ],
+          "answer": 1,
+          "explanation": "`\\*` (formatting), `\\#` (numeric picture), and `\\@` (date-time picture) are valid field switches; `\\?` is not."
+        },
+        {
+          "questionEn": "In MS Word, the key F12 opens a",
+          "questionHi": "MS वर्ड में की F12 खोलती है एक",
+          "options": [
+            "Save As dialog box",
+            "Open dialog box",
+            "Save dialog box",
+            "Close dialog box"
+          ],
+          "answer": 0,
+          "explanation": "Pressing `F12` in MS Word directly opens the 'Save As' dialog box."
+        },
+        {
+          "questionEn": "What is the short cut key to open the Open dialog box ?",
+          "questionHi": "ओपन डायलॉग बॉक्स को ओपन करने की शोर्ट-कट की क्या है ?",
+          "options": [
+            "F12",
+            "Shift+F12",
+            "Alt+F12",
+            "Ctrl+F12"
+          ],
+          "answer": 3,
+          "explanation": "`Ctrl+F12` (like `Ctrl+O`) opens the Open dialog box in MS Word."
+        },
+        {
+          "questionEn": "Which file starts MS Word ?",
+          "questionHi": "कौन सी फाइल MS वर्ड आरम्भ करती है ?",
+          "options": [
+            "Winword.exe",
+            "Word.exe",
+            "Msword.exe",
+            "Word2003.exe"
+          ],
+          "answer": 0,
+          "explanation": "`WINWORD.EXE` is the executable file that launches Microsoft Word."
+        },
+        {
+          "questionEn": "The protocol used to transfer files from one machine to another is called",
+          "questionHi": "एक मशीन से दूसरे में फाइलों को स्थानांतरित करने में कौन सा प्रोटोकॉल प्रयुक्त किया जाता है ?",
+          "options": [
+            "HTTP",
+            "TCP/IP",
+            "UDP",
+            "FTP"
+          ],
+          "answer": 3,
+          "explanation": "FTP (File Transfer Protocol) is used specifically to transfer files across a network."
+        },
+        {
+          "questionEn": "Literal means",
+          "questionHi": "लिटरल से आशय है",
+          "options": [
+            "a string",
+            "a string constant",
+            "a character",
+            "an alphabet"
+          ],
+          "answer": 1,
+          "explanation": "A literal represents a fixed constant value written directly in source code (e.g., string constant)."
+        },
+        {
+          "questionEn": "main() { int x; x = 3 * 4 % 5; printf(\"x=%d\", x); } — The output is",
+          "questionHi": "उपरोक्त C प्रोग्राम का आउटपुट (निर्गत) है",
+          "options": [
+            "x=2",
+            "x=2.3",
+            "x=5",
+            "x=1.9"
+          ],
+          "answer": 0,
+          "explanation": "`*` and `%` have equal precedence and evaluate left to right: `3 * 4 = 12`, then `12 % 5 = 2` → `x=2`."
+        },
+        {
+          "questionEn": "In C++ the address of a variable temp of type float is",
+          "questionHi": "C++ में किसी टाइप फ्लोट के परिवर्त्य टेम्प (temp) का एड्रेस है",
+          "options": [
+            "*temp",
+            "&temp",
+            "Float & temp",
+            "Float temp&"
+          ],
+          "answer": 1,
+          "explanation": "The address-of operator `&` returns the memory address of a variable (`&temp`)."
+        },
+        {
+          "questionEn": "In 'C++' Destructor can contain",
+          "questionHi": "'C++' में विनाशक में निहित होता है",
+          "options": [
+            "Zero argument",
+            "One argument",
+            "Two arguments",
+            "None of these"
+          ],
+          "answer": 0,
+          "explanation": "A destructor in C++ cannot take any parameters and cannot be overloaded."
+        },
+        {
+          "questionEn": "In the relational modes, cardinality is termed as",
+          "questionHi": "संबंधपरक प्रणालियों में प्रमुखता को कहा जाता है",
+          "options": [
+            "Number of tuples",
+            "Number of attributes",
+            "Number of tables",
+            "Number of constraints"
+          ],
+          "answer": 0,
+          "explanation": "In a relational table, cardinality is the number of rows (tuples), while degree is the number of columns (attributes)."
+        },
+        {
+          "questionEn": "Which data management language component enabled the DBA to define the scheme component ?",
+          "questionHi": "कौन सा डेटा मैनेजमेंट लेंग्वेज कम्पोनेंट DBA को स्कीम कम्पोनेंट परिभाषित करने में सक्षम बनाता है ?",
+          "options": [
+            "DML",
+            "Subschema DDL",
+            "Schema DLL",
+            "All of these"
+          ],
+          "answer": 2,
+          "explanation": "Schema DDL (printed as 'Schema DLL' in booklet) defines the overall logical schema of a database."
+        },
+        {
+          "questionEn": "Which layer is responsible for data translating ?",
+          "questionHi": "डेटा अनुवाद के लिए कौन सी लेयर जिम्मेदार है ?",
+          "options": [
+            "Application",
+            "Network",
+            "Presentation",
+            "Data link"
+          ],
+          "answer": 2,
+          "explanation": "The Presentation Layer (Layer 6 of the OSI model) handles data translation, encryption, and compression."
+        },
+        {
+          "questionEn": "Which topology feature is a point to point line configuration ?",
+          "questionHi": "कौन सी टोपालाजी विशेषता एक बिन्दु से बिन्दु रेखा विन्यास है ?",
+          "options": [
+            "Mesh",
+            "Ring",
+            "Star",
+            "All of these"
+          ],
+          "answer": 3,
+          "explanation": "Mesh, Ring, and Star topologies all use dedicated point-to-point links (unlike Bus, which is multipoint)."
+        },
+        {
+          "questionEn": "Modulation is the process of",
+          "questionHi": "माडुलन निम्न की प्रक्रिया है",
+          "options": [
+            "Sending a file from one computer to another computer",
+            "Converting digital signal to analog signal",
+            "Converting analog signal to digital signals",
+            "Echoing every character that is received"
+          ],
+          "answer": 1,
+          "explanation": "Modulation converts digital signals into analog carrier signals for transmission; demodulation does the reverse."
+        },
+        {
+          "questionEn": "For pure ALOHA, the maximum channel utilization is",
+          "questionHi": "शुद्ध ALOHA के लिए अधिकतम चैनल उपयोगिता है",
+          "options": [
+            "100%",
+            "50%",
+            "36%",
+            "18%"
+          ],
+          "answer": 3,
+          "explanation": "Maximum throughput/utilization of Pure ALOHA is `1/(2e) ≈ 18.4%` (Slotted ALOHA is `1/e ≈ 36.8%`)."
+        },
+        {
+          "questionEn": "In a broad sense, a railway track is an example of",
+          "questionHi": "व्यापक अर्थ में रेलवे लाइन एक उदाहरण है",
+          "options": [
+            "Simplex",
+            "Half-duplex",
+            "Full-duplex",
+            "All of these"
+          ],
+          "answer": 1,
+          "explanation": "A single railway track allows trains in both directions, but only one direction at a time — analogous to Half-duplex."
+        },
+        {
+          "questionEn": "The private key in public key encryption is used for",
+          "questionHi": "'पब्लिक की' कोडीकरण में 'प्राइवेट की' का प्रयोग किया जाता है",
+          "options": [
+            "Encryption",
+            "Hashing",
+            "Decryption",
+            "Both (A) and (B)"
+          ],
+          "answer": 2,
+          "explanation": "In asymmetric (public-key) encryption for confidentiality, data is encrypted with the recipient's public key and decrypted with their private key."
+        },
+        {
+          "questionEn": "Which area in an Excel window allows entering values and formulas ?",
+          "questionHi": "Excel विन्डो में कौन सा क्षेत्र मानों तथा सूत्रों को प्रविष्ट करना अनुमत करता है ?",
+          "options": [
+            "Title Bar",
+            "Menu Bar",
+            "Formula Bar",
+            "Standard Tool Bar"
+          ],
+          "answer": 2,
+          "explanation": "The Formula Bar displays and allows editing of cell values and formulas."
+        },
+        {
+          "questionEn": "Multiple calculations can be made in a single formula using",
+          "questionHi": "निम्न का उपयोग करके एकल सूत्र से अनेक गणनाएँ की जा सकती हैं :",
+          "options": [
+            "Standard Formulas",
+            "Array Formula",
+            "Complex Formulas",
+            "Smart Formula"
+          ],
+          "answer": 1,
+          "explanation": "An Array Formula performs multiple calculations across a range of values in a single formula (`Ctrl+Shift+Enter` in legacy Excel)."
+        },
+        {
+          "questionEn": "What do you mean by a Workspace ?",
+          "questionHi": "कार्यस्थान (वर्कस्पेस) से आप क्या समझते हैं ?",
+          "options": [
+            "Group of Columns",
+            "Group of Worksheets",
+            "Group of Rows",
+            "Group of Workbooks"
+          ],
+          "answer": 3,
+          "explanation": "In MS Excel, a Workspace file (`.xlw`) saves layout information for a group of open workbooks."
+        },
+        {
+          "questionEn": "MS-Excel is based on ____.",
+          "questionHi": "MS-Excel आधारित है ____ ।",
+          "options": [
+            "WINDOWS",
+            "DOS",
+            "UNIX",
+            "OS/2"
+          ],
+          "answer": 0,
+          "explanation": "Microsoft Excel is a GUI spreadsheet application primarily designed for Windows (and macOS)."
+        },
+        {
+          "questionEn": "In Excel, you can sum a large range of data by simply selecting a tool button called ____.",
+          "questionHi": "Excel में आप डेटा के एक बड़े परास का योग एक टूल बटन के चयन से कर सकते हैं, वह कहलाता है ____ ।",
+          "options": [
+            "Auto-fill",
+            "Auto-correct",
+            "Auto-sum",
+            "Auto-format"
+          ],
+          "answer": 2,
+          "explanation": "The AutoSum (`Σ`) button automatically inserts the `SUM()` formula for a contiguous range."
+        },
+        {
+          "questionEn": "To return the remainder after a number is divided by a divisor in Excel we use the function",
+          "questionHi": "Excel में किसी संख्या को किसी भाजक से भाग देने के पश्चात शेष को वापस ले जाने के लिए हम जिस फलन (फंक्शन) का उपयोग करते हैं, वह है",
+          "options": [
+            "ROUND()",
+            "FACT()",
+            "MOD()",
+            "DIV()"
+          ],
+          "answer": 2,
+          "explanation": "`MOD(number, divisor)` returns the remainder after division in Excel."
+        },
+        {
+          "questionEn": "Which function is not available in the Consolidate dialog box ?",
+          "questionHi": "किसी समेकित डायलॉग बॉक्स में कौन सा फलन (फंक्शन) उपलब्ध नहीं होता है ?",
+          "options": [
+            "Pmt",
+            "Average",
+            "Max",
+            "Sum"
+          ],
+          "answer": 0,
+          "explanation": "`Pmt` is a financial loan-payment function and is not included in the Data Consolidate dialog box."
+        },
+        {
+          "questionEn": "How do you rearrange the data in ascending or descending order ?",
+          "questionHi": "आप डेटा को आरोही क्रम में या अवरोही क्रम में किस तरह पुनर्व्यवस्थित करेंगे ?",
+          "options": [
+            "Data, Sort",
+            "Data, Form",
+            "Data, Table",
+            "Data Subtotals"
+          ],
+          "answer": 0,
+          "explanation": "`Data → Sort` arranges spreadsheet rows in ascending or descending order."
+        },
+        {
+          "questionEn": "What do you call the tiny pictures GUIs use to represent programs and data structures ?",
+          "questionHi": "प्रोग्राम और डेटा स्ट्रक्चर को प्रदर्शित करने में प्रयुक्त अति छोटे पिक्चर्स GUI को आप क्या कहेंगे ?",
+          "options": [
+            "CLIs",
+            "Icons",
+            "Buttons",
+            "Sprites"
+          ],
+          "answer": 1,
+          "explanation": "Icons are small graphical symbols representing programs, files, folders, or commands in a GUI."
+        },
+        {
+          "questionEn": "Constructors are used to",
+          "questionHi": "कन्स्ट्रक्टरों का उपयोग किया जाता है",
+          "options": [
+            "initialize the objects",
+            "construct the data members",
+            "both (A) & (B)",
+            "None of these"
+          ],
+          "answer": 0,
+          "explanation": "A constructor is automatically invoked when an object is created to initialize its data members/state."
+        }
+      ]
+    }
+  ]
+}

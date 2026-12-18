@@ -1,0 +1,1237 @@
+{
+  "title": "HPSSSB JOA IT Official Paper 2017 (Series-A)",
+  "exam": "HP JOA IT",
+  "slug": "hp-joa-it-mock",
+  "date": "2017-01-01",
+  "shift": "Official PYP 2017 (Series-A)",
+  "totalQuestions": 100,
+  "durationMinutes": 120,
+  "negativeMarking": 0,
+  "sections": [
+    {
+      "name": "Computer & IT (Q1–50)",
+      "questions": [
+        {
+          "questionEn": "What is the full form of 'http'?",
+          "questionHi": "",
+          "options": [
+            "Hyper Text Transmission Protocol",
+            "Hidden Text Transfer Protocol",
+            "Hyper Text Transfer Protocol",
+            "Hidden Text Transmission Protocol"
+          ],
+          "answer": 2,
+          "explanation": "HTTP stands for HyperText Transfer Protocol, the foundation of data communication on the World Wide Web."
+        },
+        {
+          "questionEn": "'.NET' is a ............ technology.",
+          "questionHi": "",
+          "options": [
+            "'php'",
+            "Open source",
+            "Intel",
+            "Microsoft"
+          ],
+          "answer": 3,
+          "explanation": "The .NET framework/platform is a software development technology created by Microsoft."
+        },
+        {
+          "questionEn": "How many numbers of home pages a web site can contain?",
+          "questionHi": "",
+          "options": [
+            "1",
+            "As many as one would like to have",
+            "Depends upon the size of the content on the web site",
+            "None of the above"
+          ],
+          "answer": 0,
+          "explanation": "A standard website has one main home page (typically index.html), which serves as the primary entry point."
+        },
+        {
+          "questionEn": "Which of the following is not the function of an OS?",
+          "questionHi": "",
+          "options": [
+            "Memory Management",
+            "Input/Output Management",
+            "Job Scheduling",
+            "Database Management"
+          ],
+          "answer": 3,
+          "explanation": "Database management is performed by a DBMS, not by the Operating System itself."
+        },
+        {
+          "questionEn": "Which of the following is not an OS?",
+          "questionHi": "",
+          "options": [
+            "Microsoft Windows",
+            "Unix/Linux",
+            "Android",
+            "Oracle"
+          ],
+          "answer": 3,
+          "explanation": "Oracle is primarily a relational database management system (RDBMS), whereas Windows, Unix/Linux, and Android are operating systems."
+        },
+        {
+          "questionEn": "Which of the following is a web browser?",
+          "questionHi": "",
+          "options": [
+            "Google",
+            "Internet Explorer",
+            "Microsoft Excel",
+            "HP"
+          ],
+          "answer": 1,
+          "explanation": "Internet Explorer is a web browser developed by Microsoft; Google is a search engine/company, Excel is a spreadsheet, and HP is a hardware maker."
+        },
+        {
+          "questionEn": "System software is an interface between ............",
+          "questionHi": "",
+          "options": [
+            "Hardware and Application Software",
+            "Application software and User",
+            "ROM and RAM",
+            "CPU and UPS"
+          ],
+          "answer": 0,
+          "explanation": "System software (such as an OS) acts as an interface between computer hardware and application software."
+        },
+        {
+          "questionEn": "Which of the following is not a Microsoft Windows version?",
+          "questionHi": "",
+          "options": [
+            "Microsoft Windows 6",
+            "Microsoft Windows 7",
+            "Microsoft Windows XP",
+            "Microsoft Windows 8"
+          ],
+          "answer": 0,
+          "explanation": "There is no commercial release called 'Microsoft Windows 6' (Windows Vista used internal kernel NT 6.0)."
+        },
+        {
+          "questionEn": "Which of the following is the keyboard shortcut for 'undo' the last operation performed in Microsoft Office?",
+          "questionHi": "",
+          "options": [
+            "Ctrl + s",
+            "Ctrl + x",
+            "Ctrl + z",
+            "Ctrl + a"
+          ],
+          "answer": 2,
+          "explanation": "Ctrl + Z undoes the last action (Ctrl+S = Save, Ctrl+X = Cut, Ctrl+A = Select All)."
+        },
+        {
+          "questionEn": "There are ............ reserve words in 'C'.",
+          "questionHi": "",
+          "options": [
+            "32",
+            "24",
+            "36",
+            "64"
+          ],
+          "answer": 0,
+          "explanation": "ANSI C (C89/C90) defines exactly 32 reserved keywords."
+        },
+        {
+          "questionEn": "Which of the following is not an arithmetic operator in 'C'?",
+          "questionHi": "",
+          "options": [
+            "'+'",
+            "'-'",
+            "'%'",
+            "'#'"
+          ],
+          "answer": 3,
+          "explanation": "'#' is the preprocessor directive symbol in C, not an arithmetic operator."
+        },
+        {
+          "questionEn": "Any statement in 'C' language that starts with the character # is called a ............",
+          "questionHi": "",
+          "options": [
+            "Pre-processor statement",
+            "Post-processor statement",
+            "Control statement",
+            "None of these"
+          ],
+          "answer": 0,
+          "explanation": "Lines beginning with '#' (such as #include and #define) are preprocessor directives."
+        },
+        {
+          "questionEn": "The full form of RAM is ............",
+          "questionHi": "",
+          "options": [
+            "Random Application Memory",
+            "Random Access Memory",
+            "Rare Application Memory",
+            "Random Access Management"
+          ],
+          "answer": 1,
+          "explanation": "RAM stands for Random Access Memory — the primary volatile memory of a computer."
+        },
+        {
+          "questionEn": "The speed of operations of cache memory used in computers is slower than that of ............",
+          "questionHi": "",
+          "options": [
+            "RAM",
+            "ROM",
+            "HDD",
+            "Registers in CPU"
+          ],
+          "answer": 3,
+          "explanation": "CPU registers sit directly inside the processor and are faster than cache memory (cache is faster than RAM, ROM, and HDD)."
+        },
+        {
+          "questionEn": "While entering a formula in a cell in MS Excel, the entry must begin with ............ operator.",
+          "questionHi": "",
+          "options": [
+            "(",
+            "%",
+            "#",
+            "="
+          ],
+          "answer": 3,
+          "explanation": "Every formula in Microsoft Excel must begin with an equals sign ('=')."
+        },
+        {
+          "questionEn": "A compiler is ............",
+          "questionHi": "",
+          "options": [
+            "A combination of computer hardware",
+            "A software utility that translates a program written in machine language into high level language",
+            "A software utility that translates a program written in high level language into machine language",
+            "A combination of computer hardware and software"
+          ],
+          "answer": 2,
+          "explanation": "A compiler translates an entire high-level language program into machine-readable object code."
+        },
+        {
+          "questionEn": "A byte consists of ............",
+          "questionHi": "",
+          "options": [
+            "1 bit",
+            "4 bits",
+            "8 bits",
+            "16 bits"
+          ],
+          "answer": 2,
+          "explanation": "1 byte = 8 bits (4 bits = 1 nibble)."
+        },
+        {
+          "questionEn": "The term Giga Byte refers to ............",
+          "questionHi": "",
+          "options": [
+            "1024 bits",
+            "1024 bytes",
+            "1024 kilo bytes",
+            "1024 mega bytes"
+          ],
+          "answer": 3,
+          "explanation": "In binary memory measurement, 1 Gigabyte (GB) = 1024 Megabytes (MB)."
+        },
+        {
+          "questionEn": "The full form of BCD is ............",
+          "questionHi": "",
+          "options": [
+            "Bit Coded Decimal",
+            "Binary Coded Decimal",
+            "Bit Coded Digit",
+            "Binary Coded Digit"
+          ],
+          "answer": 1,
+          "explanation": "BCD stands for Binary Coded Decimal, representing each decimal digit with 4 binary bits."
+        },
+        {
+          "questionEn": "Instructions and memory addresses in the RAM of a computer are stored using ............",
+          "questionHi": "",
+          "options": [
+            "Binary Digits",
+            "Decimal Digits",
+            "Octal Digits",
+            "Parity Bits"
+          ],
+          "answer": 0,
+          "explanation": "All data, instructions, and memory addresses in RAM are stored as binary digits (0s and 1s)."
+        },
+        {
+          "questionEn": "A computer on Internet is uniquely identified by ............",
+          "questionHi": "",
+          "options": [
+            "Memory address",
+            "E-mail address",
+            "IP address",
+            "Virtual address"
+          ],
+          "answer": 2,
+          "explanation": "Every device connected to the Internet is uniquely identified by its IP (Internet Protocol) address."
+        },
+        {
+          "questionEn": "On the Internet, moving from one web site to another is known as ............",
+          "questionHi": "",
+          "options": [
+            "Uploading",
+            "Downloading",
+            "Searching",
+            "Browsing"
+          ],
+          "answer": 3,
+          "explanation": "Navigating between websites on the Internet is called browsing (or surfing)."
+        },
+        {
+          "questionEn": "In Internet terminology, IP means ............",
+          "questionHi": "",
+          "options": [
+            "Internet Profile",
+            "Internet Protocol",
+            "Internet Processor",
+            "Internet Procedure"
+          ],
+          "answer": 1,
+          "explanation": "IP stands for Internet Protocol, responsible for addressing and routing packets."
+        },
+        {
+          "questionEn": "The output printed by a computer through a printer on the paper is called ............",
+          "questionHi": "",
+          "options": [
+            "Virtual copy",
+            "Hard copy",
+            "Soft copy",
+            "None of these"
+          ],
+          "answer": 1,
+          "explanation": "Physical printed output on paper is called a hard copy (screen/digital output is a soft copy)."
+        },
+        {
+          "questionEn": "Arrange in ascending order the units of memory TB, KB, GB, MB :",
+          "questionHi": "",
+          "options": [
+            "MB > GB > TB > KB",
+            "TB > GB > MB > KB",
+            "GB > MB > KB > TB",
+            "TB > MB > GB > KB"
+          ],
+          "answer": 1,
+          "explanation": "The only validly ordered option is (B) TB > GB > MB > KB (note: the official paper printed 'ascending' with '>' symbols instead of descending)."
+        },
+        {
+          "questionEn": "Which of the following are components of Central Processing Unit (CPU)?",
+          "questionHi": "",
+          "options": [
+            "Arithmetic Logic Unit, Mouse and Primary/Main Memory",
+            "Arithmetic Logic Unit, Printer and Primary/Main Memory",
+            "Control Unit, Monitor and Primary/Main Memory",
+            "Arithmetic Logic Unit, Control Unit and Primary/Main Memory"
+          ],
+          "answer": 3,
+          "explanation": "Mouse, printer, and monitor are external peripherals; the core CPU block pairs ALU, Control Unit, and Memory."
+        },
+        {
+          "questionEn": "What is the full form of URL?",
+          "questionHi": "",
+          "options": [
+            "Uniform Registered Link",
+            "Uniform Resource Locator",
+            "Uniform Resource Link",
+            "Unified Resource Link"
+          ],
+          "answer": 1,
+          "explanation": "URL stands for Uniform Resource Locator — the web address of a resource on the Internet."
+        },
+        {
+          "questionEn": "In which of the following, Documents, Movies, Images and Photographs etc. are stored?",
+          "questionHi": "",
+          "options": [
+            "Print Server",
+            "Media Server",
+            "Web Server",
+            "File Server"
+          ],
+          "answer": 3,
+          "explanation": "A File Server stores and shares general files such as documents, movies, images, and photos across a network."
+        },
+        {
+          "questionEn": "What is the full form of GUI in reference to computers?",
+          "questionHi": "",
+          "options": [
+            "Graphical Unified Interface",
+            "Graphical User Interface",
+            "Graphical User Instrument",
+            "Graphical Unified Instrument"
+          ],
+          "answer": 1,
+          "explanation": "GUI stands for Graphical User Interface, enabling interaction through icons, windows, and menus."
+        },
+        {
+          "questionEn": "Which are the operations that are performed on RAM?",
+          "questionHi": "",
+          "options": [
+            "Write only",
+            "Read only",
+            "Read and Write both",
+            "It depends on the user"
+          ],
+          "answer": 2,
+          "explanation": "RAM is read-write memory supporting both reading and writing of data."
+        },
+        {
+          "questionEn": "Which of the following is the outcome of data processing?",
+          "questionHi": "",
+          "options": [
+            "Software Program",
+            "Data",
+            "System",
+            "Information"
+          ],
+          "answer": 3,
+          "explanation": "Processed, meaningful data is called information."
+        },
+        {
+          "questionEn": "DNS in Internet technology stands for ............",
+          "questionHi": "",
+          "options": [
+            "Domain Name System",
+            "Dynamic Name System",
+            "Distributed Name System",
+            "Data Name System"
+          ],
+          "answer": 0,
+          "explanation": "DNS (Domain Name System) translates human-readable domain names into numerical IP addresses."
+        },
+        {
+          "questionEn": "Which of the following operations is not performed by a computer?",
+          "questionHi": "",
+          "options": [
+            "Control",
+            "Output",
+            "Understand",
+            "Input"
+          ],
+          "answer": 2,
+          "explanation": "Computers perform Input, Processing, Storage, Output, and Control — they cannot genuinely 'understand' like humans."
+        },
+        {
+          "questionEn": "The 'folders' in an operating system are based on ............ structure.",
+          "questionHi": "",
+          "options": [
+            "Doubly linked",
+            "Queue",
+            "Inverted tree",
+            "Graph"
+          ],
+          "answer": 2,
+          "explanation": "Operating system directories/folders follow a hierarchical inverted tree structure starting at the root."
+        },
+        {
+          "questionEn": "Which of the following alignments will apply by default when some text is entered in a cell in a worksheet of Microsoft Excel?",
+          "questionHi": "",
+          "options": [
+            "Centre",
+            "Left",
+            "Right",
+            "None of these"
+          ],
+          "answer": 1,
+          "explanation": "In MS Excel, text is left-aligned by default, while numbers and dates are right-aligned by default."
+        },
+        {
+          "questionEn": "Which of the following addressing modes can be used for writing formulas in a cell in a worksheet in Microsoft Excel?",
+          "questionHi": "",
+          "options": [
+            "Relative",
+            "Absolute",
+            "Mixed",
+            "All of these"
+          ],
+          "answer": 3,
+          "explanation": "Excel supports Relative (A1), Absolute ($A$1), and Mixed ($A1 or A$1) cell references."
+        },
+        {
+          "questionEn": "What is a hyperlink?",
+          "questionHi": "",
+          "options": [
+            "It is used to save the web site",
+            "It is used to link web pages",
+            "It is a link which is hypersensitive to user",
+            "None of the above"
+          ],
+          "answer": 1,
+          "explanation": "A hyperlink connects one web page or resource to another when clicked."
+        },
+        {
+          "questionEn": "Which of the following is not a component in multimedia?",
+          "questionHi": "",
+          "options": [
+            "Audio",
+            "Video",
+            "Data",
+            "Pen drive"
+          ],
+          "answer": 3,
+          "explanation": "A pen drive is a physical USB storage device, not a multimedia content component."
+        },
+        {
+          "questionEn": "IPR stands for ............",
+          "questionHi": "",
+          "options": [
+            "Intellectual Property Rights",
+            "Illegal Property Rights",
+            "Intellectual Property Rites",
+            "None of these"
+          ],
+          "answer": 0,
+          "explanation": "IPR stands for Intellectual Property Rights (patents, copyrights, trademarks, etc.)."
+        },
+        {
+          "questionEn": "Which of the following is not true for Microsoft PowerPoint presentation?",
+          "questionHi": "",
+          "options": [
+            "The slides can be run with the help of slide show",
+            "The access to a particular slide can be restricted",
+            "The transition speed for the slides can be adjusted before running the slide show",
+            "The transition speed for the slides cannot be adjusted before running the slide show"
+          ],
+          "answer": 3,
+          "explanation": "PowerPoint allows adjusting slide transition speed/duration before running a slide show, so (D) is false."
+        },
+        {
+          "questionEn": "The full form of SQL is ............",
+          "questionHi": "",
+          "options": [
+            "Standard Query Language",
+            "Structured Queuing Language",
+            "Standard Queuing Language",
+            "Structured Query Language"
+          ],
+          "answer": 3,
+          "explanation": "SQL stands for Structured Query Language, used for managing relational databases."
+        },
+        {
+          "questionEn": "An attribute in a table is a foreign key if the ............ key from another table is used as an attribute in that table.",
+          "questionHi": "",
+          "options": [
+            "Candidate",
+            "Super",
+            "Primary",
+            "Foreign"
+          ],
+          "answer": 2,
+          "explanation": "A foreign key in one table references the primary key of another related table to maintain referential integrity."
+        },
+        {
+          "questionEn": "Which one of the following attributes can be used as a primary key?",
+          "questionHi": "",
+          "options": [
+            "Candidate Name",
+            "Street Name",
+            "Adhaar Card Number",
+            "None of these"
+          ],
+          "answer": 2,
+          "explanation": "Aadhaar Card Number is unique for each individual and non-null, making it suitable as a primary key."
+        },
+        {
+          "questionEn": "Under what condition, the subset of super key is a candidate key?",
+          "questionHi": "",
+          "options": [
+            "All subsets are super keys",
+            "Subset is a super key",
+            "No proper subset is a super key",
+            "Each subset is a super key"
+          ],
+          "answer": 2,
+          "explanation": "A candidate key is a minimal super key — no proper subset of it is also a super key."
+        },
+        {
+          "questionEn": "Create table employee (name varchar, id integer). What type of statement is this?",
+          "questionHi": "",
+          "options": [
+            "View",
+            "DCL",
+            "DML",
+            "DDL"
+          ],
+          "answer": 3,
+          "explanation": "CREATE TABLE defines database schema/structure and is a Data Definition Language (DDL) statement."
+        },
+        {
+          "questionEn": "Which of the following devices can be used to connect a computer to the Internet through a telephone line?",
+          "questionHi": "",
+          "options": [
+            "Modem",
+            "Hub",
+            "Extension Board",
+            "None of these"
+          ],
+          "answer": 0,
+          "explanation": "A modem (Modulator-Demodulator) converts digital signals to analog and vice versa over telephone lines."
+        },
+        {
+          "questionEn": "Which of the following does not work on the principles of magnetization?",
+          "questionHi": "",
+          "options": [
+            "Hard Disk Drive",
+            "Floppy Disk Drive",
+            "Magnetic Tape",
+            "Pen Drive"
+          ],
+          "answer": 3,
+          "explanation": "A Pen Drive uses flash (solid-state semiconductor) memory, not magnetic recording."
+        },
+        {
+          "questionEn": "Which of the following statements is false?",
+          "questionHi": "",
+          "options": [
+            "The mouse can be used to scroll/move the cursor",
+            "Keyboard can be used as an output device",
+            "DVD can be used to store the data permanently",
+            "Mike can be used to record voice in a computer"
+          ],
+          "answer": 1,
+          "explanation": "A keyboard is strictly an input device, not an output device."
+        },
+        {
+          "questionEn": "Which of the following is not a key on the Keyboard of a normal PC?",
+          "questionHi": "",
+          "options": [
+            "+",
+            "f",
+            "Tab",
+            "Sys"
+          ],
+          "answer": 3,
+          "explanation": "A normal PC keyboard has '+', 'F', and 'Tab', but not a standalone 'Sys' key (Print Screen shares 'SysRq')."
+        },
+        {
+          "questionEn": "Internet is an example of ............",
+          "questionHi": "",
+          "options": [
+            "Local Area Network",
+            "Metropolitan Area Network",
+            "Wide Area Network",
+            "Storage Network"
+          ],
+          "answer": 2,
+          "explanation": "The Internet is the world's largest Wide Area Network (WAN)."
+        }
+      ]
+    },
+    {
+      "name": "General Hindi (Q51–65)",
+      "questions": [
+        {
+          "questionEn": "निम्नलिखित में से कौनसा शब्द शुद्ध है?",
+          "questionHi": "",
+          "options": [
+            "अत्याधिक",
+            "अतयधिक",
+            "अत्यधिक",
+            "अतिअधिक"
+          ],
+          "answer": 2,
+          "explanation": "शुद्ध शब्द 'अत्यधिक' (अति + अधिक = यण स्वर संधि) है।"
+        },
+        {
+          "questionEn": "निम्न में से कौनसा वाक्य शुद्ध है?",
+          "questionHi": "",
+          "options": [
+            "प्रत्येक स्थान पर एक एक व्यक्ति बैठे।",
+            "पूज्यनीय पिताजी को नमस्कार कहना।",
+            "आपके एक एक शब्द तुले हुए थे।",
+            "वह परीक्षा में उत्तीर्ण हो गया।"
+          ],
+          "answer": 3,
+          "explanation": "'वह परीक्षा में उत्तीर्ण हो गया।' व्याकरणिक दृष्टि से शुद्ध वाक्य है (पूजनीय शुद्ध होता है, न कि पूज्यनीय)।"
+        },
+        {
+          "questionEn": "निम्न में से कौनसा 'कमल' का पर्यायवाची नहीं है?",
+          "questionHi": "",
+          "options": [
+            "राजीव",
+            "कंज",
+            "पंकज",
+            "पुष्प"
+          ],
+          "answer": 3,
+          "explanation": "राजीव, कंज और पंकज 'कमल' के पर्यायवाची हैं; 'पुष्प' किसी भी फूल का सामान्य शब्द है।"
+        },
+        {
+          "questionEn": "'उग्र' शब्द का विलोम कौनसा है?",
+          "questionHi": "",
+          "options": [
+            "उदार",
+            "क्रोध",
+            "सौम्य",
+            "आग्रह"
+          ],
+          "answer": 2,
+          "explanation": "'उग्र' का सही विलोम शब्द 'सौम्य' होता है।"
+        },
+        {
+          "questionEn": "'बगुला भगत' मुहावरे का अर्थ है:",
+          "questionHi": "",
+          "options": [
+            "बेशर्म हो जाना",
+            "ढोंगी",
+            "कृतघ्न",
+            "बचपन का मित्र"
+          ],
+          "answer": 1,
+          "explanation": "'बगुला भगत' का अर्थ है — पाखंडी या ढोंगी साधु।"
+        },
+        {
+          "questionEn": "'मनोरथ' का सन्धि विच्छेद निम्न में से कौनसा है?",
+          "questionHi": "",
+          "options": [
+            "मनः + रथ",
+            "मनु + रथ",
+            "मनो + रथ",
+            "मन + रथ"
+          ],
+          "answer": 0,
+          "explanation": "मनोरथ = मनः + रथ (विसर्ग संधि)।"
+        },
+        {
+          "questionEn": "हिंदी में 'कारक' कितने हैं?",
+          "questionHi": "",
+          "options": [
+            "पाँच",
+            "सात",
+            "दस",
+            "आठ"
+          ],
+          "answer": 3,
+          "explanation": "हिंदी व्याकरण में आठ कारक माने जाते हैं (कर्ता, कर्म, करण, संप्रदान, अपादान, संबंध, अधिकरण, संबोधन)।"
+        },
+        {
+          "questionEn": "जंगल शब्द का विशेषण क्या है?",
+          "questionHi": "",
+          "options": [
+            "जंगलात",
+            "जंगली",
+            "जंगलीय",
+            "जांगल"
+          ],
+          "answer": 1,
+          "explanation": "'जंगल' संज्ञा शब्द का विशेषण रूप 'जंगली' होता है।"
+        },
+        {
+          "questionEn": "'क, ख, ग, घ' व्यंजन ध्वनि उत्पन्न होने के स्थान के अनुसार निम्नलिखित है:",
+          "questionHi": "",
+          "options": [
+            "दंत्य",
+            "औष्ठ्य",
+            "कंठ्य",
+            "तालव्य"
+          ],
+          "answer": 2,
+          "explanation": "क-वर्ग (क, ख, ग, घ, ङ) का उच्चारण स्थान 'कंठ' है, इसलिए ये कंठ्य व्यंजन हैं।"
+        },
+        {
+          "questionEn": "व्याकरण के ज्ञाता को क्या कहते हैं?",
+          "questionHi": "",
+          "options": [
+            "व्याकरणी",
+            "व्याकरणज्ञाता",
+            "वियाकरण",
+            "वैयाकरण"
+          ],
+          "answer": 3,
+          "explanation": "व्याकरण का ज्ञाता 'वैयाकरण' कहलाता है।"
+        },
+        {
+          "questionEn": "'पुष्प की अभिलाषा' कविता के रचयिता कौन हैं?",
+          "questionHi": "",
+          "options": [
+            "जयशंकर",
+            "माखनलाल चतुर्वेदी",
+            "दिनकर",
+            "सुभद्राकुमारी चौहान"
+          ],
+          "answer": 1,
+          "explanation": "प्रसिद्ध देशभक्ति कविता 'पुष्प की अभिलाषा' माखनलाल चतुर्वेदी ने लिखी है।"
+        },
+        {
+          "questionEn": "'आग' का तत्सम रूप कौनसा है?",
+          "questionHi": "",
+          "options": [
+            "अग्नि",
+            "अगिन",
+            "अनल",
+            "ज्वाला"
+          ],
+          "answer": 0,
+          "explanation": "तद्भव शब्द 'आग' का तत्सम रूप 'अग्नि' है।"
+        },
+        {
+          "questionEn": "'मिठास' संज्ञा के किस भेद का शब्द है?",
+          "questionHi": "",
+          "options": [
+            "व्यक्तिवाचक",
+            "जातिवाचक",
+            "भाववाचक",
+            "द्रव्यवाचक"
+          ],
+          "answer": 2,
+          "explanation": "'मिठास' एक गुण/भाव को दर्शाता है, इसलिए यह भाववाचक संज्ञा है।"
+        },
+        {
+          "questionEn": "'साधु' शब्द का बहुवचन है:",
+          "questionHi": "",
+          "options": [
+            "साधुओं",
+            "साधु",
+            "साधुजन",
+            "साधुगण"
+          ],
+          "answer": 1,
+          "explanation": "कर्त्ता/निर्विभक्ति रूप में 'साधु' का बहुवचन 'साधु' ही रहता है (परसर्ग के साथ 'साधुओं' होता है)।"
+        },
+        {
+          "questionEn": "जिस समास में दूसरा शब्द प्रधान होता है उसे कौनसा समास कहते हैं?",
+          "questionHi": "",
+          "options": [
+            "अव्ययीभाव",
+            "तत्पुरुष",
+            "बहुव्रीहि",
+            "द्वन्द्व"
+          ],
+          "answer": 1,
+          "explanation": "तत्पुरुष समास में उत्तरपद (दूसरा पद) प्रधान होता है।"
+        }
+      ]
+    },
+    {
+      "name": "General English (Q66–80)",
+      "questions": [
+        {
+          "questionEn": "I was happy to be ............ friends again.",
+          "questionHi": "",
+          "options": [
+            "Among",
+            "Between",
+            "In between",
+            "Amongst"
+          ],
+          "answer": 0,
+          "explanation": "'Among' is used for being surrounded by more than two people/friends."
+        },
+        {
+          "questionEn": "\"Impediment\" means :",
+          "questionHi": "",
+          "options": [
+            "Agreement",
+            "Freedom",
+            "Slavery",
+            "Obstacle"
+          ],
+          "answer": 3,
+          "explanation": "An 'impediment' is a hindrance or obstacle that delays progress."
+        },
+        {
+          "questionEn": "Antonym of \"Transparent\" is :",
+          "questionHi": "",
+          "options": [
+            "Coloured",
+            "Bright",
+            "Opaque",
+            "Translucent"
+          ],
+          "answer": 2,
+          "explanation": "'Transparent' allows light through clearly; its opposite is 'Opaque'."
+        },
+        {
+          "questionEn": "An addition at the end of a letter :",
+          "questionHi": "",
+          "options": [
+            "Prelude",
+            "Post mortem",
+            "Post script",
+            "Post natal"
+          ],
+          "answer": 2,
+          "explanation": "A postscript (P.S.) is an extra note added at the end of a letter."
+        },
+        {
+          "questionEn": "Who is creating this mess? (Change the voice) :",
+          "questionHi": "",
+          "options": [
+            "Who has created this mess?",
+            "By whom was this mess created?",
+            "Who created this mess?",
+            "By whom is this mess being created?"
+          ],
+          "answer": 3,
+          "explanation": "Present continuous passive of 'Who is creating...' is 'By whom is this mess being created?'."
+        },
+        {
+          "questionEn": "Which of the following adverbs is correct?",
+          "questionHi": "",
+          "options": [
+            "Truely",
+            "Truly",
+            "Trully",
+            "Truelly"
+          ],
+          "answer": 1,
+          "explanation": "'Truly' (dropping the silent 'e' from 'true') is the correct spelling."
+        },
+        {
+          "questionEn": "Which of the following sentences is correct?",
+          "questionHi": "",
+          "options": [
+            "The flowers smell sweet.",
+            "The flowers smell sweetly.",
+            "The flowers sweet smells.",
+            "The flowers smells sweets."
+          ],
+          "answer": 0,
+          "explanation": "Linking/sensory verbs like 'smell' take an adjective ('sweet'), not an adverb."
+        },
+        {
+          "questionEn": "The second form of the verb 'Go' is :",
+          "questionHi": "",
+          "options": [
+            "Goes",
+            "Gone",
+            "Went",
+            "Going"
+          ],
+          "answer": 2,
+          "explanation": "The verb forms of 'go' are: go (V1), went (V2), gone (V3)."
+        },
+        {
+          "questionEn": "Which of the following is correctly spelt?",
+          "questionHi": "",
+          "options": [
+            "Assessment",
+            "Agriment",
+            "Asignment",
+            "Avarment"
+          ],
+          "answer": 0,
+          "explanation": "'Assessment' (double 's', double 's') is the only correctly spelt word."
+        },
+        {
+          "questionEn": "What is the past participle of the verb 'Swim'?",
+          "questionHi": "",
+          "options": [
+            "Swam",
+            "Swim",
+            "Swum",
+            "Sweem"
+          ],
+          "answer": 2,
+          "explanation": "The verb forms of 'swim' are: swim (V1), swam (V2), swum (V3/past participle)."
+        },
+        {
+          "questionEn": "What is the antonym of 'Balance'?",
+          "questionHi": "",
+          "options": [
+            "Imbalance",
+            "Unbalance",
+            "Disbalance",
+            "Surplus"
+          ],
+          "answer": 0,
+          "explanation": "The standard antonym of the noun 'balance' is 'imbalance'."
+        },
+        {
+          "questionEn": "What is the plural of 'Ox'?",
+          "questionHi": "",
+          "options": [
+            "Oxes",
+            "Oxen",
+            "Many ox",
+            "More ox"
+          ],
+          "answer": 1,
+          "explanation": "'Oxen' is the irregular plural form of 'ox'."
+        },
+        {
+          "questionEn": "What is the feminine of Fox?",
+          "questionHi": "",
+          "options": [
+            "Lady Fox",
+            "Foxen",
+            "Vixen",
+            "Fixen"
+          ],
+          "answer": 2,
+          "explanation": "A female fox is called a 'vixen'."
+        },
+        {
+          "questionEn": "When we were in Rajasthan, we ............ many forts.",
+          "questionHi": "",
+          "options": [
+            "Watched",
+            "Visioned",
+            "Visited",
+            "Enjoyed"
+          ],
+          "answer": 2,
+          "explanation": "'Visited' is the correct verb used for touring places or monuments like forts."
+        },
+        {
+          "questionEn": "Be careful, there is ice ............ the road today.",
+          "questionHi": "",
+          "options": [
+            "In",
+            "At",
+            "On",
+            "Around"
+          ],
+          "answer": 2,
+          "explanation": "'On' is used for surfaces such as roads."
+        }
+      ]
+    },
+    {
+      "name": "Himachal Pradesh GK (Q81–90)",
+      "questions": [
+        {
+          "questionEn": "In which year Himachal Pradesh was made 'Part-C' State?",
+          "questionHi": "हिमाचल प्रदेश को 'पार्ट-सी' राज्य का दर्जा किस वर्ष मिला?",
+          "options": [
+            "1948",
+            "1966",
+            "1972",
+            "1951"
+          ],
+          "answer": 3,
+          "explanation": "Himachal Pradesh became a Part-C State in 1951 (under the Government of Part C States Act, 1951)."
+        },
+        {
+          "questionEn": "Chinese Pilgrim Hiuen Tsang called this lake 'Lohitya Sarover' :",
+          "questionHi": "चीनी यात्री ह्वेन-सांग ने किस सरोवर को 'लोहित्य सरोवर' कहा?",
+          "options": [
+            "Nako Lake",
+            "Renuka Lake",
+            "Chandra Tal",
+            "Rewalsar Lake"
+          ],
+          "answer": 2,
+          "explanation": "Hiuen Tsang referred to Chandra Tal lake in Lahaul-Spiti as 'Lohitya Sarovar'."
+        },
+        {
+          "questionEn": "'Baspa' is tributary of which river?",
+          "questionHi": "बास्पा किस नदी की सहयोगी नदी है?",
+          "options": [
+            "Satluj",
+            "Beas",
+            "Ravi",
+            "Yamuna"
+          ],
+          "answer": 0,
+          "explanation": "The Baspa river joins the Sutlej (Satluj) river at Karcham in Kinnaur district."
+        },
+        {
+          "questionEn": "Who gave the title of 'Pahari Gandhi' to Sh. Baba Kanshi Ram?",
+          "questionHi": "श्री बाबा कांशीराम को 'पहाड़ी गांधी' की उपाधि किसने दी?",
+          "options": [
+            "M.K. Gandhi",
+            "Pt. J.L. Nehru",
+            "Sarojini Naidu",
+            "Rabindranath Tagore"
+          ],
+          "answer": 1,
+          "explanation": "Pandit Jawaharlal Nehru conferred the title 'Pahari Gandhi' on Baba Kanshi Ram in 1937."
+        },
+        {
+          "questionEn": "Which place of H.P. is known as 'Ellora' and 'Ajanta'?",
+          "questionHi": "किस जगह को हिमाचल के 'अजंता' और 'एलोरा' के नाम से जाना जाता है?",
+          "options": [
+            "Sujanpur Tira",
+            "Masroor",
+            "Suketi",
+            "Nako"
+          ],
+          "answer": 1,
+          "explanation": "The 8th-century rock-cut temples of Masroor (Kangra) are known as the Ellora of Himachal Pradesh."
+        },
+        {
+          "questionEn": "Which animal has been declared as the State animal (State Symbol) of H.P.?",
+          "questionHi": "किस जानवर को हिमाचल का राज्य पशु (राज्य प्रतीक) घोषित किया गया है?",
+          "options": [
+            "Snow Leopard",
+            "Yak",
+            "Musk Deer",
+            "Black Bear"
+          ],
+          "answer": 0,
+          "explanation": "The Snow Leopard (replaced Musk Deer in 2007) is the State Animal of Himachal Pradesh."
+        },
+        {
+          "questionEn": "The present Chief Minister of H.P. Sh. Vir Bhadra Singh has become the Chief Minister of the State for the :",
+          "questionHi": "हिमाचल प्रदेश के वर्तमान मुख्यमंत्री श्री वीरभद्र सिंह प्रदेश के मुख्य मंत्री बने हैं:",
+          "options": [
+            "3rd time",
+            "5th time",
+            "4th time",
+            "6th time"
+          ],
+          "answer": 3,
+          "explanation": "In 2012–2017, Virbhadra Singh served his 6th term as Chief Minister of Himachal Pradesh."
+        },
+        {
+          "questionEn": "In which district of H.P. the rock salt is extracted on commercial basis?",
+          "questionHi": "हिमाचल प्रदेश के किस जिले में व्यावसायिक रूप से चट्टानी नमक का खनन होता है?",
+          "options": [
+            "Mandi",
+            "Hamirpur",
+            "Solan",
+            "Bilaspur"
+          ],
+          "answer": 0,
+          "explanation": "Rock salt is mined commercially at Guma and Drang in Mandi district."
+        },
+        {
+          "questionEn": "Which of the following districts of H.P. has the least density of population?",
+          "questionHi": "हिमाचल प्रदेश के किस जिले में जनसंख्या का घनत्व सबसे कम है?",
+          "options": [
+            "Kinnaur",
+            "Hamirpur",
+            "Chamba",
+            "Lahaul and Spiti"
+          ],
+          "answer": 3,
+          "explanation": "Per Census 2011, Lahaul and Spiti has the lowest population density (2 persons per sq. km) in HP."
+        },
+        {
+          "questionEn": "'Minjar' fair is celebrated in which district of H.P.?",
+          "questionHi": "'मिंजर' मेला हिमाचल प्रदेश के किस जिले में मनाया जाता है?",
+          "options": [
+            "Shimla",
+            "Kangra",
+            "Chamba",
+            "Kullu"
+          ],
+          "answer": 2,
+          "explanation": "The international Minjar fair is celebrated annually at Chowgan in Chamba district."
+        }
+      ]
+    },
+    {
+      "name": "General Knowledge & CA (Q91–100)",
+      "questions": [
+        {
+          "questionEn": "During the demonetization who was the Governor of Reserve Bank of India?",
+          "questionHi": "वर्तमान विमुद्रीकरण के दौरान भारतीय रिज़र्व बैंक के गवर्नर कौन थे?",
+          "options": [
+            "Manmohan Singh",
+            "Urjit Patel",
+            "Raghu Ram Rajan",
+            "Montek Singh Ahluwalia"
+          ],
+          "answer": 1,
+          "explanation": "Dr. Urjit Patel was the 24th Governor of RBI during the November 2016 demonetization."
+        },
+        {
+          "questionEn": "The President of India who is known as 'missile man' :",
+          "questionHi": "भारत के राष्ट्रपति जिन्हें 'मिसाइल पुरुष' के नाम से जाना जाता है:",
+          "options": [
+            "V.V. Giri",
+            "Pranab Mukherjee",
+            "A.P.J. Abdul Kalam",
+            "Rajendra Prasad"
+          ],
+          "answer": 2,
+          "explanation": "Dr. A. P. J. Abdul Kalam (11th President of India) is fondly called the 'Missile Man of India'."
+        },
+        {
+          "questionEn": "The capital of Haryana is :",
+          "questionHi": "हरियाणा की राजधानी कौनसी है?",
+          "options": [
+            "Gurgaon",
+            "Kurukshetra",
+            "Chandigarh",
+            "Faridabad"
+          ],
+          "answer": 2,
+          "explanation": "Chandigarh is the shared capital of both Haryana and Punjab (and a Union Territory)."
+        },
+        {
+          "questionEn": "Who was the Captain of Indian Test Cricket Team against England in Nov./Dec. 2016?",
+          "questionHi": "नवम्बर/दिसम्बर, 2016 में इंग्लैण्ड के विरुद्ध भारतीय टेस्ट क्रिकेट टीम के कप्तान कौन थे?",
+          "options": [
+            "Virat Kohli",
+            "Mahender Singh Dhoni",
+            "Sachin Tendulkar",
+            "Saurav Ganguli"
+          ],
+          "answer": 0,
+          "explanation": "Virat Kohli captained India to a 4–0 Test series win against England in Nov–Dec 2016."
+        },
+        {
+          "questionEn": "Which is the longest river of the world?",
+          "questionHi": "विश्व की सबसे लम्बी नदी कौनसी है?",
+          "options": [
+            "Amazon",
+            "Nile",
+            "Ganges",
+            "Thames"
+          ],
+          "answer": 1,
+          "explanation": "The Nile river in Africa (~6,650 km) is traditionally regarded as the longest river in the world."
+        },
+        {
+          "questionEn": "'Gita' is the holy book of :",
+          "questionHi": "गीता एक पवित्र ग्रन्थ है:",
+          "options": [
+            "Sikhs",
+            "Muslims",
+            "Buddhists",
+            "Hindus"
+          ],
+          "answer": 3,
+          "explanation": "The Bhagavad Gita is one of the most sacred scriptures of Hinduism."
+        },
+        {
+          "questionEn": "The 'First War of Plassey' was fought between :",
+          "questionHi": "'प्लासी का प्रथम युद्ध' किस-किस के मध्य हुआ था?",
+          "options": [
+            "Babar and Ibrahim Lodi",
+            "Akbar and Hemu",
+            "Humayun and Sher Shah Suri",
+            "Ahmad Shah Abdali and Marathas"
+          ],
+          "answer": 0,
+          "explanation": "The official booklet misprinted 'Plassey' instead of 'Panipat': the First Battle of Panipat (1526) was fought between Babur and Ibrahim Lodi. (The real Battle of Plassey in 1757 was between Robert Clive and Siraj-ud-Daulah.)"
+        },
+        {
+          "questionEn": "Who wrote the National Anthem of India 'Jana-Gana-Mana'?",
+          "questionHi": "भारत के राष्ट्रगान 'जन-गण-मन' के रचयिता कौन थे?",
+          "options": [
+            "Bankim Chandra Chatterjee",
+            "Rabindranath Tagore",
+            "M.K. Gandhi",
+            "Subhash Chandra Bose"
+          ],
+          "answer": 1,
+          "explanation": "Nobel laureate Rabindranath Tagore composed 'Jana-Gana-Mana'."
+        },
+        {
+          "questionEn": "Who is the Supreme Commander of Indian Forces?",
+          "questionHi": "भारत की तीनों सेनाओं का सर्वोच्च कमांडर कौन है?",
+          "options": [
+            "Prime Minister",
+            "Chief Justice of India",
+            "Speaker of Lok Sabha",
+            "President of India"
+          ],
+          "answer": 3,
+          "explanation": "Under Article 53(2) of the Constitution, the President of India is the Supreme Commander of the Armed Forces."
+        },
+        {
+          "questionEn": "Who has been elected the President of United States of America in recently held elections?",
+          "questionHi": "हाल में हुए अमरीकी चुनावों में अमरीका का राष्ट्रपति किसे चुना गया?",
+          "options": [
+            "Hillary Clinton",
+            "Donald Trump",
+            "Barack Obama",
+            "George Bush"
+          ],
+          "answer": 1,
+          "explanation": "Donald Trump won the November 2016 US Presidential Election and was inaugurated in January 2017."
+        }
+      ]
+    }
+  ]
+}

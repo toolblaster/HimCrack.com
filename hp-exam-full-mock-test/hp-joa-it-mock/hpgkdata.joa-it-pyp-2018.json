@@ -1,0 +1,2107 @@
+{
+  "title": "HPSSSB JOA IT Official Paper 2018 (Code C-483, Series-A)",
+  "exam": "HP JOA IT",
+  "slug": "hp-joa-it-mock",
+  "date": "2018-12-23",
+  "shift": "Official PYP 2018 (C-483/Series-A)",
+  "totalQuestions": 170,
+  "durationMinutes": 120,
+  "negativeMarking": 0,
+  "sections": [
+    {
+      "name": "Computer Knowledge (Q1–52)",
+      "questions": [
+        {
+          "questionEn": "The primary goal of a computer system is to turn data into",
+          "questionHi": "एक कम्प्यूटर प्रणाली का प्राथमिक लक्ष्य डाटा को ____ में बदलना होता है।",
+          "options": [
+            "ideas",
+            "suggestions",
+            "information",
+            "reports"
+          ],
+          "answer": 2,
+          "explanation": "A computer system processes raw data and converts it into meaningful information."
+        },
+        {
+          "questionEn": "In which generation of computers did multiprogramming start?",
+          "questionHi": "कम्प्यूटरों की किस पीढ़ी में मल्टी-प्रोग्रामिंग की शुरुआत हुई थी?",
+          "options": [
+            "First generation",
+            "Second generation",
+            "Third generation",
+            "Fourth generation"
+          ],
+          "answer": 2,
+          "explanation": "Multiprogramming and Integrated Circuits (ICs) were introduced during the Third Generation of computers."
+        },
+        {
+          "questionEn": "Which is the smallest of the following computers?",
+          "questionHi": "निम्न कम्प्यूटरों में सबसे छोटा कौन सा है?",
+          "options": [
+            "Laptop",
+            "Notebook",
+            "Desktop",
+            "Workstation"
+          ],
+          "answer": 1,
+          "explanation": "A notebook is the smallest and most compact among the given computer types."
+        },
+        {
+          "questionEn": "Generally which button of the mouse is used for OK?",
+          "questionHi": "सामान्यतौर पर माउस का कौन सा बटन OK के लिए प्रयुक्त होता है?",
+          "options": [
+            "Left",
+            "Right",
+            "Middle",
+            "Wheel"
+          ],
+          "answer": 0,
+          "explanation": "The left mouse button is the primary button used for selecting items and confirming OK."
+        },
+        {
+          "questionEn": "Which device can understand difference between data and programs?",
+          "questionHi": "कौन सा उपकरण (डिवाईज़) डाटा तथा प्रोग्राम के मध्य भेद पहचान सकता है?",
+          "options": [
+            "Input device",
+            "Output device",
+            "Memory",
+            "Microprocessor"
+          ],
+          "answer": 3,
+          "explanation": "The microprocessor (CPU) fetches and decodes instructions, distinguishing between programs and data."
+        },
+        {
+          "questionEn": "Which of the following is a part of the system unit?",
+          "questionHi": "निम्न में से कौन सा सिस्टम यूनिट (प्रणाली इकाई) का हिस्सा है?",
+          "options": [
+            "Floppy disk",
+            "Monitor",
+            "CD-ROM",
+            "CPU"
+          ],
+          "answer": 3,
+          "explanation": "The CPU is housed inside the system unit, unlike external peripherals such as monitor or removable discs."
+        },
+        {
+          "questionEn": "An electronic path that connects one part of computer to another is",
+          "questionHi": "एक विद्युत पथ जो कम्प्यूटर के एक हिस्से को अन्य हिस्से से जोड़ता है:",
+          "options": [
+            "Logic gate",
+            "Serial port",
+            "Modem",
+            "Bus"
+          ],
+          "answer": 3,
+          "explanation": "A bus (data, address, and control bus) is the electronic pathway connecting internal components of a computer."
+        },
+        {
+          "questionEn": "Which of the following computer languages is appropriate for commercial purpose?",
+          "questionHi": "वाणिज्यिक हेतु के लिए निम्न में से कौन सी कम्प्यूटर भाषा उपयुक्त है?",
+          "options": [
+            "Pascal",
+            "Cobol",
+            "Basic",
+            "Fortran"
+          ],
+          "answer": 1,
+          "explanation": "COBOL (Common Business-Oriented Language) was designed specifically for business and commercial data processing."
+        },
+        {
+          "questionEn": "The smallest unit of computer memory is called",
+          "questionHi": "कम्प्यूटर मेमोरी की सबसे छोटी इकाई है:",
+          "options": [
+            "Byte",
+            "Bit",
+            "Megabyte",
+            "None of these"
+          ],
+          "answer": 1,
+          "explanation": "A bit (binary digit: 0 or 1) is the smallest unit of computer memory."
+        },
+        {
+          "questionEn": "A compiler translates a program written in a high level language into",
+          "questionHi": "कम्पाइलर एक उच्च स्तर की भाषा में लिखे गए एक प्रोग्राम का ____ अनुवाद करता है।",
+          "options": [
+            "machine language",
+            "an algorithm",
+            "a debugged program",
+            "None of these"
+          ],
+          "answer": 0,
+          "explanation": "A compiler translates high-level source code into machine language (object code)."
+        },
+        {
+          "questionEn": "In MS-DOS, the command that is used to clear the screen is",
+          "questionHi": "MS-DOS में, स्क्रीन को क्लीयर करने के लिए प्रयुक्त कमांड है:",
+          "options": [
+            "CIS",
+            "Clear",
+            "Clear screen",
+            "Wipe"
+          ],
+          "answer": 0,
+          "explanation": "The official MS-DOS command is CLS (printed as 'CIS' in the C-483/2018 booklet due to a font/typeset typo)."
+        },
+        {
+          "questionEn": "When more computers are connected at one place, it is called",
+          "questionHi": "जब एक स्थान पर अधिक कम्प्यूटर जुड़े हुए हों, तो वह कहलाता है:",
+          "options": [
+            "LAN",
+            "WAN",
+            "WON",
+            "DON"
+          ],
+          "answer": 0,
+          "explanation": "A Local Area Network (LAN) connects computers within a single building or campus."
+        },
+        {
+          "questionEn": "The most important or powerful computer in a typical network is",
+          "questionHi": "एक विशिष्ट (जटिल) नेटवर्क में अत्यधिक महत्वपूर्ण अथवा शक्तिशाली कम्प्यूटर है:",
+          "options": [
+            "Network station",
+            "Network client",
+            "Network server",
+            "None of these"
+          ],
+          "answer": 2,
+          "explanation": "The network server manages shared files, resources, and services for client devices."
+        },
+        {
+          "questionEn": "An alternate name for the completely interconnected network topology is",
+          "questionHi": "संपूर्ण रूप से अन्योजित नेटवर्क टोपोलॉजी के लिए अन्य नाम है:",
+          "options": [
+            "Mesh",
+            "Star",
+            "Tree",
+            "Ring"
+          ],
+          "answer": 0,
+          "explanation": "In a full mesh topology, every node is directly connected to every other node."
+        },
+        {
+          "questionEn": "A word in a web page, that when clicked, opens another document is",
+          "questionHi": "किसी वेब पेज में एक वर्ड, जिसे क्लिक करने पर अन्य डॉक्यूमेंट खुलता है, है:",
+          "options": [
+            "anchor",
+            "URL",
+            "hyperlink",
+            "reference"
+          ],
+          "answer": 2,
+          "explanation": "A hyperlink links text or graphics to another web page, document, or location."
+        },
+        {
+          "questionEn": "When you cut or copy information, it gets place in the",
+          "questionHi": "जब आप किसी जानकारी को 'कट' या 'कॉपी' करते हैं, तो वह स्थान प्राप्त करती है:",
+          "options": [
+            "Clipart",
+            "Clipboard",
+            "Internet",
+            "Motherboard"
+          ],
+          "answer": 1,
+          "explanation": "The clipboard temporarily holds cut or copied data until it is pasted elsewhere."
+        },
+        {
+          "questionEn": "Which type of file is created by word processing programs?",
+          "questionHi": "वर्ड प्रोसेसिंग प्रोग्राम द्वारा किस प्रकार की फाइल निर्मित होती है?",
+          "options": [
+            "Database file",
+            "Storage file",
+            "Worksheet file",
+            "Document file"
+          ],
+          "answer": 3,
+          "explanation": "Word processors such as MS Word create document files (.doc / .docx)."
+        },
+        {
+          "questionEn": "Which of the following device used 'set of beads' to represent the unit of data?",
+          "questionHi": "निम्न में से कौन सा उपकरण डाटा की इकाई को प्रस्तुत करने के लिए 'बीड्स के सेट' का उपयोग करता है?",
+          "options": [
+            "ENIAC",
+            "EDVAC",
+            "Abacus",
+            "MARK-1"
+          ],
+          "answer": 2,
+          "explanation": "The Abacus uses sliding beads on rods to represent and calculate numbers."
+        },
+        {
+          "questionEn": "'Expert system' is the characteristic of which generation of computer?",
+          "questionHi": "'एक्सपर्ट सिस्टम' किस पीढ़ी के कम्प्यूटर की लाक्षणिकता है?",
+          "options": [
+            "First generation",
+            "Second generation",
+            "Third generation",
+            "Fifth generation"
+          ],
+          "answer": 3,
+          "explanation": "Artificial Intelligence and Expert Systems characterize Fifth Generation computers."
+        },
+        {
+          "questionEn": "The flow and timing of data to and from the microprocessor is regulated by",
+          "questionHi": "माइक्रोप्रोसेसर से डाटा के आने-जाने का प्रवाह तथा समयन ____ के द्वारा नियमन होता है।",
+          "options": [
+            "Control pins",
+            "Address pins",
+            "Data pins",
+            "Power pins"
+          ],
+          "answer": 0,
+          "explanation": "Control pins regulate timing and control signals for data transfers involving the microprocessor."
+        },
+        {
+          "questionEn": "Which of the following is an example of an input device?",
+          "questionHi": "निम्न में से कौन सा एक इनपुट डिवाईज़ का उदाहरण है?",
+          "options": [
+            "Monitor",
+            "Scanner",
+            "Printer",
+            "Speaker"
+          ],
+          "answer": 1,
+          "explanation": "A scanner captures physical documents into digital input; monitor, printer, and speaker are output devices."
+        },
+        {
+          "questionEn": "Which of the following devices produce the best quality graphics reproduction?",
+          "questionHi": "निम्न में से कौन सा उपकरण उच्च कोटि की ग्राफिक्स प्रतिलिपि उत्पन्न (निर्माण) करता है?",
+          "options": [
+            "Laser printer",
+            "Inkjet printer",
+            "Plotter",
+            "Dot matrix printer"
+          ],
+          "answer": 2,
+          "explanation": "A plotter draws crisp, high-precision vector graphics such as engineering blueprints and CAD plans."
+        },
+        {
+          "questionEn": "Which port can also be used to connect two computers to transmit files?",
+          "questionHi": "फाइल प्रेषण के लिए दो कम्प्यूटरों को जोड़ने के लिए इस पोर्ट का भी इस्तेमाल हो सकता है:",
+          "options": [
+            "Serial port",
+            "Parallel port",
+            "AGP port",
+            "Firewire port"
+          ],
+          "answer": 3,
+          "explanation": "FireWire (IEEE 1394) supports high-speed peer-to-peer connection between two computers for file transfer."
+        },
+        {
+          "questionEn": "What is the main folder on a storage device called?",
+          "questionHi": "स्टोरेज डिवाईस में मुख्य फोल्डर को क्या कहते हैं?",
+          "options": [
+            "Platform",
+            "Interface",
+            "Root directory",
+            "Device driver"
+          ],
+          "answer": 2,
+          "explanation": "The root directory is the top-level main folder of a storage volume or drive."
+        },
+        {
+          "questionEn": "Which of the following memories has the shortest access time?",
+          "questionHi": "निम्न में से कौन सी मेमोरी का एक्सेस टाइम सबसे छोटा होता है?",
+          "options": [
+            "RAM",
+            "ROM",
+            "Cache memory",
+            "Magnetic core memory"
+          ],
+          "answer": 2,
+          "explanation": "Cache memory (SRAM) sits closest to the CPU and delivers the shortest access time among these options."
+        },
+        {
+          "questionEn": "Which of the following is a binary number?",
+          "questionHi": "निम्न में से कौन सी बाइनरी संख्या है?",
+          "options": [
+            "36",
+            "10",
+            "45",
+            "29"
+          ],
+          "answer": 1,
+          "explanation": "Binary numbers use only digits 0 and 1, so 10 (decimal 2) is the only valid binary number."
+        },
+        {
+          "questionEn": "Floating point representation is used to store",
+          "questionHi": "क्या संग्रहित करने के लिए फ्लोटिंग प्वाईंट रिप्रेजेंटेशन प्रयुक्त होता है?",
+          "options": [
+            "Boolean values",
+            "Real integers",
+            "Whole numbers",
+            "All of these"
+          ],
+          "answer": 1,
+          "explanation": "Floating-point representation is used to store real numbers (printed as 'Real integers' in the 2018 booklet)."
+        },
+        {
+          "questionEn": "Software is generally classified into, which type of software?",
+          "questionHi": "सामान्यतया सॉफ्टवेयर को किस प्रकार के सॉफ्टवेयर में वर्गीकृत किया जाता है?",
+          "options": [
+            "System software",
+            "Utility software",
+            "Application software",
+            "All of these"
+          ],
+          "answer": 3,
+          "explanation": "As per the C-483/2018 paper, software is broadly classified into system, utility, and application software (All of these). Note: the 2018 one-liner key listed 'System software'."
+        },
+        {
+          "questionEn": "Which of the following is/are called low level language(s)?",
+          "questionHi": "निम्नलिखित में से कौन सी निम्न स्तर की भाषा है/हैं?",
+          "options": [
+            "Machine language",
+            "Assembly language",
+            "Both (A) and (B)",
+            "None of these"
+          ],
+          "answer": 2,
+          "explanation": "Both machine language (1GL) and assembly language (2GL) are low-level programming languages."
+        },
+        {
+          "questionEn": "A translator is best described as",
+          "questionHi": "एक अनुवादक (ट्रांसलेटर) को श्रेष्ठ तौर पर इसके रूप में दर्शाया जा सकता है:",
+          "options": [
+            "an application software",
+            "a system software",
+            "a hardware component",
+            "None of these"
+          ],
+          "answer": 1,
+          "explanation": "Compilers, interpreters, and assemblers (translators) are core system software tools."
+        },
+        {
+          "questionEn": "Proprietary software is owned exclusively by",
+          "questionHi": "प्रोप्राइटरी सॉफ्टवेयर पर अनन्य स्वामित्व होता है:",
+          "options": [
+            "a single company",
+            "sharing mode",
+            "a single user and freely",
+            "None of these"
+          ],
+          "answer": 0,
+          "explanation": "Proprietary software is closed-source software exclusively owned by a single company or vendor."
+        },
+        {
+          "questionEn": "What is the name given to the process of initializing a micro-computer with its operating system?",
+          "questionHi": "एक माइक्रो-कम्प्यूटर को उसकी परिचालन प्रणाली के साथ शुरू करने की प्रक्रिया को क्या नाम दिया गया है?",
+          "options": [
+            "Cold booting",
+            "Booting",
+            "Warm booting",
+            "None of these"
+          ],
+          "answer": 1,
+          "explanation": "Booting is the general process of initializing a computer and loading its operating system into RAM."
+        },
+        {
+          "questionEn": "The program in the operating system that does processor management is called",
+          "questionHi": "परिचालन प्रणाली में वह प्रोग्राम जो प्रोसेसर प्रबंधन का कार्य करता है, कहलाता है:",
+          "options": [
+            "Traffic controller",
+            "Dispatcher",
+            "Processor scheduler",
+            "Job scheduler"
+          ],
+          "answer": 0,
+          "explanation": "As per the 2018 key, the Traffic Controller keeps track of process status and handles processor management."
+        },
+        {
+          "questionEn": "Which of the following is not the type of real time operating system?",
+          "questionHi": "निम्न में से कौन सा वास्तविक समय परिचालन प्रणाली का प्रकार नहीं है?",
+          "options": [
+            "Hard real time operating system",
+            "Soft real time operating system",
+            "Complex real time operating system",
+            "None of these"
+          ],
+          "answer": 2,
+          "explanation": "Standard RTOS types are Hard, Soft, and Firm real-time systems — not 'Complex real time operating system'."
+        },
+        {
+          "questionEn": "Which type of commands in MS-DOS needs additional files for their execution?",
+          "questionHi": "MS-DOS में किस प्रकार के कमांड को उन्हें निष्पादित (कार्यान्वित) करने के लिए अतिरिक्त फाइलों की आवश्यकता पड़ती है?",
+          "options": [
+            "Internal commands",
+            "External commands",
+            "Batch commands",
+            "None of these"
+          ],
+          "answer": 1,
+          "explanation": "External commands (e.g., FORMAT, XCOPY, CHKDSK) require separate executable files stored on disk."
+        },
+        {
+          "questionEn": "In MS-Word, changing the appearance of a document is called",
+          "questionHi": "MS-DOS में, एक डॉक्यूमेंट के प्रदर्शन को बदलना कहलाता है:",
+          "options": [
+            "Proofing",
+            "Editing",
+            "Formatting",
+            "All of these"
+          ],
+          "answer": 2,
+          "explanation": "Formatting modifies the visual appearance (font, alignment, spacing, borders) of a document."
+        },
+        {
+          "questionEn": "Which command is used in MS-Excel to calculate the total characters in a cell?",
+          "questionHi": "MS-Excel में एक सेल में कुल अक्षरों की गणना के लिए कौन सा कमांड प्रयुक्त होता है?",
+          "options": [
+            "Len",
+            "Length",
+            "Mid",
+            "Sid"
+          ],
+          "answer": 0,
+          "explanation": "In MS Excel, LEN(cell) returns the total number of characters in a text cell (note: the 2018 one-liner sheet misprinted 'Length')."
+        },
+        {
+          "questionEn": "Charts in MS-Excel are constructed with",
+          "questionHi": "MS-Excel में चार्ट्स निर्मित होते हैं:",
+          "options": [
+            "data points",
+            "data series",
+            "data elements",
+            "Both (A) and (B)"
+          ],
+          "answer": 3,
+          "explanation": "Excel charts are constructed using both data points and data series."
+        },
+        {
+          "questionEn": "Which PowerPoint feature will you use to apply motion effects to different objects of a slide?",
+          "questionHi": "एक स्लाइड के विभिन्न ऑब्जेक्ट्स को मोशन प्रभाव देने के लिए PowerPoint के कौन से फीचर का उपयोग करेंगे?",
+          "options": [
+            "Slide transition",
+            "Slide design",
+            "Animation objects",
+            "Animation scheme"
+          ],
+          "answer": 3,
+          "explanation": "Animation schemes apply motion effects to individual objects on a PowerPoint slide."
+        },
+        {
+          "questionEn": "Which of the following is a type of database user?",
+          "questionHi": "निम्न में से कौन सा डाटाबेस यूज़र का एक प्रकार है?",
+          "options": [
+            "Application programmer",
+            "Database Administrator",
+            "End user",
+            "All of these"
+          ],
+          "answer": 3,
+          "explanation": "Application programmers, Database Administrators (DBAs), and end users are all categories of database users."
+        },
+        {
+          "questionEn": "Which of the following is not a type of data model?",
+          "questionHi": "निम्न में से कौन सा डाटा मॉडल का एक प्रकार नहीं है?",
+          "options": [
+            "Hierarchical Model",
+            "Network Model",
+            "Relational Model",
+            "Abstract Model"
+          ],
+          "answer": 3,
+          "explanation": "Hierarchical, Network, and Relational are standard DBMS data models; Abstract Model is not."
+        },
+        {
+          "questionEn": "Microsoft Access is an example of",
+          "questionHi": "माइक्रोसॉफ्ट एक्सेस किसका एक उदाहरण है?",
+          "options": [
+            "Computer",
+            "CPU",
+            "Device",
+            "None of these"
+          ],
+          "answer": 3,
+          "explanation": "Microsoft Access is a Database Management System (RDBMS) software part of MS Office, so the answer is None of these."
+        },
+        {
+          "questionEn": "In MS-Access, Text data type may contain maximum character of",
+          "questionHi": "MS-Access में टेक्स्ट डाटा टाइप में महत्तम अक्षर हो सकते हैं:",
+          "options": [
+            "255 character",
+            "256 character",
+            "1064 character",
+            "No limit"
+          ],
+          "answer": 0,
+          "explanation": "Factually, Short Text in MS Access holds up to 255 characters (note: the scanned 2018 one-liner key erroneously printed 'No limit')."
+        },
+        {
+          "questionEn": "A central computer surrounded by one or more satellite computers is called",
+          "questionHi": "एक मुख्य (केन्द्रीय) कम्प्यूटर जो एक या अधिक सैटेलाइट कम्प्यूटरों से घिरा हुआ होता है, कहलाता है:",
+          "options": [
+            "Bus network",
+            "Ring network",
+            "Star network",
+            "All of these"
+          ],
+          "answer": 2,
+          "explanation": "In a star network topology, all satellite/peripheral nodes connect directly to a central host or hub."
+        },
+        {
+          "questionEn": "A machine that connects two or more electronic mail systems and transfers messages between them is called",
+          "questionHi": "एक मशीन जो दो या अधिक विद्युत मेल प्रणालियों को जोड़ती है तथा उनके मध्य संदेशों का प्रेषण करती है, कहलाती है:",
+          "options": [
+            "Bridges",
+            "User agent",
+            "Mail gateway",
+            "None of these"
+          ],
+          "answer": 2,
+          "explanation": "A mail gateway connects two different email systems and translates/routes messages between them."
+        },
+        {
+          "questionEn": "In OSI Model, which of the following layers decide the path of data?",
+          "questionHi": "OSI मॉडल में निम्न में से कौन सा स्तर डाटा-पथ तय करता है?",
+          "options": [
+            "Physical",
+            "Application",
+            "Network",
+            "None of these"
+          ],
+          "answer": 2,
+          "explanation": "The Network Layer (Layer 3) performs logical addressing (IP) and determines the routing path of data packets."
+        },
+        {
+          "questionEn": "A website is a collection of",
+          "questionHi": "एक वेबसाइट किसका संग्रहण है?",
+          "options": [
+            "programs",
+            "graphics",
+            "algorithms",
+            "None of these"
+          ],
+          "answer": 3,
+          "explanation": "A website is a collection of related web pages hosted under a domain, so the correct choice is None of these."
+        },
+        {
+          "questionEn": "Which of the following is not a part of E-mail address?",
+          "questionHi": "निम्न में से कौन सा ई-मेल एड्रेस का हिस्सा नहीं है?",
+          "options": [
+            "Username",
+            "Domain name",
+            "Protocol",
+            "All of these"
+          ],
+          "answer": 2,
+          "explanation": "An email address consists of username@domain; protocols (e.g., http://) belong to URLs, not email addresses."
+        },
+        {
+          "questionEn": "Which of the following is used to write web pages?",
+          "questionHi": "वेब पेज बनाने के लिए किसका उपयोग होता है?",
+          "options": [
+            "URL",
+            "HTML",
+            "HTTP",
+            "FTP"
+          ],
+          "answer": 1,
+          "explanation": "HTML (HyperText Markup Language) is used to create and structure web pages."
+        },
+        {
+          "questionEn": "Software programs that close potential security breaches in an operating systems are known as",
+          "questionHi": "एक परिचालन प्रणाली में वह सॉफ्टवेयर प्रोग्राम्स क्या कहलाते हैं, जो सम्भावी सुरक्षा अतिक्रमण को बंद करता है?",
+          "options": [
+            "Security patches",
+            "Security repairs",
+            "refresh patches",
+            "None of these"
+          ],
+          "answer": 0,
+          "explanation": "Security patches fix known software vulnerabilities to close potential security breaches."
+        },
+        {
+          "questionEn": "A virus that can delete antivirus software is called a",
+          "questionHi": "एक वायरस जो एंटी-वायरस सॉफ्टवेयर को डिलीट कर सकता है, कहलाता है:",
+          "options": [
+            "consortium",
+            "vaccine",
+            "retrovirus",
+            "None of these"
+          ],
+          "answer": 2,
+          "explanation": "A retrovirus specifically targets and attempts to disable or delete antivirus programs."
+        },
+        {
+          "questionEn": "Encapsulation is also known as",
+          "questionHi": "कैप्सूलीकरण इससे भी जाना जाता है:",
+          "options": [
+            "Information hiding",
+            "Data abstraction",
+            "Data management",
+            "None of these"
+          ],
+          "answer": 0,
+          "explanation": "Encapsulation bundles data and methods together and restricts direct external access — known as information hiding."
+        }
+      ]
+    },
+    {
+      "name": "Indian History (Q53–67)",
+      "questions": [
+        {
+          "questionEn": "Which of the following sites has the most impressive drainage system?",
+          "questionHi": "निम्न में से किस स्थल (साइट) पर सबसे प्रभावशाली जल-निकास व्यवस्था पाई गई है?",
+          "options": [
+            "Mohenjodaro",
+            "Dholavira",
+            "Banawali",
+            "Harappa"
+          ],
+          "answer": 0,
+          "explanation": "Mohenjodaro is celebrated for its remarkably well-planned covered brick drainage system."
+        },
+        {
+          "questionEn": "The first and most important event of Ashoka's reign recorded in his inscriptions was",
+          "questionHi": "अशोक के शासन में प्रथम तथा सबसे महत्वपूर्ण घटना जो उसके शिलालेखों में अंकित है, थी:",
+          "options": [
+            "his conversion to Buddhism",
+            "Kalinga War",
+            "concept of Dhamma",
+            "his attaining the throne"
+          ],
+          "answer": 1,
+          "explanation": "Major Rock Edict XIII highlights the Kalinga War (261 BCE) as the decisive turning point of Ashoka's reign."
+        },
+        {
+          "questionEn": "Pliny was a",
+          "questionHi": "प्लीनी थे, एक:",
+          "options": [
+            "Roman writer",
+            "Greek writer",
+            "Parthian writer",
+            "Chinese writer"
+          ],
+          "answer": 0,
+          "explanation": "Pliny the Elder was a Roman naturalist and writer famous for 'Naturalis Historia'."
+        },
+        {
+          "questionEn": "In central India, the Kushan rule was followed immediately by",
+          "questionHi": "मध्य भारत में, कुषाण शासन का तुरंत पश्चात् अनुगमन किसके द्वारा किया गया?",
+          "options": [
+            "Murundas",
+            "Kanvas",
+            "Satavahanas",
+            "Guptas"
+          ],
+          "answer": 0,
+          "explanation": "The Murundas briefly succeeded the Kushanas in central India before the rise of the Guptas."
+        },
+        {
+          "questionEn": "Which is one of the earliest residential-cum-teaching institution?",
+          "questionHi": "निम्न में से कौन सा सबसे पुराना निवास-सह-शैक्षणिक संस्थान था?",
+          "options": [
+            "Nalanda",
+            "Vikramashila",
+            "Taxila",
+            "Kanchi"
+          ],
+          "answer": 0,
+          "explanation": "Nalanda University in Bihar is widely regarded as one of the earliest residential-cum-teaching universities."
+        },
+        {
+          "questionEn": "Who founded the Pala empire?",
+          "questionHi": "पाल साम्राज्य का संस्थापक कौन था?",
+          "options": [
+            "Ruhma",
+            "Dhruva",
+            "Dharamapala",
+            "Gopala"
+          ],
+          "answer": 3,
+          "explanation": "Gopala founded the Pala dynasty in Bengal around 750 CE."
+        },
+        {
+          "questionEn": "Who was the court poet of King Mahipala of Kannauj?",
+          "questionHi": "कन्नौज के राजा महीपाल के राज-कवि कौन थे?",
+          "options": [
+            "Kalhana",
+            "Bana",
+            "Ravikirti",
+            "Rajsekhara"
+          ],
+          "answer": 3,
+          "explanation": "Rajsekhara served as the court poet of Gurjara-Pratihara rulers Mahendrapala I and Mahipala."
+        },
+        {
+          "questionEn": "Who constituted a council known as 'Umara-i-Chahalgani'?",
+          "questionHi": "'उमर-ए-चहलगानी' नामक परिषद् की रचना किसने की थी?",
+          "options": [
+            "Balban",
+            "Iltutmish",
+            "Sikandar Lodi",
+            "Aram Shah"
+          ],
+          "answer": 1,
+          "explanation": "Iltutmish organized the elite corps of forty Turkish nobles called Turkan-i-Chahalgani."
+        },
+        {
+          "questionEn": "Al-Beruni came to India in",
+          "questionHi": "अल-बरुनी भारत कब आया था?",
+          "options": [
+            "9th century AD",
+            "10th century AD",
+            "11th century AD",
+            "12th century AD"
+          ],
+          "answer": 2,
+          "explanation": "Al-Beruni arrived in India in the 11th century AD (1017 CE) and wrote 'Kitab-ul-Hind'."
+        },
+        {
+          "questionEn": "The Chola empire came to be extinguished finally with the invasion of",
+          "questionHi": "किसके आक्रमण के कारण चोल साम्राज्य का अंतिम रूप से पतन (शमन) हुआ?",
+          "options": [
+            "Alauddin Khalji",
+            "Muhammad bin Tughlaq",
+            "Balban",
+            "Firoz Shah Tughlaq"
+          ],
+          "answer": 0,
+          "explanation": "As per the 2018 official key, Alauddin Khalji's southern campaigns (led by Malik Kafur) are credited here."
+        },
+        {
+          "questionEn": "What led to the Maratha empire becoming a confederacy of feudal chiefs?",
+          "questionHi": "किसके कारण मराठा साम्राज्य एक सामंती मुखियाओं का राज्यसंघ संभव बना?",
+          "options": [
+            "The rise of the Peshwas",
+            "Sambhaji's weaknesses",
+            "Ambitions of the old Sardars like Angrias and Bhonsles",
+            "None of these"
+          ],
+          "answer": 0,
+          "explanation": "The rise of the Peshwas decentralized power into a confederacy of chiefs including Scindia, Holkar, Bhonsle, and Gaekwad."
+        },
+        {
+          "questionEn": "Who was the first secular ruler of the Afghan clan?",
+          "questionHi": "अफगान वंश का प्रथम धर्मनिरपेक्ष शासक कौन था?",
+          "options": [
+            "Chengiz Khan",
+            "Balban",
+            "Sher Shah",
+            "Abul Shah"
+          ],
+          "answer": 2,
+          "explanation": "Sher Shah Suri is noted for inclusive, merit-based secular governance."
+        },
+        {
+          "questionEn": "The Dual system of government was abolished by",
+          "questionHi": "द्वैध-शासन प्रणाली का उन्मूलन किया गया था:",
+          "options": [
+            "Lord Canning",
+            "Warren Hastings",
+            "Lord Rippon",
+            "Lord Lytton"
+          ],
+          "answer": 1,
+          "explanation": "Warren Hastings abolished Robert Clive's Dual System of Government in Bengal in 1772."
+        },
+        {
+          "questionEn": "Which militant nationalist killed the 'Rand'?",
+          "questionHi": "किस राष्ट्रवादी सिपाही ने 'रैंड' का कत्ल किया था?",
+          "options": [
+            "Damodar Chapikar",
+            "Barindra Kumar Ghosh",
+            "Jatindranath Banerjee",
+            "Prafulla Chaki"
+          ],
+          "answer": 0,
+          "explanation": "Damodar Hari Chapekar (with his brothers) assassinated British Plague Commissioner W. C. Rand in Pune in 1897."
+        },
+        {
+          "questionEn": "Which of the following leaders was not involved with the emergence of Trade Union Movements?",
+          "questionHi": "निम्न में से कौन सा नेता श्रमिक संघ आंदोलनों के उद्भव में शामिल नहीं था?",
+          "options": [
+            "Lala Lajpat Rai",
+            "B.P. Wadia",
+            "M.A. Jinnah",
+            "N.M. Joshi"
+          ],
+          "answer": 2,
+          "explanation": "Lala Lajpat Rai, B. P. Wadia, and N. M. Joshi pioneered India's early trade union movement, not M. A. Jinnah."
+        }
+      ]
+    },
+    {
+      "name": "Geography (Q68–87)",
+      "questions": [
+        {
+          "questionEn": "Faulting owes its origin to",
+          "questionHi": "भ्रंशन उद्भवित होता है:",
+          "options": [
+            "tensional forces",
+            "compressional forces",
+            "convergent forces",
+            "All of these"
+          ],
+          "answer": 0,
+          "explanation": "As per the 2018 official key, tensional forces are cited (though compressional forces can also produce reverse faults)."
+        },
+        {
+          "questionEn": "The origin of earth dates back to",
+          "questionHi": "पृथ्वी का उद्भव माना गया है आज से पूर्व:",
+          "options": [
+            "3.6 billion years",
+            "4.6 billion years",
+            "5.6 billion years",
+            "6.6 billion years"
+          ],
+          "answer": 1,
+          "explanation": "Earth formed approximately 4.6 billion years ago (note: Hindi line in the booklet misprints 'करोड़' instead of 'अरब')."
+        },
+        {
+          "questionEn": "Monsoon winds fall in the category of",
+          "questionHi": "मानसूनी हवाएँ किस वर्ग में आती हैं?",
+          "options": [
+            "planetary winds",
+            "local winds",
+            "periodic winds",
+            "None of these"
+          ],
+          "answer": 2,
+          "explanation": "Monsoon winds reverse direction seasonally and are therefore periodic (seasonal) winds."
+        },
+        {
+          "questionEn": "Which of the following is not a form of precipitation?",
+          "questionHi": "निम्न में से कौन सा एक वर्षण (पातन) का एक प्रकार नहीं है?",
+          "options": [
+            "Snow",
+            "Dew",
+            "Sleet",
+            "Hail"
+          ],
+          "answer": 1,
+          "explanation": "Dew forms by direct condensation on cool surfaces rather than falling from clouds as precipitation."
+        },
+        {
+          "questionEn": "The position of the sun, the moon and the earth in a straight line is called",
+          "questionHi": "सूर्य, चंद्र तथा पृथ्वी की एक सीधी रेखा में स्थिति कहलाती है:",
+          "options": [
+            "syzygy",
+            "quadrature",
+            "opposition",
+            "None of these"
+          ],
+          "answer": 0,
+          "explanation": "Syzygy is the straight-line alignment of the Sun, Earth, and Moon."
+        },
+        {
+          "questionEn": "Which of the following is not a method of Solid Waste Management?",
+          "questionHi": "निम्न में से कौन सी एक ठोस अपशिष्ट प्रबंधन की विधि नहीं है?",
+          "options": [
+            "Incineration",
+            "Composting",
+            "Landfill sites",
+            "None of these"
+          ],
+          "answer": 3,
+          "explanation": "Incineration, composting, and landfilling are all standard solid waste management methods."
+        },
+        {
+          "questionEn": "Which of the following countries consume more fish than any other country in the world?",
+          "questionHi": "निम्न में से किस देश में अन्य देशों के मुकाबले अधिक मछली का उपभोग किया जाता है?",
+          "options": [
+            "France",
+            "China",
+            "Great Britain",
+            "Japan"
+          ],
+          "answer": 3,
+          "explanation": "As per the 2018 official key, Japan is the answer (historically highest per capita fish consumption)."
+        },
+        {
+          "questionEn": "Mixed cultivation is found throughout",
+          "questionHi": "संपूर्ण ____ में मिश्र खेती पाई जाती है।",
+          "options": [
+            "Asia",
+            "Europe",
+            "Africa",
+            "Australia"
+          ],
+          "answer": 1,
+          "explanation": "Mixed farming (crops + livestock) is widely practiced across Europe."
+        },
+        {
+          "questionEn": "Cheviot Hills are situated in",
+          "questionHi": "चेवियोट पहाड़ियाँ अवस्थित हैं:",
+          "options": [
+            "Ireland",
+            "Iceland",
+            "England",
+            "Scotland"
+          ],
+          "answer": 3,
+          "explanation": "The Cheviot Hills lie along the Anglo-Scottish border; the 2018 official key gives Scotland."
+        },
+        {
+          "questionEn": "The Shan Massif Plateau is situated in",
+          "questionHi": "शैन मैशिफ पठार अवस्थित है:",
+          "options": [
+            "Thailand",
+            "Myanmar",
+            "Indonesia",
+            "Malaysia"
+          ],
+          "answer": 1,
+          "explanation": "The Shan Plateau is located in eastern Myanmar."
+        },
+        {
+          "questionEn": "The Mallamalais and Palkonda Hills are situated in",
+          "questionHi": "मल्लामलाई तथा पालकोंडा पहाड़ियाँ अवस्थित हैं:",
+          "options": [
+            "Eastern Ghats",
+            "Western Ghats",
+            "Ajanta Range",
+            "None of these"
+          ],
+          "answer": 0,
+          "explanation": "Nallamala (printed Mallamalai) and Palkonda Hills are part of the Eastern Ghats."
+        },
+        {
+          "questionEn": "Which of the following rivers does not form a rift valley?",
+          "questionHi": "निम्न में से कौन सी नदी विभ्रंश-घाटी का निर्माण नहीं करती है?",
+          "options": [
+            "Godavari",
+            "Narmada",
+            "Tapti",
+            "None of these"
+          ],
+          "answer": 0,
+          "explanation": "Narmada and Tapi are classic rift valley rivers; Godavari does not form a rift valley like them."
+        },
+        {
+          "questionEn": "Winter rainfall in Tamil Nadu is due to",
+          "questionHi": "तमिलनाडु में शीतकालीन वर्षा का कारण है:",
+          "options": [
+            "retreating monsoons",
+            "temperate cyclones",
+            "trade winds",
+            "north-south monsoons"
+          ],
+          "answer": 0,
+          "explanation": "Retreating (North-East) monsoon winds pick up moisture over the Bay of Bengal and bring winter rain to Tamil Nadu."
+        },
+        {
+          "questionEn": "Red soil is poor in",
+          "questionHi": "लाल मृदा में किसकी मात्रा कम होती है?",
+          "options": [
+            "Phosphorus",
+            "Nitrogen",
+            "Lime",
+            "All of these"
+          ],
+          "answer": 3,
+          "explanation": "Red soil is rich in iron oxide but poor in phosphorus, nitrogen, lime, and humus."
+        },
+        {
+          "questionEn": "The state of India with the largest percentage of land area under forest cover is",
+          "questionHi": "वन-आच्छादन वाला सबसे बड़ा भू-क्षेत्र (प्रतिशत में) वाला भारत का राज्य:",
+          "options": [
+            "Madhya Pradesh",
+            "Arunachal Pradesh",
+            "Assam",
+            "Odisha"
+          ],
+          "answer": 1,
+          "explanation": "Among the given options, Arunachal Pradesh has the highest percentage of land area under forest cover (per ISFR)."
+        },
+        {
+          "questionEn": "Which of the following power projects is being constructed on the river Bhagirathi?",
+          "questionHi": "निम्न में से कौन सी शक्ति परियोजना भागीरथी नदी पर निर्माणाधीन है?",
+          "options": [
+            "Dulhasti Project",
+            "Tehri Dam",
+            "Sardar Sarovar Dam",
+            "All of these"
+          ],
+          "answer": 1,
+          "explanation": "Tehri Dam is built across the Bhagirathi river in Uttarakhand."
+        },
+        {
+          "questionEn": "Which of the following is the biggest oil refinery of India?",
+          "questionHi": "निम्न में से कौन सी भारत की सबसे बड़ी ऑयल रिफाइनरी है?",
+          "options": [
+            "Mathura",
+            "Barauni",
+            "Koyali",
+            "Nunmati"
+          ],
+          "answer": 2,
+          "explanation": "Among the given PSU refineries, Koyali (Vadodara, Gujarat) is the largest (Jamnagar is largest overall in India)."
+        },
+        {
+          "questionEn": "Forests of Karnataka Plateau are famous for",
+          "questionHi": "कर्नाटक पठार के जंगल इसके लिए प्रसिद्ध हैं:",
+          "options": [
+            "Teak",
+            "Sandal",
+            "Sal",
+            "Mahogany"
+          ],
+          "answer": 1,
+          "explanation": "The Karnataka Plateau is renowned for its sandalwood (Chandan) forests."
+        },
+        {
+          "questionEn": "Cash crops do not include",
+          "questionHi": "नकदी फसलों में सम्मिलित नहीं है:",
+          "options": [
+            "Sugarcane",
+            "Cotton",
+            "Jute",
+            "Wheat"
+          ],
+          "answer": 3,
+          "explanation": "Sugarcane, cotton, and jute are cash crops, whereas wheat is a food grain crop."
+        },
+        {
+          "questionEn": "In which State the sex-ratio is more or less balanced?",
+          "questionHi": "किस राज्य में लिंगानुपात लगभग संतुलित है?",
+          "options": [
+            "Himachal Pradesh",
+            "Kerala",
+            "Andhra Pradesh",
+            "Tamil Nadu"
+          ],
+          "answer": 3,
+          "explanation": "Per Census 2011, Tamil Nadu had a sex ratio of 996 females per 1,000 males — closest to 1,000 among the options."
+        }
+      ]
+    },
+    {
+      "name": "Indian Polity (Q88–99)",
+      "questions": [
+        {
+          "questionEn": "Which of the following features of the Constitution of India resemble the American Constitution?",
+          "questionHi": "भारतीय संविधान का कौन सा लक्षण अमरीकी संविधान से समानता रखता है?",
+          "options": [
+            "A written Constitution",
+            "Single Citizenship",
+            "Integrated judiciary",
+            "Parliamentary form of government"
+          ],
+          "answer": 0,
+          "explanation": "Like the US Constitution, India has a written constitution."
+        },
+        {
+          "questionEn": "Who adopted the Constitution of India on the 26th November, 1949?",
+          "questionHi": "26 नवंबर, 1949 को भारतीय संविधान को स्वीकार (अंगीकार) किया था:",
+          "options": [
+            "People of India",
+            "Parliament of India",
+            "Cabinet",
+            "None of these"
+          ],
+          "answer": 0,
+          "explanation": "The Preamble declares that 'We, the People of India' adopted the Constitution on 26 November 1949."
+        },
+        {
+          "questionEn": "Which Article of the Constitution allows the Centre to form new States?",
+          "questionHi": "भारतीय संविधान का कौन सा अनुच्छेद केंद्र को नये राज्य निर्माण को अनुमत करता है?",
+          "options": [
+            "Article 3",
+            "Article 4",
+            "Article 5",
+            "Article 6"
+          ],
+          "answer": 0,
+          "explanation": "Article 3 empowers Parliament to form new states or alter existing state boundaries/names."
+        },
+        {
+          "questionEn": "Which of the following Presidents of India was also the Secretary General of Non-Aligned Movement for some period?",
+          "questionHi": "निम्न में से भारत के कौन से राष्ट्रपति कुछ समय के लिए गुट-निरपेक्ष आंदोलन का महा-सचिव भी थे?",
+          "options": [
+            "Dr. S. Radhakrishnan",
+            "V.V. Giri",
+            "Giani Zail Singh",
+            "Dr. Shankar Dayal Sharma"
+          ],
+          "answer": 2,
+          "explanation": "Giani Zail Singh served as Secretary-General of the Non-Aligned Movement (1983–1986)."
+        },
+        {
+          "questionEn": "Which of the following is not a Parliamentary Committee?",
+          "questionHi": "निम्न में से कौन सी एक संसदीय समिति नहीं है?",
+          "options": [
+            "Committee on Public Accounts",
+            "Committee on Public Undertakings",
+            "Committee on Estimates",
+            "Committee on Demands for Grants Committee"
+          ],
+          "answer": 3,
+          "explanation": "PAC, COPU, and Estimates Committee are the three financial parliamentary committees; there is no 'Demands for Grants Committee'."
+        },
+        {
+          "questionEn": "The Chief Justice of India can be removed by the",
+          "questionHi": "भारत के मुख्य न्यायाधीश को हटाया जा सकता है:",
+          "options": [
+            "President",
+            "Parliament",
+            "President on a Resolution by the Parliament",
+            "None of these"
+          ],
+          "answer": 2,
+          "explanation": "Under Article 124(4), the President removes the CJI only on an address passed by both Houses of Parliament with a special majority."
+        },
+        {
+          "questionEn": "Who is responsible for the observance of the Rules of Business of the State Government in India?",
+          "questionHi": "भारत में राज्य सरकार के कार्यकलापों में नियमों के अनुपालन के लिए कौन उत्तरदायी है?",
+          "options": [
+            "The Governor",
+            "The Chief Minister",
+            "The Advocate General",
+            "The Chief Secretary of the State Government"
+          ],
+          "answer": 3,
+          "explanation": "The Chief Secretary heads the state administration and ensures observance of Rules of Business."
+        },
+        {
+          "questionEn": "Which one of the following States has minimum numbers of members in their legislative assemblies?",
+          "questionHi": "निम्न में किस राज्य की विधान सभा में सदस्यों की संख्या सबसे कम है?",
+          "options": [
+            "Arunachal Pradesh",
+            "Sikkim",
+            "Goa",
+            "Tripura"
+          ],
+          "answer": 1,
+          "explanation": "Sikkim has the smallest Legislative Assembly among Indian states with 32 seats."
+        },
+        {
+          "questionEn": "Which of the following was an associate State of India before becoming a full fledged State?",
+          "questionHi": "निम्न में से कौन सा पूर्ण राज्य बनने से पूर्व भारत का एक संबद्ध राज्य था?",
+          "options": [
+            "Mizoram",
+            "Meghalaya",
+            "Manipur",
+            "Sikkim"
+          ],
+          "answer": 3,
+          "explanation": "Sikkim became an Associate State via the 35th Amendment (1974) and a full state via the 36th Amendment (1975)."
+        },
+        {
+          "questionEn": "A proclamation of National Emergency automatically suspends",
+          "questionHi": "राष्ट्रीय आपातकाल की घोषणा किसे स्वतः स्थगित करता है?",
+          "options": [
+            "Right to Freedom",
+            "Right to Constitutional Remedies",
+            "All Fundamental Rights",
+            "None of these"
+          ],
+          "answer": 0,
+          "explanation": "Under Article 358, the freedoms under Article 19 (Right to Freedom) are automatically suspended during a war/external-aggression National Emergency."
+        },
+        {
+          "questionEn": "Territorial waters of India extends upto how many nautical miles?",
+          "questionHi": "भारत का सीमांतर्गत जलक्षेत्र कितने नॉटिकल मील तक विस्तारित है?",
+          "options": [
+            "8",
+            "12",
+            "18",
+            "22"
+          ],
+          "answer": 1,
+          "explanation": "India's territorial waters extend up to 12 nautical miles from the baseline."
+        },
+        {
+          "questionEn": "UPSC submits its annual report on its work to",
+          "questionHi": "UPSC अपने कार्यों की वार्षिक विवरणी किसके समक्ष प्रस्तुत करता है?",
+          "options": [
+            "the Union Home Minister",
+            "the President",
+            "the Parliament",
+            "the Chief Justice of India"
+          ],
+          "answer": 1,
+          "explanation": "Under Article 323, UPSC submits its annual report to the President of India."
+        }
+      ]
+    },
+    {
+      "name": "Indian Economy (Q100–110)",
+      "questions": [
+        {
+          "questionEn": "Unemployment which occurs when workers move from one job to another job is known as",
+          "questionHi": "कामगारों के एक जॉब से अन्य जॉब में प्रस्थान के समय उत्पन्न बेरोजगारी कहलाती है:",
+          "options": [
+            "seasonal unemployment",
+            "frictional unemployment",
+            "cyclical unemployment",
+            "technological unemployment"
+          ],
+          "answer": 1,
+          "explanation": "Frictional unemployment occurs temporarily during job transitions."
+        },
+        {
+          "questionEn": "The outlines of Second Five Year Plan was made by",
+          "questionHi": "द्वितीय पंचवर्षीय योजना की रूपरेखा तैयार की गई थी:",
+          "options": [
+            "B.N. Gadgil",
+            "V.K.R.V. Rao",
+            "P.C. Mahalanobis",
+            "C.N. Vakil"
+          ],
+          "answer": 2,
+          "explanation": "The Second Five-Year Plan (1956–61) was built on the P. C. Mahalanobis model."
+        },
+        {
+          "questionEn": "Who sets up the 'Base Rate' for banks?",
+          "questionHi": "बैंकों के लिए \"आधार दर\" कौन तय करता है?",
+          "options": [
+            "RBI",
+            "Ministry of Finance",
+            "Ministry of Commerce",
+            "Individual Bank's Board"
+          ],
+          "answer": 3,
+          "explanation": "Each bank's individual Board of Directors fixes its Base Rate within RBI guidelines."
+        },
+        {
+          "questionEn": "The wage policy in India is based on",
+          "questionHi": "भारत में वेतन नीति आधारित है:",
+          "options": [
+            "productivity",
+            "standard of living",
+            "cost of living",
+            "None of these"
+          ],
+          "answer": 2,
+          "explanation": "Wage policy and dearness allowance in India are based on the cost of living index."
+        },
+        {
+          "questionEn": "Which of the following States has the literacy rate lower than the national average?",
+          "questionHi": "राष्ट्रीय औसत की तुलना में निम्न में से किस राज्य की साक्षरता दर कम है?",
+          "options": [
+            "Karnataka",
+            "West Bengal",
+            "Andhra Pradesh",
+            "Maharashtra"
+          ],
+          "answer": 2,
+          "explanation": "Per Census 2011, Andhra Pradesh (67.0%) had a literacy rate below the national average (74.0%)."
+        },
+        {
+          "questionEn": "Which State in India is estimated to have the largest coal reserves in India?",
+          "questionHi": "भारत के किस राज्य में सबसे अधिक मात्रा में कोयला भंडार होने का आकलन किया गया है?",
+          "options": [
+            "Bihar",
+            "Jharkhand",
+            "Madhya Pradesh",
+            "Odisha"
+          ],
+          "answer": 1,
+          "explanation": "Jharkhand holds the largest estimated coal reserves in India."
+        },
+        {
+          "questionEn": "The percentage of agriculture land is very high in all the following States except",
+          "questionHi": "निम्नलिखित सभी राज्यों में कृषि भूमि का प्रतिशत अति उच्च है, सिवाय:",
+          "options": [
+            "Punjab",
+            "Haryana",
+            "Uttar Pradesh",
+            "Sikkim"
+          ],
+          "answer": 3,
+          "explanation": "Mountainous, heavily forested Sikkim has a much smaller share of agricultural land than the northern plains."
+        },
+        {
+          "questionEn": "Which of the following is not a part of India's Money Market?",
+          "questionHi": "निम्न में से कौन सा भारत के मुद्रा बाजार का एक हिस्सा नहीं है?",
+          "options": [
+            "Bill Markets",
+            "Banks",
+            "Mutual Fund",
+            "Indian Gold Council"
+          ],
+          "answer": 3,
+          "explanation": "Indian Gold Council deals with bullion/gold rather than short-term money market instruments."
+        },
+        {
+          "questionEn": "In India, the NABARD does not provide refinance to",
+          "questionHi": "भारत में नाबार्ड पुनः वित्त किसे प्रदान नहीं करती है?",
+          "options": [
+            "Scheduled Commercial Banks",
+            "Regional Rural Banks",
+            "State Land Development Banks",
+            "Export-Import Bank"
+          ],
+          "answer": 3,
+          "explanation": "NABARD refinances rural/agricultural credit institutions, not the Export-Import Bank (EXIM Bank)."
+        },
+        {
+          "questionEn": "The largest item of expenditure in the current account of the Central Government budget is",
+          "questionHi": "केन्द्रीय सरकार के बजट के चालू खाते में व्यय की सबसे बड़ी मद है:",
+          "options": [
+            "Defence Expenditure",
+            "Interest Payments",
+            "Subsidies",
+            "Expenditure on social services"
+          ],
+          "answer": 2,
+          "explanation": "Printed 2018 key marked (C) Subsidies (परिदान); factually, Interest Payments is the single largest revenue/current-account expenditure item of the Union Budget."
+        },
+        {
+          "questionEn": "Special Economic Zone Act became effective in",
+          "questionHi": "विशिष्ट आर्थिक क्षेत्र अधिनियम लागू हुआ:",
+          "options": [
+            "2004",
+            "2005",
+            "2006",
+            "2007"
+          ],
+          "answer": 2,
+          "explanation": "The SEZ Act 2005 came into force along with SEZ Rules on 10 February 2006."
+        }
+      ]
+    },
+    {
+      "name": "General Science (Q111–120)",
+      "questions": [
+        {
+          "questionEn": "Gravitational forces are",
+          "questionHi": "गुरुत्वाकर्षण बल होते हैं:",
+          "options": [
+            "the weakest force in nature",
+            "the strongest force in nature",
+            "negligible in nature",
+            "None of these"
+          ],
+          "answer": 0,
+          "explanation": "Gravity is the weakest of the four fundamental forces of nature."
+        },
+        {
+          "questionEn": "Thermal radiations are",
+          "questionHi": "तापीय विकिरण होते हैं:",
+          "options": [
+            "Mechanical waves",
+            "Magnetic waves",
+            "Electromagnetic waves",
+            "None of these"
+          ],
+          "answer": 2,
+          "explanation": "Thermal radiation consists of electromagnetic waves (mostly infrared)."
+        },
+        {
+          "questionEn": "A D.C. device which generates very high voltage is",
+          "questionHi": "एक डी.सी. उपकरण जो अति उच्च वोल्टेज पैदा करता है:",
+          "options": [
+            "Transformer",
+            "Rectifier",
+            "D.C. Generator",
+            "Induction coil"
+          ],
+          "answer": 3,
+          "explanation": "An induction coil generates very high-voltage pulses from a low-voltage DC source."
+        },
+        {
+          "questionEn": "Which is most elastic?",
+          "questionHi": "निम्न में से सर्वाधिक प्रत्यास्थ है:",
+          "options": [
+            "Wet clay",
+            "Glass",
+            "Rubber",
+            "Steel"
+          ],
+          "answer": 3,
+          "explanation": "Steel has the highest Young's modulus, making it the most elastic material among these."
+        },
+        {
+          "questionEn": "A pH of 7 signifies",
+          "questionHi": "pH में 7 का अंकन दर्शाता है:",
+          "options": [
+            "Pure water",
+            "Neutral solution",
+            "Acidic solution",
+            "Basic solution"
+          ],
+          "answer": 1,
+          "explanation": "A pH of 7 signifies a neutral solution on the 0–14 pH scale."
+        },
+        {
+          "questionEn": "Which one of the following compounds is insoluble in water?",
+          "questionHi": "निम्न में से कौन सा यौगिक जल में अघुलनशील है?",
+          "options": [
+            "Fructose",
+            "Cellulose",
+            "Maltose",
+            "Cellobiose"
+          ],
+          "answer": 1,
+          "explanation": "Cellulose is a structural polysaccharide insoluble in water."
+        },
+        {
+          "questionEn": "Penicillin was discovered by",
+          "questionHi": "पेनिसिलीन के शोधक थे:",
+          "options": [
+            "Waksman",
+            "Pasteur",
+            "Alexander Fleming",
+            "Ronald Ross"
+          ],
+          "answer": 2,
+          "explanation": "Alexander Fleming discovered penicillin in 1928."
+        },
+        {
+          "questionEn": "Fats in human body are stored in",
+          "questionHi": "मानव शरीर में चरबी संग्रहित होती है:",
+          "options": [
+            "Liver",
+            "Pancreas",
+            "Kidney",
+            "Adipose tissue"
+          ],
+          "answer": 3,
+          "explanation": "Adipose tissue stores fat beneath the skin and around internal organs."
+        },
+        {
+          "questionEn": "The disease 'Thrombosis' is associated with",
+          "questionHi": "\"थ्रोम्बोसिस\" बीमारी संबंधित है:",
+          "options": [
+            "Heart",
+            "Eyes",
+            "Blood",
+            "Lungs"
+          ],
+          "answer": 2,
+          "explanation": "Thrombosis is the formation of a blood clot inside a blood vessel."
+        },
+        {
+          "questionEn": "Citrus fruits are rich sources of",
+          "questionHi": "सिट्रस फलों में प्रचुर मात्रा में होता है:",
+          "options": [
+            "Vitamin A",
+            "Potassium",
+            "Iron",
+            "Vitamin C"
+          ],
+          "answer": 3,
+          "explanation": "Citrus fruits are rich in Vitamin C (ascorbic acid)."
+        }
+      ]
+    },
+    {
+      "name": "Current Affairs 2018 (Q121–130)",
+      "questions": [
+        {
+          "questionEn": "The 2018 Vishwa Shanti Ahimsa Sammelan (VSAS) has organised recently in which State?",
+          "questionHi": "हाल ही में किस राज्य में विश्व शांति अहिंसा सम्मेलन (VSAS) 2018 आयोजित हुआ?",
+          "options": [
+            "Maharashtra",
+            "Uttar Pradesh",
+            "Gujarat",
+            "Assam"
+          ],
+          "answer": 0,
+          "explanation": "VSAS 2018 was held at Mangi-Tungi in Nashik district, Maharashtra."
+        },
+        {
+          "questionEn": "Which of the following banks has recently become the India's first PSU bank to introduce comprehensive wealth business services for its clients?",
+          "questionHi": "हाल ही में, निम्न में से कौन सी बैंक भारत की सर्वप्रथम PSU बैंक बनी, जो अपने ग्राहकों के लिए बृहत् संपदा व्यवसाय सेवाएँ परिचालन में लायी?",
+          "options": [
+            "SBI",
+            "PNB",
+            "Bank of Baroda",
+            "Dena Bank"
+          ],
+          "answer": 0,
+          "explanation": "State Bank of India (SBI) became the first PSU bank to launch comprehensive wealth management services."
+        },
+        {
+          "questionEn": "The famous Shahi Litchi of which State has recently got the Geographical Indication (GI) tag?",
+          "questionHi": "हाल ही में, किस राज्य की प्रसिद्ध शाही लीची को जिओग्राफिकल इंडिकेशन (GI) टैग प्राप्त हुआ है?",
+          "options": [
+            "Uttar Pradesh",
+            "Uttarakhand",
+            "Bihar",
+            "Manipur"
+          ],
+          "answer": 2,
+          "explanation": "Muzaffarpur's Shahi Litchi in Bihar received the GI tag in 2018."
+        },
+        {
+          "questionEn": "Which of the following States is set to become the India's first smoke free State?",
+          "questionHi": "निम्न में से कौन सा राज्य भारत का प्रथम \"धुआँ मुक्त राज्य\" बनने जा रहा है?",
+          "options": [
+            "Karnataka",
+            "Kerala",
+            "Tamil Nadu",
+            "Andhra Pradesh"
+          ],
+          "answer": 1,
+          "explanation": "Kerala was marked in the 2018 official key."
+        },
+        {
+          "questionEn": "Which State has recently celebrated the Kati Bihu Festival 2018?",
+          "questionHi": "हाल ही में किस राज्य में कटी बिहू त्यौहार-2018 मनाया?",
+          "options": [
+            "Meghalaya",
+            "Assam",
+            "West Bengal",
+            "Jharkhand"
+          ],
+          "answer": 1,
+          "explanation": "Kati Bihu (Kongali Bihu) is celebrated in Assam."
+        },
+        {
+          "questionEn": "Who has won the 2018 Man Booker Prize for Fiction?",
+          "questionHi": "कथासाहित्य के लिए किसे मान बूकर पुरस्कार-2018 प्राप्त हुआ?",
+          "options": [
+            "Anna Burns",
+            "Val McDermid",
+            "Leo Robson",
+            "Leanne Shapton"
+          ],
+          "answer": 0,
+          "explanation": "Anna Burns won the 2018 Man Booker Prize for her novel 'Milkman'."
+        },
+        {
+          "questionEn": "Which country has successfully tested world's largest unmanned transport drone 'FH-98' recently?",
+          "questionHi": "हाल ही में किस देश ने विश्व का सबसे बड़ा मानवरहित परिवहन ड्रोन 'FH-98' का सफल परीक्षण किया?",
+          "options": [
+            "Germany",
+            "China",
+            "Japan",
+            "Indonesia"
+          ],
+          "answer": 1,
+          "explanation": "China successfully tested the Feihong-98 (FH-98) cargo drone in 2018."
+        },
+        {
+          "questionEn": "Which Indian personality has recently conferred with the Civilian Honour of Mexico?",
+          "questionHi": "हाल ही में किस भारतीय व्यक्तित्व ने मेक्सिको नागरिक सम्मान प्राप्त किया?",
+          "options": [
+            "Ratan Tata",
+            "Mukesh Ambani",
+            "Ajit Doval",
+            "Raghupati Singhania"
+          ],
+          "answer": 3,
+          "explanation": "Raghupati Singhania received Mexico's Order of the Aztec Eagle in 2018."
+        },
+        {
+          "questionEn": "Which Indian personality has recently appointed goodwill ambassador for Nepal tourism?",
+          "questionHi": "हाल ही में किस भारतीय व्यक्तित्व को नेपाल पर्यटन के लिए सद्भाव राजदूत नियुक्त किया गया है?",
+          "options": [
+            "Jaya Prada",
+            "Akshay Kumar",
+            "Naseeruddin Shah",
+            "Raveena Tandon"
+          ],
+          "answer": 0,
+          "explanation": "Actress Jaya Prada was appointed goodwill ambassador for Nepal tourism in 2018."
+        },
+        {
+          "questionEn": "Who has been named 'The 2018 Best FIFA Men's player'?",
+          "questionHi": "श्रेष्ठ FIFA (फीफा) पुरुष खिलाड़ी-2018 किसे घोषित किया गया है?",
+          "options": [
+            "Lionel Messi",
+            "Luka Modric",
+            "Cristiano Ronaldo",
+            "Mohamed Salah"
+          ],
+          "answer": 1,
+          "explanation": "Luka Modric won the 2018 Best FIFA Men's Player award."
+        }
+      ]
+    },
+    {
+      "name": "Logical Reasoning (Q131–138)",
+      "questions": [
+        {
+          "questionEn": "Which of the following letters is 14th to the right of 6th letter from the left in the English alphabet?",
+          "questionHi": "अंग्रेजी वर्णमाला में बांयें से छठें अक्षर की दायीं ओर का 14वाँ अक्षर निम्न में से कौन सा होगा?",
+          "options": [
+            "R",
+            "P",
+            "W",
+            "T"
+          ],
+          "answer": 3,
+          "explanation": "6th from left = F (6). 14th to the right of F = 6 + 14 = 20th letter = T."
+        },
+        {
+          "questionEn": "In a coding system, 'APPLE' is represented as 'ZKKOV'. In such system, 'COW' will be represented as",
+          "questionHi": "एक कोडिंग सिस्टम में, 'APPLE' को 'ZKKOV' दर्शाया गया है। इसी सिस्टम में, 'COW' को कैसे दर्शाया जाएगा?",
+          "options": [
+            "XLD",
+            "XMD",
+            "WLE",
+            "WDL"
+          ],
+          "answer": 0,
+          "explanation": "Reverse alphabet pair (sum = 27): C(3)→X(24), O(15)→L(12), W(23)→D(4). Hence COW → XLD."
+        },
+        {
+          "questionEn": "If BAG = 71, then VICE = ?",
+          "questionHi": "यदि BAG = 71, तो VICE = ?",
+          "options": [
+            "69",
+            "70",
+            "75",
+            "90"
+          ],
+          "answer": 0,
+          "explanation": "Using reverse alphabet values (A=26, ..., Z=1): BAG = 25+26+20 = 71. VICE = 5+18+24+22 = 69."
+        },
+        {
+          "questionEn": "In dictionary, which word comes fourth in arrangement?",
+          "questionHi": "शब्दकोश में, सुव्यवस्थित करने पर निम्न में से कौन सा शब्द चौथा आएगा?",
+          "options": [
+            "Propense",
+            "Prophet",
+            "Propine",
+            "Prong"
+          ],
+          "answer": 2,
+          "explanation": "Alphabetical order: 1. Prong, 2. Propense, 3. Prophet, 4. Propine."
+        },
+        {
+          "questionEn": "Q's mother is the sister of P and daughter of M. S is the daughter of P and sister of T. How is M related to T?",
+          "questionHi": "Q की माँ P की बहन है तथा M की पुत्री है। S, P की पुत्री है तथा T की बहन है। M का T से क्या संबंध है?",
+          "options": [
+            "Grandmother",
+            "Father",
+            "Grandfather or Grandmother",
+            "None of these"
+          ],
+          "answer": 2,
+          "explanation": "M is the parent of P, and T is a child of P. Since M's gender is not given, M is Grandfather or Grandmother of T."
+        },
+        {
+          "questionEn": "How many times in a day, do the hands of a clock coincide with each other?",
+          "questionHi": "एक दिन में कितनी बार एक घड़ी की सुइयाँ एक साथ होती हैं?",
+          "options": [
+            "12",
+            "24",
+            "22",
+            "44"
+          ],
+          "answer": 2,
+          "explanation": "The hour and minute hands coincide 11 times in 12 hours, hence 22 times in a 24-hour day."
+        },
+        {
+          "questionEn": "A person's present age is two-fifth of the age of his mother. After 8 year, he will be one-half of the age of his mother. How old is the mother at present?",
+          "questionHi": "एक व्यक्ति की वर्तमान आयु उसकी माता की आयु की 2/5 है। 8 वर्ष बाद, उसकी आयु अपनी माता की आयु के ½ हो जाएगी। वर्तमान में उसकी माता की आयु कितनी है?",
+          "options": [
+            "32 years",
+            "36 years",
+            "40 years",
+            "48 years"
+          ],
+          "answer": 2,
+          "explanation": "Let mother's age = M. (2/5)M + 8 = (1/2)(M + 8) ⇒ 4M + 80 = 5M + 40 ⇒ M = 40 years."
+        },
+        {
+          "questionEn": "The sum of all the 3-digit numbers which are formed by the digits 1, 2 and 3 without repetition of digits is",
+          "questionHi": "अंकों की पुनरावृत्ति के बिना 1, 2 तथा 3 अंकों से बनने वाली 3-अंकों की सभी संख्याओं का योग होगा:",
+          "options": [
+            "1233",
+            "1321",
+            "1323",
+            "1332"
+          ],
+          "answer": 3,
+          "explanation": "6 permutations (123, 132, 213, 231, 312, 321): 2 × (1+2+3) × 111 = 12 × 111 = 1332."
+        }
+      ]
+    },
+    {
+      "name": "Himachal Pradesh GK (Q139–156)",
+      "questions": [
+        {
+          "questionEn": "The old name of 'Nalagarh' was",
+          "questionHi": "'नालागढ़' का पुराना नाम था:",
+          "options": [
+            "Hindur",
+            "Nagarkot",
+            "Suket",
+            "None of these"
+          ],
+          "answer": 0,
+          "explanation": "Nalagarh (Solan district) was formerly the princely state of Hindur."
+        },
+        {
+          "questionEn": "Guru Govind Singh was invited by the ruler of which princely State to fight the Mughals?",
+          "questionHi": "मुगलों से युद्ध करने के लिए किस राजसी राज्य के राजा ने गुरु गोविंदसिंह को आमंत्रण दिया था?",
+          "options": [
+            "Bushehar",
+            "Hindur",
+            "Sirmaur",
+            "Suket"
+          ],
+          "answer": 2,
+          "explanation": "Raja Medini Prakash of Sirmaur invited Guru Gobind Singh to Nahan/Paonta Sahib."
+        },
+        {
+          "questionEn": "H.P. became Union Territory in the year",
+          "questionHi": "हिमाचल प्रदेश किस वर्ष केन्द्रशासित प्रदेश बना?",
+          "options": [
+            "1948",
+            "1951",
+            "1954",
+            "1956"
+          ],
+          "answer": 3,
+          "explanation": "Himachal Pradesh became a Union Territory on 1 November 1956."
+        },
+        {
+          "questionEn": "'Kunzum' pass is located in which district of H.P.?",
+          "questionHi": "हिमाचल प्रदेश के किस जिले में 'कुंजुम' दर्रा अवस्थित है?",
+          "options": [
+            "Kullu",
+            "Lahaul and Spiti",
+            "Chamba",
+            "Kangra"
+          ],
+          "answer": 1,
+          "explanation": "Kunzum Pass (4,551 m) lies in Lahaul and Spiti district, connecting Lahaul to Spiti."
+        },
+        {
+          "questionEn": "'Baspa' is an important tributary of the river",
+          "questionHi": "'बस्पा' किसकी सहायक नदी है?",
+          "options": [
+            "Beas",
+            "Chenab",
+            "Yamuna",
+            "None of these"
+          ],
+          "answer": 3,
+          "explanation": "The Baspa river is a major tributary of the Sutlej river (joins at Karcham in Kinnaur), so the answer is None of these."
+        },
+        {
+          "questionEn": "'Kais' wild-life sanctuary is located in which district of H.P.?",
+          "questionHi": "हिमाचल प्रदेश के किस जिले में 'काइस' वन्यजीव अभ्यारण्य अवस्थित है?",
+          "options": [
+            "Chamba",
+            "Kinnaur",
+            "Kullu",
+            "Mandi"
+          ],
+          "answer": 2,
+          "explanation": "Kais Wildlife Sanctuary is located in Kullu district."
+        },
+        {
+          "questionEn": "The State Bird of H.P. is",
+          "questionHi": "हिमाचल प्रदेश का राज्य पक्षी है:",
+          "options": [
+            "Monal",
+            "Parrot",
+            "Western Tragopan",
+            "None of these"
+          ],
+          "answer": 2,
+          "explanation": "Western Tragopan (Jujurana) is the State Bird of Himachal Pradesh."
+        },
+        {
+          "questionEn": "'Thirot' hydroelectric project is constructed on which river?",
+          "questionHi": "'थिरोट' जल-विद्युत परियोजना किस नदी पर निर्मित है?",
+          "options": [
+            "Chenab",
+            "Satluj",
+            "Beas",
+            "Ravi"
+          ],
+          "answer": 0,
+          "explanation": "Thirot Hydroelectric Project is built on the Thirot nallah, a tributary of the Chenab river."
+        },
+        {
+          "questionEn": "The longest National Highway of H.P. is",
+          "questionHi": "हिमाचल प्रदेश का सबसे लंबा राष्ट्रीय राजमार्ग है:",
+          "options": [
+            "NH-103",
+            "NH-105",
+            "NH-3",
+            "NH-5"
+          ],
+          "answer": 2,
+          "explanation": "As per the 2018 official key, NH-3 (Atari–Leh via Manali) is marked as the longest National Highway in HP."
+        },
+        {
+          "questionEn": "Bahadurpur Fort is located in which district of H.P.?",
+          "questionHi": "हिमाचल प्रदेश के किस जिले में बहादुरपुर किला अवस्थित है?",
+          "options": [
+            "Solan",
+            "Sirmaur",
+            "Una",
+            "Bilaspur"
+          ],
+          "answer": 3,
+          "explanation": "Bahadurpur Fort stands on the highest peak of Bilaspur district."
+        },
+        {
+          "questionEn": "Hari Rai Temple is located in which district of H.P.?",
+          "questionHi": "हिमाचल प्रदेश के किस जिले में हरिराई मंदिर अवस्थित है?",
+          "options": [
+            "Mandi",
+            "Kangra",
+            "Kullu",
+            "Chamba"
+          ],
+          "answer": 3,
+          "explanation": "The ancient Harirai (Chaturmukh Vishnu) Temple is located in Chamba town."
+        },
+        {
+          "questionEn": "Dandaras dance is performed by which tribes of H.P.?",
+          "questionHi": "हिमाचल प्रदेश की किस जनजाति द्वारा डण्डारस नृत्य किया जाता है?",
+          "options": [
+            "Kinnaura",
+            "Lahaula",
+            "Pangwal",
+            "Gaddi"
+          ],
+          "answer": 3,
+          "explanation": "Dandaras is a traditional group dance performed by the Gaddi tribe."
+        },
+        {
+          "questionEn": "The themes of the Gompa paintings are derived from the love poems composed by",
+          "questionHi": "किसके द्वारा रची गई प्रेम कविताओं से गोम्पा चित्रकला की शैली का उद्भव हुआ है?",
+          "options": [
+            "Jayadeva",
+            "Keshava Das",
+            "Both (A) and (B)",
+            "None of these"
+          ],
+          "answer": 2,
+          "explanation": "As per the 2018 official key, Both (A) Jayadeva and (B) Keshava Das."
+        },
+        {
+          "questionEn": "'Losar' is a festival of which religious community in H.P.?",
+          "questionHi": "हिमाचल प्रदेश का कौन सा धार्मिक समुदाय 'लोसर' त्यौहार मनाता है?",
+          "options": [
+            "Hindu",
+            "Muslim",
+            "Jain",
+            "Buddhist"
+          ],
+          "answer": 3,
+          "explanation": "Losar is the Tibetan Buddhist New Year festival celebrated in Lahaul-Spiti and Kinnaur."
+        },
+        {
+          "questionEn": "Nahauli Fair is celebrated in which district of H.P.?",
+          "questionHi": "हिमाचल प्रदेश के किस जिले में नाहौली मेला मनाया जाता है?",
+          "options": [
+            "Mandi",
+            "Bilaspur",
+            "Hamirpur",
+            "Kinnaur"
+          ],
+          "answer": 0,
+          "explanation": "The Nahauli fair is celebrated in Mandi district."
+        },
+        {
+          "questionEn": "Himachal Pradesh Lokayukta Act was passed in which year?",
+          "questionHi": "हिमाचल प्रदेश लोकायुक्त अधिनियम किस वर्ष पारित हुआ?",
+          "options": [
+            "1978",
+            "1981",
+            "1983",
+            "1985"
+          ],
+          "answer": 2,
+          "explanation": "The Himachal Pradesh Lokayukta Act was enacted in 1983."
+        },
+        {
+          "questionEn": "Population density of H.P. as per Census-2011 is",
+          "questionHi": "जनगणना-2011 के अनुसार हिमाचल प्रदेश का जनसंख्या घनत्व है:",
+          "options": [
+            "103",
+            "109",
+            "123",
+            "136"
+          ],
+          "answer": 2,
+          "explanation": "Per Census 2011, the population density of Himachal Pradesh is 123 persons per sq. km."
+        },
+        {
+          "questionEn": "The Indian Institute of Technology in H.P. is located at",
+          "questionHi": "हिमाचल प्रदेश में IIT कहाँ पर स्थित है?",
+          "options": [
+            "Shimla",
+            "Mandi",
+            "Dharamshala",
+            "Hamirpur"
+          ],
+          "answer": 1,
+          "explanation": "IIT Mandi is located at Kamand in Mandi district, Himachal Pradesh."
+        }
+      ]
+    },
+    {
+      "name": "General English (Q157–164)",
+      "questions": [
+        {
+          "questionEn": "Choose the correctly spelt word:",
+          "questionHi": "",
+          "options": [
+            "commissioner",
+            "comissioner",
+            "comisioner",
+            "comitioner"
+          ],
+          "answer": 0,
+          "explanation": "'commissioner' (double 'm', double 's') is the correct spelling."
+        },
+        {
+          "questionEn": "Choose the correctly spelt word:",
+          "questionHi": "",
+          "options": [
+            "ocasion",
+            "occesion",
+            "occasion",
+            "occagen"
+          ],
+          "answer": 2,
+          "explanation": "'occasion' (double 'c', single 's') is the correct spelling."
+        },
+        {
+          "questionEn": "Choose the correctly spelt word:",
+          "questionHi": "",
+          "options": [
+            "utalize",
+            "utilize",
+            "utillise",
+            "utilaize"
+          ],
+          "answer": 1,
+          "explanation": "'utilize' is the correct spelling."
+        },
+        {
+          "questionEn": "Send in ________ is waiting.",
+          "questionHi": "",
+          "options": [
+            "whoever",
+            "whomever",
+            "that",
+            "which"
+          ],
+          "answer": 0,
+          "explanation": "'whoever' is the subject pronoun required for the clause 'is waiting'."
+        },
+        {
+          "questionEn": "You should ________ cooked the stew much longer; it's still quite tough.",
+          "questionHi": "",
+          "options": [
+            "of",
+            "have",
+            "be",
+            "no word needed"
+          ],
+          "answer": 1,
+          "explanation": "'should + have + past participle (cooked)' expresses past advice or regret."
+        },
+        {
+          "questionEn": "His fancy ________ art treasure may prove too expensive.",
+          "questionHi": "",
+          "options": [
+            "into",
+            "through",
+            "with",
+            "for"
+          ],
+          "answer": 3,
+          "explanation": "The correct preposition after 'fancy' (meaning liking/taste) is 'for'."
+        },
+        {
+          "questionEn": "Antonym of the word 'Amateur' is",
+          "questionHi": "",
+          "options": [
+            "actor",
+            "professional",
+            "professor",
+            "artist"
+          ],
+          "answer": 1,
+          "explanation": "An amateur engages in an activity without pay; the antonym is 'professional'."
+        },
+        {
+          "questionEn": "Meaning of the idiom 'To make meal of' is",
+          "questionHi": "",
+          "options": [
+            "to cook",
+            "to consume",
+            "to enjoy sumptuous food",
+            "to have early lunch"
+          ],
+          "answer": 1,
+          "explanation": "As per the 2018 official key, the idiom is matched with 'to consume'."
+        }
+      ]
+    },
+    {
+      "name": "General Hindi (Q165–170)",
+      "questions": [
+        {
+          "questionEn": "'असल' का उपसर्ग शब्द बनता है:",
+          "questionHi": "",
+          "options": [
+            "असली",
+            "दरअसल",
+            "दरकार",
+            "दरखत"
+          ],
+          "answer": 1,
+          "explanation": "'दर' उपसर्ग जुड़ने से 'दरअसल' शब्द बनता है।"
+        },
+        {
+          "questionEn": "इनमें कौन से शब्द का अर्थ सर्वथा भिन्न है?",
+          "questionHi": "",
+          "options": [
+            "कोकिल",
+            "कबूतर",
+            "वनप्रिय",
+            "परिपुष्ट"
+          ],
+          "answer": 1,
+          "explanation": "कोकिल, वनप्रिय और परिपुष्ट 'कोयल' के पर्यायवाची हैं; 'कबूतर' भिन्न पक्षी है।"
+        },
+        {
+          "questionEn": "'गंगा' का पर्यायवाची है:",
+          "questionHi": "",
+          "options": [
+            "गंगोतरी",
+            "गांगय",
+            "त्रिपथगा",
+            "कोशी"
+          ],
+          "answer": 2,
+          "explanation": "'त्रिपथगा' गंगा नदी का प्रसिद्ध पर्यायवाची शब्द है।"
+        },
+        {
+          "questionEn": "'जिस जमीन में पैदा करने की शक्ति न हो' के लिए एक शब्द है:",
+          "questionHi": "",
+          "options": [
+            "अनुवरी",
+            "अनर्वरा",
+            "अनुवर",
+            "अनुर्वरा"
+          ],
+          "answer": 3,
+          "explanation": "जिस भूमि में पैदावार न हो उसे 'अनुर्वरा' कहते हैं।"
+        },
+        {
+          "questionEn": "महा + ईश =",
+          "questionHi": "",
+          "options": [
+            "महीश",
+            "महिश",
+            "महेश",
+            "महैश"
+          ],
+          "answer": 2,
+          "explanation": "महा + ईश = महेश (गुण स्वर संधि: आ + ई = ए)।"
+        },
+        {
+          "questionEn": "शुद्ध शब्द है:",
+          "questionHi": "",
+          "options": [
+            "उच्छास",
+            "उक्षास",
+            "उच्छवास",
+            "उछवास"
+          ],
+          "answer": 2,
+          "explanation": "शुद्ध वर्तनी 'उच्छवास' (उत् + श्वास) है।"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2447 @@
+{
+  "title": "HPSSC JOA IT (PC-939) — Official PYP 24 April 2022",
+  "exam": "HP JOA IT",
+  "slug": "joa-it-pyp-2022-939",
+  "date": "2022-04-24",
+  "shift": "24 April 2022 | Series-A | 200 Qs",
+  "totalQuestions": 200,
+  "durationMinutes": 120,
+  "negativeMarking": 0,
+  "sections": [
+    {
+      "name": "COMPUTER & IT (Q1–140)",
+      "questions": [
+        {
+          "questionEn": "Decimal number system has ______ digits.",
+          "questionHi": "दशमलव अंकन पद्धति में ______ अंक होते हैं।",
+          "options": [
+            "10",
+            "2",
+            "9",
+            "16"
+          ],
+          "answer": 0,
+          "explanation": "The decimal (base-10) number system uses 10 digits: 0 through 9."
+        },
+        {
+          "questionEn": "The value of (1010)₂ in decimal number system is",
+          "questionHi": "दशमलव अंकन पद्धति में (1010)₂ का मान है",
+          "options": [
+            "10",
+            "8",
+            "14",
+            "12"
+          ],
+          "answer": 0,
+          "explanation": "(1010)₂ = 1×8 + 0×4 + 1×2 + 0×1 = 10."
+        },
+        {
+          "questionEn": "Which of the following is not a valid hexadecimal number?",
+          "questionHi": "निम्नलिखित में से कौन सी एक वैध षोडश आधारी संख्या नहीं है ?",
+          "options": [
+            "BAD",
+            "BEG",
+            "BED",
+            "ACE"
+          ],
+          "answer": 1,
+          "explanation": "Hexadecimal uses digits 0–9 and A–F only; 'G' is invalid, so BEG is not valid."
+        },
+        {
+          "questionEn": "A binary number can be easily converted to equivalent hexadecimal number by forming groups of ______ successive bits starting from LSB.",
+          "questionHi": "अल्पतम सार्थकता बिट (एलएसबी) से शुरुआत करते हुए ______ उत्तरोत्तर बिट्स के समूह बनाकर किसी द्वि-आधारी संख्या को आसानी से तुल्य षोडश आधारी संख्या में रूपान्तरित किया जा सकता है।",
+          "options": [
+            "4",
+            "2",
+            "3",
+            "5"
+          ],
+          "answer": 0,
+          "explanation": "Since 16 = 2⁴, binary bits are grouped in sets of 4 from LSB to convert to hexadecimal."
+        },
+        {
+          "questionEn": "What does MSB mean in binary number system?",
+          "questionHi": "द्वि-आधारी संख्या पद्धति में सार्थकतम द्विअंक (एमएसबी) से क्या तात्पर्य है ?",
+          "options": [
+            "Machine Specific Bus",
+            "Mechanical System Board",
+            "Microsoft Business",
+            "Most Significant Bit"
+          ],
+          "answer": 3,
+          "explanation": "MSB stands for Most Significant Bit — the leftmost bit with the highest positional weight."
+        },
+        {
+          "questionEn": "What is the default text alignment in MS-Word?",
+          "questionHi": "एमएस-वर्ड में डिफॉल्ट टेक्स्ट अलाइनमेंट क्या है ?",
+          "options": [
+            "Right",
+            "Center",
+            "Justified",
+            "Left"
+          ],
+          "answer": 3,
+          "explanation": "Left alignment is the default paragraph alignment in MS Word."
+        },
+        {
+          "questionEn": "In MS-Word, which of the following tools can be used to find synonyms of a word in a document?",
+          "questionHi": "एमएस-वर्ड में डॉक्यूमेंट में किसी शब्द के पर्याय ढूँढ निकालने के लिए निम्नलिखित में कौन से टूल का उपयोग किया जाता है ?",
+          "options": [
+            "Thesaurus",
+            "Autocomplete",
+            "Spellcheck",
+            "Autocorrect"
+          ],
+          "answer": 0,
+          "explanation": "Thesaurus (Shift+F7) displays synonyms and antonyms for selected words."
+        },
+        {
+          "questionEn": "What is the role of Ctrl + Y shortcut key in MS-Word?",
+          "questionHi": "एमएस-वर्ड में Ctrl + Y शॉर्टकट-की का क्या कार्य (रोल) है ?",
+          "options": [
+            "Paste Special",
+            "Spellcheck",
+            "Undo",
+            "Redo"
+          ],
+          "answer": 3,
+          "explanation": "Ctrl + Y redoes (repeats) the last undone action in MS Word."
+        },
+        {
+          "questionEn": "Moving the cursor to the last cell of a table and pressing ______ key will append a new row to the table.",
+          "questionHi": "कर्सर को टेबल के आखिरी सेल पर ले जाकर ______ की (key) दबाने पर टेबल में एक नयी पंक्ति (रो) जोड़ दी जायेगी।",
+          "options": [
+            "Enter",
+            "Insert",
+            "Tab",
+            "Down Arrow"
+          ],
+          "answer": 2,
+          "explanation": "Pressing Tab in the last cell of the last row appends a new row to the table."
+        },
+        {
+          "questionEn": "In MS-Word, which of the following tasks can be performed using ruler?",
+          "questionHi": "एमएस-वर्ड में, रूलर का उपयोग कर निम्नलिखित में से कौन सा कार्य (टास्क) किया जा सकता है ?",
+          "options": [
+            "to change page margins",
+            "to set tabs",
+            "to set indents",
+            "All of these"
+          ],
+          "answer": 3,
+          "explanation": "The ruler in MS Word lets you adjust page margins, tab stops, and paragraph indents."
+        },
+        {
+          "questionEn": "What is the default number of lines dropped when using drop cap option in MS-Word?",
+          "questionHi": "एमएस-वर्ड में ड्रोप केप विकल्प का उपयोग करते समय कमी कर दी जाती पंक्तियों की डिफॉल्ट संख्या क्या है ?",
+          "options": [
+            "4",
+            "3",
+            "2",
+            "5"
+          ],
+          "answer": 1,
+          "explanation": "Drop Cap drops the initial capital letter across 3 lines by default (configurable from 1 to 10)."
+        },
+        {
+          "questionEn": "Pressing ______ key three times select the current sentence in MS-Word.",
+          "questionHi": "एमएस-वर्ड में ______ की (key) तीन बार लगातार दबाने पर वर्तमान वाक्य सिलेक्ट होता है।",
+          "options": [
+            "F9",
+            "Ctrl + Q",
+            "F5",
+            "F8"
+          ],
+          "answer": 3,
+          "explanation": "In MS Word Extend Mode (F8): 2× = word, 3× = sentence, 4× = paragraph, 5× = entire document."
+        },
+        {
+          "questionEn": "What feature helps you to inserts the contents of the Clipboard as text without any formatting in MS Word?",
+          "questionHi": "एमएस-वर्ड में किसी प्रकार के फॉर्मेटिंग के बगैर क्लिपबोर्ड के कन्टेन्ट टेक्स्ट के तौर पर इन्सर्ट करने में आपको कौन सा फीचर सहाय रूप होता है ?",
+          "options": [
+            "Paste Special",
+            "Autocomplete",
+            "Thesaurus",
+            "Mail Merge"
+          ],
+          "answer": 0,
+          "explanation": "Paste Special → Unformatted Text strips source formatting when pasting."
+        },
+        {
+          "questionEn": "Which of the following is not a type of page margin in MS-Word document?",
+          "questionHi": "एमएस-वर्ड डॉक्यूमेंट के संदर्भ में निम्नलिखित में से कौन सा एक पृष्ठ हाशिया (पेज मार्जिन) का प्रकार नहीं है ?",
+          "options": [
+            "right",
+            "top",
+            "center",
+            "left"
+          ],
+          "answer": 2,
+          "explanation": "Page margins are Top, Bottom, Left, and Right (plus Gutter) — not 'center'."
+        },
+        {
+          "questionEn": "Portrait and Landscape are ______.",
+          "questionHi": "पोर्ट्रेट एवं लेन्डस्केप ______ हैं।",
+          "options": [
+            "page orientations",
+            "page sizes",
+            "page layouts",
+            "paper types"
+          ],
+          "answer": 0,
+          "explanation": "Portrait (vertical) and Landscape (horizontal) are the two page orientation options."
+        },
+        {
+          "questionEn": "Which of the following is not a valid section break in MS-Word?",
+          "questionHi": "एमएस-वर्ड में निम्नलिखित में से कौन सा एक मान्य सेक्शन ब्रेक नहीं है ?",
+          "options": [
+            "Continuous",
+            "Previous Page",
+            "Odd Page",
+            "Next Page"
+          ],
+          "answer": 1,
+          "explanation": "Valid section breaks are Next Page, Continuous, Even Page, and Odd Page — not 'Previous Page'."
+        },
+        {
+          "questionEn": "In MS-Word, the list of recipients in mail-merge is known as a",
+          "questionHi": "एमएस-वर्ड के संदर्भ में मेल मर्ज में पाने वालों (रिसिपियन्ट्स) की सूची ______ नाम से जानी जाती है।",
+          "options": [
+            "Data Source",
+            "Data Warehouse",
+            "Data Structure",
+            "Database"
+          ],
+          "answer": 0,
+          "explanation": "The recipient list containing merge fields in Mail Merge is called the Data Source."
+        },
+        {
+          "questionEn": "What is the wildcard that matches one or more occurrences of a pattern in MS-Word search?",
+          "questionHi": "एमएस-वर्ड सर्च में किसी पैटर्न के एक अथवा अधिक प्राप्ति के सदृश वाइल्ड कार्ड कौन सा है ?",
+          "options": [
+            "@",
+            "+",
+            "?",
+            "*"
+          ],
+          "answer": 3,
+          "explanation": "The asterisk (*) wildcard matches any string of characters (one or more / zero or more)."
+        },
+        {
+          "questionEn": "What is the shortcut key in MS-Word to insert a manual line break?",
+          "questionHi": "एमएस-वर्ड में मैन्यूअल लाइन ब्रेक इन्सर्ट करने की शॉर्टकट-की कौन सी है ?",
+          "options": [
+            "Ctrl + Alt + Enter",
+            "Shift + Enter",
+            "Ctrl + Enter",
+            "Alt + Enter"
+          ],
+          "answer": 1,
+          "explanation": "Shift + Enter inserts a soft/manual line break without starting a new paragraph."
+        },
+        {
+          "questionEn": "What key combination is used to move back to previous level of numbering/bullets in MS-Word?",
+          "questionHi": "एमएस-वर्ड में नंबरिंग/बुलेट्स को पूर्ववर्ती स्तर पर वापस लाने के लिए कौन से की (key) संयोजन का उपयोग किया जाता है ?",
+          "options": [
+            "Tab",
+            "Ctrl + Tab",
+            "Alt + Tab",
+            "Shift + Tab"
+          ],
+          "answer": 3,
+          "explanation": "Tab demotes (indents) a list item to the next level; Shift + Tab promotes it back one level."
+        },
+        {
+          "questionEn": "Font sizes are generally measured in points which is equal to ______ of an inch.",
+          "questionHi": "सामान्यतः फॉन्ट साइज का मापन ऐसे बिन्दुओं में होता है जो एक इंच के ______ बराबर हैं।",
+          "options": [
+            "1/92",
+            "1/96",
+            "1/64",
+            "1/72"
+          ],
+          "answer": 3,
+          "explanation": "One typographic point equals exactly 1/72 of an inch."
+        },
+        {
+          "questionEn": "What is the size of an A4 paper sheet?",
+          "questionHi": "A4 पेपर शीट की साइज कितनी होती है ?",
+          "options": [
+            "244 mm × 244 mm",
+            "230 mm × 287 mm",
+            "210 mm × 297 mm",
+            "197 mm × 247 mm"
+          ],
+          "answer": 2,
+          "explanation": "Standard ISO 216 A4 paper measures 210 mm × 297 mm."
+        },
+        {
+          "questionEn": "A computer can perform complex calculations with the same speed and accuracy from the start till the end without getting tired. This characteristic of a computer system is called",
+          "questionHi": "बिना किसी थकान के शुरुआत से अन्त तक एक कम्प्यूटर एकसमान गति एवं परिशुद्धता से जटिल गणनाएँ कर सकता है। कम्प्यूटर प्रणाली की इस विशिष्टता को ______ कहा जाता है।",
+          "options": [
+            "Agility",
+            "Reliability",
+            "Diligence",
+            "Versatility"
+          ],
+          "answer": 2,
+          "explanation": "Diligence means a computer never suffers from fatigue, boredom, or loss of concentration."
+        },
+        {
+          "questionEn": "Which of the following is considered to be the world's first commercially available microprocessor?",
+          "questionHi": "निम्नलिखित में से कौन सा विश्व का सर्वप्रथम व्यापारिक तौर पर उपलब्ध माइक्रोप्रोसेसर माना जाता है ?",
+          "options": [
+            "Pentium",
+            "Intel 4004",
+            "ENIAC",
+            "CRAY-1"
+          ],
+          "answer": 1,
+          "explanation": "The Intel 4004 (1971, 4-bit) was the world's first commercially available microprocessor."
+        },
+        {
+          "questionEn": "The word algorithm is originated from the name of which Islamic scholar?",
+          "questionHi": "कौन से इस्लामी विद्वान के नाम से एल्गोरिथम शब्द प्रचलित हुआ है ?",
+          "options": [
+            "Al-Gore",
+            "Al-Khwarizmi",
+            "Abu al-Hasan al-Ahwazi",
+            "Omar Khayyam"
+          ],
+          "answer": 1,
+          "explanation": "'Algorithm' derives from the Latinized name of Persian mathematician Muhammad ibn Musa al-Khwarizmi."
+        },
+        {
+          "questionEn": "Who is considered to be the world's first programmer?",
+          "questionHi": "विश्व के सर्वप्रथम प्रोग्रामर के तौर पर किन्हें माना जाता है ?",
+          "options": [
+            "Lady Ada Lovelace",
+            "Bill Gates",
+            "Charles Babbage",
+            "Allan Turing"
+          ],
+          "answer": 0,
+          "explanation": "Ada Lovelace wrote the first published algorithm for Charles Babbage's Analytical Engine."
+        },
+        {
+          "questionEn": "Which of the following cellular technology is also known as 2.5G?",
+          "questionHi": "निम्नलिखित सेल्युलर टेक्नोलॉजी में से किसे 2.5G से भी जाना जाता है ?",
+          "options": [
+            "GSM",
+            "LTE",
+            "4G",
+            "GPRS"
+          ],
+          "answer": 3,
+          "explanation": "GPRS (General Packet Radio Service) bridges 2G (GSM) and 3G, commonly called 2.5G."
+        },
+        {
+          "questionEn": "Who among the following is founder of Twitter?",
+          "questionHi": "निम्नलिखित में से ट्वीटर के संस्थापक कौन हैं ?",
+          "options": [
+            "Vinod Khosla",
+            "Mark Zuckerberg",
+            "Jack Dorsey",
+            "David Filo"
+          ],
+          "answer": 2,
+          "explanation": "Jack Dorsey co-founded Twitter in 2006 (with Biz Stone, Evan Williams, and Noah Glass)."
+        },
+        {
+          "questionEn": "Which of the following is not a version of Windows operating system?",
+          "questionHi": "निम्नलिखित में से कौन सा एक विन्डोज ऑपरेटिंग सिस्टम का वर्जन नहीं है ?",
+          "options": [
+            "Windows 7",
+            "Windows 9",
+            "Windows 8",
+            "Windows 10"
+          ],
+          "answer": 1,
+          "explanation": "Microsoft skipped 'Windows 9' and jumped directly from Windows 8/8.1 to Windows 10."
+        },
+        {
+          "questionEn": "A program written in ______ generation programming languages is portable.",
+          "questionHi": "एक प्रोग्राम जो ______ पीढ़ी प्रोग्रामिंग भाषा में लिखा होता है, वह पोर्टेबल होता है।",
+          "options": [
+            "1st",
+            "2nd",
+            "3rd",
+            "All of these"
+          ],
+          "answer": 2,
+          "explanation": "Third-generation (high-level) languages like C, Java, and Python are machine-independent and portable."
+        },
+        {
+          "questionEn": "Which of the following types of graphics represents images as a set of basic drawing shapes like lines, circles and curves etc.?",
+          "questionHi": "निम्नलिखित ग्राफिक के प्रकारों में से कौन चित्रों को रेखाओं, वृत्त और वक्र आदि जैसे बुनियादी ड्राइंग आकारों के सेट की तरह निरूपित करता है ?",
+          "options": [
+            "Pixel-based",
+            "Raster",
+            "Bitmapped",
+            "Vector"
+          ],
+          "answer": 3,
+          "explanation": "Vector graphics store mathematical definitions of shapes/lines so they scale without losing sharpness."
+        },
+        {
+          "questionEn": "Which of the following is not a secondary storage device?",
+          "questionHi": "निम्नलिखित में से कौन सा एक सेकन्डरी स्टोरेज डिवाइस नहीं है ?",
+          "options": [
+            "Solid State Disk",
+            "Random Access Memory",
+            "Pen Drive",
+            "Hard Disk"
+          ],
+          "answer": 1,
+          "explanation": "RAM is volatile primary (main) memory, not secondary storage."
+        },
+        {
+          "questionEn": "Which of the following is a cloud based file storage service provided by Google?",
+          "questionHi": "गूगल द्वारा मुहैया करायी गयी क्लाउड आधारित फाइल स्टोरेज सेवा निम्नलिखित में से कौन सी है ?",
+          "options": [
+            "Google Slides",
+            "Google Keep",
+            "Google Drive",
+            "Google One"
+          ],
+          "answer": 2,
+          "explanation": "Google Drive is Google's cloud file storage and synchronization service."
+        },
+        {
+          "questionEn": "Desktop and laptop computers are also known as",
+          "questionHi": "डेस्कटॉप तथा लैपटॉप कम्प्यूटरों को अन्य किस नाम से जाना जाता है ?",
+          "options": [
+            "Mini Computers",
+            "Server Computers",
+            "Mainframes",
+            "Microcomputers"
+          ],
+          "answer": 3,
+          "explanation": "Desktops and laptops are microcomputers (personal computers built around microprocessors)."
+        },
+        {
+          "questionEn": "Which of the following is the correct increasing order of memory capacity?",
+          "questionHi": "निम्न में से कौन सा मेमोरी कपैसिटी का सही बढ़ता क्रम है ?",
+          "options": [
+            "Megabyte < Gigabyte < Petabyte < Terabyte",
+            "Gigabyte < Megabyte < Terabyte < Petabyte",
+            "Megabyte < Gigabyte < Terabyte < Petabyte",
+            "Gigabyte < Megabyte < Petabyte < Terabyte"
+          ],
+          "answer": 2,
+          "explanation": "Correct ascending order: KB < MB < GB < TB < PB."
+        },
+        {
+          "questionEn": "Who among the following proposed the concept of \"Stored Program Execution\"?",
+          "questionHi": "निम्न में से किसने \"स्टोर्ड प्रोग्राम एक्सेक्युशन\" की अवधारणा प्रदत्त की ?",
+          "options": [
+            "John von Neumann",
+            "Bob Kahn",
+            "Allan Turing",
+            "Tim Berners-Lee"
+          ],
+          "answer": 0,
+          "explanation": "John von Neumann proposed the stored-program computer architecture (EDVAC report, 1945)."
+        },
+        {
+          "questionEn": "Which generation of computer systems replaced vacuum tubes with transistors?",
+          "questionHi": "कम्प्यूटर सिस्टम की किस पीढ़ी ने वेक्युम ट्यूब्स को ट्रांजिस्टर्स के साथ बदला ?",
+          "options": [
+            "Second",
+            "Third",
+            "Fourth",
+            "Fifth"
+          ],
+          "answer": 0,
+          "explanation": "Second-generation computers (1956–1963) replaced vacuum tubes with discrete transistors."
+        },
+        {
+          "questionEn": "The process of writing data on a CD is also known as ______ data to the CD.",
+          "questionHi": "एक सी.डी. (CD) पर डेटा को लिखने की प्रक्रिया को डेटा को सी.डी. (CD) पर ______ करना भी कहा जाता है।",
+          "options": [
+            "roasting",
+            "frying",
+            "burning",
+            "baking"
+          ],
+          "answer": 2,
+          "explanation": "Writing data onto an optical disc using a laser is called 'burning'."
+        },
+        {
+          "questionEn": "Which register is used as a working area in CPU?",
+          "questionHi": "किस रजिस्टर का प्रयोग CPU में एक वर्किंग एरिया के तौर पर किया जाता है ?",
+          "options": [
+            "Accumulator",
+            "Stack Pointer",
+            "Program Counter",
+            "Instruction Register"
+          ],
+          "answer": 0,
+          "explanation": "The Accumulator (AC) serves as the CPU's primary working register for arithmetic/logic operations."
+        },
+        {
+          "questionEn": "What is the full form of SEO?",
+          "questionHi": "SEO का पूर्ण रूप क्या है ?",
+          "options": [
+            "Software Engineering Organization",
+            "Search Engine Optimization",
+            "Semi-Elastic Object",
+            "Search Enabled Operation"
+          ],
+          "answer": 1,
+          "explanation": "SEO stands for Search Engine Optimization."
+        },
+        {
+          "questionEn": "Which provides mobile users with positioning, navigation and timing services?",
+          "questionHi": "कौन मोबाइल उपयोगकर्ताओं को पोजिशनिंग, नेवीगेशन तथा टाइमिंग सेवाएँ प्रदान करता है ?",
+          "options": [
+            "EDGE",
+            "GPRS",
+            "GPS",
+            "Bluetooth"
+          ],
+          "answer": 2,
+          "explanation": "GPS (Global Positioning System) provides PNT — positioning, navigation, and timing services."
+        },
+        {
+          "questionEn": "Which of the following is a vector graphics output device?",
+          "questionHi": "निम्न में से कौन एक वेक्टर ग्राफिक्स आउटपुट डिवाइस है ?",
+          "options": [
+            "Laser Printer",
+            "CRT Monitor",
+            "Plotter",
+            "Dot Matrix Printer"
+          ],
+          "answer": 2,
+          "explanation": "A plotter draws continuous vector lines, ideal for CAD blueprints and engineering drawings."
+        },
+        {
+          "questionEn": "Which of the following software tools is most suitable to create brochures, newsletters and books?",
+          "questionHi": "निम्न में से कौन सा सॉफ्टवेयर टूल ब्रोशर्स, न्यूजलेटर्स तथा किताबें बनाने के लिए सर्वश्रेष्ठ है ?",
+          "options": [
+            "CorelDraw",
+            "Photoshop",
+            "PowerPoint",
+            "PageMaker"
+          ],
+          "answer": 3,
+          "explanation": "Adobe PageMaker is a desktop publishing (DTP) tool designed for multi-page layouts, brochures, and books."
+        },
+        {
+          "questionEn": "Decorative line or taper added to the beginning and/or end of a letter's stem is called a/an",
+          "questionHi": "पत्र (letter) के स्टेम (stem) की शुरुआत तथा/अथवा अंत में डाली गई डेकोरेटिव लाइन अथवा टेपर कहलाती है",
+          "options": [
+            "Ascender",
+            "Padding",
+            "Serif",
+            "Kerning"
+          ],
+          "answer": 2,
+          "explanation": "A serif is a small decorative stroke attached to the end of a letterform's main stroke."
+        },
+        {
+          "questionEn": "The user id of a Twitter account is also known as",
+          "questionHi": "ट्वीटर अकाउन्ट की यूजर आई.डी. को ______ भी कहा जाता है।",
+          "options": [
+            "Tweet",
+            "Handle",
+            "Hashtag",
+            "Mention"
+          ],
+          "answer": 1,
+          "explanation": "A Twitter/X username prefixed with @ is called a 'handle'."
+        },
+        {
+          "questionEn": "What is the full form of \"QR Code\"?",
+          "questionHi": "\"QR Code\" का पूर्ण रूप क्या है ?",
+          "options": [
+            "Quick Rectangular Code",
+            "Quick Response Code",
+            "Quartz Readable Code",
+            "Quick Readable Code"
+          ],
+          "answer": 1,
+          "explanation": "QR stands for Quick Response Code, invented by Denso Wave in 1994."
+        },
+        {
+          "questionEn": "What does the letter 'C' denote in the acronym CPU?",
+          "questionHi": "संक्षिप्त रूप \"CPU\" में C प्रदर्शित करता है",
+          "options": [
+            "Control",
+            "Common",
+            "Central",
+            "Computer"
+          ],
+          "answer": 2,
+          "explanation": "CPU stands for Central Processing Unit."
+        },
+        {
+          "questionEn": "Which of the following is not a part of CPU instruction cycle?",
+          "questionHi": "इनमें से कौन CPU इंस्ट्रक्शन सायकिल का भाग नहीं है ?",
+          "options": [
+            "Load",
+            "Decode",
+            "Execute",
+            "Fetch"
+          ],
+          "answer": 0,
+          "explanation": "The classic CPU instruction cycle is Fetch → Decode → Execute (and Store/Write-back) — not 'Load'."
+        },
+        {
+          "questionEn": "A CPU consists of control unit, ______, and a memory unit.",
+          "questionHi": "एक CPU में कंट्रोल यूनिट, ______ तथा एक मेमोरी यूनिट होती है।",
+          "options": [
+            "system unit",
+            "input/output",
+            "arithmetic & logic unit",
+            "peripheral unit"
+          ],
+          "answer": 2,
+          "explanation": "The CPU comprises the Control Unit (CU), Arithmetic Logic Unit (ALU), and registers/memory unit."
+        },
+        {
+          "questionEn": "Which is required to make a hard copy of a digital document?",
+          "questionHi": "एक डिजिटल डॉक्यूमेंट की एक हार्ड कॉपी बनाने में किसकी आवश्यकता है ?",
+          "options": [
+            "Printer",
+            "Digitizer",
+            "Scanner",
+            "Joystick"
+          ],
+          "answer": 0,
+          "explanation": "A printer produces a physical (hard) copy of a digital document."
+        },
+        {
+          "questionEn": "Dynamic RAM consumes ______ power and is ______ as compared to static RAM.",
+          "questionHi": "डायनामिक रैम ______ पावर का उपयोग करती है तथा स्टेटिक रैम की तुलना में ______ है।",
+          "options": [
+            "less, slower",
+            "more, faster",
+            "less, faster",
+            "more, slower"
+          ],
+          "answer": 0,
+          "explanation": "DRAM uses 1 transistor + 1 capacitor per bit, so it consumes less power and is cheaper but slower than SRAM."
+        },
+        {
+          "questionEn": "CMOS is a small amount of memory on a computer motherboard that stores the BIOS settings. What is the full form of CMOS?",
+          "questionHi": "CMOS कम्प्यूटर के मदरबोर्ड पर मेमोरी का छोटा हिस्सा है जो BIOS सेटिंग्स का संचय करती है। CMOS का पूर्ण रूप क्या है ?",
+          "options": [
+            "Cache Memory Operated System",
+            "Complementary Metal Oxide Semiconductor",
+            "Common Machine Operating System",
+            "Computer Memory On Semiconductor"
+          ],
+          "answer": 1,
+          "explanation": "CMOS stands for Complementary Metal Oxide Semiconductor."
+        },
+        {
+          "questionEn": "When power of a computer is turned on, a diagnostic test is carried out to check the keyboard, RAM, disk drives, and other hardware. This test is known as",
+          "questionHi": "जब कम्प्यूटर के पावर को चालू किया जाता है तब कीबोर्ड, रैम, डिस्क ड्राइव तथा अन्य हार्डवेयर्स की जाँच के लिए एक डायग्नोस्टिक टेस्ट होता है। इस टेस्ट को कहा जाता है",
+          "options": [
+            "POST",
+            "REST",
+            "BIOS",
+            "CMOS"
+          ],
+          "answer": 0,
+          "explanation": "POST (Power-On Self-Test) checks essential hardware components during boot."
+        },
+        {
+          "questionEn": "Which comprises of a series of RAM integrated circuits that can be installed in the motherboard's memory slots?",
+          "questionHi": "कौन रैम इंटीग्रेटेड सर्किट्स की श्रृंखला को समाविष्ट करता है जिसे मदरबोर्ड के मेमोरी स्लॉट में इन्स्टॉल किया जा सकता है ?",
+          "options": [
+            "DIMM",
+            "NIC",
+            "SCSI",
+            "PCMCIA"
+          ],
+          "answer": 0,
+          "explanation": "DIMM (Dual In-line Memory Module) is the memory stick module housing RAM ICs."
+        },
+        {
+          "questionEn": "Which of the following is a non-impact printer?",
+          "questionHi": "निम्न में से कौन एक नॉन-इम्पेक्ट प्रिन्टर है ?",
+          "options": [
+            "Daisy Wheel Printer",
+            "Line Printer",
+            "Dot Matrix Printer",
+            "Inkjet Printer"
+          ],
+          "answer": 3,
+          "explanation": "Inkjet (and Laser/Thermal) printers are non-impact; Daisy Wheel, Line, and Dot Matrix are impact printers."
+        },
+        {
+          "questionEn": "What does the letter 'M' stand for in CMYK color model?",
+          "questionHi": "CMYK कलर मॉडल में लैटर 'M' क्या सूचित करता है ?",
+          "options": [
+            "Mustard",
+            "Magenta",
+            "Maroon",
+            "Mango"
+          ],
+          "answer": 1,
+          "explanation": "CMYK stands for Cyan, Magenta, Yellow, and Key (Black)."
+        },
+        {
+          "questionEn": "Which of the following is not a unit for measuring CPU speed?",
+          "questionHi": "निम्न में से कौन CPU की गति को मापने के लिए एक यूनिट नहीं है ?",
+          "options": [
+            "FLOPS",
+            "GHz",
+            "MIPS",
+            "TWIPS"
+          ],
+          "answer": 3,
+          "explanation": "TWIPS (1/20 of a point) is a typographic/screen layout unit, not a CPU speed unit."
+        },
+        {
+          "questionEn": "CAT5, CAT6 and CAT7 are the types of",
+          "questionHi": "CAT5, CAT6 तथा CAT7 किसके प्रकार हैं ?",
+          "options": [
+            "Fibre Cables",
+            "Wireless Technologies",
+            "UTP Cables",
+            "Coaxial Cables"
+          ],
+          "answer": 2,
+          "explanation": "CAT5, CAT6, and CAT7 are categories of twisted-pair Ethernet (UTP/STP) cables."
+        },
+        {
+          "questionEn": "Which connectors are used with UTP cables?",
+          "questionHi": "यू.टी.पी. (UTP) केबलों के साथ कौन से कनेक्टर्स का प्रयोग होता है ?",
+          "options": [
+            "VGA",
+            "RJ11",
+            "BNC",
+            "RJ45"
+          ],
+          "answer": 3,
+          "explanation": "RJ45 is the standard connector for Ethernet UTP cables (RJ11 is for telephone lines)."
+        },
+        {
+          "questionEn": "Which layer exists between application and session layers in ISO OSI network reference model?",
+          "questionHi": "ISO OSI नेटवर्क रेफरेन्स मॉडल में एप्लीकेशन तथा सेशन लेयर्स के बीच कौन सी लेयर होती है ?",
+          "options": [
+            "Network",
+            "Transport",
+            "Data Link",
+            "Presentation"
+          ],
+          "answer": 3,
+          "explanation": "Presentation layer (Layer 6) lies between Session (Layer 5) and Application (Layer 7)."
+        },
+        {
+          "questionEn": "HTTP operates in which layer of network?",
+          "questionHi": "HTTP, नेटवर्क की किस लेयर में ऑपरेट होता है ?",
+          "options": [
+            "Network",
+            "Data Link",
+            "Transport",
+            "Application"
+          ],
+          "answer": 3,
+          "explanation": "HTTP (Hypertext Transfer Protocol) operates at the Application layer (Layer 7)."
+        },
+        {
+          "questionEn": "Which of the following IP address is reserved for private use and is not allowed to be transmitted across the Internet?",
+          "questionHi": "निम्न में से कौन सा आई.पी. (IP) एड्रेस व्यक्तिगत उपयोग के लिए आरक्षित है तथा उसे इंटरनेट पर ट्रांसमिट करने की अनुमति नहीं है ?",
+          "options": [
+            "192.168.1.91",
+            "170.21.14.44",
+            "12.12.10.14",
+            "202.40.17.21"
+          ],
+          "answer": 0,
+          "explanation": "192.168.0.0/16 (RFC 1918) is reserved for private LANs."
+        },
+        {
+          "questionEn": "GSM, LTE, CDMA are which technologies?",
+          "questionHi": "GSM, LTE, CDMA कौन सी टेक्नोलॉजियाँ हैं ?",
+          "options": [
+            "Cellular",
+            "Bluetooth",
+            "NFC",
+            "Wi Fi"
+          ],
+          "answer": 0,
+          "explanation": "GSM, CDMA, and LTE are mobile cellular communication standards."
+        },
+        {
+          "questionEn": "Which of the following operating systems is free and open-source?",
+          "questionHi": "निम्न में से कौन सा ऑपरेटिंग सिस्टम मुक्त तथा ओपन-सोर्स है ?",
+          "options": [
+            "iOS",
+            "Windows",
+            "Unix",
+            "Linux"
+          ],
+          "answer": 3,
+          "explanation": "Linux is a free and open-source operating system kernel."
+        },
+        {
+          "questionEn": "A program in execution is called a",
+          "questionHi": "एक्सेक्युशन में एक प्रोग्राम, एक ______ कहलाता है।",
+          "options": [
+            "script",
+            "process",
+            "thread",
+            "software"
+          ],
+          "answer": 1,
+          "explanation": "A process is a running instance (program in execution) managed by the OS."
+        },
+        {
+          "questionEn": "When a file is deleted in Windows, it is moved to",
+          "questionHi": "विन्डोज़ में जब कोई फाइल डिलिट की जाती है तब वह ______ में चली जाती है।",
+          "options": [
+            "Recycle Bin",
+            "Dust Bin",
+            "Trash Bin",
+            "Garbage Bin"
+          ],
+          "answer": 0,
+          "explanation": "Standard deletion in Windows moves files to the Recycle Bin for possible recovery."
+        },
+        {
+          "questionEn": "Which of the following characters is not allowed in a file name in Windows?",
+          "questionHi": "विन्डोज़ में फाइल के नाम में निम्न में से कौन सा चिह्न प्रतिबंधित है ?",
+          "options": [
+            "$",
+            "*",
+            "&",
+            "#"
+          ],
+          "answer": 1,
+          "explanation": "Windows forbids \\ / : * ? \" < > | in filenames."
+        },
+        {
+          "questionEn": "What is the shortcut key to open \"Run\" dialog box in Windows?",
+          "questionHi": "विन्डोज़ में \"रन (Run)\" डायलॉग बॉक्स को खोलने के लिए शॉर्टकट-की (key) क्या है ?",
+          "options": [
+            "Ctrl + Shift + R",
+            "Windows Logo Key + R",
+            "Windows Logo Key + U",
+            "Shift + R"
+          ],
+          "answer": 1,
+          "explanation": "Windows Key + R opens the Run dialog box."
+        },
+        {
+          "questionEn": "Which of the following is the default web browser in Windows 10 fresh installation?",
+          "questionHi": "विन्डोज़ 10 के फ्रेश इन्स्टॉलेशन में निम्न में से कौन डिफॉल्ट वेब ब्राउजर है ?",
+          "options": [
+            "Mozilla Firefox",
+            "Chrome",
+            "Edge",
+            "Safari"
+          ],
+          "answer": 2,
+          "explanation": "Microsoft Edge is the default browser in a fresh Windows 10 installation."
+        },
+        {
+          "questionEn": "What is the shortcut key to run \"Snip & Sketch\" tool in Windows 10?",
+          "questionHi": "विन्डोज़ 10 में \"स्निप एण्ड स्केच\" टूल को रन (RUN) करने की शॉर्टकट-की क्या है ?",
+          "options": [
+            "Shift + Alt + S",
+            "Shift + Ctrl + S",
+            "Ctrl + Shift + Alt + S",
+            "Shift + Win + S"
+          ],
+          "answer": 3,
+          "explanation": "Win + Shift + S launches the Snip & Sketch screen capture overlay in Windows 10."
+        },
+        {
+          "questionEn": "Which command in Windows 10 provide options to manage your computer's drives (disks, partitions, volumes etc.)?",
+          "questionHi": "विन्डोज़ 10 में कौन सी कमांड आपके कम्प्यूटर के ड्राइव्स (डिस्क, पार्टिशन्स, वोल्यूम आदि) को मैनेज करने के विकल्प प्रदान करती है ?",
+          "options": [
+            "chkdsk",
+            "diskpart",
+            "scandisk",
+            "defrag"
+          ],
+          "answer": 1,
+          "explanation": "diskpart is the Windows command-line disk/partition management utility."
+        },
+        {
+          "questionEn": "Which command in Windows 10 displays IP addresses, subnet mask, and default gateway for all network adapters?",
+          "questionHi": "विन्डोज़ 10 में कौन सी कमांड सभी नेटवर्क अडेप्टर्स के लिए आई.पी. एड्रेस (IP एड्रेस), सबनेट मास्क तथा डिफॉल्ट गेट-वे प्रदर्शित करती है ?",
+          "options": [
+            "ifconfig",
+            "ipconfig",
+            "ping",
+            "netstat"
+          ],
+          "answer": 1,
+          "explanation": "ipconfig displays TCP/IP configuration for Windows adapters (ifconfig is Linux/macOS)."
+        },
+        {
+          "questionEn": "Which feature of Windows 10 allows the user to quickly minimize all open windows except the active one?",
+          "questionHi": "विन्डोज़ 10 का कौन सा फिचर उपयोगकर्ता को एक्टिव विन्डो के अलावा शेष सभी खुली हुई विन्डोज को तीव्रता से मिनिमाइज़ करने का विकल्प प्रदान करता है ?",
+          "options": [
+            "Snap",
+            "Peek",
+            "Show Desktop",
+            "Shake"
+          ],
+          "answer": 3,
+          "explanation": "Aero Shake lets you drag and shake the active window's title bar to minimize all other windows."
+        },
+        {
+          "questionEn": "What is the shortcut key to close the active application window in Windows 10?",
+          "questionHi": "विन्डोज़ 10 में एक्टिव एप्लीकेशन विन्डो को बन्द करने की शॉर्टकट-की (key) क्या है ?",
+          "options": [
+            "Alt + F4",
+            "Ctrl + Alt + Del",
+            "Ctrl + C",
+            "F10"
+          ],
+          "answer": 0,
+          "explanation": "Alt + F4 closes the currently active window or program in Windows."
+        },
+        {
+          "questionEn": "Which of the following is not a built-in slide layout in PowerPoint?",
+          "questionHi": "निम्न में से कौन पावरपोइंट में बिल्ट-इन स्लाइड ले-आउट नहीं है ?",
+          "options": [
+            "Summary",
+            "Title and Content",
+            "Title Slide",
+            "Comparison"
+          ],
+          "answer": 0,
+          "explanation": "'Summary' is not a built-in PowerPoint slide layout."
+        },
+        {
+          "questionEn": "Slide ______ are the visual effects that appear as one slide changes to another.",
+          "questionHi": "______ स्लाइड वह दृश्य प्रभाव (visual effects) हैं जो एक स्लाइड से दूसरी स्लाइड पर जाते समय प्रकट होता है ?",
+          "options": [
+            "Rehearse",
+            "Show",
+            "Transition",
+            "Animation"
+          ],
+          "answer": 2,
+          "explanation": "Slide Transitions control the visual effect when moving from one slide to the next."
+        },
+        {
+          "questionEn": "Which is a visual effect that is added to text and graphics on a slide rather than to the slide itself?",
+          "questionHi": "______ एक दृश्य प्रभाव (visual effect) है जो स्लाइड में जोड़े जाने की बजाय स्लाइड के टेक्स्ट तथा ग्राफिक्स से जोड़ा जाता है ?",
+          "options": [
+            "Rehearse Timing",
+            "Tweening",
+            "Animation",
+            "Transition"
+          ],
+          "answer": 2,
+          "explanation": "Animations apply to individual objects (text, shapes, images) within a slide."
+        },
+        {
+          "questionEn": "Which of the following keys must be pressed while drawing oval to make a perfect circle in MS-PowerPoint?",
+          "questionHi": "एमएस-पावरपोइंट में एक स्पष्ट वृत्त बनाने के लिए अंडवक्र बनाते समय निम्न में कौन सी की (Key) दबाना आवश्यक है ?",
+          "options": [
+            "Insert",
+            "Alt",
+            "Shift",
+            "Ctrl"
+          ],
+          "answer": 2,
+          "explanation": "Holding Shift constrains the Oval tool to a perfect circle."
+        },
+        {
+          "questionEn": "When you click a placeholder or an object in MS-PowerPoint, ______ sizing handles appear around it.",
+          "questionHi": "जब आप MS-पावरपोइंट में ऑब्जेक्ट या प्लेसहोल्डर पर क्लिक करते हो, ______ साईजींग हेन्डल्स उसके पास दिखाई देते हैं।",
+          "options": [
+            "8",
+            "4",
+            "2",
+            "6"
+          ],
+          "answer": 0,
+          "explanation": "8 sizing handles appear around a selected object (4 corners + 4 midpoints)."
+        },
+        {
+          "questionEn": "A PowerPoint ______ is a pattern or blueprint of a slide or group of slides that is saved as a .potx file.",
+          "questionHi": "पावरपोइंट ______ स्लाइड या स्लाइड के समूहों का एक स्वरूप या ब्लू प्रिन्ट है, जो .potx फाइल के रूप में सेव होता है।",
+          "options": [
+            "style",
+            "custom",
+            "template",
+            "slide show"
+          ],
+          "answer": 2,
+          "explanation": "A PowerPoint template (.potx) stores reusable slide layouts, colors, fonts, and themes."
+        },
+        {
+          "questionEn": "Which of the following is not a transition effect in PowerPoint?",
+          "questionHi": "निम्नलिखित में से कौन पावरपोइंट में एक ट्रांसिशन इफेक्ट नहीं है ?",
+          "options": [
+            "Checkerboard",
+            "Dissolve",
+            "Fade",
+            "Drop Cap"
+          ],
+          "answer": 3,
+          "explanation": "Drop Cap is a text-formatting feature in MS Word, not a PowerPoint slide transition."
+        },
+        {
+          "questionEn": "Which of the following programming languages is CPU dependent?",
+          "questionHi": "निम्न में से कौन सी प्रोग्रामिंग भाषा CPU आधारित है ?",
+          "options": [
+            "SQL",
+            "Assembly Language",
+            "Python",
+            "Java"
+          ],
+          "answer": 1,
+          "explanation": "Assembly language is hardware/CPU architecture-specific (low-level)."
+        },
+        {
+          "questionEn": "Which of the following is a system software?",
+          "questionHi": "निम्न में से कौन सा सिस्टम सॉफ्टवेयर है ?",
+          "options": [
+            "Spreadsheet",
+            "Word Processor",
+            "Media Player",
+            "Compiler"
+          ],
+          "answer": 3,
+          "explanation": "A compiler is system software; spreadsheets, word processors, and media players are application software."
+        },
+        {
+          "questionEn": "Which errors in a program leads to undesired or incorrect output?",
+          "questionHi": "प्रोग्राम में कौन सी त्रुटियाँ अवांछित या अनुचित आउटपुट को इंगित करती है ?",
+          "options": [
+            "Logical",
+            "Runtime",
+            "Syntactic",
+            "Syntax"
+          ],
+          "answer": 0,
+          "explanation": "Logical errors compile and run without crashing but produce wrong/undesired results."
+        },
+        {
+          "questionEn": "Which of the following software is not a part of standard Windows installation?",
+          "questionHi": "निम्न में से कौन सा सॉफ्टवेयर स्टान्डर्ड विन्डोज़ इन्स्टालेशन का हिस्सा नहीं है ?",
+          "options": [
+            "MS Office",
+            "Paint",
+            "Web Browser",
+            "Notepad"
+          ],
+          "answer": 0,
+          "explanation": "Microsoft Office is a separate paid suite and is not bundled with a standard Windows OS install."
+        },
+        {
+          "questionEn": "Which application software is required to open a PDF file?",
+          "questionHi": "निम्न में से कौन सा एप्लीकेशन सॉफ्टवेयर PDF फाइल को खोलने में आवश्यक होता है ?",
+          "options": [
+            "Adobe Photoshop",
+            "Microsoft Word",
+            "Adobe Reader",
+            "Microsoft PowerPoint"
+          ],
+          "answer": 2,
+          "explanation": "Adobe Acrobat Reader is the classic dedicated application for viewing PDF files."
+        },
+        {
+          "questionEn": "What is the address of the cell at row 25 and column 30 of an Excel worksheet?",
+          "questionHi": "एक्सेल वर्कशीट में रो 25 और कॉलम 30 के सेल का पता क्या है ?",
+          "options": [
+            "AC25",
+            "AD25",
+            "AN30",
+            "AI30"
+          ],
+          "answer": 1,
+          "explanation": "Column 26=Z, 27=AA, 28=AB, 29=AC, 30=AD → cell address is AD25."
+        },
+        {
+          "questionEn": "Which of the following is not a valid cell address in MS Excel?",
+          "questionHi": "निम्न में से कौन MS एक्सेल में सेल का सही पता नहीं है ?",
+          "options": [
+            "A$5",
+            "$A5",
+            "$A$5",
+            "$A$G"
+          ],
+          "answer": 3,
+          "explanation": "$A$G lacks a row number, so it is invalid."
+        },
+        {
+          "questionEn": "How many cells are there in the cell range B2:F12 in MS Excel?",
+          "questionHi": "MS एक्सेल में B2:F12 सेल रेन्ज में कितने सेल्स होते हैं ?",
+          "options": [
+            "55",
+            "48",
+            "52",
+            "44"
+          ],
+          "answer": 0,
+          "explanation": "Columns B–F = 5; rows 2–12 = (12 − 2 + 1) = 11. Total = 5 × 11 = 55 cells."
+        },
+        {
+          "questionEn": "Which of the following is an absolute cell reference?",
+          "questionHi": "निम्न में से कौन एक पूर्ण सेल संदर्भ है ?",
+          "options": [
+            "@A@10",
+            "$A$7",
+            "AB7",
+            "A5"
+          ],
+          "answer": 1,
+          "explanation": "Both column and row locked with dollar signs ($A$7) form an absolute cell reference."
+        },
+        {
+          "questionEn": "What will be the value of a cell containing the formula given below? =5*900%",
+          "questionHi": "नीचे दर्शाए गए फॉर्मूला वाली सेल का मान क्या होगा ? =5*900%",
+          "options": [
+            "40",
+            "45",
+            "50",
+            "55"
+          ],
+          "answer": 1,
+          "explanation": "900% = 9. Therefore 5 × 9 = 45."
+        },
+        {
+          "questionEn": "What will be the address of a cell range from A3 to G5 in MS Excel?",
+          "questionHi": "MS एक्सेल में A3 से G5 के सेल रेन्ज का पता क्या होगा ?",
+          "options": [
+            "A3:G5",
+            "A3$G5",
+            "A3#G5",
+            "A3-G5"
+          ],
+          "answer": 0,
+          "explanation": "Excel range notation separates the start and end cells with a colon (:): A3:G5."
+        },
+        {
+          "questionEn": "Consider the following data in MS Excel worksheet: What will be the value returned by the function =COUNTA(A1:D5)? [Row 1: A=Name, B=Designation, C=Salary, D= | Row 2: A=Aman, B=Assistant Manager, C=78000, D= | Row 3: A=Surinder, B=Programmer, C=65000, D= | Row 4: A=Dev Paul, B=Operator, C=28000, D= | Row 5: A=, B=, C=, D=]",
+          "questionHi": "MS एक्सेल वर्कशीट में नीचे दिये गए डेटा पर विचार कीजिए : फंक्शन =COUNTA(A1:D5) द्वारा लौटाया गया मान क्या होगा ? [पंक्ति 1: A=Name, B=Designation, C=Salary, D= | पंक्ति 2: A=Aman, B=Assistant Manager, C=78000, D= | पंक्ति 3: A=Surinder, B=Programmer, C=65000, D= | पंक्ति 4: A=Dev Paul, B=Operator, C=28000, D= | पंक्ति 5: A=, B=, C=, D=]",
+          "options": [
+            "12",
+            "16",
+            "14",
+            "15"
+          ],
+          "answer": 0,
+          "explanation": "COUNTA counts all non-empty cells (text + numbers). Rows 1–4 each have 3 filled cells (Cols A, B, C) → 4 × 3 = 12."
+        },
+        {
+          "questionEn": "Which of the following is the MS Excel function to count the number of non-empty cells in a given range?",
+          "questionHi": "दी गई श्रेणी में अरिक्त सेल्स की संख्या गिनने वाला MS एक्सेल फंक्शन निम्न में से कौन सा है ?",
+          "options": [
+            "COUNTNB",
+            "COUNTA",
+            "COUNTNE",
+            "COUNT"
+          ],
+          "answer": 1,
+          "explanation": "COUNTA() counts non-empty cells; COUNT() counts only numeric cells."
+        },
+        {
+          "questionEn": "How many worksheets are present in an Excel workbook by default?",
+          "questionHi": "बाय डीफॉल्ट एक्सेल वर्कबुक में कितनी वर्कशीट विद्यमान होती हैं ?",
+          "options": [
+            "3",
+            "4",
+            "2",
+            "5"
+          ],
+          "answer": 0,
+          "explanation": "Classic MS Excel (2007/2010) creates 3 worksheets (Sheet1–Sheet3) by default."
+        },
+        {
+          "questionEn": "Which of the following is true about MS Excel default cell alignments?",
+          "questionHi": "MS एक्सेल डीफॉल्ट सेल एलाइनमेन्ट के बारे में निम्न में से क्या सत्य है ?",
+          "options": [
+            "Both text and number are aligned left.",
+            "Both text and number are aligned right.",
+            "Text is aligned right and number is aligned left.",
+            "Text is aligned left and number is aligned right."
+          ],
+          "answer": 3,
+          "explanation": "By default, Excel aligns text to the left and numbers/dates to the right."
+        },
+        {
+          "questionEn": "What will be the value returned by the formula =WORKDAY(\"01-01-2022\", 22) in Excel? (Assume Sunday on 01-01-2022)",
+          "questionHi": "एक्सेल में फॉर्मूला =WORKDAY(\"01-01-2022\", 22) से प्राप्त मान क्या है ? (01-01-2022 को Sunday मानो)",
+          "options": [
+            "30-Jan-2022",
+            "03-Feb-2022",
+            "28-Jan-2022",
+            "01-Feb-2022"
+          ],
+          "answer": 3,
+          "explanation": "Excel uses the real calendar (01-Jan-2022 was Saturday): 22 working days excluding weekends land on Tuesday, 01-Feb-2022. (With Sunday assumption printed in question, 22nd workday would be 01-Feb-2022 as well: Mon 2..Fri 27 = 20 days, Mon 30 = 21, Tue 31 = 22 / 01-Feb-2022.)"
+        },
+        {
+          "questionEn": "Rotating the data from rows to columns or vice-versa in a worksheet is called",
+          "questionHi": "वर्कशीट में सूचना को रो (row) से कॉलम या विलोमतः घुमाने को क्या कहते हैं ?",
+          "options": [
+            "Pivot table",
+            "Scaling",
+            "Transposing",
+            "Range"
+          ],
+          "answer": 2,
+          "explanation": "Transposing switches rows into columns and columns into rows."
+        },
+        {
+          "questionEn": "Which of the following is not a chart type supported by MS Excel?",
+          "questionHi": "निम्न में से कौन MS एक्सेल द्वारा समर्थित चार्ट का प्रकार नहीं है ?",
+          "options": [
+            "Area Chart",
+            "Scatter Plot",
+            "Volume Chart",
+            "Line Chart"
+          ],
+          "answer": 2,
+          "explanation": "'Volume Chart' is not a standard built-in chart type in MS Excel."
+        },
+        {
+          "questionEn": "Which of the following features in MS Excel lets you record a sequence of keystrokes and play them again when required?",
+          "questionHi": "MS एक्सेल में कौन सा फीचर आपको की-स्ट्रोक्स के क्रम रिकार्ड करने और जरूरत होने पर उनको वापस चलाने की अनुमति देता है ?",
+          "options": [
+            "Macro",
+            "Format Painter",
+            "Wrap Text",
+            "Pivot Table"
+          ],
+          "answer": 0,
+          "explanation": "Macros record and replay sequences of Excel actions."
+        },
+        {
+          "questionEn": "Which of the following IP addresses is known as loopback address?",
+          "questionHi": "निम्न में से किस IP एड्रेस को लूपबेक एड्रेस कहा जाता है ?",
+          "options": [
+            "192.168.0.1",
+            "127.0.0.1",
+            "172.16.24.1",
+            "10.0.0.1"
+          ],
+          "answer": 1,
+          "explanation": "127.0.0.1 (within 127.0.0.0/8) is the IPv4 loopback address (localhost)."
+        },
+        {
+          "questionEn": "Which of the following network protocols is used for mapping IPv4 addresses to media access control (MAC) addresses?",
+          "questionHi": "निम्न में से कौन से नेटवर्क प्रोटोकॉल का IPv4 एड्रेसिस को मीडिया एक्सेस कन्ट्रोल एड्रेस से मेपिंग के लिए उपयोग किया जाता है ?",
+          "options": [
+            "DNS",
+            "SNMP",
+            "ARP",
+            "TCP"
+          ],
+          "answer": 2,
+          "explanation": "ARP (Address Resolution Protocol) resolves an IPv4 address to its corresponding MAC address."
+        },
+        {
+          "questionEn": "Which of the following is not a valid local IPv4 address?",
+          "questionHi": "निम्न में से कौन सा प्रमाणित लोकल IPv4 एड्रेस नहीं है ?",
+          "options": [
+            "192.168.1.1",
+            "10.0.0.5",
+            "260.240.1.1",
+            "172.16.24.1"
+          ],
+          "answer": 2,
+          "explanation": "Each IPv4 octet must be 0–255; 260 is invalid."
+        },
+        {
+          "questionEn": "Which of the following commands make use of ICMP messages to test the reachability of a specified computer on the network?",
+          "questionHi": "निम्न में से कौन सा कमान्ड नेटवर्क पर विशेष कम्प्यूटर की पहुँच को परीक्षण के लिए ICMP मैसेजिस का उपयोग करते है ?",
+          "options": [
+            "ipconfig",
+            "arp",
+            "ping",
+            "touch"
+          ],
+          "answer": 2,
+          "explanation": "ping sends ICMP Echo Request/Reply packets to test network reachability."
+        },
+        {
+          "questionEn": "Which of the following is a popular Linux distribution supported by IBM?",
+          "questionHi": "निम्न में से कौन IBM द्वारा प्रमाणित लोकप्रिय लिनक्स डिस्ट्रीब्यूशन है ?",
+          "options": [
+            "Red Hat",
+            "Black Cap",
+            "Blue Tee",
+            "Yellow Tie"
+          ],
+          "answer": 0,
+          "explanation": "IBM acquired Red Hat (Red Hat Enterprise Linux) in 2019."
+        },
+        {
+          "questionEn": "Which is the on-demand delivery of IT resources over the Internet with pay-as-you-go pricing?",
+          "questionHi": "पे-एस-यू-गो प्राइसिंग (pay-as-you-go pricing) के साथ निम्न में से कौन सी इन्टरनेट पर IT रिसोर्सिस की ऑन-डिमांड डिलीवरी है ?",
+          "options": [
+            "Cloud Computing",
+            "Artificial Intelligence",
+            "Machine Learning",
+            "Internet of Things"
+          ],
+          "answer": 0,
+          "explanation": "Cloud Computing provides on-demand, metered IT resources over the Internet."
+        },
+        {
+          "questionEn": "Which virus released in 1986 is considered to be the first IBM PC compatible virus?",
+          "questionHi": "1986 में मुक्त कौन सा वायरस IBM PC का पहला कम्पे्टिबल वायरस माना जाता है ?",
+          "options": [
+            "Heart",
+            "Brain",
+            "Mind",
+            "Germ"
+          ],
+          "answer": 1,
+          "explanation": "Brain (created by the Farooq Alvi brothers in 1986) was the first IBM PC-compatible boot-sector virus."
+        },
+        {
+          "questionEn": "Which is a malware that looks like a genuine application to the user?",
+          "questionHi": "कौन सा एक मालवेर है जो उपयोगकर्ता को यथार्थ एप्लीकेशन जैसा लगता है ?",
+          "options": [
+            "Virus",
+            "Trojan horse",
+            "Cookie",
+            "Worm"
+          ],
+          "answer": 1,
+          "explanation": "A Trojan horse disguises itself as legitimate software to trick users into executing it."
+        },
+        {
+          "questionEn": "What is the full form of TCP/IP?",
+          "questionHi": "TCP/IP का पूरा नाम क्या है ?",
+          "options": [
+            "Transit Carrier Protocol/Information Protocol",
+            "Telecommunication Protocol/Interlink Protocol",
+            "Transmission Carrier Protocol/Internet Protocol",
+            "Transmission Control Protocol/ Internet Protocol"
+          ],
+          "answer": 3,
+          "explanation": "TCP/IP stands for Transmission Control Protocol / Internet Protocol."
+        },
+        {
+          "questionEn": "Which is a plain text information about browsing session stored on the client computer by the web server?",
+          "questionHi": "वेब ब्राउजर द्वारा क्लाइन्ट कम्प्यूटर पर संग्रहित ब्राउजिंग सेशन के बारे में एक सरल टेक्स्ट सूचना कौन सी है ?",
+          "options": [
+            "Database",
+            "URL",
+            "Cookie",
+            "Signature"
+          ],
+          "answer": 2,
+          "explanation": "An HTTP Cookie is a small text file stored client-side to remember session state."
+        },
+        {
+          "questionEn": "Who among the following is known as the father of World Wide Web?",
+          "questionHi": "निम्न में से कौन वर्ल्ड वाईड वेब का जनक माना जाता है ?",
+          "options": [
+            "Tim Berners-Lee",
+            "Charles Babbage",
+            "John McCarthy",
+            "Vinton Cerf"
+          ],
+          "answer": 0,
+          "explanation": "Sir Tim Berners-Lee invented the World Wide Web (HTML, HTTP, URL) in 1989."
+        },
+        {
+          "questionEn": "Which of the following is a popular file compression utility software?",
+          "questionHi": "निम्न में से कौन सा प्रचलित फाइल कम्प्रेशन युटीलीटी सॉफ्टवेयर है ?",
+          "options": [
+            "Convert",
+            "WinWord",
+            "WinZip",
+            "Scandisk"
+          ],
+          "answer": 2,
+          "explanation": "WinZip is a widely used file compression and archiving utility."
+        },
+        {
+          "questionEn": "Which is a combinational logic circuit that switches one of several input lines through to a single common output line?",
+          "questionHi": "कौन सा संयोजी लॉजिक सर्किट है, जो एकल कॉमन आउटपुट लाइन के द्वारा अनेक इनपुट लाइन्स में से एक को स्वीच करता है ?",
+          "options": [
+            "Counter",
+            "Decoder",
+            "Register",
+            "Multiplexer"
+          ],
+          "answer": 3,
+          "explanation": "A Multiplexer (MUX) selects one of many inputs and routes it to a single output line."
+        },
+        {
+          "questionEn": "Which of the following HTML tags is used to draw a horizontal line in a web page?",
+          "questionHi": "निम्न में से कौन सा HTML टैग वेब पेज में क्षैतिज लाइन खींचने में उपयोगी है ?",
+          "options": [
+            "<li>",
+            "<hr>",
+            "<tr>",
+            "<br>"
+          ],
+          "answer": 1,
+          "explanation": "<hr> inserts a horizontal rule/line."
+        },
+        {
+          "questionEn": "How many heading levels are supported by HTML?",
+          "questionHi": "HTML द्वारा समर्थित हेडिंग लेवल्स कितने हैं ?",
+          "options": [
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "answer": 1,
+          "explanation": "HTML supports 6 heading levels: <h1> through <h6>."
+        },
+        {
+          "questionEn": "Which of the following HTML tags is used to create a cell in a table row?",
+          "questionHi": "निम्न में से कौन सा HTML टैग टेबल रो में सेल बनाने में उपयोगी है ?",
+          "options": [
+            "<cell>",
+            "<br>",
+            "<td>",
+            "<dd>"
+          ],
+          "answer": 2,
+          "explanation": "<td> (Table Data) defines a cell within a <tr> table row."
+        },
+        {
+          "questionEn": "Which of the following attribute of an <img> HTML element is used to specify the URL of the image file?",
+          "questionHi": "इमेज फाइल के URL को निर्दिष्ट करने के लिये <img> HTML एलीमेन्ट का कौन सा एट्रीब्यूट उपयोगी है ?",
+          "options": [
+            "src",
+            "href",
+            "file",
+            "target"
+          ],
+          "answer": 0,
+          "explanation": "The src (source) attribute specifies the URL/path of an image in <img>."
+        },
+        {
+          "questionEn": "How an inline CSS is used in an HTML document?",
+          "questionHi": "HTML डॉक्यूमेंट में इनलाइन CSS कैसे प्रयोग होता है ?",
+          "options": [
+            "By using <meta> element in the <head> section of the HTML document.",
+            "By using style attribute of the HTML element.",
+            "By using <style> element in the <head> section of the HTML document.",
+            "By saving the CSS rules in an external file and linking it with the HTML document."
+          ],
+          "answer": 1,
+          "explanation": "Inline CSS is placed directly inside an HTML element via the style=\"...\" attribute."
+        },
+        {
+          "questionEn": "What is the correct CSS rule to set the background color of <h1> elements to red?",
+          "questionHi": "<h1> एलिमेन्टस् के बेकग्राउन्ड कलर को लाल सेट करने के लिए कौन सा सही CSS रूल है ?",
+          "options": [
+            "h1{background-color : red;}",
+            ".h1{background-color : red;}",
+            "#h1{background-color : red;}",
+            "<h1>{background-color : red;}"
+          ],
+          "answer": 0,
+          "explanation": "Type selectors do not use dot (class), hash (id), or angle brackets: h1{background-color: red;}."
+        },
+        {
+          "questionEn": "Which of the following HTML tags is used to create a hyperlink in a webpage?",
+          "questionHi": "वेबपेज में हाइपरलिंक बनाने के लिए निम्न में से किस HTML टैग का प्रयोग होता है ?",
+          "options": [
+            "<link>",
+            "<li>",
+            "<a>",
+            "<href>"
+          ],
+          "answer": 2,
+          "explanation": "The anchor tag <a> creates hyperlinks in HTML."
+        },
+        {
+          "questionEn": "In analog computer:\nI. Input is first converted to digital form\nII. Input is never converted to digital form\nIII. Output is displayed in digital form\nIV. All of these\nPick the correct statement:",
+          "questionHi": "ऐनालॉग कम्प्यूटर में\nI. इनपुट पहले डिजिटल स्वरूप में बदलता है।\nII. इनपुट कभी डिजिटल स्वरूप में नहीं बदलता है।\nIII. आउटपुट डिजिटल स्वरूप में प्रदर्शित होता है।\nIV. यह सभी\nसही कथन चुनिए :",
+          "options": [
+            "I & II",
+            "II, III and IV",
+            "Only II",
+            "None of these"
+          ],
+          "answer": 2,
+          "explanation": "Analog computers process continuous physical signals directly without converting input to digital form."
+        },
+        {
+          "questionEn": "What is the responsibility of the logical unit in the CPU of a computer?",
+          "questionHi": "कम्प्यूटर के CPU के लॉजिकल यूनिट का क्या उत्तरदायित्व है ?",
+          "options": [
+            "To control flow of information",
+            "To produce result",
+            "To compare data",
+            "None of these"
+          ],
+          "answer": 2,
+          "explanation": "The Logic Unit compares data values (e.g., =, <, >, AND, OR, NOT)."
+        },
+        {
+          "questionEn": "MICR stands for",
+          "questionHi": "MICR का तात्पर्य है",
+          "options": [
+            "Magnetic Ink Character Region",
+            "Magnetic Ink Character Recognition",
+            "Magnetic Ink Code Recognition",
+            "Meta Ink Character Recognition"
+          ],
+          "answer": 1,
+          "explanation": "MICR (Magnetic Ink Character Recognition) is used by banks to process cheques."
+        },
+        {
+          "questionEn": "Which printer uses light beam and electrostatically sensitive black powder?",
+          "questionHi": "कौन सा प्रिंटर प्रकाश पुंज और विद्युत-स्थैतिक संवेदी काले पाउडर का प्रयोग करता है ?",
+          "options": [
+            "Dot matrix printer",
+            "Daisy wheel printer",
+            "Chain printer",
+            "Laser printer"
+          ],
+          "answer": 3,
+          "explanation": "Laser printers use a laser beam and electrostatic toner powder to fuse images onto paper."
+        },
+        {
+          "questionEn": "Which is an example of non-volatile memory?",
+          "questionHi": "कौन सा अनह्रासी मेमोरी का उदाहरण है ?",
+          "options": [
+            "RAM",
+            "ROM",
+            "LSI",
+            "VLSI"
+          ],
+          "answer": 1,
+          "explanation": "ROM (Read-Only Memory) retains its contents even when power is turned off."
+        },
+        {
+          "questionEn": "Secondary storage does not",
+          "questionHi": "द्वितीयक भण्डारण",
+          "options": [
+            "require constant power",
+            "use magnetic media",
+            "store information for later retrieval",
+            "None of these"
+          ],
+          "answer": 0,
+          "explanation": "Secondary storage is non-volatile and does not require constant electrical power to retain data."
+        },
+        {
+          "questionEn": "Conversion of binary number (1001010)₂ to its decimal number is",
+          "questionHi": "बाइनरी संख्या (1001010)₂ का इसकी दशमलव संख्या में रूपान्तरण है –",
+          "options": [
+            "(72)₁₀",
+            "(63)₁₀",
+            "(74)₁₀",
+            "(97)₁₀"
+          ],
+          "answer": 2,
+          "explanation": "(1001010)₂ = 64 + 8 + 2 = 74."
+        },
+        {
+          "questionEn": "Which is a collection of system programs that together controls the operation on a computer system?",
+          "questionHi": "कौन सा सिस्टम प्रोग्रामों का संग्रह है जो साथ मिलकर एक कम्प्यूटर सिस्टम पर प्रचालन का नियंत्रण करते हैं ?",
+          "options": [
+            "Operating system",
+            "Application software",
+            "Both (A) & (B)",
+            "None of these"
+          ],
+          "answer": 0,
+          "explanation": "An operating system is a collection of system programs managing hardware and software resources."
+        },
+        {
+          "questionEn": "Which is classified as low level language?",
+          "questionHi": "किसे निम्न स्तरीय भाषा के रूप में वर्गीकृत किया जाता है ?",
+          "options": [
+            "COBOL",
+            "C++",
+            "Machine language",
+            "Both (A) and (B)"
+          ],
+          "answer": 2,
+          "explanation": "Machine language (binary) and Assembly language are low-level languages."
+        },
+        {
+          "questionEn": "When you install a new program on your computer, it is typically added to the",
+          "questionHi": "जब आप अपने कम्प्यूटर में एक नया प्रोग्राम इन्स्टॉल करते हैं, यह विशिष्ट रूप से जुड़ता है –",
+          "options": [
+            "All programs",
+            "Select programs",
+            "Start programs",
+            "Desktop programs"
+          ],
+          "answer": 0,
+          "explanation": "Newly installed Windows applications are added to the 'All Programs' list in the Start menu."
+        },
+        {
+          "questionEn": "Which term is used in MS Word to describe the act of correcting something?",
+          "questionHi": "एम.एस. वर्ड में कुछ सुधारने के कार्य का वर्णन करने के लिए किस पद का प्रयोग किया जाता है ?",
+          "options": [
+            "Erase",
+            "Formatting",
+            "Correcting",
+            "Edit"
+          ],
+          "answer": 3,
+          "explanation": "Modifying or correcting text in a document is called editing."
+        },
+        {
+          "questionEn": "By default the cell content alignment in MS Excel is",
+          "questionHi": "एम.एस. एक्सेल में बाय डिफाल्ट सेल कन्टेन्ट एलाइनमेन्ट होता है –",
+          "options": [
+            "left aligned",
+            "centrally aligned",
+            "text left aligned and numbers right aligned",
+            "None of these"
+          ],
+          "answer": 2,
+          "explanation": "By default in Excel, text aligns left and numbers align right."
+        },
+        {
+          "questionEn": "A file which contains readymade style slides that can be used for a presentation in MS PowerPoint is called",
+          "questionHi": "एक फाइल जिसमें रेडिमेड स्टाइल स्लाइड होती हैं जिनका एम.एस. पावरपोइन्ट में प्रेजेन्टेशन के लिए प्रयोग किया जा सकता है, कहलाती है –",
+          "options": [
+            "Wizard",
+            "Autostyle",
+            "Pre-formatting",
+            "Template"
+          ],
+          "answer": 3,
+          "explanation": "A PowerPoint Template provides ready-made styled slides and layouts."
+        },
+        {
+          "questionEn": "In DBMS, which level of abstraction describes how data is stored?",
+          "questionHi": "DBMS में अमूर्तन का कौन सा स्तर वर्णन करता है, डेटा कैसे भण्डारित है ?",
+          "options": [
+            "Logical level",
+            "Conceptual level",
+            "Physical level",
+            "Schema"
+          ],
+          "answer": 2,
+          "explanation": "The Physical (internal) level describes the low-level data structures and storage details."
+        },
+        {
+          "questionEn": "The interactive transmission of data within a time sharing system may be best suited to",
+          "questionHi": "काल सहभागी प्रणाली में डेटा का अन्योन्यक्रिया संचरण किसके लिए अधिक उपयुक्त हो सकता है ?",
+          "options": [
+            "simplex lines",
+            "half duplex lines",
+            "full duplex lines",
+            "None of these"
+          ],
+          "answer": 1,
+          "explanation": "In classic textbook MCQs (and HPSSC keys), interactive time-sharing systems are traditionally suited to half-duplex lines (or full-duplex depending on protocol)."
+        },
+        {
+          "questionEn": "Personal logs or journal entries posted on the web are known as",
+          "questionHi": "वेब पर डाले गए पर्सनल लॉग अथवा जर्नल एन्ट्री किस नाम से जाने जाते हैं ?",
+          "options": [
+            "blogs",
+            "list servers",
+            "web carts",
+            "subject directories"
+          ],
+          "answer": 0,
+          "explanation": "A blog (short for weblog) contains personal online journal entries or articles."
+        },
+        {
+          "questionEn": "Worms normally move around and infect other machines through",
+          "questionHi": "वोर्म सामान्यतः ______ द्वारा अन्य मशीन के चारों ओर घूमते हैं और उसे प्रभावित करते हैं।",
+          "options": [
+            "computer programs",
+            "computer networks",
+            "computer hardware",
+            "None of these"
+          ],
+          "answer": 1,
+          "explanation": "Unlike viruses, worms self-replicate and spread autonomously across computer networks."
+        },
+        {
+          "questionEn": "NAND gates can be used to perform which type of operations?",
+          "questionHi": "किस प्रकार के प्रचालनों के निष्पादन के लिए NAND गैट प्रयोग किए जा सकते हैं ?",
+          "options": [
+            "NOT",
+            "OR",
+            "AND",
+            "All of these"
+          ],
+          "answer": 3,
+          "explanation": "NAND is a universal logic gate capable of implementing NOT, AND, OR, and any Boolean function."
+        },
+        {
+          "questionEn": "The compiler converts your C++ instructions into",
+          "questionHi": "कम्पाइलर आपके C++ अनुदेशों को ______ में बदलता है।",
+          "options": [
+            "object code",
+            "edited code",
+            "source code",
+            "translated code"
+          ],
+          "answer": 0,
+          "explanation": "A compiler translates high-level source code into machine-readable object code."
+        },
+        {
+          "questionEn": "MS-DOS supports file names upto ______ characters in length.",
+          "questionHi": "MS-DOS ______ कैरेक्टर तक लम्बे फाइल नाम का सपोर्ट करता है।",
+          "options": [
+            "two",
+            "four",
+            "six",
+            "eight"
+          ],
+          "answer": 3,
+          "explanation": "MS-DOS uses the 8.3 filename convention: up to 8 characters for the name and 3 for the extension."
+        }
+      ]
+    },
+    {
+      "name": "GENERAL KNOWLEDGE & INDIA (Q141–164)",
+      "questions": [
+        {
+          "questionEn": "Which of the following presents the most significant feature of Indus Valley Civilization?",
+          "questionHi": "निम्न में से कौन सिंधु घाटी सभ्यता की सर्वाधिक विलक्षण विशेषता प्रस्तुत करता है ?",
+          "options": [
+            "Burnt brick buildings",
+            "Art & architecture",
+            "Buildings of worship",
+            "First true arches"
+          ],
+          "answer": 0,
+          "explanation": "Standardized burnt-brick urban buildings and drainage systems were hallmarks of the Indus Valley Civilization."
+        },
+        {
+          "questionEn": "The chief impact of vedic culture on Indian history was the",
+          "questionHi": "भारतीय इतिहास पर वैदिक संस्कृति का प्रमुख प्रभाव था",
+          "options": [
+            "Consolidation of caste system",
+            "Growth of Sanskrit",
+            "Progress of Philosophy",
+            "Rise of other worldly outlook"
+          ],
+          "answer": 0,
+          "explanation": "The Later Vedic period saw the rigid consolidation of the Varna/caste system."
+        },
+        {
+          "questionEn": "Buddha's preachings were mainly in regard to",
+          "questionHi": "बुद्ध के उपदेश मुख्य रूप से किसके सम्बन्ध में थे ?",
+          "options": [
+            "idol worship",
+            "belief in one God",
+            "purity of thought and conduct",
+            "practice of rituals"
+          ],
+          "answer": 2,
+          "explanation": "Gautama Buddha emphasized ethical living, purity of thought and conduct, and the Noble Eightfold Path."
+        },
+        {
+          "questionEn": "Hindu colonies were founded in the South-East Asian countries mostly during the period of the",
+          "questionHi": "दक्षिण-पूर्वी एशियाई देशों में हिन्दू उपनिवेश अधिकांशतः किसके काल के दौरान स्थापित हुए थे ?",
+          "options": [
+            "Guptas",
+            "Mauryas",
+            "Rajputs",
+            "Cholas"
+          ],
+          "answer": 3,
+          "explanation": "The Chola Empire expanded maritime trade and cultural influence across Southeast Asia."
+        },
+        {
+          "questionEn": "Which of the following causes was not responsible for the downfall of Mughal empire?",
+          "questionHi": "निम्नलिखित में से कौन सा कारण मुगल साम्राज्य के पतन के लिए जिम्मेदार नहीं था ?",
+          "options": [
+            "Deccan policy of Aurangzeb",
+            "Religious policy of Aurangzeb",
+            "Mansabdari system",
+            "Revolts in various provinces of the empire"
+          ],
+          "answer": 2,
+          "explanation": "The Mansabdari system (introduced by Akbar) strengthened administration rather than causing the empire's decline."
+        },
+        {
+          "questionEn": "Pallava kings are remembered as the makers of rock cut temples at",
+          "questionHi": "पल्लव राजा ______ में रॉक-कट मन्दिरों के निर्माता के रूप में याद किए जाते हैं ?",
+          "options": [
+            "Rameswaram",
+            "Thanjavur",
+            "Khajuraho",
+            "Mahabalipuram"
+          ],
+          "answer": 3,
+          "explanation": "The Pallavas built the famous rock-cut Shore Temple and Pancha Rathas at Mahabalipuram (Mamallapuram)."
+        },
+        {
+          "questionEn": "The Sultan who refused to recognize the authority of the Caliph was",
+          "questionHi": "सुल्तान जिसने खलीफा की सत्ता को मानने से इन्कार कर दिया, था",
+          "options": [
+            "Ghiyasuddin Tughlaq",
+            "Alauddin Khilji",
+            "Qutbuddin Mubarak",
+            "Muhammad-bin Tughlaq"
+          ],
+          "answer": 2,
+          "explanation": "Qutbuddin Mubarak Shah Khilji declared himself the Caliph and refused to recognize the Caliph's authority."
+        },
+        {
+          "questionEn": "Which is the most significant contribution of Sardar Vallabhbhai Patel to modern India?",
+          "questionHi": "आधुनिक भारत को सरदार वल्लभभाई पटेल का सर्वाधिक महत्त्वपूर्ण योगदान क्या था ?",
+          "options": [
+            "His Presidentship of Indian National Congress",
+            "His role in Non-Cooperation Movement",
+            "His participation in Quit India Movement",
+            "His achievement of integration of princely states"
+          ],
+          "answer": 3,
+          "explanation": "Sardar Patel successfully integrated over 560 princely states into the Indian Union."
+        },
+        {
+          "questionEn": "Why did Rabindranath Tagore renounce his knighthood?",
+          "questionHi": "रबीन्द्रनाथ टैगोर ने अपना नाइटहुड क्यों लौटाया ?",
+          "options": [
+            "He wanted to join the Congress party and become its President.",
+            "He was not satisfied with the Constitutional reforms introduced by the Govt. of India Act, 1919.",
+            "His heart lay torn with anguish over the atrocities of the British Government in Punjab especially the massacre of innocent people by Dyer at Jallianwala Bagh.",
+            "He wished to participate in the satyagraha movement started by Mahatma Gandhi."
+          ],
+          "answer": 2,
+          "explanation": "Tagore renounced his knighthood in May 1919 in protest against the Jallianwala Bagh massacre."
+        },
+        {
+          "questionEn": "The importance of Gandhiji's Non-Cooperation Movement was that",
+          "questionHi": "गांधीजी के असहयोग आन्दोलन का महत्त्व था कि",
+          "options": [
+            "it was a great movement on a large scale",
+            "non-violence was employed for the first time as an effective weapon of mass movement.",
+            "it showed the ability and the willingness of the people in general to endure.",
+            "None of these"
+          ],
+          "answer": 1,
+          "explanation": "It marked the first nationwide mass movement using non-violence (Ahimsa) as a political weapon."
+        },
+        {
+          "questionEn": "Which of the following is a feature common to both the Indian Federation and the American Federation?",
+          "questionHi": "निम्न में से कौन सी विशेषता भारतीय संघ और अमरीकी संघ में आम है ?",
+          "options": [
+            "A single citizenship",
+            "Dual Judiciary",
+            "Three lists in the Constitution",
+            "A federal Supreme Court to interpret the Constitution"
+          ],
+          "answer": 3,
+          "explanation": "Both India and the USA have an independent federal Supreme Court to interpret the Constitution."
+        },
+        {
+          "questionEn": "Which is not specifically mentioned in Article 19 of the Constitution?",
+          "questionHi": "कौन सा संविधान के अनुच्छेद 19 में विशिष्टतः उल्लिखित नहीं है ?",
+          "options": [
+            "Freedom of speech and expression",
+            "Freedom to assemble peacefully without arms",
+            "Freedom to move freely",
+            "Freedom to the press"
+          ],
+          "answer": 3,
+          "explanation": "Freedom of the press is implicit in Article 19(1)(a) but is not explicitly named."
+        },
+        {
+          "questionEn": "What is the minimum age to become a Rajya Sabha member?",
+          "questionHi": "राज्य सभा सदस्य बनने के लिए न्यूनतम आयु क्या है ?",
+          "options": [
+            "21 years",
+            "25 years",
+            "30 years",
+            "35 years"
+          ],
+          "answer": 2,
+          "explanation": "Article 84 requires a minimum age of 30 years for Rajya Sabha membership (25 for Lok Sabha)."
+        },
+        {
+          "questionEn": "When a financial emergency is proclaimed",
+          "questionHi": "जब वित्तीय आपातकाल घोषित होता है",
+          "options": [
+            "repayment of government debts will stop",
+            "payment of salaries to public servants will be postponed",
+            "salaries and allowances of any class of employees may be reduced",
+            "Union budget will not be presented"
+          ],
+          "answer": 2,
+          "explanation": "Under Article 360, salaries and allowances of government employees (including judges) may be reduced."
+        },
+        {
+          "questionEn": "Nationalisation of banks was done with the purpose of",
+          "questionHi": "बैंकों का राष्ट्रीयकरण किस उद्देश्य से किया गया था ?",
+          "options": [
+            "financing the industries",
+            "improving credit facilities",
+            "consolidating the economy",
+            "improving security of deposits"
+          ],
+          "answer": 1,
+          "explanation": "Banks were nationalized (1969, 1980) mainly to expand credit facilities to priority sectors and rural areas."
+        },
+        {
+          "questionEn": "An indirect instrument of monetary policy is",
+          "questionHi": "मौद्रिक नीति का अप्रत्यक्ष साधन है",
+          "options": [
+            "Statutory Liquidity Ratio",
+            "Cash Reserve Ratio",
+            "Bank Rate",
+            "Open Market Operations"
+          ],
+          "answer": 3,
+          "explanation": "Open Market Operations (OMOs) operate indirectly by buying/selling government securities to alter liquidity."
+        },
+        {
+          "questionEn": "The lowest layer of atmosphere is",
+          "questionHi": "वातावरण की सबसे निचली परत है",
+          "options": [
+            "Troposphere",
+            "Stratosphere",
+            "Ionosphere",
+            "Mesosphere"
+          ],
+          "answer": 0,
+          "explanation": "The Troposphere is the lowest atmospheric layer where nearly all weather phenomena occur."
+        },
+        {
+          "questionEn": "Which is a metamorphic rock?",
+          "questionHi": "कौन सी कायांतरित चट्टान है ?",
+          "options": [
+            "Limestone",
+            "Granite",
+            "Basalt",
+            "Marble"
+          ],
+          "answer": 3,
+          "explanation": "Marble is a metamorphic rock formed from limestone under heat and pressure."
+        },
+        {
+          "questionEn": "A stretch of sea water, partly or fully separated by a narrow strip from the main sea is called",
+          "questionHi": "मुख्य सागर से संकीर्ण पट्टी द्वारा आंशिक अथवा पूर्ण रूप से पृथक, समुद्री जल का विस्तार कहलाता है –",
+          "options": [
+            "Bay",
+            "Isthmus",
+            "Lagoon",
+            "Strait"
+          ],
+          "answer": 2,
+          "explanation": "A lagoon is a shallow body of water separated from the sea by a narrow barrier or sandbar."
+        },
+        {
+          "questionEn": "Indian desert is known as",
+          "questionHi": "भारतीय रेगिस्तान इससे जाना जाता है –",
+          "options": [
+            "Gobi",
+            "Sahara",
+            "Thar",
+            "Atacama"
+          ],
+          "answer": 2,
+          "explanation": "The Great Indian Desert is the Thar Desert in Rajasthan."
+        },
+        {
+          "questionEn": "Loktak is a",
+          "questionHi": "लोकटक है एक",
+          "options": [
+            "River",
+            "Valley",
+            "Mountain range",
+            "Lake"
+          ],
+          "answer": 3,
+          "explanation": "Loktak Lake in Manipur is the largest freshwater lake in Northeast India, famous for floating phumdis."
+        },
+        {
+          "questionEn": "Which of the following area of Indian subcontinent becomes the area of low pressure in summer?",
+          "questionHi": "भारतीय उपमहाद्वीप का निम्नलिखित में से कौन सा क्षेत्र ग्रीष्म में निम्न दाब क्षेत्र बन जाता है ?",
+          "options": [
+            "Rann of Kutch",
+            "Rajasthan",
+            "North Western India",
+            "Meghalaya"
+          ],
+          "answer": 2,
+          "explanation": "Intense summer heating creates a strong thermal low-pressure belt over North-Western India."
+        },
+        {
+          "questionEn": "The 'Valley of Flowers' is located in which state?",
+          "questionHi": "'फूलों की घाटी' किस राज्य में स्थित है ?",
+          "options": [
+            "H.P.",
+            "U.P.",
+            "Sikkim",
+            "Uttarakhand"
+          ],
+          "answer": 3,
+          "explanation": "Valley of Flowers National Park (a UNESCO World Heritage Site) is in Chamoli, Uttarakhand."
+        },
+        {
+          "questionEn": "'Mumbai High' is related to",
+          "questionHi": "'मुम्बई हाई' संबंधित है",
+          "options": [
+            "Petroleum",
+            "Iron",
+            "Tomb",
+            "Jute"
+          ],
+          "answer": 0,
+          "explanation": "Mumbai High is India's largest offshore petroleum/oilfield in the Arabian Sea."
+        }
+      ]
+    },
+    {
+      "name": "GENERAL SCIENCE (Q165–170)",
+      "questions": [
+        {
+          "questionEn": "Respiration process requires",
+          "questionHi": "श्वसन प्रक्रिया में आवश्यक है",
+          "options": [
+            "Oxygen",
+            "Water",
+            "Heat",
+            "Sunlight"
+          ],
+          "answer": 0,
+          "explanation": "Aerobic respiration requires oxygen to break down glucose and release ATP energy."
+        },
+        {
+          "questionEn": "The large amount of sugar present in human blood is",
+          "questionHi": "मानव रुधिर में बड़ी मात्रा में उपस्थित शर्करा है",
+          "options": [
+            "Sucrose",
+            "Glucose",
+            "Fructose",
+            "Lactose"
+          ],
+          "answer": 1,
+          "explanation": "Glucose is the primary blood sugar supplying energy to body cells."
+        },
+        {
+          "questionEn": "Persons suffering from myopia are advised to use",
+          "questionHi": "मायोपिया से पीड़ित व्यक्ति को ______ के उपयोग की सलाह दी जाती है।",
+          "options": [
+            "Convex lens",
+            "Concave lens",
+            "Plano-Concave lens",
+            "Plano-Convex lens"
+          ],
+          "answer": 1,
+          "explanation": "Myopia (nearsightedness) is corrected using a diverging (concave) lens."
+        },
+        {
+          "questionEn": "The device used to change the speed of an electric fan is",
+          "questionHi": "विद्युत पंखे की गति को परिवर्तित करने में प्रयुक्त होने वाली युक्ति है",
+          "options": [
+            "Amplifier",
+            "Regulator",
+            "Switch",
+            "Rectifier"
+          ],
+          "answer": 1,
+          "explanation": "A fan regulator varies voltage/current to control rotational speed."
+        },
+        {
+          "questionEn": "Chemically Lime water is",
+          "questionHi": "रासायनिक रूप से चूने का पानी है",
+          "options": [
+            "Calcium Carbonate",
+            "Sodium Hydroxide",
+            "Calcium Hydroxide",
+            "Sodium Carbonate"
+          ],
+          "answer": 2,
+          "explanation": "Lime water is an aqueous solution of calcium hydroxide, Ca(OH)₂."
+        },
+        {
+          "questionEn": "Which metal is protected by the layer of its own oxide?",
+          "questionHi": "कौन सी धातु उसके स्वयं के ऑक्साइड की परत द्वारा सुरक्षित की जाती है ?",
+          "options": [
+            "Silver",
+            "Calcium",
+            "Iron",
+            "Aluminum"
+          ],
+          "answer": 3,
+          "explanation": "Aluminium forms a thin, protective self-passivating oxide layer (Al₂O₃) that prevents further corrosion."
+        }
+      ]
+    },
+    {
+      "name": "HIMACHAL PRADESH GK (Q171–185)",
+      "questions": [
+        {
+          "questionEn": "Spiti and Kinnaur are separated from Tibet by which mountain range?",
+          "questionHi": "स्पीति और किन्नौर कौन सी पर्वत श्रृंखला द्वारा तिब्बत से पृथक होते हैं ?",
+          "options": [
+            "Dhauladhar",
+            "Zanskar",
+            "Choordhar",
+            "Shiwalik"
+          ],
+          "answer": 1,
+          "explanation": "The Zanskar Range separates Spiti and Kinnaur from Tibet."
+        },
+        {
+          "questionEn": "Hangrang valley is located in which district of HP?",
+          "questionHi": "हैंगरंग घाटी हिमाचल प्रदेश के किस जिले में स्थित है ?",
+          "options": [
+            "Kinnaur",
+            "Sirmour",
+            "Kullu",
+            "Lahaul-Spiti"
+          ],
+          "answer": 0,
+          "explanation": "Hangrang Valley is situated in upper Kinnaur district."
+        },
+        {
+          "questionEn": "Which is the largest river in HP?",
+          "questionHi": "हिमाचल प्रदेश की सबसे बड़ी नदी कौन सी है ?",
+          "options": [
+            "Satlej",
+            "Beas",
+            "Chenab",
+            "Yamuna"
+          ],
+          "answer": 0,
+          "explanation": "By length (320 km in HP), Satluj is the longest river; Chenab is largest by water volume."
+        },
+        {
+          "questionEn": "By which name Himachal is introduced on the tourism map?",
+          "questionHi": "पर्यटन मानचित्र पर हिमाचल किस नाम द्वारा परिचित है ?",
+          "options": [
+            "Shiv Bhoomi",
+            "Apple Land",
+            "Peach Bowl",
+            "Devbhoomi"
+          ],
+          "answer": 3,
+          "explanation": "Himachal Pradesh is widely known as 'Devbhoomi' (Land of the Gods)."
+        },
+        {
+          "questionEn": "Shitidhar is located in which district of HP?",
+          "questionHi": "क्षितिधार हिमाचल प्रदेश के किस जिले में स्थित है ?",
+          "options": [
+            "Kullu",
+            "Mandi",
+            "Kangra",
+            "Chamba"
+          ],
+          "answer": 0,
+          "explanation": "Shitidhar peak (~5,294 m) is located above Manali/Beas Kund in Kullu district."
+        },
+        {
+          "questionEn": "First Deputy Speaker of HP Vidhan Sabha was",
+          "questionHi": "हिमाचल प्रदेश विधान सभा के प्रथम उपाध्यक्ष थे",
+          "options": [
+            "Krishan Chander",
+            "K.L. Mehta",
+            "N.C. Nandi",
+            "Pandit Jaiwant Ram"
+          ],
+          "answer": 0,
+          "explanation": "Krishan Chander was the first Deputy Speaker of the HP Vidhan Sabha (Pt. Jaiwant Ram was the first Speaker)."
+        },
+        {
+          "questionEn": "Who was the Chairman of joint meeting of Shimla Hill states rulers and Praja Mandal representatives held in January 1948 at Solan?",
+          "questionHi": "सोलन में जनवरी 1948 में आयोजित शिमला पहाड़ी राज्य शासकों और प्रजामंडल प्रतिनिधियों की संयुक्त सभा के अध्यक्ष कौन थे ?",
+          "options": [
+            "Durga Singh",
+            "Anand Chand",
+            "Vijay Singh",
+            "Garur Sen"
+          ],
+          "answer": 0,
+          "explanation": "Raja Durga Singh of Baghat chaired the Solan conference in January 1948."
+        },
+        {
+          "questionEn": "When did a popular Ministry headed by Dr. Y.S. Parmar assume office in the Part 'C' state of HP?",
+          "questionHi": "डॉ. वाय.एस. परमार की अध्यक्षता वाले प्रसिद्ध मंत्रालय ने हिमाचल प्रदेश के पार्ट 'C' राज्य का कार्यभार कब ग्रहण किया ?",
+          "options": [
+            "24th March, 1948",
+            "24th March, 1950",
+            "24th March, 1952",
+            "24th March, 1954"
+          ],
+          "answer": 2,
+          "explanation": "Dr. Y.S. Parmar's first popular ministry took office on 24 March 1952."
+        },
+        {
+          "questionEn": "Which Sikh Guru is linked with the Paonta Sahib Gurudwara?",
+          "questionHi": "कौन से सिख गुरु पोंटा साहिब गुरुद्वारा से संबद्ध हैं ?",
+          "options": [
+            "Guru Nanak",
+            "Guru Arjun Dev",
+            "Guru Tegh Bahadur",
+            "Guru Govind Singh"
+          ],
+          "answer": 3,
+          "explanation": "Guru Gobind Singh Ji stayed at Paonta Sahib (Sirmaur) and composed several works there."
+        },
+        {
+          "questionEn": "Who is the creator of the Murals on the walls of the Mall, Shimla that depict the apple plucking skill of Himachali people?",
+          "questionHi": "शिमला के मॉल की दीवारों पर भित्ति-चित्रों, जो कि हिमाचली लोगों के सेब तोड़ने के कौशल को प्रदर्शित करते हैं, का सृजक कौन है ?",
+          "options": [
+            "S.N. Roerich",
+            "Shobha Singh",
+            "M.C. Saxena",
+            "None of these"
+          ],
+          "answer": 2,
+          "explanation": "Artist M.C. Saxena created the famous apple-plucking murals on Shimla's Mall Road."
+        },
+        {
+          "questionEn": "Which Kangra ruler accepted the rule of Akbar?",
+          "questionHi": "किस काँगड़ा शासक ने अकबर का शासन स्वीकार किया ?",
+          "options": [
+            "Alam Chand",
+            "Dheer Chand",
+            "Anand Chand",
+            "Dharam Chand"
+          ],
+          "answer": 3,
+          "explanation": "Raja Dharam Chand of Kangra accepted Emperor Akbar's suzerainty."
+        },
+        {
+          "questionEn": "On what date did the Indian Parliament pass the State of Himachal Pradesh Act?",
+          "questionHi": "भारतीय संसद ने किस दिन हिमाचल प्रदेश राज्य अधिनियम पारित किया ?",
+          "options": [
+            "1st November, 1966",
+            "18th December, 1970",
+            "26th November, 1969",
+            "15th April, 1954"
+          ],
+          "answer": 1,
+          "explanation": "Parliament passed the State of Himachal Pradesh Act on 18 December 1970 (full statehood came on 25 Jan 1971)."
+        },
+        {
+          "questionEn": "The Kayang, Bakyang and Banyangchu are the famous dances of",
+          "questionHi": "केयांग, बेकयांग और बैनयांचू कहाँ के प्रसिद्ध नृत्य हैं ?",
+          "options": [
+            "Mandi",
+            "Kullu",
+            "Lahaul-Spiti",
+            "Kinnaur"
+          ],
+          "answer": 3,
+          "explanation": "Kayang, Bakyang, and Banyangchu are traditional folk dances of Kinnaur district."
+        },
+        {
+          "questionEn": "In which year the target of total electrification was achieved in H.P.?",
+          "questionHi": "सम्पूर्ण विद्युतीकरण का लक्ष्य हिमाचल प्रदेश ने किस वर्ष प्राप्त किया ?",
+          "options": [
+            "1985",
+            "1988",
+            "1990",
+            "1995"
+          ],
+          "answer": 1,
+          "explanation": "Himachal Pradesh achieved 100% village electrification in 1988."
+        },
+        {
+          "questionEn": "Who received the first Pahari Gandhi Baba Kanshi Ram award in 1989?",
+          "questionHi": "सन् 1989 में प्रथम पहाड़ी गाँधी बाबा कांशीराम पुरस्कार किसने प्राप्त किया ?",
+          "options": [
+            "Jai Dev Kiran",
+            "Om Prakash Saraswat",
+            "Ashwani Garg",
+            "Pt. Bhavani Dutt Shastri"
+          ],
+          "answer": 0,
+          "explanation": "Jai Dev Kiran was the first recipient of the Pahari Gandhi Baba Kanshi Ram Award in 1989."
+        }
+      ]
+    },
+    {
+      "name": "CURRENT AFFAIRS & REASONING (Q186–192)",
+      "questions": [
+        {
+          "questionEn": "European Organization for Nuclear Research – CERN has recently suspended the observer status of which country?",
+          "questionHi": "यूरोपीय नाभिकीय अनुसंधान संगठन – CERN ने हाल में किस देश का पर्यवेक्षक दर्जा निलंबित किया है ?",
+          "options": [
+            "Russia",
+            "Ukraine",
+            "Belarus",
+            "USA"
+          ],
+          "answer": 0,
+          "explanation": "CERN suspended Russia's observer status in March 2022 following the invasion of Ukraine."
+        },
+        {
+          "questionEn": "What is the theme of National Youth Parliament Festival 2022?",
+          "questionHi": "नेशनल यूथ पार्लियामेंट फेस्टिवल 2022 की थीम क्या है ?",
+          "options": [
+            "Be the voice of New India and find solutions and contribute to policy",
+            "Voice of Youth matters",
+            "E-Governance and use of ICT",
+            "Participation of Women in Parliament"
+          ],
+          "answer": 0,
+          "explanation": "The 2022 NYPF theme was 'Be the Voice of New India and Find solutions and Contribute to Policy'."
+        },
+        {
+          "questionEn": "What is 'PARAM Ganga', which was in news recently?",
+          "questionHi": "'परम गंगा' क्या है, जो कि हाल में समाचारों में था ?",
+          "options": [
+            "Covid Vaccine",
+            "Ganga Rejuvenation Scheme",
+            "Super Computer",
+            "Crypto Currency"
+          ],
+          "answer": 2,
+          "explanation": "PARAM Ganga is a petascale supercomputer installed at IIT Roorkee under the National Supercomputing Mission."
+        },
+        {
+          "questionEn": "Which country is the largest crude oil producer in the World, as on 2022?",
+          "questionHi": "सन् 2022 तक विश्व में कच्चे तेल का सबसे बड़ा उत्पादक देश कौन सा है ?",
+          "options": [
+            "Russia",
+            "USA",
+            "Saudi Arabia",
+            "Iran"
+          ],
+          "answer": 1,
+          "explanation": "The United States was the world's largest crude oil producer in 2022."
+        },
+        {
+          "questionEn": "In a certain code SUBSTITUTION is written as ITSBUSNOITUT. How is DISTRIBUTION written in that code?",
+          "questionHi": "किसी निश्चित कूट में SUBSTITUTION को ITSBUSNOITUT लिखा जाता है। उसी कूट में, DISTRIBUTION को किस प्रकार लिखा जायेगा ?",
+          "options": [
+            "IRTSIDNOITUB",
+            "IRTSIDNOIBUT",
+            "IRTDISNOITUIB",
+            "IRTDISNOIUTB"
+          ],
+          "answer": 0,
+          "explanation": "Split the 12-letter word into two halves of 6 and reverse each: DISTRI → IRTSID, BUTION → NOITUB ⇒ IRTSIDNOITUB."
+        },
+        {
+          "questionEn": "In a row of 24 students, when Janki was shifted by 4 places towards left, she became 8th from the left end. What was her earlier position from the right end of the row?",
+          "questionHi": "24 छात्रों की एक पंक्ति में, जब जानकी बायीं ओर 4 स्थान शिफ्ट होती है, तो वह बायें से 8वें स्थान पर आ जाती है। पंक्ति में दायीं ओर से उसकी पूर्व की स्थिति क्या थी ?",
+          "options": [
+            "12th",
+            "13th",
+            "14th",
+            "15th"
+          ],
+          "answer": 1,
+          "explanation": "Earlier position from left = 8 + 4 = 12th. Earlier position from right = 24 − 12 + 1 = 13th."
+        },
+        {
+          "questionEn": "Pointing to a woman in a photograph a man says, \"she is the only daughter of my father's mother-in-law\". How is the woman related to the man?",
+          "questionHi": "फोटोग्राफ में एक महिला की ओर इशारा करते हुए एक पुरुष कहता है, \"यह मेरे पिता की सास की इकलौती लड़की है\"। वह महिला किस प्रकार पुरुष से संबंधित है ?",
+          "options": [
+            "daughter",
+            "mother",
+            "daughter-in-law",
+            "mother-in-law"
+          ],
+          "answer": 1,
+          "explanation": "Father's mother-in-law = man's maternal grandmother. Her only daughter = man's mother."
+        }
+      ]
+    },
+    {
+      "name": "GENERAL ENGLISH (Q193–196)",
+      "questions": [
+        {
+          "questionEn": "Antonym of the word 'Despondency' is",
+          "questionHi": "Antonym of the word 'Despondency' is",
+          "options": [
+            "Humility",
+            "Pleasure",
+            "Cheerfulness",
+            "Excitement"
+          ],
+          "answer": 2,
+          "explanation": "'Despondency' means low spirits/hopelessness; its antonym is 'Cheerfulness'."
+        },
+        {
+          "questionEn": "One word Substitution for 'Constant effort to achieve something' is",
+          "questionHi": "One word Substitution for 'Constant effort to achieve something' is",
+          "options": [
+            "Perseverance",
+            "Attempt",
+            "Enthusiasm",
+            "Vigour"
+          ],
+          "answer": 0,
+          "explanation": "'Perseverance' means steady persistence despite difficulty or delay."
+        },
+        {
+          "questionEn": "Ajit promised me that he would come ______ did not turn up.",
+          "questionHi": "Ajit promised me that he would come ______ did not turn up.",
+          "options": [
+            "and",
+            "though",
+            "but",
+            "still"
+          ],
+          "answer": 2,
+          "explanation": "'But' correctly expresses the contrast between promising to come and failing to appear."
+        },
+        {
+          "questionEn": "Meaning of the idiom 'to keep the ball rolling' is",
+          "questionHi": "Meaning of the idiom 'to keep the ball rolling' is",
+          "options": [
+            "To earn more & more",
+            "To create chaos",
+            "To change the sorry scheme",
+            "To keep the conversation going"
+          ],
+          "answer": 3,
+          "explanation": "'To keep the ball rolling' means to maintain momentum or keep an activity/conversation going."
+        }
+      ]
+    },
+    {
+      "name": "GENERAL HINDI (Q197–200)",
+      "questions": [
+        {
+          "questionEn": "'सुरेश' का संधि विच्छेद है",
+          "questionHi": "'सुरेश' का संधि विच्छेद है",
+          "options": [
+            "सुः + ईश",
+            "सुर + इश",
+            "सुर + ईश",
+            "सुः + इश"
+          ],
+          "answer": 2,
+          "explanation": "सुर + ईश = सुरेश (गुण स्वर संधि: अ + ई = ए)।"
+        },
+        {
+          "questionEn": "'सुलक्षण' में समास है",
+          "questionHi": "'सुलक्षण' में समास है",
+          "options": [
+            "तत्पुरुष",
+            "द्वन्द्व",
+            "अव्ययीभाव",
+            "बहुव्रीहि"
+          ],
+          "answer": 3,
+          "explanation": "'सुलक्षण' (अच्छे लक्षण हैं जिसके) में बहुव्रीहि समास माना जाता है।"
+        },
+        {
+          "questionEn": "'चोरी' में प्रत्यय है",
+          "questionHi": "'चोरी' में प्रत्यय है",
+          "options": [
+            "च",
+            "चो",
+            "री",
+            "ई"
+          ],
+          "answer": 3,
+          "explanation": "चोर + ई = चोरी ('ई' प्रत्यय)।"
+        },
+        {
+          "questionEn": "'कौशल' का पर्यायवाची है",
+          "questionHi": "'कौशल' का पर्यायवाची है",
+          "options": [
+            "पाटव",
+            "श्रवण",
+            "पयोधर",
+            "मृदु"
+          ],
+          "answer": 0,
+          "explanation": "'कौशल' (दक्षता/निपुणता) का पर्यायवाची 'पाटव' है।"
+        }
+      ]
+    }
+  ]
+}
