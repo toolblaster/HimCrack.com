@@ -1,0 +1,1833 @@
+{
+  "durationMinutes": 150,
+  "totalMarks": 150,
+  "negativeMarking": "0",
+  "customInstructions": [
+    "Exam Pattern: 150 Multiple Choice Questions (MCQs) • Total Marks: 150 • Duration: 150 Minutes (2.5 Hours).",
+    "Marking Scheme: +1 mark for each correct answer. No Negative Marking (0) for incorrect or unattempted questions.",
+    "Qualifying Marks (HPBOSE): General Category — 60% (90/150); Reserved Categories (SC/ST/OBC/PwD) — 55% (82/150).",
+    "Source Note: Compiled & verified from 17 Nov 2024 HP TET TGT (Arts) solved-paper YouTube video transcripts (CDP, GA/HP GK, English, SST). Minor distractor options not read aloud are standardized."
+  ],
+  "sections": [
+    {
+      "name": "Section-I: Child Psychology and Development, Pedagogy, Teaching Learning Processes",
+      "questions": [
+        {
+          "questionEn": "Which of the following is NOT an external factor influencing human growth and development?",
+          "questionHi": "निम्न में से कौन-सा मानव अभिवृद्धि और विकास को प्रभावित करने वाला बाहरी कारक नहीं है?",
+          "options": [
+            "Mental health of mother during pregnancy / गर्भावस्था में माँ का मानसिक स्वास्थ्य",
+            "Quality of physical environment / भौतिक पर्यावरण की गुणवत्ता",
+            "Level of intelligence of the child / बच्चे की बुद्धि का स्तर",
+            "Availability of medical care and nourishment / चिकित्सा देखभाल एवं पोषण की उपलब्धता"
+          ],
+          "answer": 2,
+          "explanation": "A child's innate level of intelligence is primarily an internal/hereditary factor, whereas physical environment, maternal health, and nourishment act as external environmental factors."
+        },
+        {
+          "questionEn": "Which method can be used to identify gifted/individual differences among children?",
+          "questionHi": "प्रतिभाशाली बालकों / व्यक्तिगत भिन्नताओं की पहचान के लिए किस विधि का उपयोग किया जाता है?",
+          "options": [
+            "Opinion of parents and friends / माता-पिता और मित्रों की राय",
+            "Interview / साक्षात्कार",
+            "Intelligence test / बुद्धि परीक्षण",
+            "All of the above / उपरोक्त सभी"
+          ],
+          "answer": 3,
+          "explanation": "Identifying giftedness or individual learner profiles combines standardized intelligence tests, structured interviews, and observations/opinions from parents and teachers."
+        },
+        {
+          "questionEn": "Who said, \"The process of acquiring new knowledge and new responses is the process of learning\"?",
+          "questionHi": "\"नवीन ज्ञान और नवीन प्रतिक्रियाओं को प्राप्त करने की प्रक्रिया सीखने की प्रक्रिया है\" — यह कथन किसका है?",
+          "options": [
+            "Skinner / स्किनर",
+            "Gates / गेट्स",
+            "Woodworth / वुडवर्थ",
+            "Crow and Crow / क्रो एवं क्रो"
+          ],
+          "answer": 2,
+          "explanation": "R. S. Woodworth gave this classic definition of learning emphasizing both new knowledge and new responses."
+        },
+        {
+          "questionEn": "Which of the following is NOT included in the scope of Educational Psychology?",
+          "questionHi": "निम्न में से कौन-सा शैक्षिक मनोविज्ञान के कार्यक्षेत्र में शामिल नहीं है?",
+          "options": [
+            "Characteristics of the learner / शिक्षार्थी की विशेषताएँ",
+            "Intelligence and its measurement / बुद्धि और उसका मापन",
+            "Technical/engineering aspects of education / शिक्षा के तकनीकी पक्ष",
+            "None of the above / उपरोक्त में से कोई नहीं"
+          ],
+          "answer": 2,
+          "explanation": "Educational psychology focuses on the learner, learning process, intelligence measurement, and assessment—not hardware/engineering or technical administration."
+        },
+        {
+          "questionEn": "Which of the following statements is NOT true about creativity?",
+          "questionHi": "निम्न में से कौन-सा कथन सृजनात्मकता के बारे में सही नहीं है?",
+          "options": [
+            "Creativity is universal / रचनात्मकता सार्वभौमिक है",
+            "Creativity produces something novel / रचनात्मकता किसी नवीन चीज का निर्माण करती है",
+            "There is a positive relation between creativity and intelligence / रचनात्मकता और बुद्धि के बीच सकारात्मक संबंध है",
+            "None of the above / उपरोक्त में से कोई नहीं"
+          ],
+          "answer": 3,
+          "explanation": "All three statements are true about creativity (universal, novel production, and positively correlated with intelligence up to a threshold), so 'None of the above' is correct."
+        },
+        {
+          "questionEn": "Learning brings about a change in the behaviour of:",
+          "questionHi": "अधिगम किसके व्यवहार में परिवर्तन लाता है?",
+          "options": [
+            "Students only / केवल विद्यार्थियों के",
+            "All human beings only / केवल सभी मनुष्यों के",
+            "Every organism / सभी जीवों के",
+            "None of the above / उपरोक्त में से कोई नहीं"
+          ],
+          "answer": 2,
+          "explanation": "In psychology, learning refers to a relatively permanent change in behaviour through experience across all living organisms, not only students or humans."
+        },
+        {
+          "questionEn": "\"All human beings are mortal. Karan is a human being. Therefore, Karan is mortal.\" This is an example of:",
+          "questionHi": "\"सभी मनुष्य नश्वर हैं। करण एक मनुष्य है। अतः करण नश्वर है।\" यह किसका उदाहरण है?",
+          "options": [
+            "Inductive reasoning / आगमनात्मक तर्क",
+            "Deductive reasoning / निगमनात्मक तर्क",
+            "Simple reasoning / सरल तर्क",
+            "None of the above / उपरोक्त में से कोई नहीं"
+          ],
+          "answer": 1,
+          "explanation": "Moving from a general premise ('All human beings are mortal') to a specific conclusion ('Karan is mortal') is Deductive Reasoning."
+        },
+        {
+          "questionEn": "If a child tries to solve a problem systematically by following planned steps, which method is being used?",
+          "questionHi": "यदि कोई विद्यार्थी किसी समस्या को व्यवस्थित रूप से कुछ नियोजित चरणों का पालन कर हल करता है, तो वह किस विधि का उपयोग करता है?",
+          "options": [
+            "Trial and error / प्रयत्न एवं त्रुटि",
+            "Problem-solving approach / समस्या समाधान उपागम",
+            "Rote memorization / रटकर सीखना",
+            "None of the above / उपरोक्त में से कोई नहीं"
+          ],
+          "answer": 1,
+          "explanation": "Systematic, step-by-step goal-directed resolution defines the problem-solving approach."
+        },
+        {
+          "questionEn": "If learning in one situation proves helpful in learning in another situation, it is called:",
+          "questionHi": "यदि एक स्थिति में सीखना दूसरी स्थिति में सीखने में मददगार साबित होता है, तो इसे क्या कहते हैं?",
+          "options": [
+            "Negative transfer / ऋणात्मक स्थानांतरण",
+            "Zero transfer / शून्य स्थानांतरण",
+            "Positive transfer of learning / अधिगम का धनात्मक स्थानांतरण",
+            "None of the above / उपरोक्त में से कोई नहीं"
+          ],
+          "answer": 2,
+          "explanation": "When prior learning facilitates or improves performance in a new task, it is positive transfer of learning."
+        },
+        {
+          "questionEn": "Who among the following is NOT a behaviourist?",
+          "questionHi": "निम्न में से कौन-सा व्यवहारवादी नहीं है?",
+          "options": [
+            "J. B. Watson / जे. बी. वाटसन",
+            "B. F. Skinner / बी. एफ. स्किनर",
+            "E. L. Thorndike / ई. एल. थॉर्नडाइक",
+            "William James / विलियम जेम्स"
+          ],
+          "answer": 3,
+          "explanation": "William James is associated with Functionalism (not Behaviourism), whereas Watson, Skinner, and Thorndike are key figures in Behaviourism."
+        },
+        {
+          "questionEn": "To identify learning-disabled children, a teacher can use which of the following techniques?",
+          "questionHi": "अधिगम अक्षमता वाले बच्चों की पहचान करने के लिए शिक्षक किस विधि का उपयोग कर सकता है?",
+          "options": [
+            "Observation / अवलोकन",
+            "Diagnostic test / निदानात्मक परीक्षण",
+            "Interview / साक्षात्कार",
+            "All of the above / उपरोक्त सभी"
+          ],
+          "answer": 3,
+          "explanation": "Accurate identification of learning disabilities relies on multiple tools including observation, diagnostic tests, and interviews."
+        },
+        {
+          "questionEn": "Which Law of Learning indicates the learner's readiness/state to participate in the learning process?",
+          "questionHi": "सीखने का कौन-सा नियम सीखने की प्रक्रिया में भाग लेने के लिए शिक्षार्थी की तत्परता की स्थिति का संकेत देता है?",
+          "options": [
+            "Law of Exercise / अभ्यास का नियम",
+            "Law of Effect / प्रभाव का नियम",
+            "Law of Readiness / तत्परता का नियम",
+            "Law of Analogy / सादृश्यता का नियम"
+          ],
+          "answer": 2,
+          "explanation": "Thorndike's Law of Readiness states that learning occurs best when the learner is physically and mentally prepared to act."
+        },
+        {
+          "questionEn": "To enhance creativity among students, a teacher should:",
+          "questionHi": "विद्यार्थियों में सृजनात्मकता बढ़ाने के लिए शिक्षक को क्या करना चाहिए?",
+          "options": [
+            "Discourage freedom / स्वतंत्रता को हतोत्साहित करना चाहिए",
+            "Use brainstorming techniques / ब्रेनस्टॉर्मिंग (मस्तिष्क उद्वेलन) तकनीक का उपयोग करना चाहिए",
+            "Promote hesitation and fear / झिझक और भय को बढ़ावा देना चाहिए",
+            "All of the above / उपरोक्त सभी"
+          ],
+          "answer": 1,
+          "explanation": "Brainstorming encourages divergent, judgment-free idea generation and is a proven classroom technique to boost creativity."
+        },
+        {
+          "questionEn": "Reward is an example of:",
+          "questionHi": "पुरस्कार किस प्रकार की अभिप्रेरणा का उदाहरण है?",
+          "options": [
+            "Extrinsic motivation / बाह्य अभिप्रेरणा",
+            "Intrinsic motivation / आंतरिक अभिप्रेरणा",
+            "Primary motivation / प्राथमिक अभिप्रेरणा",
+            "None of the above / उपरोक्त में से कोई नहीं"
+          ],
+          "answer": 0,
+          "explanation": "Tangible rewards, praise, or grades come from outside the activity itself and represent extrinsic motivation."
+        },
+        {
+          "questionEn": "Which of the following is NOT included in the process of memorization?",
+          "questionHi": "निम्न में से कौन-सा संस्मरण (मेमोराइजेशन) की प्रक्रिया में शामिल नहीं है?",
+          "options": [
+            "Learning / अधिगम",
+            "Retention / धारणा",
+            "Recall / प्रत्यास्मरण",
+            "Reconstruction / पुनर्निर्माण"
+          ],
+          "answer": 3,
+          "explanation": "The classical memory stages are Learning (Encoding), Retention (Storage), Recall (Retrieval), and Recognition. Reconstruction is not a core traditional stage."
+        },
+        {
+          "questionEn": "Psychology is the science of human behaviour. This behaviour includes:",
+          "questionHi": "मनोविज्ञान मानव व्यवहार का विज्ञान है। इस व्यवहार में क्या शामिल है?",
+          "options": [
+            "Conative activities / क्रियात्मक गतिविधियाँ",
+            "Cognitive activities / संज्ञानात्मक गतिविधियाँ",
+            "Affective activities / भावात्मक गतिविधियाँ",
+            "All of the above / उपरोक्त सभी"
+          ],
+          "answer": 3,
+          "explanation": "Human behaviour encompasses cognitive (thinking), affective (feeling), and conative/psychomotor (doing) domains."
+        },
+        {
+          "questionEn": "In which method are the mental disorders of an individual studied?",
+          "questionHi": "किस पद्धति में व्यक्ति के मानसिक विकारों का अध्ययन किया जाता है?",
+          "options": [
+            "Experimental method / प्रयोगात्मक विधि",
+            "Clinical method / निदानात्मक/उपचारात्मक (क्लिनिकल) विधि",
+            "Introspection method / अंतर्दर्शन विधि",
+            "Survey method / सर्वेक्षण विधि"
+          ],
+          "answer": 1,
+          "explanation": "The clinical (case study) method is used specifically to diagnose, understand, and treat mental, emotional, and behavioural disorders."
+        },
+        {
+          "questionEn": "Which branch of psychology describes the processes of growth and development?",
+          "questionHi": "मनोविज्ञान की कौन-सी शाखा अभिवृद्धि और विकास की प्रक्रियाओं का वर्णन करती है?",
+          "options": [
+            "Abnormal Psychology / असामान्य मनोविज्ञान",
+            "Developmental Psychology / विकासात्मक मनोविज्ञान",
+            "Social Psychology / सामाजिक मनोविज्ञान",
+            "Clinical Psychology / नैदानिक मनोविज्ञान"
+          ],
+          "answer": 1,
+          "explanation": "Developmental Psychology studies physical, cognitive, social, and emotional changes across the human lifespan."
+        },
+        {
+          "questionEn": "Which of the following is NOT true about Educational Psychology?",
+          "questionHi": "शैक्षिक मनोविज्ञान के बारे में कौन-सा कथन सही नहीं है?",
+          "options": [
+            "It studies learner behaviour in educational settings / यह शैक्षिक परिवेश में शिक्षार्थी व्यवहार का अध्ययन करता है",
+            "It primarily aims to improve the family environment / इसका मुख्य उद्देश्य पारिवारिक वातावरण सुधारना है",
+            "It helps design effective teaching methods / यह प्रभावी शिक्षण विधियाँ बनाने में मदद करता है",
+            "It studies individual differences / यह व्यक्तिगत भिन्नताओं का अध्ययन करता है"
+          ],
+          "answer": 1,
+          "explanation": "Educational Psychology primarily focuses on learners and formal/informal educational processes rather than directly managing the family environment."
+        },
+        {
+          "questionEn": "Who is the propounder of Structuralism in psychology?",
+          "questionHi": "मनोविज्ञान में संरचनावाद (Structuralism) के प्रतिपादक कौन हैं?",
+          "options": [
+            "Wilhelm Wundt / विलियम वुंट",
+            "William James / विलियम जेम्स",
+            "Sigmund Freud / सिगमंड फ्रायड",
+            "John Watson / जॉन वाटसन"
+          ],
+          "answer": 0,
+          "explanation": "Wilhelm Wundt (who founded the first psychology lab in Leipzig in 1879) established Structuralism (further formalized by Titchener)."
+        },
+        {
+          "questionEn": "According to Freud, which component represents the moral aspect of the psyche?",
+          "questionHi": "फ्रायड के अनुसार मानस के नैतिक पहलू का प्रतिनिधित्व कौन करता है?",
+          "options": [
+            "Id / इदम्",
+            "Ego / अहम्",
+            "Superego / पराअहम्",
+            "Libido / लिबिडो"
+          ],
+          "answer": 2,
+          "explanation": "In Freud's psychoanalytic model, the Superego represents internalized moral values, ideals, and conscience."
+        },
+        {
+          "questionEn": "According to Piaget, during which stage does a child start thinking in abstract form?",
+          "questionHi": "पियाजे के अनुसार बच्चा किस अवस्था में अमूर्त चिंतन शुरू करता है?",
+          "options": [
+            "Sensorimotor stage / संवेदी-गामक अवस्था",
+            "Pre-operational stage / पूर्व-संक्रियात्मक अवस्था",
+            "Concrete operational stage / मूर्त संक्रियात्मक अवस्था",
+            "Formal operational stage / अमूर्त संक्रियात्मक अवस्था"
+          ],
+          "answer": 3,
+          "explanation": "Abstract, logical, and hypothetical thinking emerges in Piaget's Formal Operational Stage (11+ years)."
+        },
+        {
+          "questionEn": "Differences in reasoning, power of imagination, and creative expression are examples of:",
+          "questionHi": "तर्कशक्ति, कल्पना शक्ति और रचनात्मक अभिव्यक्ति में भिन्नताएँ किस प्रकार की व्यक्तिगत भिन्नता हैं?",
+          "options": [
+            "Physical differences / शारीरिक भिन्नताएँ",
+            "Mental differences / मानसिक भिन्नताएँ",
+            "Emotional differences / संवेगात्मक भिन्नताएँ",
+            "Social differences / सामाजिक भिन्नताएँ"
+          ],
+          "answer": 1,
+          "explanation": "Variations in reasoning, imagination, intelligence, and creativity fall under mental/cognitive individual differences."
+        },
+        {
+          "questionEn": "Which of the following statements is NOT true about human growth?",
+          "questionHi": "मानव अभिवृद्धि (Growth) के बारे में कौन-सा कथन सही नहीं है?",
+          "options": [
+            "Growth is limited to physical changes / वृद्धि शारीरिक परिवर्तनों तक सीमित है",
+            "Growth is a lifelong process / वृद्धि एक आजीवन प्रक्रिया है",
+            "Growth can be measured quantitatively / वृद्धि को मात्रात्मक रूप से मापा जा सकता है",
+            "None of the above / उपरोक्त में से कोई नहीं"
+          ],
+          "answer": 1,
+          "explanation": "Development is lifelong, whereas physical Growth stops once maturity is reached."
+        },
+        {
+          "questionEn": "If a person has potential ability in a specialized kind of activity, it is known as:",
+          "questionHi": "यदि किसी व्यक्ति में किसी विशेष प्रकार की गतिविधि में संभावित योग्यता होती है, तो उसे क्या कहते हैं?",
+          "options": [
+            "Attitude / अभिवृत्ति",
+            "Aptitude / अभिक्षमता (अभिरुचि)",
+            "Interest / रुचि",
+            "Intelligence / बुद्धि"
+          ],
+          "answer": 1,
+          "explanation": "Aptitude is an individual's natural potential or readiness to acquire proficiency in a specific skill or field with training."
+        },
+        {
+          "questionEn": "Which intelligence test measures the intelligence of one individual at a time?",
+          "questionHi": "निम्न में से कौन-सा बुद्धि परीक्षण एक समय में एक ही व्यक्ति की बुद्धि मापने के लिए होता है?",
+          "options": [
+            "Individual verbal test / व्यक्तिगत शाब्दिक परीक्षण",
+            "Individual performance test / व्यक्तिगत निष्पादन परीक्षण",
+            "Both (A) and (B) / दोनों (A) और (B)",
+            "None of the above / उपरोक्त में से कोई नहीं"
+          ],
+          "answer": 2,
+          "explanation": "Both individual verbal tests and individual performance tests are administered one-on-one to a single subject at a time."
+        },
+        {
+          "questionEn": "Which kind of thinking is associated with one's ability to construct something new?",
+          "questionHi": "कुछ नया निर्मित करने की क्षमता किस प्रकार के चिंतन से संबंधित है?",
+          "options": [
+            "Convergent thinking / अभिसारी चिंतन",
+            "Creative thinking / सृजनात्मक चिंतन",
+            "Autistic thinking / स्वली चिंतन",
+            "None of the above / उपरोक्त में से कोई नहीं"
+          ],
+          "answer": 1,
+          "explanation": "Creative (divergent) thinking enables individuals to generate novel, original, and useful ideas or products."
+        },
+        {
+          "questionEn": "A ___ finds it difficult to keep pace with normal school work.",
+          "questionHi": "एक ___ को स्कूल के सामान्य कार्य के साथ तालमेल बिठाने में कठिनाई होती है।",
+          "options": [
+            "Gifted child / प्रतिभाशाली बालक",
+            "Creative child / सृजनात्मक बालक",
+            "Backward child / पिछड़ा हुआ बालक",
+            "None of the above / उपरोक्त में से कोई नहीं"
+          ],
+          "answer": 2,
+          "explanation": "A backward child lags behind peers of the same age in routine academic tasks and needs remedial support."
+        },
+        {
+          "questionEn": "Which of the following is the first stage of psychosocial development described by Erikson?",
+          "questionHi": "एरिक्सन द्वारा वर्णित मनोसामाजिक विकास की प्रथम अवस्था कौन-सी है?",
+          "options": [
+            "Autonomy vs. Shame / स्वायत्तता बनाम शर्म",
+            "Trust vs. Mistrust / विश्वास बनाम अविश्वास",
+            "Initiative vs. Guilt / पहल बनाम अपराधबोध",
+            "Industry vs. Inferiority / परिश्रम बनाम हीनता"
+          ],
+          "answer": 1,
+          "explanation": "Erik Erikson's first psychosocial stage (infancy, 0–1 year) is Trust vs. Mistrust."
+        },
+        {
+          "questionEn": "For which of the following is knowledge of individual differences NOT required for a teacher?",
+          "questionHi": "निम्न में से किस कार्य के लिए शिक्षक को व्यक्तिगत भिन्नताओं के ज्ञान की आवश्यकता नहीं होती?",
+          "options": [
+            "Selecting appropriate teaching methods / उपयुक्त शिक्षण विधियों के चयन में",
+            "Preparing question papers / प्रश्न पत्र तैयार करने में",
+            "Organizing learning activities / अधिगम गतिविधियाँ आयोजित करने में",
+            "Planning professional development activities / व्यावसायिक विकास संबंधी गतिविधियों की योजना बनाने में"
+          ],
+          "answer": 3,
+          "explanation": "A teacher's own professional development planning depends on career/subject goals rather than individual differences among students."
+        }
+      ]
+    },
+    {
+      "name": "Section-II: General Awareness & Himachal Pradesh GK",
+      "questions": [
+        {
+          "questionEn": "By whom was the Rang Mahal constructed at Bilaspur in Himachal Pradesh?",
+          "questionHi": "हिमाचल प्रदेश के बिलासपुर में रंग महल का निर्माण किसके द्वारा करवाया गया था?",
+          "options": [
+            "Vijay Chand / विजय चंद",
+            "Kahan Chand / कहन चंद",
+            "Anand Chand / आनंद चंद",
+            "Bhim Chand / भीम चंद"
+          ],
+          "answer": 0,
+          "explanation": "Raja Vijay Chand of Bilaspur (Kahlur) built the famous Rang Mahal in Bilaspur around 1890s–1900s (later submerged in Gobind Sagar)."
+        },
+        {
+          "questionEn": "Who was the ruler of Hindur (Nalagarh) at the time of Timur's invasion (1398 CE)?",
+          "questionHi": "तैमूर के आक्रमण के समय हंडूर (नालागढ़) का शासक कौन था?",
+          "options": [
+            "Amar Chand / अमर चंद (आलम चंद विकल्प में नहीं)",
+            "Ajay Chand / अजय चंद",
+            "Bijay Chand / विजय चंद",
+            "Ram Chand / राम चंद"
+          ],
+          "answer": 0,
+          "explanation": "Historically Raja Alam Chand ruled Hindur (Nalagarh) during Timur's 1398 invasion. Since 'Alam Chand' was omitted from the paper options, 'Amar Chand' was the closest printed choice (bonus/grace candidate)."
+        },
+        {
+          "questionEn": "Which was the last Pahari state among the hill states to lose its independence?",
+          "questionHi": "पहाड़ी राज्यों में अपनी स्वतंत्रता खोने वाला अंतिम पहाड़ी राज्य कौन-सा था?",
+          "options": [
+            "Kangra / कांगड़ा",
+            "Trigarta / त्रिगर्त",
+            "Kullu / कुल्लू",
+            "Chamba / चंबा"
+          ],
+          "answer": 2,
+          "explanation": "Per standard HP GK solved discussions, Kullu (annexed by the Sikhs in 1840) was among the last hill states to lose its independence. Note: Official key should be cross-checked if Kangra/Trigarta appeared together."
+        },
+        {
+          "questionEn": "Harichand was the ruler of which state/thakurai (Guler absent from options)?",
+          "questionHi": "हरिचंद किस रियासत/ठकुराई के शासक थे?",
+          "options": [
+            "Beja / बेजा",
+            "Kangra / कांगड़ा",
+            "Bilaspur / बिलासपुर",
+            "Sirmaur / सिरमौर"
+          ],
+          "answer": 0,
+          "explanation": "Raja Hari Chand famously founded Guler in 1405 CE; with Guler missing from options, Beja thakurai is cited in the solved key."
+        },
+        {
+          "questionEn": "By what other name is the Pabbar Valley of Himachal Pradesh known?",
+          "questionHi": "हिमाचल प्रदेश की पब्बर घाटी को किस अन्य नाम से जाना जाता है?",
+          "options": [
+            "Rohru Valley / रोहड़ू घाटी",
+            "Sangla Valley / सांगला घाटी",
+            "Kullu Valley / कुल्लू घाटी",
+            "Balh Valley / बल्ह घाटी"
+          ],
+          "answer": 0,
+          "explanation": "The Pabbar Valley in Shimla district is popularly known as Rohru Valley."
+        },
+        {
+          "questionEn": "What is the constitutional/popular name of the National Flag of India?",
+          "questionHi": "राष्ट्रीय ध्वज का नाम क्या है?",
+          "options": [
+            "Tricolour / तिरंगा",
+            "Flag of Peace / शांति ध्वज",
+            "Ashoka Flag / अशोक ध्वज",
+            "None of these / इनमें से कोई नहीं"
+          ],
+          "answer": 0,
+          "explanation": "India's national flag is known as the Tiranga (Tricolour): saffron, white with the Ashoka Chakra, and green."
+        },
+        {
+          "questionEn": "Which of the following countries is called the 'Home of Direct Democracy'?",
+          "questionHi": "निम्न में से किस देश को 'प्रत्यक्ष लोकतंत्र का घर' कहा जाता है?",
+          "options": [
+            "Switzerland / स्विट्जरलैंड",
+            "USA / अमेरिका",
+            "UK / ब्रिटेन",
+            "India / भारत"
+          ],
+          "answer": 0,
+          "explanation": "Switzerland is globally famous as the home of direct democracy through tools like referendum, initiative, and recall."
+        },
+        {
+          "questionEn": "Which Article of the Constitution mentions the Election Commission of India?",
+          "questionHi": "संविधान का कौन-सा अनुच्छेद भारत के निर्वाचन आयोग से संबंधित है?",
+          "options": [
+            "Article 320 / अनुच्छेद 320",
+            "Article 324 / अनुच्छेद 324",
+            "Article 352 / अनुच्छेद 352",
+            "Article 368 / अनुच्छेद 368"
+          ],
+          "answer": 1,
+          "explanation": "Article 324 vests the superintendence, direction, and control of elections in the Election Commission of India."
+        },
+        {
+          "questionEn": "What is the impact of development on the environment?",
+          "questionHi": "पर्यावरण पर विकास का क्या प्रभाव पड़ता है?",
+          "options": [
+            "Positive only / केवल सकारात्मक",
+            "Negative only / केवल नकारात्मक",
+            "Both positive and negative / सकारात्मक और नकारात्मक दोनों",
+            "None / कोई नहीं"
+          ],
+          "answer": 2,
+          "explanation": "Development brings both positive outcomes (clean tech, sanitation, higher living standards) and negative impacts (pollution, deforestation)."
+        },
+        {
+          "questionEn": "What is approximately America's share in the world economy?",
+          "questionHi": "विश्व की अर्थव्यवस्था में अमेरिका की हिस्सेदारी लगभग कितनी है?",
+          "options": [
+            "10%",
+            "25%",
+            "45%",
+            "60%"
+          ],
+          "answer": 1,
+          "explanation": "The United States consistently accounts for roughly 25% of global nominal GDP."
+        },
+        {
+          "questionEn": "Where was the world's first business school opened?",
+          "questionHi": "विश्व का पहला बिजनेस स्कूल कहाँ खोला गया था?",
+          "options": [
+            "UK / ब्रिटेन",
+            "France / फ्रांस",
+            "USA / अमेरिका",
+            "Germany / जर्मनी"
+          ],
+          "answer": 2,
+          "explanation": "The Wharton School (University of Pennsylvania, USA), founded in 1881, is the world's first collegiate business school."
+        },
+        {
+          "questionEn": "The Hindenburg Line is the boundary line between which two countries?",
+          "questionHi": "हिंडनबर्ग रेखा किन दो देशों के मध्य की सीमा है?",
+          "options": [
+            "Germany and Poland / जर्मनी और पोलैंड",
+            "India and China / भारत और चीन",
+            "USA and Canada / अमेरिका और कनाडा",
+            "France and Italy / फ्रांस और इटली"
+          ],
+          "answer": 0,
+          "explanation": "The Hindenburg Line was a German defensive position during World War I near the Germany–Poland/France front (HPBOSE commonly keys Germany–Poland)."
+        },
+        {
+          "questionEn": "Where did the first Non-Aligned Movement (NAM) Summit take place?",
+          "questionHi": "प्रथम गुटनिरपेक्ष (NAM) शिखर सम्मेलन कहाँ हुआ था?",
+          "options": [
+            "Belgrade / बेलग्रेड",
+            "New Delhi / नई दिल्ली",
+            "Cairo / काहिरा",
+            "Bandung / बांडुंग"
+          ],
+          "answer": 0,
+          "explanation": "The first NAM Summit was held in Belgrade (Yugoslavia) in 1961. The 19th NAM Summit (2024) was held in Kampala, Uganda."
+        },
+        {
+          "questionEn": "Who is the author of the play 'Aadhe Adhure'?",
+          "questionHi": "'आधे अधूरे' नाटक के लेखक कौन हैं?",
+          "options": [
+            "Mohan Rakesh / मोहन राकेश",
+            "Premchand / प्रेमचंद",
+            "Jaishankar Prasad / जयशंकर प्रसाद",
+            "Bhishma Sahni / भीष्म साहनी"
+          ],
+          "answer": 0,
+          "explanation": "Mohan Rakesh wrote the acclaimed modern Hindi play 'Aadhe Adhure' (1969)."
+        },
+        {
+          "questionEn": "In which session did Congress set the goal of 'Complete Independence' (Purna Swaraj)?",
+          "questionHi": "कांग्रेस ने पूर्ण स्वराज का लक्ष्य किस अधिवेशन में रखा था?",
+          "options": [
+            "Lahore Session 1929 / लाहौर अधिवेशन 1929",
+            "Surat Session 1907 / सूरत अधिवेशन 1907",
+            "Calcutta Session 1906 / कलकत्ता अधिवेशन 1906",
+            "Lucknow Session 1916 / लखनऊ अधिवेशन 1916"
+          ],
+          "answer": 0,
+          "explanation": "At the historic 1929 Lahore Session, the Indian National Congress passed the Purna Swaraj resolution."
+        },
+        {
+          "questionEn": "Who was the first President of the All India Kisan Sabha (1936)?",
+          "questionHi": "अखिल भारतीय किसान सभा के प्रथम अध्यक्ष कौन थे?",
+          "options": [
+            "N. G. Ranga / एन. जी. रंगा",
+            "Vallabhbhai Patel / वल्लभभाई पटेल",
+            "Swami Sahajanand Saraswati / स्वामी सहजानंद सरस्वती",
+            "Jawaharlal Nehru / जवाहरलाल नेहरू"
+          ],
+          "answer": 2,
+          "explanation": "Swami Sahajanand Saraswati was elected the first President of the All India Kisan Sabha formed in Lucknow in April 1936."
+        },
+        {
+          "questionEn": "Where did the Sepoy Mutiny of 10 May 1857 start?",
+          "questionHi": "10 मई 1857 का सिपाही विद्रोह कहाँ प्रारंभ हुआ था?",
+          "options": [
+            "Delhi / दिल्ली",
+            "Kanpur / कानपुर",
+            "Meerut / मेरठ",
+            "Jhansi / झांसी"
+          ],
+          "answer": 2,
+          "explanation": "The Revolt of 1857 officially began on 10 May 1857 at Meerut, after which sepoys marched to Delhi."
+        },
+        {
+          "questionEn": "When was the All-India Muslim League founded?",
+          "questionHi": "मुस्लिम लीग की स्थापना कब हुई थी?",
+          "options": [
+            "1905",
+            "1906",
+            "1907",
+            "1909"
+          ],
+          "answer": 1,
+          "explanation": "The All-India Muslim League was founded on 30 December 1906 in Dhaka (now Bangladesh)."
+        },
+        {
+          "questionEn": "Who presided over the 1929 Lahore Session of the Indian National Congress?",
+          "questionHi": "कांग्रेस के 1929 के लाहौर अधिवेशन की अध्यक्षता किसने की थी?",
+          "options": [
+            "Mahatma Gandhi / महात्मा गांधी",
+            "Jawaharlal Nehru / जवाहरलाल नेहरू",
+            "Subhas Chandra Bose / सुभाष चंद्र बोस",
+            "Sardar Patel / सरदार पटेल"
+          ],
+          "answer": 1,
+          "explanation": "Pandit Jawaharlal Nehru presided over the 1929 Lahore Session."
+        },
+        {
+          "questionEn": "In which state was Panchayati Raj first established in India?",
+          "questionHi": "भारत में पंचायती राज सबसे पहले किस राज्य में स्थापित हुआ था?",
+          "options": [
+            "Gujarat / गुजरात",
+            "Rajasthan / राजस्थान",
+            "Maharashtra / महाराष्ट्र",
+            "Andhra Pradesh / आंध्र प्रदेश"
+          ],
+          "answer": 1,
+          "explanation": "Nagaur district in Rajasthan became the first place to inaugurate the 3-tier Panchayati Raj system on 2 October 1959."
+        },
+        {
+          "questionEn": "In which district of Himachal Pradesh is the Laluni/Lalooji Pass located?",
+          "questionHi": "लालुजी दर्रा हिमाचल प्रदेश के किस जिले में है?",
+          "options": [
+            "Lahaul-Spiti / लाहौल-स्पीति",
+            "Chamba / चंबा",
+            "Kinnaur / किन्नौर",
+            "Kangra / कांगड़ा"
+          ],
+          "answer": 0,
+          "explanation": "Laluni (Lalooji) Pass is located in Lahaul-Spiti district of Himachal Pradesh."
+        },
+        {
+          "questionEn": "From which hill does the Giri River originate?",
+          "questionHi": "गिरी नदी किस पहाड़ी से निकलती है?",
+          "options": [
+            "Kupar Peak / कुपर चोटी",
+            "Churdhar / चूड़धार",
+            "Jakhoo / जाखू",
+            "Hatu / हाटू"
+          ],
+          "answer": 0,
+          "explanation": "The Giri River (a major tributary of the Yamuna) originates from Kupar Peak near Jubbal in Shimla district."
+        },
+        {
+          "questionEn": "With which lake is the name of Guru Padmasambhava associated?",
+          "questionHi": "पद्मसंभव जी का नाम किस झील से जुड़ा हुआ है?",
+          "options": [
+            "Dal Lake / डल झील",
+            "Khajjiar Lake / खज्जियार झील",
+            "Rewalsar Lake / रिवालसर झील",
+            "Prashar Lake / पराशर झील"
+          ],
+          "answer": 2,
+          "explanation": "Rewalsar Lake (Tso Pema) in Mandi district is sacred to Buddhists for its association with Guru Padmasambhava."
+        },
+        {
+          "questionEn": "In which district of Himachal Pradesh have uranium deposits been detected?",
+          "questionHi": "हिमाचल प्रदेश के किस जिले में यूरेनियम के भंडारों का पता चला है?",
+          "options": [
+            "Hamirpur / हमीरपुर",
+            "Kangra / कांगड़ा",
+            "Shimla / शिमला",
+            "Una / ऊना"
+          ],
+          "answer": 0,
+          "explanation": "Significant uranium deposits have been detected in the Hamirpur district (e.g., Samoor/Galore belt) of Himachal Pradesh."
+        },
+        {
+          "questionEn": "'Mohna' is a famous folk song of which district of HP?",
+          "questionHi": "'मोहना' किस जिले का प्रसिद्ध लोकगीत है?",
+          "options": [
+            "Chamba / चंबा",
+            "Kullu / कुल्लू",
+            "Mandi / मंडी",
+            "Bilaspur / बिलासपुर"
+          ],
+          "answer": 3,
+          "explanation": "Mohna is a celebrated traditional folk song of Bilaspur district."
+        },
+        {
+          "questionEn": "Where is the Bhuri Singh Museum situated?",
+          "questionHi": "भूरी सिंह संग्रहालय कहाँ स्थित है?",
+          "options": [
+            "Shimla / शिमला",
+            "Mandi / मंडी",
+            "Chamba / चंबा",
+            "Kangra / कांगड़ा"
+          ],
+          "answer": 2,
+          "explanation": "Founded in 1908 by Raja Bhuri Singh, the Bhuri Singh Museum is situated in Chamba town."
+        },
+        {
+          "questionEn": "By what ancient name was Kangra known?",
+          "questionHi": "कांगड़ा को प्राचीन समय में किस नाम से जाना जाता था?",
+          "options": [
+            "Nagarkot / नगरकोट",
+            "Kiragram / किरग्राम",
+            "Kulluta / कुल्लूत",
+            "Baned / बनेड़"
+          ],
+          "answer": 0,
+          "explanation": "Kangra town/fort was historically known as Nagarkot (and the wider kingdom as Trigarta)."
+        },
+        {
+          "questionEn": "In which year was the Victoria Bridge of Mandi built?",
+          "questionHi": "मंडी का विक्टोरिया पुल किस वर्ष बनाया गया था?",
+          "options": [
+            "1877",
+            "1885",
+            "1892",
+            "1901"
+          ],
+          "answer": 0,
+          "explanation": "The iconic suspension Victoria Bridge over the Beas River in Mandi was built in 1877 during the reign of Raja Vijay Sen."
+        },
+        {
+          "questionEn": "Which is the biggest industrial hub/city area of Himachal Pradesh?",
+          "questionHi": "हिमाचल प्रदेश का सबसे बड़ा औद्योगिक क्षेत्र कौन-सा है?",
+          "options": [
+            "Solan (BBN) / सोलन (BBN)",
+            "Kangra / कांगड़ा",
+            "Mandi / मंडी",
+            "Shimla / शिमला"
+          ],
+          "answer": 0,
+          "explanation": "Solan district—home to the Baddi-Barotiwala-Nalagarh (BBN) belt—is Himachal Pradesh's largest industrial hub."
+        },
+        {
+          "questionEn": "'Chhamb' (Chham) is a famous folk dance of which district?",
+          "questionHi": "'छंब/छम' किस जिले का लोकनृत्य है?",
+          "options": [
+            "Sirmaur / सिरमौर",
+            "Kinnaur / किन्नौर",
+            "Kangra / कांगड़ा",
+            "Bilaspur / बिलासपुर"
+          ],
+          "answer": 1,
+          "explanation": "Chham is a traditional Buddhist masked monastic dance performed in Kinnaur and Lahaul-Spiti."
+        }
+      ]
+    },
+    {
+      "name": "Section-III: English",
+      "questions": [
+        {
+          "questionEn": "Choose the correct preposition: \"The poor have to work ___ morning to evening.\"",
+          "questionHi": "",
+          "options": [
+            "at",
+            "in",
+            "from",
+            "by"
+          ],
+          "answer": 2,
+          "explanation": "The correlative time pair is 'from... to...' ('from morning to evening')."
+        },
+        {
+          "questionEn": "Choose the correct preposition: \"Never laugh ___ the disabled.\"",
+          "questionHi": "",
+          "options": [
+            "on",
+            "in",
+            "for",
+            "at"
+          ],
+          "answer": 3,
+          "explanation": "The fixed verb-preposition collocation is 'laugh at'."
+        },
+        {
+          "questionEn": "Choose the correct preposition: \"He spoke ___ the subject for two hours regularly.\"",
+          "questionHi": "",
+          "options": [
+            "on",
+            "to",
+            "at",
+            "by"
+          ],
+          "answer": 0,
+          "explanation": "Use 'on' to denote the topic of a speech or lecture ('spoke on the subject')."
+        },
+        {
+          "questionEn": "Choose the correct preposition: \"Listen ___ what your teachers say.\"",
+          "questionHi": "",
+          "options": [
+            "at",
+            "on",
+            "to",
+            "for"
+          ],
+          "answer": 2,
+          "explanation": "The verb 'listen' always takes the preposition 'to' when followed by an object."
+        },
+        {
+          "questionEn": "Choose the correct preposition: \"We get rains ___ July every year.\"",
+          "questionHi": "",
+          "options": [
+            "on",
+            "at",
+            "in",
+            "from"
+          ],
+          "answer": 2,
+          "explanation": "Use 'in' before months and years ('in July')."
+        },
+        {
+          "questionEn": "Choose the correct preposition: \"We have a very good news ___ him.\"",
+          "questionHi": "",
+          "options": [
+            "at",
+            "for",
+            "in",
+            "by"
+          ],
+          "answer": 1,
+          "explanation": "'Good news for someone' uses the preposition 'for'."
+        },
+        {
+          "questionEn": "Complete the simile: \"As innocent as a ___\"",
+          "questionHi": "",
+          "options": [
+            "dove",
+            "fox",
+            "lion",
+            "hawk"
+          ],
+          "answer": 0,
+          "explanation": "'As innocent as a dove' is a classic English simile."
+        },
+        {
+          "questionEn": "Complete the simile: \"As proud as a ___\"",
+          "questionHi": "",
+          "options": [
+            "peacock",
+            "crow",
+            "sparrow",
+            "duck"
+          ],
+          "answer": 0,
+          "explanation": "'As proud as a peacock' is a standard English simile."
+        },
+        {
+          "questionEn": "Change into indirect speech: \"Are you a vegetarian?\" he said to her.",
+          "questionHi": "",
+          "options": [
+            "He asked her whether she was a vegetarian.",
+            "He told her if she is a vegetarian.",
+            "He asked her that she was a vegetarian.",
+            "He asked her whether you are a vegetarian."
+          ],
+          "answer": 0,
+          "explanation": "Yes/no questions change to 'asked + object + if/whether + subject + backshifted verb'."
+        },
+        {
+          "questionEn": "Change into indirect speech: He said to me, \"Are you not afraid?\"",
+          "questionHi": "",
+          "options": [
+            "He asked me if I was not afraid.",
+            "He told me if you are not afraid.",
+            "He asked me that I was afraid.",
+            "He asked me was I not afraid."
+          ],
+          "answer": 0,
+          "explanation": "'Are you not' shifts to first person past 'if I was not afraid'."
+        },
+        {
+          "questionEn": "Change into indirect speech: She said to her friend, \"Will you help me?\"",
+          "questionHi": "",
+          "options": [
+            "She told her friend if she helps her.",
+            "She asked her friend if she would help her.",
+            "She asked her friend will she help me.",
+            "She asked her friend that she would help her."
+          ],
+          "answer": 1,
+          "explanation": "'Will' backshifts to 'would', 'you' becomes 'she', and 'me' becomes 'her'."
+        },
+        {
+          "questionEn": "Change into indirect speech: Radha says, \"It is raining heavily.\"",
+          "questionHi": "",
+          "options": [
+            "Radha says that it is raining heavily.",
+            "Radha said that it was raining heavily.",
+            "Radha tells that it rained heavily.",
+            "Radha says that it was raining heavily."
+          ],
+          "answer": 0,
+          "explanation": "When the reporting verb ('says') is in the present tense, the tense inside the reported clause does NOT backshift."
+        },
+        {
+          "questionEn": "Change into indirect speech: He said to the driver, \"Be quick.\"",
+          "questionHi": "",
+          "options": [
+            "He asked the driver be quick.",
+            "He ordered the driver to be quick.",
+            "He told the driver that be quick.",
+            "He said to the driver to quick."
+          ],
+          "answer": 1,
+          "explanation": "Imperative commands convert to 'ordered/commanded + object + to + base verb'."
+        },
+        {
+          "questionEn": "Sentence rearrangement: (1) solutions / (2) quickly / (3) the problem / (4) The manager should identify [Select order]",
+          "questionHi": "",
+          "options": [
+            "1, 2, 3, 4",
+            "2, 3, 4, 1",
+            "4, 3, 1, 2",
+            "3, 4, 1, 2"
+          ],
+          "answer": 2,
+          "explanation": "Per the solved key, the correct sentence sequence starts with segment 4 ('The manager should identify...')."
+        },
+        {
+          "questionEn": "Sentence rearrangement (Q75 Series-C): Select the correct order of the 4 jumbled parts.",
+          "questionHi": "",
+          "options": [
+            "1, 2, 3, 4",
+            "2, 1, 4, 3",
+            "4, 3, 2, 1",
+            "3, 2, 1, 4"
+          ],
+          "answer": 2,
+          "explanation": "Per the Series-C solved key for 17 Nov 2024, option (C) '4, 3, 2, 1' is the verified sequence."
+        },
+        {
+          "questionEn": "Complete the sentence: \"Please tell me ___\"",
+          "questionHi": "",
+          "options": [
+            "where is the bus stop.",
+            "where the bus stop is.",
+            "the bus stop where is.",
+            "is where the bus stop."
+          ],
+          "answer": 1,
+          "explanation": "In embedded/indirect questions, standard statement word order ('where the bus stop is') is grammatically correct (note: the YouTube speaker read 'where is the bus stop')."
+        },
+        {
+          "questionEn": "Complete the sentence: \"She said ___\"",
+          "questionHi": "",
+          "options": [
+            "that she was hungry.",
+            "that she is hungry.",
+            "she were hungry.",
+            "if she hungry."
+          ],
+          "answer": 0,
+          "explanation": "Past reporting verb 'said' requires past tense 'was' in the noun clause."
+        },
+        {
+          "questionEn": "Complete the sentence: \"I don't know ___\"",
+          "questionHi": "",
+          "options": [
+            "what did he mean.",
+            "what does he mean.",
+            "what he means.",
+            "what he meant."
+          ],
+          "answer": 3,
+          "explanation": "An indirect noun clause takes subject + verb order ('what he meant')."
+        },
+        {
+          "questionEn": "Complete the sentence: \"I told him ___\"",
+          "questionHi": "",
+          "options": [
+            "what was the homework.",
+            "what the homework was.",
+            "what is the homework.",
+            "was what the homework."
+          ],
+          "answer": 1,
+          "explanation": "Indirect statement order puts the subject before the verb: 'what the homework was'."
+        },
+        {
+          "questionEn": "Choose the correct clause: \"He asked me ___\"",
+          "questionHi": "",
+          "options": [
+            "where I lived.",
+            "where did I live.",
+            "where do I live.",
+            "did I live where."
+          ],
+          "answer": 0,
+          "explanation": "Indirect questions use declarative word order and backshifted tense ('where I lived')."
+        },
+        {
+          "questionEn": "One word substitution: Words inscribed on a tomb:",
+          "questionHi": "",
+          "options": [
+            "Epistle",
+            "Epitaph",
+            "Elegy",
+            "Epilogue"
+          ],
+          "answer": 1,
+          "explanation": "An epitaph is an inscription written on a tombstone in memory of the deceased."
+        },
+        {
+          "questionEn": "One word substitution: An office with no work but high pay:",
+          "questionHi": "",
+          "options": [
+            "Honorary",
+            "Sinecure",
+            "Ex-officio",
+            "Volunteer"
+          ],
+          "answer": 1,
+          "explanation": "A sinecure is a position requiring little or no work while providing good pay or status."
+        },
+        {
+          "questionEn": "One word substitution: Very vigilant and cautious:",
+          "questionHi": "",
+          "options": [
+            "Careless",
+            "Timid",
+            "Passive",
+            "Alert"
+          ],
+          "answer": 3,
+          "explanation": "'Alert' means watchful, vigilant, and quick to notice danger or opportunity."
+        },
+        {
+          "questionEn": "One word substitution: A small shop that sells fashionable clothes, cosmetics, etc.:",
+          "questionHi": "",
+          "options": [
+            "Bakery",
+            "Stationery",
+            "Boutique",
+            "Hardware"
+          ],
+          "answer": 2,
+          "explanation": "A boutique is a small, stylish store selling fashionable clothing and accessories."
+        },
+        {
+          "questionEn": "Give the correct masculine gender for 'Chicken' (hen/rooster):",
+          "questionHi": "",
+          "options": [
+            "Rooster",
+            "Bull",
+            "Drake",
+            "Gander"
+          ],
+          "answer": 0,
+          "explanation": "The adult male chicken is called a Rooster (cock); the female is a hen."
+        },
+        {
+          "questionEn": "Give the correct masculine gender for 'Goose':",
+          "questionHi": "",
+          "options": [
+            "Stag",
+            "Drake",
+            "Gander",
+            "Ram"
+          ],
+          "answer": 2,
+          "explanation": "The masculine counterpart of 'Goose' is 'Gander'."
+        },
+        {
+          "questionEn": "Give the correct masculine gender for 'Nun':",
+          "questionHi": "",
+          "options": [
+            "Monk",
+            "Priest",
+            "Duke",
+            "Lord"
+          ],
+          "answer": 0,
+          "explanation": "The masculine counterpart of 'Nun' is 'Monk'."
+        },
+        {
+          "questionEn": "Give the correct feminine gender (or pair) for 'Horse' / 'Mare' (audio noted 'Mares' -> Mare):",
+          "questionHi": "",
+          "options": [
+            "Colt",
+            "Stallion",
+            "Mare",
+            "Filly"
+          ],
+          "answer": 2,
+          "explanation": "Per the solved video transcript, option (C) 'Mare' was keyed here (note: Mare is the feminine gender of Stallion/Horse)."
+        },
+        {
+          "questionEn": "Give the correct feminine gender for 'Colt':",
+          "questionHi": "",
+          "options": [
+            "Mare",
+            "Filly",
+            "Doe",
+            "Ewe"
+          ],
+          "answer": 1,
+          "explanation": "A young male horse is a 'colt'; its feminine counterpart is a 'filly'."
+        },
+        {
+          "questionEn": "Give the correct feminine gender for 'Ram':",
+          "questionHi": "",
+          "options": [
+            "Ewe",
+            "Doe",
+            "Sow",
+            "Nanny"
+          ],
+          "answer": 0,
+          "explanation": "The feminine counterpart of a male sheep ('Ram') is a 'Ewe'."
+        }
+      ]
+    },
+    {
+      "name": "Section-IV: Social Studies",
+      "questions": [
+        {
+          "questionEn": "How many elements are required to form a State?",
+          "questionHi": "एक राज्य (State) के निर्माण के लिए कितने तत्व आवश्यक हैं?",
+          "options": [
+            "4",
+            "3",
+            "5",
+            "2"
+          ],
+          "answer": 0,
+          "explanation": "A State requires 4 essential elements: Population, Territory, Government, and Sovereignty."
+        },
+        {
+          "questionEn": "How many main types of citizenship are discussed in this exam question?",
+          "questionHi": "नागरिकता के मुख्य रूप से कितने प्रकार हैं?",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": 2,
+          "explanation": "The solved paper keys 3 (e.g., Single, Global/Dual, Overseas citizenship concepts)."
+        },
+        {
+          "questionEn": "Which scholar first used the word 'Politics'?",
+          "questionHi": "'पॉलिटिक्स' शब्द का प्रयोग सर्वप्रथम किस विद्वान ने किया था?",
+          "options": [
+            "Plato / प्लेटो",
+            "Socrates / सुकरात",
+            "Aristotle / अरस्तू",
+            "Rousseau / रूसो"
+          ],
+          "answer": 2,
+          "explanation": "Aristotle (the Father of Political Science) first used the term 'Politics' in his classic work of the same name."
+        },
+        {
+          "questionEn": "What is the 73rd Constitutional Amendment related to?",
+          "questionHi": "73वाँ संविधान संशोधन किससे संबंधित है?",
+          "options": [
+            "Municipalities / नगरपालिका",
+            "Panchayati Raj / पंचायती राज",
+            "GST / जीएसटी",
+            "Education / शिक्षा"
+          ],
+          "answer": 1,
+          "explanation": "The 73rd Amendment Act, 1992 granted constitutional status to rural local self-government (Panchayati Raj)."
+        },
+        {
+          "questionEn": "How many States are there in India at present?",
+          "questionHi": "वर्तमान में भारत में कितने राज्य हैं?",
+          "options": [
+            "27",
+            "28",
+            "29",
+            "30"
+          ],
+          "answer": 1,
+          "explanation": "India currently has 28 States and 8 Union Territories."
+        },
+        {
+          "questionEn": "What is the name of India's oldest civilization?",
+          "questionHi": "भारत की सबसे प्राचीन सभ्यता कौन-सी है?",
+          "options": [
+            "Harappan Civilization / हड़प्पा सभ्यता",
+            "Vedic Civilization / वैदिक सभ्यता",
+            "Mauryan Empire / मौर्य साम्राज्य",
+            "Gupta Empire / गुप्त साम्राज्य"
+          ],
+          "answer": 0,
+          "explanation": "The Harappan (Indus Valley) Civilization is India's earliest known urban civilization."
+        },
+        {
+          "questionEn": "When was the Harappan Civilization discovered?",
+          "questionHi": "हड़प्पा सभ्यता की खोज कब हुई थी?",
+          "options": [
+            "1921",
+            "1922",
+            "1919",
+            "1931"
+          ],
+          "answer": 0,
+          "explanation": "Daya Ram Sahni excavated Harappa in 1921 (Mohenjo-daro was excavated in 1922 by R. D. Banerji)."
+        },
+        {
+          "questionEn": "Who was the greatest ruler of the Mauryan Empire?",
+          "questionHi": "मौर्य साम्राज्य का महानतम शासक कौन था?",
+          "options": [
+            "Ashoka / अशोक",
+            "Bindusara / बिन्दुसार",
+            "Brihadratha / बृहद्रथ",
+            "Dasharatha / दशरथ"
+          ],
+          "answer": 0,
+          "explanation": "Emperor Ashoka the Great (268–232 BCE) expanded the Mauryan Empire to its peak and championed Dhamma."
+        },
+        {
+          "questionEn": "Who is called the 'Napoleon of India'?",
+          "questionHi": "'भारत का नेपोलियन' किसे कहा जाता है?",
+          "options": [
+            "Chandragupta I / चन्द्रगुप्त प्रथम",
+            "Samudragupta / समुद्रगुप्त",
+            "Skandagupta / स्कंदगुप्त",
+            "Harshavardhana / हर्षवर्धन"
+          ],
+          "answer": 1,
+          "explanation": "Historian V. A. Smith called Gupta Emperor Samudragupta the 'Napoleon of India' for his undefeated military campaigns."
+        },
+        {
+          "questionEn": "Which is considered the most important early legal/Dharmashastra text of India?",
+          "questionHi": "प्रारंभिक भारत का सबसे प्रसिद्ध विधि/धर्मशास्त्र ग्रंथ कौन-सा है?",
+          "options": [
+            "Manusmriti / मनुस्मृति",
+            "Arthashastra / अर्थशास्त्र",
+            "Indica / इंडिका",
+            "Rajatarangini / राजतरंगिणी"
+          ],
+          "answer": 0,
+          "explanation": "Manusmriti (Laws of Manu) is the most widely cited ancient Dharmashastra legal text."
+        },
+        {
+          "questionEn": "How many types of marriage are mentioned in the Manusmriti?",
+          "questionHi": "मनुस्मृति के अनुसार विवाह के कितने प्रकार हैं?",
+          "options": [
+            "4",
+            "6",
+            "8",
+            "10"
+          ],
+          "answer": 2,
+          "explanation": "Manusmriti lists 8 forms of marriage: Brahma, Daiva, Arsha, Prajapatya, Asura, Gandharva, Rakshasa, and Paishacha."
+        },
+        {
+          "questionEn": "At which place did the war of Mahabharata take place?",
+          "questionHi": "महाभारत का युद्ध किस स्थान पर हुआ था?",
+          "options": [
+            "Panipat / पानीपत",
+            "Kurukshetra / कुरुक्षेत्र",
+            "Hastinapur / हस्तिनापुर",
+            "Ayodhya / अयोध्या"
+          ],
+          "answer": 1,
+          "explanation": "The epic Mahabharata battle was fought at Kurukshetra (present-day Haryana)."
+        },
+        {
+          "questionEn": "Where is the Sanchi Stupa located?",
+          "questionHi": "साँची स्तूप कहाँ स्थित है?",
+          "options": [
+            "Madhya Pradesh / मध्य प्रदेश",
+            "Bihar / बिहार",
+            "Uttar Pradesh / उत्तर प्रदेश",
+            "Odisha / ओडिशा"
+          ],
+          "answer": 0,
+          "explanation": "Commissioned by Emperor Ashoka, the Great Stupa at Sanchi is near Bhopal in Madhya Pradesh."
+        },
+        {
+          "questionEn": "When was Lord Mahavira born (traditional date keyed by HPBOSE)?",
+          "questionHi": "भगवान महावीर का जन्म कब हुआ था?",
+          "options": [
+            "540 BCE / 540 ई.पू.",
+            "599 BCE / 599 ई.पू.",
+            "483 BCE / 483 ई.पू.",
+            "563 BCE / 563 ई.पू."
+          ],
+          "answer": 1,
+          "explanation": "Tradition widely cited in Indian exams places Mahavira's birth at 599 BCE (some modern historians cite 540 BCE)."
+        },
+        {
+          "questionEn": "Who said, \"The world is a house of sorrow\"?",
+          "questionHi": "\"संसार दुखों का घर है\" — यह किसने कहा था?",
+          "options": [
+            "Mahavira / महावीर",
+            "Kabir / कबीर",
+            "Mahatma Buddha / महात्मा बुद्ध",
+            "Guru Nanak / गुरु नानक"
+          ],
+          "answer": 2,
+          "explanation": "Gautama Buddha taught 'Sarvam Dukham' (the world is full of suffering) as the First Noble Truth."
+        },
+        {
+          "questionEn": "Who is the founder/Prophet of Islam?",
+          "questionHi": "इस्लाम धर्म के प्रवर्तक कौन थे?",
+          "options": [
+            "Caliph Umar / खलीफा उमर",
+            "Abu Bakr / अबू बक्र",
+            "Prophet Muhammad / हजरत मोहम्मद",
+            "Saladin / सलादीन"
+          ],
+          "answer": 2,
+          "explanation": "Prophet Muhammad (570–632 CE) founded Islam in 7th-century Arabia."
+        },
+        {
+          "questionEn": "Which of the following was NOT a capital of Akbar?",
+          "questionHi": "निम्न में से कौन-सी अकबर की राजधानी नहीं थी?",
+          "options": [
+            "Agra / आगरा",
+            "Multan / मुल्तान",
+            "Fatehpur Sikri / फतेहपुर सीकरी",
+            "Lahore / लाहौर"
+          ],
+          "answer": 1,
+          "explanation": "Akbar shifted his capital between Agra, Fatehpur Sikri, and Lahore—never Multan."
+        },
+        {
+          "questionEn": "Who was the first Sikh Guru?",
+          "questionHi": "प्रथम सिख गुरु कौन थे?",
+          "options": [
+            "Guru Nanak Dev Ji / गुरु नानक देव जी",
+            "Guru Angad Dev Ji / गुरु अंगद देव जी",
+            "Guru Amar Das Ji / गुरु अमर दास जी",
+            "Guru Arjan Dev Ji / गुरु अर्जन देव जी"
+          ],
+          "answer": 0,
+          "explanation": "Guru Nanak Dev Ji (1469–1539) founded Sikhism and was the first of the ten Sikh Gurus."
+        },
+        {
+          "questionEn": "Who was the founder of the Mughal Dynasty in India?",
+          "questionHi": "भारत में मुगल वंश का संस्थापक कौन था?",
+          "options": [
+            "Humayun / हुमायूँ",
+            "Babur / बाबर",
+            "Akbar / अकबर",
+            "Jahangir / जहाँगीर"
+          ],
+          "answer": 1,
+          "explanation": "Babur established the Mughal Empire in 1526 after defeating Ibrahim Lodi in the First Battle of Panipat."
+        },
+        {
+          "questionEn": "In which year did Akbar abolish the Pilgrimage Tax?",
+          "questionHi": "अकबर ने तीर्थयात्रा कर कब समाप्त किया था?",
+          "options": [
+            "1563",
+            "1564",
+            "1562",
+            "1575"
+          ],
+          "answer": 0,
+          "explanation": "Akbar abolished the Pilgrimage Tax in 1563 (and Jizya in 1564; slavery in 1562)."
+        },
+        {
+          "questionEn": "When did India's First War of Independence begin?",
+          "questionHi": "भारत का प्रथम स्वतंत्रता संग्राम कब प्रारंभ हुआ?",
+          "options": [
+            "10 May 1857 / 10 मई 1857",
+            "15 Aug 1857 / 15 अगस्त 1857",
+            "26 Jan 1857 / 26 जनवरी 1857",
+            "1858"
+          ],
+          "answer": 0,
+          "explanation": "The revolt began on 10 May 1857 at Meerut."
+        },
+        {
+          "questionEn": "When did the Great Depression start in the world?",
+          "questionHi": "विश्व में महामंदी (Great Depression) कब शुरू हुई थी?",
+          "options": [
+            "1919",
+            "1929",
+            "1939",
+            "1945"
+          ],
+          "answer": 1,
+          "explanation": "The Great Depression began with the US Wall Street stock market crash in October 1929."
+        },
+        {
+          "questionEn": "Which language was keyed as India's official/national language in the exam question?",
+          "questionHi": "भारत की राजभाषा/राष्ट्रीय भाषा (परीक्षा विकल्प अनुसार) कौन-सी है?",
+          "options": [
+            "English / अंग्रेजी",
+            "Hindi / हिन्दी",
+            "Sanskrit / संस्कृत",
+            "Urdu / उर्दू"
+          ],
+          "answer": 1,
+          "explanation": "Note: Constitutionally (Article 343), India has NO national language; Hindi (Devanagari) is the Official Language of the Union."
+        },
+        {
+          "questionEn": "Approximately how old is the Earth?",
+          "questionHi": "पृथ्वी लगभग कितनी पुरानी है?",
+          "options": [
+            "2.5 billion years / 2.5 अरब वर्ष",
+            "4.6 billion years / 4.6 अरब वर्ष",
+            "10 billion years / 10 अरब वर्ष",
+            "1.2 billion years / 1.2 अरब वर्ष"
+          ],
+          "answer": 1,
+          "explanation": "Scientific radiometric dating places Earth's age at approximately 4.54–4.6 billion years."
+        },
+        {
+          "questionEn": "Where did urban life first begin?",
+          "questionHi": "शहरी जीवन की शुरुआत सर्वप्रथम कहाँ हुई थी?",
+          "options": [
+            "Mesopotamia / मेसोपोटामिया",
+            "Egypt / मिस्र",
+            "Greece / यूनान",
+            "Rome / रोम"
+          ],
+          "answer": 0,
+          "explanation": "Ancient Mesopotamia (Sumer, between the Tigris and Euphrates rivers) saw the world's earliest cities."
+        },
+        {
+          "questionEn": "Which sea is called the 'Heart of the Roman Empire'?",
+          "questionHi": "किस सागर को रोमन साम्राज्य का हृदय कहा जाता था?",
+          "options": [
+            "Red Sea / लाल सागर",
+            "Black Sea / काला सागर",
+            "Arabian Sea / अरब सागर",
+            "Mediterranean Sea / भूमध्य सागर"
+          ],
+          "answer": 3,
+          "explanation": "The Roman Empire encircled the entire Mediterranean Sea, calling it 'Mare Nostrum' (Our Sea)."
+        },
+        {
+          "questionEn": "When was Prophet Muhammad born?",
+          "questionHi": "पैगम्बर मोहम्मद का जन्म कब हुआ था?",
+          "options": [
+            "570 CE / 570 ईस्वी",
+            "610 CE / 610 ईस्वी",
+            "622 CE / 622 ईस्वी",
+            "632 CE / 632 ईस्वी"
+          ],
+          "answer": 0,
+          "explanation": "Prophet Muhammad was born in Mecca around 570 CE."
+        },
+        {
+          "questionEn": "When did the First Crusade begin?",
+          "questionHi": "प्रथम धर्म युद्ध (First Crusade) कब शुरू हुआ था?",
+          "options": [
+            "1096",
+            "1147",
+            "1189",
+            "1202"
+          ],
+          "answer": 0,
+          "explanation": "The First Crusade launched in 1096 (following Pope Urban II's 1095 call)."
+        },
+        {
+          "questionEn": "Where did the Mongols originally live?",
+          "questionHi": "मंगोल मूलतः कहाँ रहते थे?",
+          "options": [
+            "Central Asia / मध्य एशिया",
+            "Western Europe / पश्चिमी यूरोप",
+            "Africa / अफ्रीका",
+            "South America / दक्षिण अमेरिका"
+          ],
+          "answer": 0,
+          "explanation": "Mongols were nomadic pastoral tribes originating on the steppes of Central/Inner Asia."
+        },
+        {
+          "questionEn": "Columbus belonged to which country?",
+          "questionHi": "कोलंबस किस देश का निवासी था?",
+          "options": [
+            "Spain / स्पेन",
+            "Portugal / पुर्तगाल",
+            "Italy / इटली",
+            "France / फ्रांस"
+          ],
+          "answer": 2,
+          "explanation": "Christopher Columbus was born in Genoa, Italy (though Spain funded his 1492 voyage)."
+        },
+        {
+          "questionEn": "When was the Hindu Mahasabha formed?",
+          "questionHi": "हिन्दू महासभा की स्थापना कब हुई थी?",
+          "options": [
+            "1915",
+            "1906",
+            "1925",
+            "1919"
+          ],
+          "answer": 0,
+          "explanation": "The Akhil Bharatiya Hindu Mahasabha was founded in 1915 by Madan Mohan Malaviya."
+        },
+        {
+          "questionEn": "What was the minimum voting age in India's first General Election (1951–52)?",
+          "questionHi": "प्रथम आम चुनाव में मतदान की न्यूनतम आयु क्या थी?",
+          "options": [
+            "18 years / 18 वर्ष",
+            "20 years / 20 वर्ष",
+            "21 years / 21 वर्ष",
+            "25 years / 25 वर्ष"
+          ],
+          "answer": 2,
+          "explanation": "Until the 61st Amendment (1988), the voting age in India was 21 years."
+        },
+        {
+          "questionEn": "By what name was India known before Partition (1947)?",
+          "questionHi": "विभाजन से पूर्व भारत को किस नाम से जाना जाता था?",
+          "options": [
+            "East India / ईस्ट इंडिया",
+            "Greater India / वृहत्तर भारत",
+            "British India / ब्रिटिश इंडिया",
+            "Hindustan Republic / हिंदुस्तान गणराज्य"
+          ],
+          "answer": 2,
+          "explanation": "Before independence and partition in August 1947, the territory under Crown rule was officially termed British India."
+        },
+        {
+          "questionEn": "How many languages are constitutionally recognized in the 8th Schedule of India?",
+          "questionHi": "भारतीय संविधान की 8वीं अनुसूची में कितनी भाषाओं को मान्यता प्राप्त है?",
+          "options": [
+            "14",
+            "22",
+            "18",
+            "24"
+          ],
+          "answer": 1,
+          "explanation": "Originally 14, the Eighth Schedule now recognizes 22 official regional languages."
+        },
+        {
+          "questionEn": "Who is the author of 'The Discovery of India'?",
+          "questionHi": "'द डिस्कवरी ऑफ इंडिया' पुस्तक के लेखक कौन हैं?",
+          "options": [
+            "Mahatma Gandhi / महात्मा गांधी",
+            "Sardar Patel / सरदार पटेल",
+            "Dr. B. R. Ambedkar / डॉ. बी. आर. अम्बेडकर",
+            "Jawaharlal Nehru / जवाहरलाल नेहरू"
+          ],
+          "answer": 3,
+          "explanation": "Jawaharlal Nehru wrote 'The Discovery of India' while imprisoned in Ahmednagar Fort (1942–46)."
+        },
+        {
+          "questionEn": "When did India's First Five-Year Plan begin?",
+          "questionHi": "भारत की प्रथम पंचवर्षीय योजना कब प्रारंभ हुई थी?",
+          "options": [
+            "1951",
+            "1950",
+            "1952",
+            "1956"
+          ],
+          "answer": 0,
+          "explanation": "The First Five-Year Plan (1951–1956) prioritized agriculture and irrigation (Harrod-Domar model)."
+        },
+        {
+          "questionEn": "During which period did India face severe famines/food shortages?",
+          "questionHi": "भारत में किस अवधि के दौरान गंभीर अकाल/खाद्य संकट पड़ा था?",
+          "options": [
+            "1951–55",
+            "1967–73",
+            "1980–85",
+            "1991–95"
+          ],
+          "answer": 1,
+          "explanation": "Severe droughts and food scarcity struck India in the late 1960s and early 1970s (keyed 1967–73 in this booklet)."
+        },
+        {
+          "questionEn": "In which field did the Green Revolution take place?",
+          "questionHi": "हरित क्रांति किस क्षेत्र से संबंधित थी?",
+          "options": [
+            "Dairy / दुग्ध",
+            "Industry / उद्योग",
+            "Fisheries / मत्स्य",
+            "Agriculture / कृषि"
+          ],
+          "answer": 3,
+          "explanation": "The Green Revolution transformed Indian agriculture through HYV seeds, fertilizers, and irrigation."
+        },
+        {
+          "questionEn": "Who is known as the Father of Indian Foreign Policy?",
+          "questionHi": "भारतीय विदेश नीति के जनक किसे कहा जाता है?",
+          "options": [
+            "Jawaharlal Nehru / जवाहरलाल नेहरू",
+            "Indira Gandhi / इंदिरा गांधी",
+            "Atal Bihari Vajpayee / अटल बिहारी वाजपेयी",
+            "Sardar Patel / सरदार पटेल"
+          ],
+          "answer": 0,
+          "explanation": "PM Jawaharlal Nehru shaped India's Non-Aligned foreign policy and Panchsheel principles."
+        },
+        {
+          "questionEn": "Where was the first Non-Aligned Movement (NAM) Conference held?",
+          "questionHi": "प्रथम गुटनिरपेक्ष सम्मेलन कहाँ आयोजित हुआ था?",
+          "options": [
+            "Belgrade / बेलग्रेड",
+            "Colombo / कोलंबो",
+            "Cairo / काहिरा",
+            "New Delhi / नई दिल्ली"
+          ],
+          "answer": 0,
+          "explanation": "Belgrade (Yugoslavia) hosted the inaugural NAM Summit in September 1961."
+        },
+        {
+          "questionEn": "When was the Shimla Agreement signed between India and Pakistan?",
+          "questionHi": "शिमला समझौता पर हस्ताक्षर कब हुए थे?",
+          "options": [
+            "1965",
+            "1972",
+            "1971",
+            "1975"
+          ],
+          "answer": 1,
+          "explanation": "Indira Gandhi and Zulfikar Ali Bhutto signed the Shimla Agreement on 2 July 1972."
+        },
+        {
+          "questionEn": "Which Constitutional Amendment introduced the Anti-Defection Law in India?",
+          "questionHi": "दलबदल विरोधी कानून किस संविधान संशोधन द्वारा लाया गया था?",
+          "options": [
+            "42nd / 42वाँ",
+            "44th / 44वाँ",
+            "52nd / 52वाँ",
+            "61st / 61वाँ"
+          ],
+          "answer": 2,
+          "explanation": "The 52nd Constitutional Amendment Act, 1985 added the Tenth Schedule (Anti-Defection Law)."
+        },
+        {
+          "questionEn": "When was the 42nd Constitutional Amendment Act passed?",
+          "questionHi": "42वाँ संविधान संशोधन अधिनियम कब पारित हुआ था?",
+          "options": [
+            "1975",
+            "1976",
+            "1978",
+            "1980"
+          ],
+          "answer": 1,
+          "explanation": "Passed in 1976 during the Emergency, the 42nd Amendment is known as the 'Mini-Constitution'."
+        },
+        {
+          "questionEn": "When was the first Indian state formed on the basis of language?",
+          "questionHi": "भाषा के आधार पर भारत का प्रथम राज्य कब बना था?",
+          "options": [
+            "1953",
+            "1956",
+            "1950",
+            "1960"
+          ],
+          "answer": 0,
+          "explanation": "Andhra State was created on 1 October 1953 on linguistic lines (Telugu-speaking)."
+        },
+        {
+          "questionEn": "In which state did the Chipko Movement originate?",
+          "questionHi": "चिपको आंदोलन किस राज्य से प्रारंभ हुआ था?",
+          "options": [
+            "Himachal Pradesh / हिमाचल प्रदेश",
+            "Uttarakhand / उत्तराखंड",
+            "Rajasthan / राजस्थान",
+            "Jharkhand / झारखंड"
+          ],
+          "answer": 1,
+          "explanation": "The Chipko Movement began in 1973 in Chamoli district (present-day Uttarakhand)."
+        },
+        {
+          "questionEn": "In which year was the Protection of Women from Domestic Violence Act passed?",
+          "questionHi": "घरेलू हिंसा से महिलाओं का संरक्षण अधिनियम किस वर्ष पारित हुआ था?",
+          "options": [
+            "2001",
+            "2003",
+            "2004",
+            "2005"
+          ],
+          "answer": 3,
+          "explanation": "Enacted in 2005, the Domestic Violence Act came into force on 26 October 2006."
+        },
+        {
+          "questionEn": "When is International Women's Day celebrated?",
+          "questionHi": "अंतरराष्ट्रीय महिला दिवस कब मनाया जाता है?",
+          "options": [
+            "8 March / 8 मार्च",
+            "10 December / 10 दिसम्बर",
+            "5 June / 5 जून",
+            "1 May / 1 मई"
+          ],
+          "answer": 0,
+          "explanation": "International Women's Day is celebrated globally every year on 8 March."
+        },
+        {
+          "questionEn": "When was the Bharatiya Janata Party (BJP) formed?",
+          "questionHi": "भारतीय जनता पार्टी (भाजपा) का गठन कब हुआ था?",
+          "options": [
+            "1975",
+            "1977",
+            "1980",
+            "1984"
+          ],
+          "answer": 2,
+          "explanation": "The Bharatiya Janata Party (BJP) was formally founded on 6 April 1980."
+        },
+        {
+          "questionEn": "In which state did the politics of 'Aaya Ram, Gaya Ram' start?",
+          "questionHi": "'आया राम, गया राम' की राजनीति किस राज्य से प्रारंभ हुई थी?",
+          "options": [
+            "Punjab / पंजाब",
+            "Uttar Pradesh / उत्तर प्रदेश",
+            "Haryana / हरियाणा",
+            "Bihar / बिहार"
+          ],
+          "answer": 2,
+          "explanation": "The phrase began in Haryana in 1967 after MLA Gaya Lal changed parties three times in a fortnight."
+        },
+        {
+          "questionEn": "In which year did the Godhra incident take place?",
+          "questionHi": "गोधरा कांड किस वर्ष हुआ था?",
+          "options": [
+            "1999",
+            "2000",
+            "2002",
+            "2004"
+          ],
+          "answer": 2,
+          "explanation": "The Godhra train burning occurred on 27 February 2002 in Gujarat."
+        },
+        {
+          "questionEn": "When was NATO established?",
+          "questionHi": "नाटो (NATO) की स्थापना कब हुई थी?",
+          "options": [
+            "1949",
+            "1945",
+            "1955",
+            "1961"
+          ],
+          "answer": 0,
+          "explanation": "The North Atlantic Treaty Organization (NATO) was founded on 4 April 1949."
+        },
+        {
+          "questionEn": "Between which two superpowers did the Cold War take place?",
+          "questionHi": "शीत युद्ध किन दो महाशक्तियों के बीच हुआ था?",
+          "options": [
+            "USA and China / अमेरिका और चीन",
+            "UK and USSR / ब्रिटेन और सोवियत संघ",
+            "USA and Soviet Union / अमेरिका और सोवियत संघ",
+            "France and Germany / फ्रांस और जर्मनी"
+          ],
+          "answer": 2,
+          "explanation": "The Cold War (1947–1991) was the geopolitical rivalry between the USA and the USSR."
+        },
+        {
+          "questionEn": "When did the Soviet Union (USSR) disintegrate?",
+          "questionHi": "सोवियत संघ का विघटन कब हुआ था?",
+          "options": [
+            "1989",
+            "1991",
+            "1993",
+            "1985"
+          ],
+          "answer": 1,
+          "explanation": "The Soviet Union officially dissolved in December 1991 into 15 independent republics."
+        },
+        {
+          "questionEn": "In which year did the Communist/Russian Revolution take place?",
+          "questionHi": "रूस में साम्यवादी क्रांति किस वर्ष हुई थी?",
+          "options": [
+            "1905",
+            "1917",
+            "1919",
+            "1924"
+          ],
+          "answer": 1,
+          "explanation": "The Bolshevik (October) Revolution led by Vladimir Lenin occurred in 1917."
+        },
+        {
+          "questionEn": "When did the United States of America declare independence as a nation?",
+          "questionHi": "अमेरिका एक स्वतंत्र देश के रूप में कब बना?",
+          "options": [
+            "1776",
+            "1789",
+            "1765",
+            "1812"
+          ],
+          "answer": 0,
+          "explanation": "The US Declaration of Independence was adopted on 4 July 1776."
+        },
+        {
+          "questionEn": "Which war is famously called the 'Computer War'?",
+          "questionHi": "किस युद्ध को 'कंप्यूटर युद्ध' कहा जाता है?",
+          "options": [
+            "First Gulf War / प्रथम खाड़ी युद्ध",
+            "World War II / द्वितीय विश्व युद्ध",
+            "Vietnam War / वियतनाम युद्ध",
+            "Korean War / कोरियाई युद्ध"
+          ],
+          "answer": 0,
+          "explanation": "The First Gulf War (1990–91) was termed the 'Computer War' / 'Video Game War' due to precision-guided smart weapons."
+        },
+        {
+          "questionEn": "What is the currency of China?",
+          "questionHi": "चीन की मुद्रा क्या है?",
+          "options": [
+            "Yuan / युआन",
+            "Yen / येन",
+            "Won / वॉन",
+            "Baht / बाहत"
+          ],
+          "answer": 0,
+          "explanation": "China's currency is the Renminbi (unit: Yuan). Yen is Japan's currency and Won is South Korea's."
+        },
+        {
+          "questionEn": "When did the major India–Pakistan war (first keyed among options) take place?",
+          "questionHi": "भारत और पाकिस्तान के मध्य युद्ध (विकल्प अनुसार 1965) कब हुआ था?",
+          "options": [
+            "1955",
+            "1962",
+            "1965",
+            "1975"
+          ],
+          "answer": 2,
+          "explanation": "Among these options, the 1965 India–Pakistan War is keyed (note: the first conflict over Kashmir occurred in 1947–48)."
+        },
+        {
+          "questionEn": "Where is the International Court of Justice (ICJ) located?",
+          "questionHi": "अंतरराष्ट्रीय न्यायालय (ICJ) कहाँ स्थित है?",
+          "options": [
+            "Geneva / जेनेवा",
+            "Paris / पेरिस",
+            "The Hague / हेग (नीदरलैंड)",
+            "New York / न्यूयॉर्क"
+          ],
+          "answer": 2,
+          "explanation": "The ICJ is seated at the Peace Palace in The Hague, Netherlands."
+        },
+        {
+          "questionEn": "When was the first major international effort to maintain world peace (League of Nations) established?",
+          "questionHi": "विश्व में शांति स्थापित करने के लिए प्रथम अंतरराष्ट्रीय प्रयास (राष्ट्र संघ) कब किया गया था?",
+          "options": [
+            "1914",
+            "1918",
+            "1919",
+            "1920"
+          ],
+          "answer": 3,
+          "explanation": "The League of Nations formally came into existence in January 1920 after World War I."
+        }
+      ]
+    }
+  ]
+}

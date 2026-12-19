@@ -1,0 +1,1835 @@
+{
+  "exam": "HP TET TGT (Arts)",
+  "series": "Official PYP — 13 July 2024 [J-2408] Series-A",
+  "durationMinutes": 150,
+  "totalMarks": 150,
+  "negativeMarking": "0",
+  "customInstructions": [
+    "This booklet contains 150 multiple-choice questions divided into 4 sections: Child Psychology & Pedagogy (30), General Awareness & HP GK (30), English Language (30), and Social Studies (60).",
+    "Each question carries 1 mark. There is NO negative marking for wrong answers.",
+    "Qualifying marks: 90/150 (60%) for General category; 82/150 (55%) for reserved categories (SC/ST/OBC/PwD).",
+    "Total duration is 150 minutes (2 hours 30 minutes). All answers are verified against official sources, ignoring booklet ticks."
+  ],
+  "sections": [
+    {
+      "name": "Child Psychology & Pedagogy",
+      "questions": [
+        {
+          "questionEn": "Watson and Skinner both contributed to which school of psychology?",
+          "questionHi": "वाटसन और स्किनर ने मनोविज्ञान के किस उपागम में योगदान दिया?",
+          "options": [
+            "Functionalism",
+            "Cognitive",
+            "Socio-cultural",
+            "Behaviourism"
+          ],
+          "answer": 3,
+          "explanation": "J.B. Watson founded Behaviourism (classical focus) and B.F. Skinner expanded it with Operant Conditioning."
+        },
+        {
+          "questionEn": "Psychologists who works with persons that suffer from motivational and emotional problems are ............",
+          "questionHi": "मनोवैज्ञानिक जो अभिप्रेरणात्मक एवं संवेगात्मक समस्याओं से पीड़ित व्यक्तियों के लिये कार्य करते हैं, उन्हें कहा जाता है-",
+          "options": [
+            "Counselling Psychologists",
+            "Clinical Psychologists",
+            "Community Psychologists",
+            "Organisational Psychologists"
+          ],
+          "answer": 0,
+          "explanation": "Counselling psychologists help individuals cope with everyday emotional, motivational, and adjustment issues (Clinical psychologists treat severe mental disorders)."
+        },
+        {
+          "questionEn": "Who proposed the famous equation B = F (P, E) which suggests behaviour is the product of a person and her/his environment?",
+          "questionHi": "प्रसिद्ध समीकरण B = F (P, E) जो यह बताता है कि व्यवहार व्यक्ति एवं उसके वातावरण का उत्पाद है, किसने प्रतिपादित किया?",
+          "options": [
+            "Kurt Lewin",
+            "James",
+            "Watson",
+            "Bandura"
+          ],
+          "answer": 0,
+          "explanation": "Kurt Lewin's Field Theory formulated Behaviour = Function of (Person, Environment)."
+        },
+        {
+          "questionEn": "If you and your friend measure the length of a table using an identical instrument, its likely that both of you would attain the identical conclusion about the length. This is often an example of -",
+          "questionHi": "यदि आप और आपका कोई मित्र एक मापनी से किसी मेज़ की लम्बाई मापते हैं, तो यह संभावना है कि आप दोनों लम्बाई के बारे में एक ही निष्कर्ष पर पहुँचेंगे। यह उदाहरण है -",
+          "options": [
+            "Objectivity",
+            "Variability",
+            "Acceptability",
+            "All of the above"
+          ],
+          "answer": 0,
+          "explanation": "Objectivity means independent observers using the same procedure arrive at the same measurement without personal bias."
+        },
+        {
+          "questionEn": "In an experiment, what is an 'independent variable'?",
+          "questionHi": "एक प्रयोग में एक 'स्वतन्त्र चर' क्या है?",
+          "options": [
+            "The variable that is measured.",
+            "The variable that is manipulated.",
+            "The variable that is affected by other variable.",
+            "The variable that remains constant."
+          ],
+          "answer": 1,
+          "explanation": "The independent variable is deliberately manipulated by the experimenter to observe its effect on the dependent variable."
+        },
+        {
+          "questionEn": "Cognitive development means -",
+          "questionHi": "संज्ञानात्मक विकास का अर्थ है -",
+          "options": [
+            "Development of Intelligence",
+            "Physical development of child",
+            "Development of emotions",
+            "Development of individual"
+          ],
+          "answer": 0,
+          "explanation": "Cognitive development refers to the growth of intelligence, thinking, reasoning, memory, and problem-solving."
+        },
+        {
+          "questionEn": "Development is influenced by an interplay of -",
+          "questionHi": "विकास ........................ की अंतःक्रिया से प्रभावित होता है।",
+          "options": [
+            "Biological and socio-emotional process",
+            "Socio-emotional process",
+            "Cognitive process",
+            "Biological, cognitive and socio-emotional process."
+          ],
+          "answer": 3,
+          "explanation": "Human development results from the continuous interaction of biological, cognitive, and socio-emotional processes."
+        },
+        {
+          "questionEn": "The approximate age of sensori-motor stage is -",
+          "questionHi": "संवेदी-पेशीय अवस्था की अनुमानित आयु क्या है?",
+          "options": [
+            "0-2 years",
+            "2-7 years",
+            "7-11 years",
+            "11-18 years"
+          ],
+          "answer": 0,
+          "explanation": "In Piaget's theory, the Sensorimotor stage spans from birth to approximately 2 years of age."
+        },
+        {
+          "questionEn": "Which theorist proposed the eight stages of psychosocial development, each associated with a particular crisis?",
+          "questionHi": "किस सिद्धान्तवादी के द्वारा मनोसामाजिक विकास की आठ अवस्थायें दी गईं हैं जो कि एक विशेष संकट / चेतावनी से सम्बन्धित है?",
+          "options": [
+            "Sigmund Freud",
+            "Erik Erikson",
+            "Albert Bandura",
+            "Abraham Maslow"
+          ],
+          "answer": 1,
+          "explanation": "Erik Erikson proposed 8 stages of psychosocial development from infancy (Trust vs. Mistrust) to late adulthood (Integrity vs. Despair)."
+        },
+        {
+          "questionEn": "The process of incorporating new experiences into existing schemas is known as -",
+          "questionHi": "नए अनुभवों को पहले से विद्यमान स्कीमा में सम्मिलित करने की प्रक्रिया कहलाती है -",
+          "options": [
+            "Accommodation",
+            "Assimilation",
+            "Equilibrium",
+            "Conservation"
+          ],
+          "answer": 1,
+          "explanation": "Assimilation fits new information into existing schemas; Accommodation modifies schemas to fit new information."
+        },
+        {
+          "questionEn": "Formula for calculation of I.Q. is -",
+          "questionHi": "I.Q. ज्ञात करने का सूत्र है -",
+          "options": [
+            "(M.A. / C.A.) × 100",
+            "(C.A. / M.A.) × 100",
+            "(M.A. / 100) × C.A.",
+            "M.A. / C.A."
+          ],
+          "answer": 0,
+          "explanation": "Intelligence Quotient (IQ) = (Mental Age ÷ Chronological Age) × 100 (given by William Stern & popularized by Terman)."
+        },
+        {
+          "questionEn": "The Gestalt principle which states that elements which are close to each other are perceived as a group is called -",
+          "questionHi": "गेस्टाल्ट का सिद्धान्त जो यह बताता है कि जो वस्तुएँ किसी स्थान अथवा समय में एक दूसरे के निकट होती हैं, उन्हें एक समूह के रूप में देखा जाता है, उसे कहा जाता है -",
+          "options": [
+            "Principle of Closure",
+            "Principle of Proximity",
+            "Principle of Similarity",
+            "Principle of Continuity"
+          ],
+          "answer": 1,
+          "explanation": "The Gestalt Principle of Proximity states that objects physically close together are perceived as belonging to the same group."
+        },
+        {
+          "questionEn": "The process by which we recognise and interpret sensory information into meaningful whole is known as -",
+          "questionHi": "जिस प्रक्रिया से हम ज्ञानेन्द्रियों द्वारा प्रदान की गई सूचनाओं की पहचान करते हैं और उसे अर्थवान बनाते हैं, कहलाती है -",
+          "options": [
+            "Transduction",
+            "Perception",
+            "Sensation",
+            "Adaptation"
+          ],
+          "answer": 1,
+          "explanation": "Sensation detects raw stimuli; Perception organizes and interprets those sensory signals into meaningful experiences."
+        },
+        {
+          "questionEn": "Who is known for the classical conditioning experiment involving dogs?",
+          "questionHi": "शास्त्रीय/प्राचीन अनुबंधन में कुत्तों पर प्रयोग करने के लिए कौन जाना जाता है?",
+          "options": [
+            "B.F. Skinner",
+            "John Watson",
+            "Sigmund Freud",
+            "Ivan Pavlov"
+          ],
+          "answer": 3,
+          "explanation": "Ivan Pavlov discovered Classical Conditioning through his experiments on salivation in dogs."
+        },
+        {
+          "questionEn": "Howard Gardner's theory of intelligence is known as -",
+          "questionHi": "हावर्ड गार्डनर के बुद्धि के सिद्धान्त को .................. नाम से जाना जाता है।",
+          "options": [
+            "Theory of Primary Mental Abilities",
+            "Theory of Multiple Intelligence",
+            "Triarchic Theory",
+            "Two-factor theory"
+          ],
+          "answer": 1,
+          "explanation": "Howard Gardner formulated the Theory of Multiple Intelligences (8 distinct intelligences)."
+        },
+        {
+          "questionEn": "The test which contains a number of wooden blocks is known as -",
+          "questionHi": "वह परीक्षण जिसमें बहुत से लकड़ी के ब्लॉक होते हैं, को .................. नाम से जाना जाता है।",
+          "options": [
+            "Koh's Block Design Test",
+            "Culture Fair Test",
+            "Raven's Progressive matrices Test",
+            "Intelligence Test"
+          ],
+          "answer": 0,
+          "explanation": "Kohs' Block Design Test is a performance intelligence test using colored wooden cubes to replicate patterns."
+        },
+        {
+          "questionEn": ".................. refers to an individual's underlying potential for acquiring skills.",
+          "questionHi": ".................. एक व्यक्ति द्वारा कौशल अर्जन करने की संभाव्यता को दर्शाता है।",
+          "options": [
+            "Intelligence",
+            "Interest",
+            "Aptitude",
+            "Personality"
+          ],
+          "answer": 2,
+          "explanation": "Aptitude refers to an individual's innate capacity or potential to learn a specific skill with training."
+        },
+        {
+          "questionEn": "As a person we always make some Judgement about our own self, this is known as -",
+          "questionHi": "एक व्यक्ति के रूप में हम हमेशा अपने बारे में कुछ निर्णय लेते हैं, इसे कहते हैं -",
+          "options": [
+            "Self Regulation",
+            "Self Esteem",
+            "Self Concept",
+            "Self Efficacy"
+          ],
+          "answer": 1,
+          "explanation": "Self-esteem is the value judgment or evaluation we make about our own worth."
+        },
+        {
+          "questionEn": "Who created the Thematic Apperception Test?",
+          "questionHi": "कथानक संप्रत्यक्षण परीक्षण (टी.ए.टी.) किसके द्वारा बनाया गया?",
+          "options": [
+            "Morgan and Murray",
+            "Hathway and McKinley",
+            "Hermann Rorschach",
+            "None of the above"
+          ],
+          "answer": 0,
+          "explanation": "The TAT was developed in the 1930s by Christiana Morgan and Henry A. Murray at Harvard University."
+        },
+        {
+          "questionEn": "16 PF Questionnaire was founded by -",
+          "questionHi": "सोलह व्यक्तित्व कारक (16 PF) प्रश्नावली किसने दी?",
+          "options": [
+            "Mckinley",
+            "Hathway",
+            "Cattell",
+            "Eysenck"
+          ],
+          "answer": 2,
+          "explanation": "Raymond B. Cattell created the Sixteen Personality Factor (16PF) Questionnaire using factor analysis."
+        },
+        {
+          "questionEn": "'Individual Psychology' was given by which psychologist?",
+          "questionHi": "'वैयक्तिक मनोविज्ञान' किस मनोवैज्ञानिक द्वारा प्रतिपादित किया गया?",
+          "options": [
+            "Erik Erikson",
+            "Karen Horney",
+            "Sigmund Freud",
+            "Alfred Adler"
+          ],
+          "answer": 3,
+          "explanation": "Alfred Adler founded Individual Psychology, emphasizing superiority striving and social interest."
+        },
+        {
+          "questionEn": "According to .................. Id, Ego and Superego are the three components of personality.",
+          "questionHi": ".................. के अनुसार इदम्, अहम् और पराहम् व्यक्तित्व संरचना के तीन तत्व हैं।",
+          "options": [
+            "Skinner",
+            "Jung",
+            "Sigmund Freud",
+            "Alfred Allport"
+          ],
+          "answer": 2,
+          "explanation": "Sigmund Freud's psychoanalytic theory divides personality into Id, Ego, and Superego."
+        },
+        {
+          "questionEn": "Which theory was developed by Carl Jung?",
+          "questionHi": "कार्ल जुंग के द्वारा कौन सा सिद्धान्त विकसित किया गया?",
+          "options": [
+            "Psychoanalytic Psychology",
+            "Analytical Psychology",
+            "Social Psychology",
+            "Individual Psychology"
+          ],
+          "answer": 1,
+          "explanation": "Carl Jung founded Analytical Psychology, introducing concepts like the collective unconscious, archetypes, introversion, and extroversion."
+        },
+        {
+          "questionEn": "Nisha shows aggression most of the times in her classroom and often calls her classmates aggressive. Identify the defence mechanism -",
+          "questionHi": "निशा अपनी कक्षा में आक्रामकता प्रदर्शित करती है और अक्सर अपने सहपाठियों को ही आक्रामक बताती है। इसमें रक्षात्मक मनोरचना को पहचानें -",
+          "options": [
+            "Reaction Formation",
+            "Repression",
+            "Projection",
+            "Denial"
+          ],
+          "answer": 2,
+          "explanation": "Projection involves attributing one's own undesirable feelings or impulses (aggression) onto others."
+        },
+        {
+          "questionEn": "Riya is a counsellor and she has the ability to reflect on what client says and feels using different words, this is known as -",
+          "questionHi": "रिया एक परामर्शदाता है और उसके पास यह योग्यता है कि जो कुछ सेवार्थी कह रहा है या अनुभव कर रहा है उसे वैसे ही भिन्न शब्दों के द्वारा पुनर्कथित करती है, यह कहलाता है-",
+          "options": [
+            "Communication",
+            "Listening",
+            "Decoding",
+            "Paraphrasing"
+          ],
+          "answer": 3,
+          "explanation": "Paraphrasing restates a client's message in the counsellor's own words to confirm accurate understanding."
+        },
+        {
+          "questionEn": ".................. establishes relationship between undesirable behaviour with painful consequences.",
+          "questionHi": ".................. अवांछित व्यवहार और पीड़ादायी परिणामों के मध्य सम्बन्ध स्थापित करती है।",
+          "options": [
+            "Bio feedback",
+            "Creative visualisation",
+            "Aversion therapy",
+            "None of the above"
+          ],
+          "answer": 2,
+          "explanation": "Aversion therapy pairs an unwanted behavior with an unpleasant stimulus to reduce or extinguish it."
+        },
+        {
+          "questionEn": "Rahul is habitual of screaming so his parents decided to take the food away whenever he screams. This is a technique of -",
+          "questionHi": "राहुल को चीखने-चिल्लाने की आदत है, उसके माता-पिता ने निर्णय लिया कि जब भी वह चिल्लाएँ तो उसे भोजन न दिया जाय। यह किसका उदाहरण है?",
+          "options": [
+            "Positive reinforcement",
+            "Negative reinforcement",
+            "Token economy",
+            "None of the above"
+          ],
+          "answer": 3,
+          "explanation": "Removing a pleasant stimulus (food) to decrease an unwanted behavior (screaming) is 'Negative Punishment'—not reinforcement—hence 'None of the above'."
+        },
+        {
+          "questionEn": "Which technique is used to treat phobia?",
+          "questionHi": "दुर्भीति का उपचार किस प्रकार से किया जा सकता है?",
+          "options": [
+            "Systematic desensitisation",
+            "Rationalization",
+            "Sublimation",
+            "None of the above"
+          ],
+          "answer": 0,
+          "explanation": "Joseph Wolpe's Systematic Desensitisation gradually exposes patients to feared stimuli paired with relaxation to overcome phobias."
+        },
+        {
+          "questionEn": "The logical process by which general principles are inferred from particular instances, is called -",
+          "questionHi": "वह तार्किक प्रक्रिया जिसके द्वारा विशेष घटनाओं से सामान्य सिद्धान्तों तक पहुँचा जा सकता है, कहलाता है -",
+          "options": [
+            "Deductive reasoning",
+            "Inductive reasoning",
+            "Mnemonics",
+            "Metacognition"
+          ],
+          "answer": 1,
+          "explanation": "Inductive reasoning draws general principles from specific examples or observations."
+        },
+        {
+          "questionEn": "Memory process in which newly learned information prevents retrieval of previously stored, similar material is called -",
+          "questionHi": "एक स्मृति प्रक्रिया जिसमें नयी सीखी गई जानकारियाँ पूर्व भण्डारित समान सामग्री की पुनः प्राप्ति में बाधा डालती है, कहलाती है-",
+          "options": [
+            "Proactive interference",
+            "Retroactive interference",
+            "Retrieval cues",
+            "Fugue state"
+          ],
+          "answer": 1,
+          "explanation": "Retroactive interference occurs when NEW learning disrupts recall of OLD memories. (Proactive = old disrupts new.)"
+        }
+      ]
+    },
+    {
+      "name": "General Awareness & HP GK",
+      "questions": [
+        {
+          "questionEn": "'Bijak' was written by?",
+          "questionHi": "'बीजक' किसकी रचना है?",
+          "options": [
+            "Ramdas",
+            "Surdas",
+            "Tulsidas",
+            "Kabir"
+          ],
+          "answer": 3,
+          "explanation": "Bijak is the best-known compilation of the verses and teachings of the 15th-century mystic poet Kabir."
+        },
+        {
+          "questionEn": "Al-Biruni came to India with -",
+          "questionHi": "अल-बिरूनी किसके साथ भारत आया था?",
+          "options": [
+            "Babur",
+            "Muhammad-Bin-Qasim",
+            "Muhammad Gauri",
+            "Mahmud Ghaznavi"
+          ],
+          "answer": 3,
+          "explanation": "Al-Biruni accompanied Mahmud of Ghazni to India in the 11th century and authored 'Kitab-ul-Hind'."
+        },
+        {
+          "questionEn": "Among the following who was elected President of India Unopposed?",
+          "questionHi": "निम्नलिखित में से कौन निर्विरोध भारत का राष्ट्रपति चुना गया था?",
+          "options": [
+            "Dr. Rajendra Prasad",
+            "Dr. Radhakrishnan",
+            "Neelam Sanjiva Reddy",
+            "K.R. Narayanan"
+          ],
+          "answer": 2,
+          "explanation": "Neelam Sanjiva Reddy was elected India's 6th President unopposed in 1977."
+        },
+        {
+          "questionEn": "Which of the Mountain Ranges is the oldest in India?",
+          "questionHi": "भारत की सबसे पुरानी पर्वत श्रृंखला कौन सी है?",
+          "options": [
+            "Aravali",
+            "Himalayas",
+            "Satpura",
+            "Nilgiri"
+          ],
+          "answer": 0,
+          "explanation": "The Aravalli Range (spanning Gujarat, Rajasthan, Haryana, Delhi) is the oldest fold mountain range in India."
+        },
+        {
+          "questionEn": "Which country will host 16th BRICS summit?",
+          "questionHi": "16वें ब्रिक्स (BRICS) शिखर सम्मेलन की मेजबानी कौन सा देश करेगा?",
+          "options": [
+            "India",
+            "Brazil",
+            "Russia",
+            "None of the above"
+          ],
+          "answer": 2,
+          "explanation": "Russia hosted the 16th BRICS Summit in Kazan in October 2024."
+        },
+        {
+          "questionEn": "Bank Rate is the rate -",
+          "questionHi": "बैंक दर वह दर है -",
+          "options": [
+            "At which banks lend money to the depositors.",
+            "At which Reserve Bank of India lends money to Commercial Banks.",
+            "At which banks lend to the Industrial financial Institutions.",
+            "None of the above"
+          ],
+          "answer": 1,
+          "explanation": "Bank Rate is the standard long-term interest rate at which the RBI lends money to commercial banks without collateral."
+        },
+        {
+          "questionEn": "Which river is called \"Sorrow of Bihar\" due to frequent floods?",
+          "questionHi": "बार-बार आने वाली बाढ़ के कारण किस नदी को 'बिहार का शोक' कहा जाता है?",
+          "options": [
+            "Ganga",
+            "Yamuna",
+            "Kosi",
+            "Brahmaputra"
+          ],
+          "answer": 2,
+          "explanation": "The Kosi River is called the 'Sorrow of Bihar' due to its frequent shifting channels and devastating floods."
+        },
+        {
+          "questionEn": "Where will the 19th Summit of G-20 Nation 2024 take place?",
+          "questionHi": "जी-20 देशों का 19वां शिखर सम्मेलन 2024 कहाँ होगा?",
+          "options": [
+            "Delhi",
+            "London",
+            "Rio de Janeiro",
+            "None of the above"
+          ],
+          "answer": 2,
+          "explanation": "The 19th G20 Summit was hosted by Brazil in Rio de Janeiro in November 2024."
+        },
+        {
+          "questionEn": "What is the term of the Judges of International Court of Justice?",
+          "questionHi": "अन्तर्राष्ट्रीय न्यायालय के न्यायाधीशों का कार्यकाल कितना होता है?",
+          "options": [
+            "5 years",
+            "9 Years",
+            "6 Years",
+            "2 Years"
+          ],
+          "answer": 1,
+          "explanation": "The 15 judges of the International Court of Justice (ICJ, The Hague) are elected for 9-year terms."
+        },
+        {
+          "questionEn": "Recently cyclone 'Remal' was in news. Who named this cyclone Remal?",
+          "questionHi": "हाल ही में चक्रवात 'रेमल' खबरों में था। इस चक्रवात का नाम रेमल किसने रखा?",
+          "options": [
+            "India",
+            "Yemen",
+            "UAE",
+            "Oman"
+          ],
+          "answer": 3,
+          "explanation": "Cyclone Remal (May 2024, Bay of Bengal) was named by Oman; 'Remal' means 'sand' in Arabic."
+        },
+        {
+          "questionEn": "When was Woman's Reservation Bill-Nari Shakti Vandan Adhiniyam passed in Lok Sabha?",
+          "questionHi": "महिला आरक्षण विधेयक - नारी शक्ति वंदन अधिनियम लोक सभा में कब पारित हुआ?",
+          "options": [
+            "20 September 2023",
+            "20 December 2023",
+            "21 September 2023",
+            "21 December 2023"
+          ],
+          "answer": 0,
+          "explanation": "The 128th Constitutional Amendment Bill (106th Act) was passed by the Lok Sabha on 20 September 2023 and Rajya Sabha on 21 September 2023."
+        },
+        {
+          "questionEn": "Ryder Cup is related to which sport?",
+          "questionHi": "राइडर कप किस खेल से सम्बन्धित है?",
+          "options": [
+            "Golf",
+            "Cricket",
+            "Football",
+            "Hockey"
+          ],
+          "answer": 0,
+          "explanation": "The Ryder Cup is a prestigious biennial men's golf competition between teams from Europe and the United States."
+        },
+        {
+          "questionEn": "The decision of which case of Supreme Court gave rise to the concept of \"Basic Structure\" of Constitution?",
+          "questionHi": "सर्वोच्च न्यायालय के किस मुकदमे के निर्णय से संविधान की 'मूल संरचना' की अवधारणा की उत्पत्ति हुई?",
+          "options": [
+            "Golaknath Case",
+            "Minerva Mills Case",
+            "Kesavananda Bharti Case",
+            "None of the above"
+          ],
+          "answer": 2,
+          "explanation": "In the landmark Kesavananda Bharati v. State of Kerala (1973) ruling, a 13-judge bench laid down the Basic Structure Doctrine."
+        },
+        {
+          "questionEn": "Which river crosses the Equator twice?",
+          "questionHi": "कौन सी नदी भूमध्य रेखा को दो बार पार करती है?",
+          "options": [
+            "Congo",
+            "Amazon",
+            "Nile",
+            "Orinoco"
+          ],
+          "answer": 0,
+          "explanation": "The Congo (Zaire) River in Africa crosses the Equator twice. (Mahi River crosses the Tropic of Cancer twice; Limpopo crosses Capricorn twice.)"
+        },
+        {
+          "questionEn": "Government of India for the first time nationalised 14 large commercial banks in the year -",
+          "questionHi": "भारत सरकार ने किस वर्ष प्रथम बार 14 बड़े व्यापारिक बैंकों का राष्ट्रीयकरण किया?",
+          "options": [
+            "1956",
+            "1959",
+            "1969",
+            "1971"
+          ],
+          "answer": 2,
+          "explanation": "On 19 July 1969, PM Indira Gandhi's government nationalized 14 major commercial banks (deposits ≥ ₹50 crore)."
+        },
+        {
+          "questionEn": "Which day is declared as World Football day by U.N. recently?",
+          "questionHi": "हाल ही में संयुक्त राष्ट्र द्वारा किस दिन को फुटबॉल दिवस घोषित किया गया?",
+          "options": [
+            "23 May",
+            "24 May",
+            "25 May",
+            "26 May"
+          ],
+          "answer": 2,
+          "explanation": "On 7 May 2024, the UN General Assembly (Resolution A/RES/78/281) proclaimed 25 May as World Football Day."
+        },
+        {
+          "questionEn": "In the recently concluded Himachal Pradesh Legislative Assembly Bye election, who has won from Lahaul Spiti assembly constituency?",
+          "questionHi": "हाल ही में सम्पन्न हुए हिमाचल प्रदेश विधान सभा के उपचुनाव में लाहौल स्पीति विधान सभा क्षेत्र से कौन विजयी रहा?",
+          "options": [
+            "Sudhir Sharma",
+            "Anuradha Rana",
+            "Captain Ranjit Singh",
+            "Inder Dutt Lakhanpal"
+          ],
+          "answer": 1,
+          "explanation": "INC's Anuradha Rana won the June 2024 Lahaul & Spiti Assembly by-election."
+        },
+        {
+          "questionEn": "Who built the famous Panchvaktra temple of Mandi?",
+          "questionHi": "मण्डी का प्रसिद्ध पंचवक्त्र मन्दिर किसने बनवाया था?",
+          "options": [
+            "Raja Vijay Sen",
+            "Raja Suraj Sen",
+            "Raja Siddh Sen",
+            "Raja Ugrasen"
+          ],
+          "answer": 2,
+          "explanation": "The Panchvaktra Shiva Temple at the confluence of Beas and Suketi in Mandi was built/rebuilt by Raja Siddh Sen."
+        },
+        {
+          "questionEn": "In which district is Nako Lake?",
+          "questionHi": "नाको झील किस जिले में है?",
+          "options": [
+            "Lahaul-Spiti",
+            "Kinnaur",
+            "Kangra",
+            "Shimla"
+          ],
+          "answer": 1,
+          "explanation": "Nako Lake (elevation ~3,662 m) is a high-altitude lake in the Pooh subdivision of Kinnaur district."
+        },
+        {
+          "questionEn": "The author of the book Tarikh-i-Riyasat- Sirmaur is -",
+          "questionHi": "तारीख-ए-रियासत सिरमौर नामक पुस्तक के लेखक हैं -",
+          "options": [
+            "Inayat Khan",
+            "Yashpal Singh",
+            "Kanwar Ranzor Singh",
+            "J. Hutchinso"
+          ],
+          "answer": 2,
+          "explanation": "Kanwar Ranzor Singh authored 'Tarikh-i-Riyasat Sirmaur' in 1912."
+        },
+        {
+          "questionEn": "As per 2011 census, what is the Literacy rate of Himachal Pradesh?",
+          "questionHi": "2011 की जनगणना के अनुसार हिमाचल प्रदेश की साक्षरता दर क्या है?",
+          "options": [
+            "80.80 percent",
+            "82.80 percent",
+            "84.53 percent",
+            "89.53 percent"
+          ],
+          "answer": 1,
+          "explanation": "According to the 2011 Census, Himachal Pradesh's literacy rate is 82.80% (male 89.53%, female 75.93%)."
+        },
+        {
+          "questionEn": "Which Team won the 2024 IPL Trophy?",
+          "questionHi": "2024 आई.पी.एल. (IPL) ट्रॉफी किस टीम ने जीती?",
+          "options": [
+            "Sunrisers Hyderabad",
+            "Kolkata Knight Riders",
+            "Chennai Super Kings",
+            "Gujarat Titans"
+          ],
+          "answer": 1,
+          "explanation": "Kolkata Knight Riders (KKR) won IPL 2024, defeating Sunrisers Hyderabad in the final in Chennai."
+        },
+        {
+          "questionEn": "Who was the first speaker of Himachal Pradesh Legislative Assembly?",
+          "questionHi": "हिमाचल प्रदेश विधान सभा के प्रथम अध्यक्ष कौन थे?",
+          "options": [
+            "Kuldeep Singh Pathania",
+            "Rohit Thakur",
+            "Suresh Kumar",
+            "Jaiwant Ram"
+          ],
+          "answer": 3,
+          "explanation": "Pt. Jaiwant Ram was the first Speaker of the Himachal Pradesh Vidhan Sabha (1952–1956)."
+        },
+        {
+          "questionEn": "What amount will be provided by Himachal Pradesh Government to the eligible children in the age group 0-14 year under Mukhya Mantri Sukh Ashray Yojana?",
+          "questionHi": "हिमाचल प्रदेश सरकार द्वारा मुख्यमंत्री सुख आश्रय योजना के तहत 0-14 वर्ष आयु वर्ग के पात्र बच्चों को कितनी धनराशि प्रदान की जाएगी?",
+          "options": [
+            "₹ 1000 Per Month",
+            "₹ 2500 Per Month",
+            "₹ 4000 Per Month",
+            "None of the above"
+          ],
+          "answer": 0,
+          "explanation": "Under HP's Mukhya Mantri Sukh Ashray Yojana, children aged 0–14 receive ₹1,000/month (15–18 years: ₹2,500/month; 18–27 years: ₹4,000/month)."
+        },
+        {
+          "questionEn": "Who is the current Comptroller and Auditor General of India?",
+          "questionHi": "वर्तमान में भारत के नियंत्रक एवं महालेखा परीक्षक कौन हैं?",
+          "options": [
+            "Vinod Rai",
+            "Girish Chandra Murmu",
+            "Rajiv Mehrishi",
+            "None of the above"
+          ],
+          "answer": 1,
+          "explanation": "Girish Chandra Murmu served as the 14th CAG of India from August 2020 to November 2024 (when this July 2024 exam was held)."
+        },
+        {
+          "questionEn": "Who is at present the Rajya Sabha member from Himachal Pradesh?",
+          "questionHi": "वर्तमान में हिमाचल प्रदेश से राज्यसभा सदस्य कौन हैं?",
+          "options": [
+            "Abhishek Manu Singhvi",
+            "Harsh Mahajan",
+            "Jai Ram Thakur",
+            "Anurag Thakur"
+          ],
+          "answer": 1,
+          "explanation": "Harsh Mahajan (BJP) won the February 2024 Rajya Sabha election from Himachal Pradesh via draw of lots against Abhishek Manu Singhvi."
+        },
+        {
+          "questionEn": "Where is 'Kunzum Pass' located?",
+          "questionHi": "'कुंजुम दर्रा' कहाँ स्थित है?",
+          "options": [
+            "Kullu Valley",
+            "Kangra Valley",
+            "Spiti Valley",
+            "Chamba Valley"
+          ],
+          "answer": 2,
+          "explanation": "Kunzum Pass (4,551 m) lies in the eastern Kunzum Range connecting Lahaul Valley and Spiti Valley."
+        },
+        {
+          "questionEn": "Capital of Canada is -",
+          "questionHi": "कनाडा की राजधानी है -",
+          "options": [
+            "Canberra",
+            "Ontario",
+            "Ottawa",
+            "Toronto"
+          ],
+          "answer": 2,
+          "explanation": "Ottawa is the capital city of Canada, located in Ontario province."
+        },
+        {
+          "questionEn": "In the recently concluded 18th Lok Sabha elections, which candidate won with the highest victory margin?",
+          "questionHi": "हाल ही में सम्पन्न हुए 18वीं लोक सभा चुनाव में किस उम्मीदवार ने सबसे अधिक अंतर से जीत हासिल की?",
+          "options": [
+            "Amit Shah",
+            "Rahul Gandhi",
+            "Shankar Lalwani",
+            "Shivraj Singh Chouhan"
+          ],
+          "answer": 2,
+          "explanation": "BJP's Shankar Lalwani won the Indore Lok Sabha seat by a record margin of 11,75,092 votes in the 2024 general election."
+        },
+        {
+          "questionEn": "Under the Indira Gandhi Pyari Behna Sukh-Samman Nidhi Yojana, how much monthly stipend will be provided by the Himachal Pradesh Government to the eligible women?",
+          "questionHi": "इन्दिरा गाँधी प्यारी बहना सुख-सम्मान निधि योजना के तहत हिमाचल प्रदेश सरकार द्वारा पात्र महिलाओं को मासिक कितने रुपये की धनराशि दी जाएगी?",
+          "options": [
+            "₹ 1200",
+            "₹ 1500",
+            "₹ 1800",
+            "None of the above"
+          ],
+          "answer": 1,
+          "explanation": "The Indira Gandhi Pyari Behna Sukh-Samman Nidhi Yojana provides ₹1,500 per month to eligible women in HP."
+        }
+      ]
+    },
+    {
+      "name": "English Language",
+      "questions": [
+        {
+          "questionEn": "An optative sentence -",
+          "questionHi": "",
+          "options": [
+            "makes a simple statement.",
+            "asks a question.",
+            "expresses a wish or prayer.",
+            "gives an order."
+          ],
+          "answer": 2,
+          "explanation": "An optative sentence expresses a wish, blessing, curse, or prayer (e.g., 'May God bless you!')."
+        },
+        {
+          "questionEn": "Which of these is not an imperative sentence?",
+          "questionHi": "",
+          "options": [
+            "Open the door.",
+            "What is your father's job?",
+            "Please bring me a glass of water.",
+            "Have pity on me."
+          ],
+          "answer": 1,
+          "explanation": "'What is your father's job?' is an interrogative sentence (question), not an imperative command/request."
+        },
+        {
+          "questionEn": "Which of these sentences is an example of an adjective?",
+          "questionHi": "",
+          "options": [
+            "I have many friends.",
+            "He is known for wisdom.",
+            "He is happy with me.",
+            "He ran fast."
+          ],
+          "answer": 2,
+          "explanation": "Both 'many' (A) and 'happy' (C) are adjectives; 'happy' in 'He is happy with me' is the classic predicate adjective of quality."
+        },
+        {
+          "questionEn": "Which of these group of words are proper nouns?",
+          "questionHi": "",
+          "options": [
+            "girl, man",
+            "glass, cotton",
+            "laughter, dream",
+            "Vanshaj, Shimla"
+          ],
+          "answer": 3,
+          "explanation": "Proper nouns name specific people or places and begin with capital letters: 'Vanshaj' and 'Shimla'."
+        },
+        {
+          "questionEn": "The Plural of brother is -",
+          "questionHi": "",
+          "options": [
+            "brothers",
+            "brethren",
+            "Both (A) and (B)",
+            "None of these"
+          ],
+          "answer": 2,
+          "explanation": "'Brother' has two plurals: 'brothers' (blood relatives) and 'brethren' (members of a community/society)."
+        },
+        {
+          "questionEn": "Who wrote the poem 'The Voice of the Rain'?",
+          "questionHi": "",
+          "options": [
+            "William Blake",
+            "William Wordsworth",
+            "Walt Whitman",
+            "Robert Frost"
+          ],
+          "answer": 2,
+          "explanation": "American poet Walt Whitman wrote 'The Voice of the Rain' (prescribed in NCERT Class 11 Hornbill)."
+        },
+        {
+          "questionEn": "The Plural of Ox is -",
+          "questionHi": "",
+          "options": [
+            "Ox",
+            "Oxes",
+            "Oxen",
+            "None of these"
+          ],
+          "answer": 2,
+          "explanation": "'Ox' forms an irregular plural: 'Oxen'."
+        },
+        {
+          "questionEn": "The Feminine Gender of Sultan is -",
+          "questionHi": "",
+          "options": [
+            "Sultaness",
+            "Sultana",
+            "Sultani",
+            "She - Sultan"
+          ],
+          "answer": 1,
+          "explanation": "The feminine form of 'Sultan' is 'Sultana'."
+        },
+        {
+          "questionEn": "Which of these is correct?",
+          "questionHi": "",
+          "options": [
+            "He is wiser than me.",
+            "He is wiser to me.",
+            "He is wiser than I.",
+            "None of these"
+          ],
+          "answer": 2,
+          "explanation": "In formal English grammar, 'than' takes the subjective pronoun: 'He is wiser than I [am].'"
+        },
+        {
+          "questionEn": "Intransitive verb has -",
+          "questionHi": "",
+          "options": [
+            "No object",
+            "has an object after it to complete the sense",
+            "helping verb",
+            "None of these"
+          ],
+          "answer": 0,
+          "explanation": "An intransitive verb does NOT take a direct object (e.g., 'Birds fly', 'She slept')."
+        },
+        {
+          "questionEn": "Auxiliary verbs are -",
+          "questionHi": "",
+          "options": [
+            "Transitive verbs",
+            "Helping verbs",
+            "Intransitive verbs",
+            "Linking verbs"
+          ],
+          "answer": 1,
+          "explanation": "Auxiliary verbs (be, do, have, can, will, etc.) are helping verbs used alongside main verbs."
+        },
+        {
+          "questionEn": "Which of these is not correct?",
+          "questionHi": "",
+          "options": [
+            "He does not fly a kite.",
+            "You does not play a match.",
+            "Does he not go to school?",
+            "I do not like you."
+          ],
+          "answer": 1,
+          "explanation": "Second-person pronoun 'You' takes 'do not', never 'does not'."
+        },
+        {
+          "questionEn": "Select the correct one -",
+          "questionHi": "",
+          "options": [
+            "He has been singing since two hours.",
+            "She has been playing the games for 1980.",
+            "My brother has not been reading since many days.",
+            "None of these"
+          ],
+          "answer": 3,
+          "explanation": "All three confuse 'since' (point of time) and 'for' (duration): should be 'for two hours', 'since 1980', and 'for many days'."
+        },
+        {
+          "questionEn": "Complete the sentence: It ......... rain today.",
+          "questionHi": "",
+          "options": [
+            "shall",
+            "would",
+            "may",
+            "could"
+          ],
+          "answer": 2,
+          "explanation": "The modal 'may' expresses present/future possibility."
+        },
+        {
+          "questionEn": "Gerund is a form of a verb which often takes the place of a ..............",
+          "questionHi": "",
+          "options": [
+            "Pronoun",
+            "Verb",
+            "Adjective",
+            "Noun"
+          ],
+          "answer": 3,
+          "explanation": "A gerund (V-ing) is a verb form functioning as a noun (e.g., 'Swimming is good exercise')."
+        },
+        {
+          "questionEn": "A preposition is a word placed before ............ to show its relation with something else.",
+          "questionHi": "",
+          "options": [
+            "a noun or pronoun",
+            "verb",
+            "adjective",
+            "conjunctions"
+          ],
+          "answer": 0,
+          "explanation": "A preposition always precedes a noun or pronoun to indicate relationship in time, space, or direction."
+        },
+        {
+          "questionEn": "Fill in the blanks with appropriate preposition: He died ............... cholera.",
+          "questionHi": "",
+          "options": [
+            "with",
+            "of",
+            "to",
+            "None of these"
+          ],
+          "answer": 1,
+          "explanation": "With diseases, the fixed preposition is 'die of' ('He died of cholera')."
+        },
+        {
+          "questionEn": "Fill in the blank with suitable article: Her father is .............. S.D.O.",
+          "questionHi": "",
+          "options": [
+            "a",
+            "an",
+            "the",
+            "None of these"
+          ],
+          "answer": 1,
+          "explanation": "'S.D.O.' begins with the vowel sound /es/ ('ess'), so it takes the indefinite article 'an'."
+        },
+        {
+          "questionEn": "Fill in the blank with suitable article: He is .............. one eyed person.",
+          "questionHi": "",
+          "options": [
+            "a",
+            "an",
+            "the",
+            "None of these"
+          ],
+          "answer": 0,
+          "explanation": "'One' begins with the consonant sound /w/ ('wun'), so it takes 'a'."
+        },
+        {
+          "questionEn": "The Noun for 'able' is -",
+          "questionHi": "",
+          "options": [
+            "ablest",
+            "ability",
+            "most able",
+            "None of these"
+          ],
+          "answer": 1,
+          "explanation": "The abstract noun derived from the adjective 'able' is 'ability'."
+        },
+        {
+          "questionEn": "The verb form of 'Rich' is -",
+          "questionHi": "",
+          "options": [
+            "Richy",
+            "Enrich",
+            "Richer",
+            "None of these"
+          ],
+          "answer": 1,
+          "explanation": "The verb form of 'rich' is 'enrich' (formed with the prefix 'en-')."
+        },
+        {
+          "questionEn": "The adjective of 'play' is -",
+          "questionHi": "",
+          "options": [
+            "played",
+            "player",
+            "playful",
+            "All of these"
+          ],
+          "answer": 2,
+          "explanation": "'Playful' is the true adjective derived from 'play' ('player' is a noun; 'played' is a verb form)."
+        },
+        {
+          "questionEn": "The adjective of 'air' is -",
+          "questionHi": "",
+          "options": [
+            "airy",
+            "airs",
+            "airful",
+            "None of these"
+          ],
+          "answer": 0,
+          "explanation": "The adjective derived from 'air' is 'airy'."
+        },
+        {
+          "questionEn": "Who is the writer of the story 'How the camel got his hump'?",
+          "questionHi": "",
+          "options": [
+            "Rudyard Kipling",
+            "William Blake",
+            "William Wordsworth",
+            "William Shakespeare"
+          ],
+          "answer": 0,
+          "explanation": "Rudyard Kipling wrote 'How the Camel Got His Hump' (featured in 'Just So Stories' and NCERT Class 8)."
+        },
+        {
+          "questionEn": "The correct synonym of the word 'TIMID' is -",
+          "questionHi": "",
+          "options": [
+            "Shy",
+            "Audacious",
+            "Stout",
+            "Intrepid"
+          ],
+          "answer": 0,
+          "explanation": "Timid means lacking courage or confidence, i.e., shy. The other options mean bold/brave."
+        },
+        {
+          "questionEn": "What does the word 'MAMMOTH' mean?",
+          "questionHi": "",
+          "options": [
+            "Small",
+            "Huge",
+            "Round",
+            "Black"
+          ],
+          "answer": 1,
+          "explanation": "Mammoth means gigantic or huge."
+        },
+        {
+          "questionEn": "What is the Antonym of 'MODEST'?",
+          "questionHi": "",
+          "options": [
+            "Unhappy",
+            "Sullen",
+            "Conceited",
+            "Glum"
+          ],
+          "answer": 2,
+          "explanation": "Modest means humble; its antonym is conceited (arrogant/boastful)."
+        },
+        {
+          "questionEn": "Which of these is a correctly spelled word?",
+          "questionHi": "",
+          "options": [
+            "Etiquette",
+            "Atikate",
+            "Etiquete",
+            "None of these"
+          ],
+          "answer": 0,
+          "explanation": "The correct spelling is 'Etiquette' (option A)."
+        },
+        {
+          "questionEn": "Choose the correctly spelt word -",
+          "questionHi": "",
+          "options": [
+            "Celendar",
+            "Calender",
+            "Calander",
+            "Calendar"
+          ],
+          "answer": 3,
+          "explanation": "The correct spelling is 'Calendar' (system of dates/days)."
+        },
+        {
+          "questionEn": "Complete the following: A bird in hand is ............... two in the bush.",
+          "questionHi": "",
+          "options": [
+            "that",
+            "if",
+            "worth",
+            "None of these"
+          ],
+          "answer": 2,
+          "explanation": "The proverb is 'A bird in the hand is worth two in the bush.'"
+        }
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "questions": [
+        {
+          "questionEn": "In which State is the Indus Valley site Kalibangan located?",
+          "questionHi": "सिंधु घाटी स्थल कालीबंगन किस प्रदेश में है?",
+          "options": [
+            "Punjab",
+            "Rajasthan",
+            "Gujarat",
+            "Karnataka"
+          ],
+          "answer": 1,
+          "explanation": "Kalibangan (famous for ploughed fields and fire altars) lies in Hanumangarh district, Rajasthan."
+        },
+        {
+          "questionEn": "Who among the following discovered the Harappan civilization?",
+          "questionHi": "निम्नलिखित में से हड़प्पा सभ्यता के खोजकर्ता कौन थे?",
+          "options": [
+            "Ranganatha Rao",
+            "Yagyadutt Sharma",
+            "Dayaram Sahni",
+            "None of the above"
+          ],
+          "answer": 2,
+          "explanation": "Daya Ram Sahni excavated Harappa in 1921 under the ASI directorship of Sir John Marshall."
+        },
+        {
+          "questionEn": "How many States are there in India where there is no Panchayati Raj System?",
+          "questionHi": "भारत में कितने ऐसे राज्य हैं, जहाँ पंचायती राज की व्यवस्था नहीं है?",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "5"
+          ],
+          "answer": 2,
+          "explanation": "The 73rd Amendment (Panchayati Raj) does NOT apply to 3 states: Nagaland, Meghalaya, and Mizoram."
+        },
+        {
+          "questionEn": "The earth rotates around its axis from -",
+          "questionHi": "पृथ्वी अपनी धुरी पर घूमती है -",
+          "options": [
+            "North to South",
+            "East to West",
+            "South to North",
+            "West to East"
+          ],
+          "answer": 3,
+          "explanation": "Earth rotates from West to East (counterclockwise viewed from above the North Pole), making the sun appear to rise in the East."
+        },
+        {
+          "questionEn": "Where is the Tomb of Tansen, the famous musician, located?",
+          "questionHi": "प्रसिद्ध संगीतज्ञ तानसेन का मकबरा कहाँ स्थित है?",
+          "options": [
+            "Agra",
+            "Gwalior",
+            "Jhansi",
+            "Jaipur"
+          ],
+          "answer": 1,
+          "explanation": "The tomb of Mughal court musician Mian Tansen is situated in Gwalior, Madhya Pradesh."
+        },
+        {
+          "questionEn": "Who gave the slogan 'One Person, One Empire and One Leader'?",
+          "questionHi": "'एक जन, एक साम्राज्य और एक नेता' का नारा किसने दिया?",
+          "options": [
+            "Hitler",
+            "Napolean",
+            "Czar",
+            "Mahatma Gandhi"
+          ],
+          "answer": 0,
+          "explanation": "Adolf Hitler popularized the Nazi slogan 'Ein Volk, Ein Reich, Ein Führer' (One People, One Empire, One Leader)."
+        },
+        {
+          "questionEn": "Which country has the largest Forest Area in the world?",
+          "questionHi": "विश्व में सबसे बड़ा वन क्षेत्र किस देश में है?",
+          "options": [
+            "Brazil",
+            "Canada",
+            "Russia",
+            "U.S.A."
+          ],
+          "answer": 2,
+          "explanation": "Russia has the largest forest area in the world (~20% of global forests), followed by Brazil."
+        },
+        {
+          "questionEn": "Who decides whether a bill is a money bill or not?",
+          "questionHi": "यह कौन तय करता है कि कोई विधेयक धन विधेयक है या नहीं?",
+          "options": [
+            "President",
+            "Lok Sabha Speaker",
+            "Prime Minister",
+            "Finance Minister"
+          ],
+          "answer": 1,
+          "explanation": "Under Article 110(3), the Speaker of the Lok Sabha has the final authority to certify whether a bill is a Money Bill."
+        },
+        {
+          "questionEn": "The word 'Veto' is derived from -",
+          "questionHi": "'वीटो' किस भाषा का शब्द है?",
+          "options": [
+            "Latin",
+            "French",
+            "English",
+            "German"
+          ],
+          "answer": 0,
+          "explanation": "'Veto' is a Latin word meaning 'I forbid'."
+        },
+        {
+          "questionEn": "Who was the last Mughal emperor to sit on the throne 'Takht-E-Taus'?",
+          "questionHi": "'तख्त-ए-ताउस' पर बैठने वाला अन्तिम मुगल बादशाह कौन था?",
+          "options": [
+            "Shah Alam - I",
+            "Bahadur Shah",
+            "Shershah",
+            "Muhammad Shah"
+          ],
+          "answer": 3,
+          "explanation": "Muhammad Shah ('Rangeela') was the last Mughal emperor to sit on the Peacock Throne before Nadir Shah carried it off to Persia in 1739."
+        },
+        {
+          "questionEn": "Tulsidas, the author of Ramcharitmanas, belonged to whose reign?",
+          "questionHi": "रामचरित मानस के लेखक तुलसीदास किसके शासनकाल से सम्बन्धित थे?",
+          "options": [
+            "Chandragupta Maurya",
+            "Wazid Ali Shah",
+            "Harshvardhana",
+            "Akbar"
+          ],
+          "answer": 3,
+          "explanation": "Goswami Tulsidas composed the Ramcharitmanas in Awadhi during the reign of Mughal Emperor Akbar (c. 1574)."
+        },
+        {
+          "questionEn": "After which war was Babur titled as 'Qalandar'?",
+          "questionHi": "किस युद्ध के बाद बाबर को 'कलन्दर' की उपाधि दी गई?",
+          "options": [
+            "First Battle of Panipat",
+            "Battle of Khanwa",
+            "Battle of Chanderi",
+            "Battle of Ghaghra"
+          ],
+          "answer": 0,
+          "explanation": "After winning the First Battle of Panipat (1526), Babur distributed lavish treasures to his subjects and soldiers, earning the title 'Qalandar'."
+        },
+        {
+          "questionEn": "Which part of the Constitution is called the Magna Carta of the Indian Constitution?",
+          "questionHi": "संविधान के किस भाग को भारतीय संविधान का मैग्ना कार्टा कहा जाता है?",
+          "options": [
+            "Part I",
+            "Part III",
+            "Part IV",
+            "Part IV-A"
+          ],
+          "answer": 1,
+          "explanation": "Part III (Fundamental Rights, Articles 12–35) is hailed as the Magna Carta of the Indian Constitution."
+        },
+        {
+          "questionEn": "Durgapur steel plant was set up in collaboration with which country?",
+          "questionHi": "दुर्गापुर स्टील प्लांट किस देश के सहयोग से स्थापित किया गया था?",
+          "options": [
+            "Britain",
+            "Japan",
+            "America",
+            "Russia"
+          ],
+          "answer": 0,
+          "explanation": "Durgapur Steel Plant (West Bengal) was set up with British (UK) collaboration. Bhilai & Bokaro = USSR; Rourkela = Germany."
+        },
+        {
+          "questionEn": "On which River is the world's highest railway bridge built?",
+          "questionHi": "विश्व का सबसे ऊँचा रेलवे पुल किस नदी पर बना है?",
+          "options": [
+            "Satluj",
+            "Chenab",
+            "Ganga",
+            "Amazon"
+          ],
+          "answer": 1,
+          "explanation": "The Chenab Bridge in Jammu & Kashmir stands 359 m above the Chenab River—the world's highest railway arch bridge."
+        },
+        {
+          "questionEn": "Which Ruler built the 'Sun Temple' at Konark?",
+          "questionHi": "किस राजा ने कोणार्क के 'सूर्यमन्दिर' का निर्माण करवाया था?",
+          "options": [
+            "Vikram Dev",
+            "Mahameghvahan",
+            "Mahipal-II",
+            "Narsimhadev-I"
+          ],
+          "answer": 3,
+          "explanation": "King Narasimhadeva I of the Eastern Ganga Dynasty built the UNESCO-listed Sun Temple at Konark (Odisha) in the 13th century."
+        },
+        {
+          "questionEn": "In which country was \"Operation Desert Storm\" carried out by America?",
+          "questionHi": "अमेरिका द्वारा 'ऑपरेशन डेज़र्ट स्टॉर्म' किस देश में चलाया गया था?",
+          "options": [
+            "Iraq",
+            "Afghanistan",
+            "Iran",
+            "Pakistan"
+          ],
+          "answer": 0,
+          "explanation": "Operation Desert Storm (1991 Gulf War) was launched by the US-led coalition against Iraq to liberate Kuwait."
+        },
+        {
+          "questionEn": "How many members are there in the U.N. Security Council?",
+          "questionHi": "संयुक्त राष्ट्र की सुरक्षा परिषद् के सदस्यों की संख्या कितनी है?",
+          "options": [
+            "5",
+            "10",
+            "7",
+            "15"
+          ],
+          "answer": 3,
+          "explanation": "The UN Security Council has 15 members: 5 permanent (P5 with veto) and 10 non-permanent (elected for 2-year terms)."
+        },
+        {
+          "questionEn": "Who established the Vikramashila University?",
+          "questionHi": "विक्रमशिला विश्वविद्यालय की स्थापना किसने की?",
+          "options": [
+            "Mahipal",
+            "Devpal",
+            "Dharmapala",
+            "Kumaragupta"
+          ],
+          "answer": 2,
+          "explanation": "Pala ruler Dharmapala founded Vikramashila University (Bihar) in the late 8th century. (Nalanda was founded by Kumaragupta I.)"
+        },
+        {
+          "questionEn": "In which state is the Tirupati Balaji Temple located?",
+          "questionHi": "तिरुपति बालाजी मंदिर किस राज्य में स्थित है?",
+          "options": [
+            "Tamil Nadu",
+            "Andhra Pradesh",
+            "Kerala",
+            "Karnataka"
+          ],
+          "answer": 1,
+          "explanation": "Sri Venkateswara (Tirupati Balaji) Temple sits atop the Tirumala hills in Tirupati district, Andhra Pradesh."
+        },
+        {
+          "questionEn": "Who among the following is not the founder leader of Non-Aligned Movement?",
+          "questionHi": "निम्न में से कौन गुटनिरपेक्ष आंदोलन का संस्थापक नेता नहीं है?",
+          "options": [
+            "Jawaharlal Nehru",
+            "Ronald Reagan",
+            "Marshal Tito",
+            "Colonel Nasser"
+          ],
+          "answer": 1,
+          "explanation": "NAM (1961) was founded by Nehru (India), Tito (Yugoslavia), Nasser (Egypt), Sukarno (Indonesia), and Nkrumah (Ghana)—not US President Ronald Reagan."
+        },
+        {
+          "questionEn": "How many Princely States were in India at the time of Partition of India?",
+          "questionHi": "भारत के विभाजन के समय भारत में रियासतों की कुल संख्या कितनी थी?",
+          "options": [
+            "365",
+            "665",
+            "645",
+            "565"
+          ],
+          "answer": 3,
+          "explanation": "There were 565 princely states in British India at the time of independence/partition in 1947."
+        },
+        {
+          "questionEn": "What is \"Adhai Din Ka Jhopra\"?",
+          "questionHi": "'अढ़ाई दिन का झोंपड़ा' क्या है?",
+          "options": [
+            "Temple",
+            "Mosque",
+            "Palace",
+            "Fort"
+          ],
+          "answer": 1,
+          "explanation": "Adhai Din Ka Jhopra in Ajmer (Rajasthan) is a historic mosque commissioned by Qutb-ud-din Aibak in 1192."
+        },
+        {
+          "questionEn": "Which of the following Country is not a member of ASEAN?",
+          "questionHi": "निम्न में से कौन सा देश आसियान (ASEAN) का सदस्य नहीं है?",
+          "options": [
+            "China",
+            "Malaysia",
+            "Indonesia",
+            "Singapore"
+          ],
+          "answer": 0,
+          "explanation": "ASEAN comprises Southeast Asian nations; China is a dialogue partner (ASEAN+3), not a member state."
+        },
+        {
+          "questionEn": "In which State is the famous Stupa of Sanchi located?",
+          "questionHi": "सांची का प्रसिद्ध स्तूप किस राज्य में स्थित है?",
+          "options": [
+            "Madhya Pradesh",
+            "Rajasthan",
+            "Andhra Pradesh",
+            "Maharashtra"
+          ],
+          "answer": 0,
+          "explanation": "The Great Stupa at Sanchi is in Raisen district, Madhya Pradesh."
+        },
+        {
+          "questionEn": "During which Governor General's rule Indian National Congress was formed?",
+          "questionHi": "किस गवर्नर जनरल के कार्यकाल के दौरान भारतीय राष्ट्रीय कांग्रेस बनी थी?",
+          "options": [
+            "Lord Ripon",
+            "Lord William Bentinck",
+            "Lord Dufferin",
+            "Lord Curzon"
+          ],
+          "answer": 2,
+          "explanation": "The Indian National Congress was founded in December 1885 during the viceroyalty of Lord Dufferin."
+        },
+        {
+          "questionEn": "In which year was the National song \"Vande Mataram\" sung for the first time?",
+          "questionHi": "किस वर्ष राष्ट्रीय गीत वन्दे मातरम् पहली बार गाया गया?",
+          "options": [
+            "1896",
+            "1905",
+            "1930",
+            "1947"
+          ],
+          "answer": 0,
+          "explanation": "Bankim Chandra Chatterjee's 'Vande Mataram' was first sung publicly by Rabindranath Tagore at the 1896 Calcutta session of the INC."
+        },
+        {
+          "questionEn": "Who was the Last Governor General of Independent India?",
+          "questionHi": "स्वतन्त्र भारत का अन्तिम गवर्नर जनरल कौन था?",
+          "options": [
+            "Lord Curzon",
+            "Lord Mountbatten",
+            "C. Rajagopalachari",
+            "Rajendra Prasad"
+          ],
+          "answer": 2,
+          "explanation": "Chakravarti Rajagopalachari (1948–1950) was the first and only Indian—and the last—Governor-General of independent India."
+        },
+        {
+          "questionEn": "In which year was the 'Protection of Women from Domestic Violence Act' implemented?",
+          "questionHi": "'घरेलू हिंसा से महिला संरक्षण अधिनियम' कब लागू किया गया?",
+          "options": [
+            "In 2006",
+            "In 2005",
+            "In 1998",
+            "In 2011"
+          ],
+          "answer": 0,
+          "explanation": "Passed by Parliament in 2005, the Protection of Women from Domestic Violence Act came into force (was implemented) on 26 October 2006."
+        },
+        {
+          "questionEn": "Whose successor was Samrat Ashoka?",
+          "questionHi": "सम्राट अशोक किसके उत्तराधिकारी थे?",
+          "options": [
+            "Samudragupta",
+            "Chandragupta Maurya",
+            "Chanakya",
+            "Bindusara"
+          ],
+          "answer": 3,
+          "explanation": "Emperor Ashoka was the son and successor of Bindusara (and grandson of Chandragupta Maurya)."
+        },
+        {
+          "questionEn": "'Ganga 101' and 'Ranjit Deccan' are the varieties of -",
+          "questionHi": "'गंगा 101' और 'रंजीत दक्कन' किस उपज की विविधता है?",
+          "options": [
+            "Maize",
+            "Wheat",
+            "Rice",
+            "Mustard"
+          ],
+          "answer": 0,
+          "explanation": "Ganga 101 and Ranjit Deccan are well-known hybrid varieties of maize (corn) developed in India."
+        },
+        {
+          "questionEn": "What is the Pentagon?",
+          "questionHi": "पेंटागन क्या है?",
+          "options": [
+            "Headquarters of United States Department of Defence",
+            "Headquarters of United States Department of home",
+            "Headquarters of United States Department of Foreign Affair",
+            "Headquarters of United States Department of Education"
+          ],
+          "answer": 0,
+          "explanation": "The Pentagon (Arlington, Virginia) is the headquarters of the United States Department of Defense."
+        },
+        {
+          "questionEn": "Tropic of cancer passes through how many States of India?",
+          "questionHi": "कर्क रेखा भारत के कितने राज्यों से होकर गुजरती है?",
+          "options": [
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "answer": 3,
+          "explanation": "The Tropic of Cancer (23.5° N) passes through 8 Indian states: Gujarat, Rajasthan, MP, Chhattisgarh, Jharkhand, West Bengal, Tripura, and Mizoram."
+        },
+        {
+          "questionEn": "Who established Agra City?",
+          "questionHi": "आगरा शहर की स्थापना किसने की?",
+          "options": [
+            "Muhammad Bin Tughlaq",
+            "Firoz Tughlaq",
+            "Alauddin Khalji",
+            "Sikandar Lodhi"
+          ],
+          "answer": 3,
+          "explanation": "Sultan Sikandar Lodi founded modern Agra in 1504 AD and shifted his capital there from Delhi."
+        },
+        {
+          "questionEn": "Who was the Guru of Shivaji Maharaj?",
+          "questionHi": "शिवाजी महाराज के गुरु कौन थे?",
+          "options": [
+            "Kabir",
+            "Rahim",
+            "Ramdas",
+            "Ramanujam"
+          ],
+          "answer": 2,
+          "explanation": "Samarth Ramdas was the spiritual guru of Chhatrapati Shivaji Maharaj."
+        },
+        {
+          "questionEn": "Who created Gurumukhi Script?",
+          "questionHi": "गुरुमुखी लिपि की शुरुआत किसने की?",
+          "options": [
+            "Guru Angad Dev",
+            "Guru Nanak Dev",
+            "Guru Arjan Dev",
+            "Guru Govind Singh"
+          ],
+          "answer": 0,
+          "explanation": "The second Sikh Guru, Guru Angad Dev Ji, standardized and popularized the Gurmukhi script."
+        },
+        {
+          "questionEn": "From which country was the idea of Five Year Plan obtained?",
+          "questionHi": "पंचवर्षीय योजना का विचार किस देश से लिया गया था?",
+          "options": [
+            "USSR",
+            "France",
+            "Britain",
+            "None of the above"
+          ],
+          "answer": 0,
+          "explanation": "India adopted the concept of Five-Year Plans from the Soviet Union (USSR)."
+        },
+        {
+          "questionEn": "When Constitution of India was implemented what was the minimum age to vote as envisaged in the original version of the constitution?",
+          "questionHi": "जब भारत का संविधान लागू किया गया था तो संविधान के मूल संस्करण में मतदान करने की न्यूनतम आयु क्या थी?",
+          "options": [
+            "18 years",
+            "19 years",
+            "21 years",
+            "25 years"
+          ],
+          "answer": 2,
+          "explanation": "Originally the voting age was 21 years; it was reduced to 18 years by the 61st Amendment Act (1988)."
+        },
+        {
+          "questionEn": "Which Governor General called himself as Bengal Tiger?",
+          "questionHi": "कौन सा गवर्नर जनरल स्वयं को बंगाल टाईगर कहता था?",
+          "options": [
+            "Lord Clive",
+            "Lord Wellesley",
+            "Warren Hastings",
+            "Lord Cornwallis"
+          ],
+          "answer": 1,
+          "explanation": "Lord Wellesley (1798–1805), architect of the Subsidiary Alliance, called himself the 'Bengal Tiger'."
+        },
+        {
+          "questionEn": "Who was the P.M. of United Kingdom during 1857's revolt?",
+          "questionHi": "1857 की क्रान्ति के समय यूनाइटेड किंगडम के प्रधानमंत्री कौन थे?",
+          "options": [
+            "Glad Stone",
+            "Winston Churchill",
+            "Lord Palmerston",
+            "Benjamin Disraeli"
+          ],
+          "answer": 2,
+          "explanation": "Lord Palmerston was the Prime Minister of the United Kingdom during the Indian Revolt of 1857."
+        },
+        {
+          "questionEn": "Who wrote the book \"Freedom from Fear\"?",
+          "questionHi": "\"फ्रिडम फ्रॉम फियर\" किताब के लेखक कौन है?",
+          "options": [
+            "Nelson Mandela",
+            "Sardar Patel",
+            "Aung San Suu Kyi",
+            "Bal Gangadhar Tilak"
+          ],
+          "answer": 2,
+          "explanation": "'Freedom from Fear' (1991) was written by Nobel Peace laureate Aung San Suu Kyi of Myanmar."
+        },
+        {
+          "questionEn": "If the post of President falls vacant and there is no Vice President then who acts as President?",
+          "questionHi": "यदि भारत के राष्ट्रपति का पद खाली हो जाए और कोई उपराष्ट्रपति भी न हो तो कार्यवाहक राष्ट्रपति कौन होगा?",
+          "options": [
+            "Chief Justice of India",
+            "Speaker of Lok Sabha",
+            "Prime Minister",
+            "Attorney General of India"
+          ],
+          "answer": 0,
+          "explanation": "Under the President (Discharge of Functions) Act, 1969, the Chief Justice of India acts as President if both offices are vacant."
+        },
+        {
+          "questionEn": "In which State of India was the first newsprint paper mill established?",
+          "questionHi": "भारत में अखबारी कागज़ की पहली मिल किस राज्य में लगाई गई थी?",
+          "options": [
+            "Maharashtra",
+            "Madhya Pradesh",
+            "Andhra Pradesh",
+            "Punjab"
+          ],
+          "answer": 1,
+          "explanation": "India's first newsprint mill, Nepanagar (NEPA Mills), was established in Madhya Pradesh in 1947/1956."
+        },
+        {
+          "questionEn": "What was considered as symbol of the revolt of 1857?",
+          "questionHi": "1857 की क्रान्ति का प्रतीक क्या था?",
+          "options": [
+            "Lotus and Chapati",
+            "Chapati and Sword",
+            "Lotus and Rose",
+            "Lotus and Book"
+          ],
+          "answer": 0,
+          "explanation": "Lotus and Chapati (bread) were circulated as secret symbols during the Revolt of 1857."
+        },
+        {
+          "questionEn": "Who is the author of the book \"Rise of the Maratha Power\"?",
+          "questionHi": "'राइज़ ऑफ द मराठा पावर' नामक पुस्तक किसने लिखी है?",
+          "options": [
+            "Mahatma Gandhi",
+            "Rabindranath Tagore",
+            "Mahadev Govind Ranade",
+            "Bal Gangadhar Tilak"
+          ],
+          "answer": 2,
+          "explanation": "Justice Mahadev Govind Ranade authored 'Rise of the Maratha Power' (1900)."
+        },
+        {
+          "questionEn": "What is the maximum sanctioned strength of Judges in the Supreme Court of India including the Chief Justice of India?",
+          "questionHi": "भारत के मुख्य न्यायाधीश सहित भारत के सर्वोच्च न्यायालय में न्यायाधीशों की अधिकतम स्वीकृत संख्या कितनी है?",
+          "options": [
+            "35",
+            "28",
+            "32",
+            "34"
+          ],
+          "answer": 3,
+          "explanation": "The sanctioned strength of the Supreme Court of India is 34 judges (1 Chief Justice + 33 puisne judges)."
+        },
+        {
+          "questionEn": "When was NITI Aayog established?",
+          "questionHi": "नीति आयोग की स्थापना कब हुई?",
+          "options": [
+            "May 2014",
+            "January 2015",
+            "August 2015",
+            "November 2019"
+          ],
+          "answer": 1,
+          "explanation": "NITI Aayog replaced the Planning Commission on 1 January 2015."
+        },
+        {
+          "questionEn": "Who Invented the first Steam engine?",
+          "questionHi": "सबसे पहले भाप इंजन का आविष्कार किसने किया?",
+          "options": [
+            "Thomas Edison",
+            "Marconi",
+            "Newcomen",
+            "Rudolf Diesel"
+          ],
+          "answer": 2,
+          "explanation": "Thomas Newcomen built the first practical steam engine in 1712 (later greatly improved by James Watt)."
+        },
+        {
+          "questionEn": "In which year was the Earth Summit held in Rio De Janeiro?",
+          "questionHi": "रियो डी जेनेरियो में पृथ्वी शिखर सम्मेलन किस वर्ष हुआ?",
+          "options": [
+            "1991",
+            "1992",
+            "1993",
+            "2001"
+          ],
+          "answer": 1,
+          "explanation": "The UN Conference on Environment and Development (Earth Summit) took place in Rio de Janeiro in June 1992."
+        },
+        {
+          "questionEn": "Who was the Viceroy of India when the Jallianwala Bagh massacre took place?",
+          "questionHi": "जलियांवाला बाग हत्याकांड के समय भारत का वायसराय कौन था?",
+          "options": [
+            "Lord Cornwallis",
+            "Lord Chelmsford",
+            "Lord William Bentinck",
+            "Lord Mountbatten"
+          ],
+          "answer": 1,
+          "explanation": "Lord Chelmsford was the Viceroy of India (1916–1921) during the Jallianwala Bagh massacre (13 April 1919)."
+        },
+        {
+          "questionEn": "What is \"Chauth\"?",
+          "questionHi": "'चौथ' क्या था?",
+          "options": [
+            "A Religious tax imposed by Aurangzeb.",
+            "A Road tax imposed by Rajiya Begum.",
+            "A Irrigation tax imposed by Akbar.",
+            "A Revenue tax imposed by Shivaji on their neighbouring states."
+          ],
+          "answer": 3,
+          "explanation": "Chauth was a 25% (one-fourth) land revenue levy collected by the Marathas under Shivaji from neighboring territories."
+        },
+        {
+          "questionEn": "Which day is observed as the National Safe Motherhood Day?",
+          "questionHi": "राष्ट्रीय सुरक्षित मातृत्व दिवस कब मनाया जाता है?",
+          "options": [
+            "11 April",
+            "7 January",
+            "18 September",
+            "22 December"
+          ],
+          "answer": 0,
+          "explanation": "National Safe Motherhood Day is observed on 11 April every year (birth anniversary of Kasturba Gandhi)."
+        },
+        {
+          "questionEn": "Two Mughal Emperors who wrote their own memoirs are -",
+          "questionHi": "किन दो मुगल सम्राटों ने अपना संस्मरण स्वयं लिखा?",
+          "options": [
+            "Babur and Humayun",
+            "Humayun and Jahangir",
+            "Babur and Jahangir",
+            "Jahangir and Shahjahan"
+          ],
+          "answer": 2,
+          "explanation": "Babur wrote 'Tuzuk-i-Baburi' (Baburnama) and Jahangir wrote 'Tuzuk-i-Jahangiri'."
+        },
+        {
+          "questionEn": "Shimla was declared the summer capital of British India in the year -",
+          "questionHi": "शिमला ब्रिटिश भारत की ग्रीष्मकालीन राजधानी कब घोषित की गई थी?",
+          "options": [
+            "1863",
+            "1864",
+            "1865",
+            "1866"
+          ],
+          "answer": 1,
+          "explanation": "Sir John Lawrence formally declared Shimla the summer capital of British India in 1864."
+        },
+        {
+          "questionEn": "Which industry is known as 'Sunrise Industry'?",
+          "questionHi": "कौन सा उद्योग 'सनराइज़' उद्योग के नाम से जाना जाता है?",
+          "options": [
+            "Cotton Industry",
+            "Information Technology",
+            "Industry of Coal",
+            "Insurance"
+          ],
+          "answer": 1,
+          "explanation": "Information Technology (IT) is a classic example of a rapidly growing 'Sunrise Industry'."
+        },
+        {
+          "questionEn": "The Gold currency during Gupta period was called -",
+          "questionHi": "गुप्तकाल में सोने की मुद्रा को क्या कहा जाता था?",
+          "options": [
+            "Dinar",
+            "Karshapana",
+            "Nishka",
+            "None of the above"
+          ],
+          "answer": 0,
+          "explanation": "Gupta-era gold coins were called 'Dinaras' (silver coins were called 'Rupakas')."
+        },
+        {
+          "questionEn": "The head Office of European Union is in -",
+          "questionHi": "यूरोपियन संघ का मुख्यालय स्थित है-",
+          "options": [
+            "Germany",
+            "France",
+            "Belgium",
+            "Austria"
+          ],
+          "answer": 2,
+          "explanation": "The European Union's main administrative headquarters is located in Brussels, Belgium."
+        },
+        {
+          "questionEn": "Who presided over the inaugural meeting of the Constituent Assembly of India?",
+          "questionHi": "भारतीय संविधान सभा की प्रथम बैठक की अध्यक्षता किसने की?",
+          "options": [
+            "B.R. Ambedkar",
+            "Dr. Rajendra Prasad",
+            "P. Upendra",
+            "Sachchidananda Sinha"
+          ],
+          "answer": 3,
+          "explanation": "Dr. Sachchidananda Sinha presided as temporary president at the first meeting on 9 December 1946 (Dr. Rajendra Prasad was elected permanent president on 11 Dec)."
+        },
+        {
+          "questionEn": "Indira Point is located in:",
+          "questionHi": "इन्दिरा प्वाइंट कहाँ स्थित है?",
+          "options": [
+            "Lakshadweep",
+            "Daman and Diu",
+            "Tamil Nadu",
+            "Andaman and Nicobar"
+          ],
+          "answer": 3,
+          "explanation": "Indira Point, India's southernmost tip, is located in Great Nicobar Island (Andaman & Nicobar Islands)."
+        },
+        {
+          "questionEn": "The Mission \"Indradhanush\" is related to -",
+          "questionHi": "मिशन 'इन्द्रधनुष' का सम्बन्ध किससे है?",
+          "options": [
+            "Vaccination",
+            "E-Governance",
+            "Female Security",
+            "Beti Bachao Beti Padhao"
+          ],
+          "answer": 0,
+          "explanation": "Mission Indradhanush (launched Dec 2014) is a flagship universal immunization/vaccination programme for children and pregnant women."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1835 @@
+{
+  "exam": "HP TET TGT (Arts)",
+  "series": "Official PYP — 01 June 2025 [J-2508] Series-A",
+  "durationMinutes": 150,
+  "totalMarks": 150,
+  "negativeMarking": "0",
+  "customInstructions": [
+    "This booklet contains 150 multiple-choice questions divided into 4 sections: Child Psychology & Pedagogy (30), General Awareness & HP GK (30), English Language (30), and Social Studies (60).",
+    "Each question carries 1 mark. There is NO negative marking for wrong answers.",
+    "Qualifying marks: 90/150 (60%) for General category; 82/150 (55%) for reserved categories (SC/ST/OBC/PwD).",
+    "Total duration is 150 minutes (2 hours 30 minutes). All answers are verified against official sources, ignoring booklet ticks."
+  ],
+  "sections": [
+    {
+      "name": "Child Psychology & Pedagogy",
+      "questions": [
+        {
+          "questionEn": "In _________ the conditions are controlled.",
+          "questionHi": "_________ में परिस्थितियों को नियंत्रित किया जाता है।",
+          "options": [
+            "Experimental Method",
+            "Clinical Method",
+            "Introspection Method",
+            "Questionnaire Method"
+          ],
+          "answer": 0,
+          "explanation": "In the experimental method, researchers manipulate independent variables while controlling extraneous conditions to study cause-and-effect."
+        },
+        {
+          "questionEn": "Which of the following is a kind of applied psychology?",
+          "questionHi": "निम्न में से क्या अनुप्रयोगात्मक मनोविज्ञान का प्रकार है?",
+          "options": [
+            "General Psychology",
+            "Social Psychology",
+            "Educational Psychology",
+            "All of the above"
+          ],
+          "answer": 2,
+          "explanation": "Educational Psychology applies psychological principles directly to teaching, learning, and classroom settings (general and social are pure/basic branches)."
+        },
+        {
+          "questionEn": "Who belongs to school of behaviourism?",
+          "questionHi": "किस-का सम्बन्ध व्यवहारिक संप्रदाय से है?",
+          "options": [
+            "Wilhelm Wundt",
+            "Herbert Spencer",
+            "J.B. Watson",
+            "None of the above"
+          ],
+          "answer": 2,
+          "explanation": "John B. Watson is the founder of Behaviourism (1913). Wundt founded Structuralism."
+        },
+        {
+          "questionEn": "According to Piaget, during which stage there is lack of languages in a child?",
+          "questionHi": "पियाजे के अनुसार किस अवस्था में बच्चे में भाषा का अभाव होता है?",
+          "options": [
+            "Sensori-motor stage",
+            "Pre-operational stage",
+            "Concrete-operational stage",
+            "Formal-operational stage"
+          ],
+          "answer": 0,
+          "explanation": "During Piaget's Sensorimotor stage (0–2 years), infants explore the world via senses and motor actions before language develops."
+        },
+        {
+          "questionEn": "In which kind of reasoning the principles are formulated on the basis of specific examples?",
+          "questionHi": "किस प्रकार के तर्क में विशिष्ट उदाहरणों के आधार पर सिद्धांतों का निर्माण किया जाता है?",
+          "options": [
+            "Inductive reasoning",
+            "Deductive reasoning",
+            "Simple reasoning",
+            "None of the above"
+          ],
+          "answer": 0,
+          "explanation": "Inductive reasoning moves from specific observations/examples to general rules or principles."
+        },
+        {
+          "questionEn": "Who propounded 'Group-factor Theory of Intelligence'?",
+          "questionHi": "बुद्धि के 'समूह-तत्व सिद्धांत' का प्रतिपादन किसने किया?",
+          "options": [
+            "Thorndike",
+            "Stern",
+            "Thurstone",
+            "Binet"
+          ],
+          "answer": 2,
+          "explanation": "Louis Leon Thurstone proposed the Group-Factor Theory consisting of 7 Primary Mental Abilities (PMAs)."
+        },
+        {
+          "questionEn": "If the I.Q. of an individual ranges between 75-90, he is termed as _________.",
+          "questionHi": "यदि किसी व्यक्ति की बुद्धि लब्धि 75-90 के मध्य होती है, तो उसे कहा जाता है _________.",
+          "options": [
+            "Gifted",
+            "Morons",
+            "Average intelligent",
+            "Dull"
+          ],
+          "answer": 3,
+          "explanation": "Traditional IQ classification places 70–89/75–90 in the 'Dull' (borderline/below average) category; 90–109 is average."
+        },
+        {
+          "questionEn": "The gifted children :",
+          "questionHi": "प्रतिभाशाली बालक :",
+          "options": [
+            "Perform difficult mental tasks",
+            "Learn slowly",
+            "Have less vocabulary",
+            "All of the above"
+          ],
+          "answer": 0,
+          "explanation": "Gifted children learn rapidly, possess rich vocabulary, and excel at complex/difficult mental tasks."
+        },
+        {
+          "questionEn": "Who states, \"Learning is a process of progressive behaviour adaptation\"?",
+          "questionHi": "किसने कहा है, \"सीखना प्रगतिशील व्यवहार अनुकूलन की एक प्रक्रिया है\"?",
+          "options": [
+            "Woodworth",
+            "Hilgard",
+            "Crow and Crow",
+            "Skinner"
+          ],
+          "answer": 3,
+          "explanation": "B.F. Skinner defined learning as 'a process of progressive behaviour adaptation.'"
+        },
+        {
+          "questionEn": "Who says, \"Educational psychology describes and explains the learning experiences of an individual from birth through old age.\"?",
+          "questionHi": "किसने कहा है कि \"शिक्षा मनोविज्ञान व्यक्ति के जन्म से ले कर वृद्धा अवस्था तक के सीखने सम्बन्धी अनुभवों का वर्णन और व्याख्या करता है\"?",
+          "options": [
+            "Hilgard",
+            "Skinner",
+            "Crow and Crow",
+            "Woodworth"
+          ],
+          "answer": 2,
+          "explanation": "This classic lifelong definition of Educational Psychology was given by Crow and Crow."
+        },
+        {
+          "questionEn": "Who propounded 'Theory of Classical Conditioning' of Learning?",
+          "questionHi": "अधिगम के शास्त्रीय अनुबंधन सिद्धांत का प्रतिपादन किसने किया?",
+          "options": [
+            "Thorndike",
+            "Skinner",
+            "Thurstone",
+            "Pavlov"
+          ],
+          "answer": 3,
+          "explanation": "Russian physiologist Ivan Pavlov propounded Classical Conditioning (famous dog-bell salivation experiment)."
+        },
+        {
+          "questionEn": "If the learning in one situation hinders the learning in another situation, it is called :",
+          "questionHi": "यदि एक स्थिति में सीखना दूसरी स्थिति में सीखने में अवरोधक साबित होता है, तो इसे कहा जाता है :",
+          "options": [
+            "Positive transfer of learning",
+            "Negative transfer of learning",
+            "Zero transfer of learning",
+            "None of the above"
+          ],
+          "answer": 1,
+          "explanation": "Negative transfer occurs when prior learning interferes with or slows down learning in a new situation."
+        },
+        {
+          "questionEn": "Which of the following stage is known as stage of stress and strain?",
+          "questionHi": "किस अवस्था को दबाव और तनाव की अवस्था कहा जाता है?",
+          "options": [
+            "Infancy stage",
+            "Childhood stage",
+            "Adolescence stage",
+            "None of the above"
+          ],
+          "answer": 2,
+          "explanation": "G. Stanley Hall described Adolescence as a period of 'storm and stress' (stress and strain)."
+        },
+        {
+          "questionEn": "According to Piaget, in which stage a child begins to acquire vocabulary?",
+          "questionHi": "पियाजे के अनुसार किस अवस्था में एक बच्चा शब्दावली अर्जित करना शुरू कर देता है?",
+          "options": [
+            "Sensory-motor stage",
+            "Pre-operational stage",
+            "Concrete-operational stage",
+            "Formal-operational stage"
+          ],
+          "answer": 1,
+          "explanation": "Rapid language and vocabulary acquisition takes place during the Pre-operational stage (2–7 years)."
+        },
+        {
+          "questionEn": "_________ used to assess one's special bent for an activity?",
+          "questionHi": "व्यक्ति के किसी क्रिया की ओर विशेष झुकाव को मापने के लिए _________ का प्रयोग किया जाता है?",
+          "options": [
+            "Creativity test",
+            "Intelligence test",
+            "Aptitude test",
+            "All of the above"
+          ],
+          "answer": 2,
+          "explanation": "An aptitude test measures an individual's natural inclination or potential capacity for a specific activity or career."
+        },
+        {
+          "questionEn": "_________ is the simplest form of thinking.",
+          "questionHi": "_________ सबसे साधारण प्रकार का चिन्तन है।",
+          "options": [
+            "Creative Thinking",
+            "Abstract Thinking",
+            "Logical Thinking",
+            "Concrete Thinking"
+          ],
+          "answer": 3,
+          "explanation": "Concrete (perceptual) thinking relies directly on tangible objects and present sensory experience, making it the simplest form of thinking."
+        },
+        {
+          "questionEn": "Which of the following factor affecting learning is related to the process of learning?",
+          "questionHi": "अधिगम को प्रभावित करने वाला निम्नलिखित में से कौन-सा कारक अधिगम प्रक्रिया से सम्बन्धित है?",
+          "options": [
+            "Nature of subject-matter",
+            "Teaching methodology",
+            "Readiness to learn",
+            "Linking new knowledge to Previous knowledge"
+          ],
+          "answer": 1,
+          "explanation": "Teaching methodology is directly tied to the instructional/learning process itself (readiness is learner-related; subject-matter is content-related)."
+        },
+        {
+          "questionEn": "Educational psychology helps a teacher to :",
+          "questionHi": "शिक्षा मनोविज्ञान अध्यापक की सहायता करती है :",
+          "options": [
+            "Know the behaviour of learner",
+            "Maintain proper discipline in the class",
+            "Select the appropriate teaching method",
+            "All of the above"
+          ],
+          "answer": 3,
+          "explanation": "Educational psychology equips teachers to understand learners, manage classroom discipline positively, and choose effective pedagogy."
+        },
+        {
+          "questionEn": "If a student tries to solve a problem systematically and by following some planned steps, he is using _________.",
+          "questionHi": "यदि कोई विद्यार्थी किसी समस्या को हल करने के लिए व्यवस्थित रूप से कोशिश करता है और कुछ नियोजित चरणों का पालन करता है, तो वह _________ का प्रयोग कर रहा है।",
+          "options": [
+            "Trial and Error approach",
+            "Problem solving approach",
+            "Project method",
+            "All of the above"
+          ],
+          "answer": 1,
+          "explanation": "Following planned, systematic steps to find a solution defines the Problem-Solving Approach."
+        },
+        {
+          "questionEn": "To enhance creativity among students, teacher should Not :",
+          "questionHi": "विद्यार्थियों में सृजनात्मकता बढ़ाने के लिए शिक्षक को नहीं करना चाहिए।",
+          "options": [
+            "Provide students freedom to respond",
+            "Encourage originality",
+            "Use creative learning resources",
+            "Enhance hesitation and fear"
+          ],
+          "answer": 3,
+          "explanation": "Hesitation and fear stifle divergent thinking and creativity; teachers must build a safe, open environment."
+        },
+        {
+          "questionEn": "Criticism is an example of _________.",
+          "questionHi": "आलोचना _________ का उदाहरण है।",
+          "options": [
+            "Extrinsic motivation",
+            "Intrinsic motivation",
+            "Positive motivation",
+            "Negative motivation"
+          ],
+          "answer": 3,
+          "explanation": "Criticism, scolding, and punishment act as negative motivation (avoidance-driven external pressure)."
+        },
+        {
+          "questionEn": "According to Piaget an individual passes through _________ stages of cognitive development.",
+          "questionHi": "प्याजे के अनुसार व्यक्ति संज्ञानात्मक विकास के _________ चरणों से गुजरता है।",
+          "options": [
+            "Six",
+            "Four",
+            "Three",
+            "Five"
+          ],
+          "answer": 1,
+          "explanation": "Piaget identified 4 stages: Sensorimotor, Pre-operational, Concrete Operational, and Formal Operational."
+        },
+        {
+          "questionEn": "Which of the following is the cause of educationally backwardness among children?",
+          "questionHi": "निम्न में से बालकों में शैक्षिक पिछड़ेपन का क्या कारण है?",
+          "options": [
+            "Poverty",
+            "Physical deformities",
+            "Ineffective teaching",
+            "All of the above"
+          ],
+          "answer": 3,
+          "explanation": "Educational backwardness can result from socio-economic factors (poverty), physical/sensory impairments, and poor teaching."
+        },
+        {
+          "questionEn": "The interests of an individual are influenced by _________",
+          "questionHi": "व्यक्ति की अभिरुचियाँ _________ से प्रभावित होती हैं।",
+          "options": [
+            "Intelligence",
+            "Family environment",
+            "Peer group",
+            "All of the above"
+          ],
+          "answer": 3,
+          "explanation": "Personal interests are shaped jointly by innate ability (intelligence), home environment, and peer interactions."
+        },
+        {
+          "questionEn": "_________ is helpful to enhance imagination of students.",
+          "questionHi": "_________ छात्रों की कल्पना को बढ़ाने में सहायक है।",
+          "options": [
+            "Lecture method",
+            "Story telling method",
+            "Project method",
+            "None of the above"
+          ],
+          "answer": 1,
+          "explanation": "Storytelling stimulates mental imagery, visualization, and creative imagination—especially in younger learners."
+        },
+        {
+          "questionEn": "The major goal of psychology is :",
+          "questionHi": "मनोविज्ञान का मुख्य उद्देश्य है :",
+          "options": [
+            "To describe the behaviour",
+            "To predict the behaviour",
+            "To control the behaviour",
+            "All of the above"
+          ],
+          "answer": 3,
+          "explanation": "Psychology's core goals are to describe, explain, predict, and control/modify behavior."
+        },
+        {
+          "questionEn": "Which law of learning emphasises the need for repetition in learning?",
+          "questionHi": "अधिगम का कौन-सा नियम अधिगम में दोहराई की आवश्यकता को महत्व देता है?",
+          "options": [
+            "Law of effect",
+            "Law of exercise",
+            "Law of multiple response",
+            "Law of readiness"
+          ],
+          "answer": 1,
+          "explanation": "Thorndike's Law of Exercise (Law of Use and Disuse) emphasizes that repetition strengthens S–R connections."
+        },
+        {
+          "questionEn": "Which of the following is an external factor influencing human growth and development?",
+          "questionHi": "निम्न में से कौन-सा मानव वृद्धि और विकास को प्रभावित करने वाला बाहरी कारक है?",
+          "options": [
+            "Intelligence",
+            "Economic and social condition of family",
+            "Age",
+            "Emotions"
+          ],
+          "answer": 1,
+          "explanation": "Family's socio-economic status is an environmental (external) factor, whereas intelligence, age, and emotions are internal factors."
+        },
+        {
+          "questionEn": "Exceptional children are _________.",
+          "questionHi": "विशिष्ट बालक होते हैं _________।",
+          "options": [
+            "Gifted children",
+            "Creative children",
+            "Mentally retarded children",
+            "All of the above"
+          ],
+          "answer": 3,
+          "explanation": "Exceptional children include anyone who deviates significantly above or below the average—gifted, creative, and children with disabilities."
+        },
+        {
+          "questionEn": "Stanford Binet test of intelligence is a type of _________.",
+          "questionHi": "स्टेनफोर्ड बिने बुद्धि परीक्षण _________ का एक प्रकार है।",
+          "options": [
+            "Individual test",
+            "Speed test",
+            "Group verbal test",
+            "Group performance test"
+          ],
+          "answer": 0,
+          "explanation": "The Stanford-Binet Intelligence Scale is an individually administered verbal/non-verbal test."
+        }
+      ]
+    },
+    {
+      "name": "General Awareness & HP GK",
+      "questions": [
+        {
+          "questionEn": "Which organization issues Human Development Report?",
+          "questionHi": "मानव विकास रिपोर्ट कौन सी संस्था जारी करती है?",
+          "options": [
+            "United Nations Development Programme.",
+            "World Health Organization",
+            "International Monetary Fund",
+            "World Bank"
+          ],
+          "answer": 0,
+          "explanation": "The Human Development Report (and HDI) is published annually by the United Nations Development Programme (UNDP) since 1990."
+        },
+        {
+          "questionEn": "How many people Awarded with the 'Bharat Ratna Award' 2024?",
+          "questionHi": "कितने लोगों को भारत रत्न पुरस्कार 2024 से सम्मानित किया गया?",
+          "options": [
+            "7",
+            "6",
+            "5",
+            "8"
+          ],
+          "answer": 2,
+          "explanation": "Five personalities received Bharat Ratna in 2024: Karpoori Thakur, L.K. Advani, P.V. Narasimha Rao, Chaudhary Charan Singh, and M.S. Swaminathan."
+        },
+        {
+          "questionEn": "Who founded the Forward Block?",
+          "questionHi": "किसने फॉरवर्ड ब्लॉक की स्थापना की थी?",
+          "options": [
+            "Netaji Subhas Chandra Bose",
+            "Ras Bihari Bose",
+            "Bhagat Singh",
+            "Mahatma Gandhi"
+          ],
+          "answer": 0,
+          "explanation": "Netaji Subhas Chandra Bose founded the All India Forward Bloc on 3 May 1939 after resigning as INC President."
+        },
+        {
+          "questionEn": "What is the name of the capital of Ukraine?",
+          "questionHi": "यूक्रेन की राजधानी का क्या नाम है?",
+          "options": [
+            "Odesa",
+            "Donetsk",
+            "Lviv",
+            "Kyiv"
+          ],
+          "answer": 3,
+          "explanation": "Kyiv (Kiev) is the capital and largest city of Ukraine, situated on the Dnieper River."
+        },
+        {
+          "questionEn": "When was Niti Aayog established?",
+          "questionHi": "नीति आयोग की स्थापना कब हुई?",
+          "options": [
+            "1st January 2016",
+            "1st January 2015",
+            "1st January 2018",
+            "1st January 2020"
+          ],
+          "answer": 1,
+          "explanation": "NITI Aayog replaced the Planning Commission on 1 January 2015."
+        },
+        {
+          "questionEn": "When is National voters Day celebrated in India?",
+          "questionHi": "भारत में राष्ट्रीय मतदाता दिवस कब मनाया जाता है?",
+          "options": [
+            "5 January",
+            "14 December",
+            "25 January",
+            "5 September"
+          ],
+          "answer": 2,
+          "explanation": "National Voters' Day is observed on 25 January to mark the founding of the Election Commission of India (25 Jan 1950)."
+        },
+        {
+          "questionEn": "Who is the chairperson of Central Board of Direct Taxes?",
+          "questionHi": "केन्द्रीय प्रत्यक्ष कर बोर्ड के अध्यक्ष कौन हैं?",
+          "options": [
+            "Nitin Gupta",
+            "Praveen Kumar",
+            "Sanjay Kumar",
+            "Ravi Agarwal"
+          ],
+          "answer": 3,
+          "explanation": "Ravi Agrawal (1988-batch IRS officer) took charge as Chairman of CBDT on 1 July 2024, succeeding Nitin Gupta."
+        },
+        {
+          "questionEn": "In which state is Nanda Devi National Park located?",
+          "questionHi": "नंदा देवी राष्ट्रीय उद्यान किस राज्य में स्थित है?",
+          "options": [
+            "Uttrakhand",
+            "Himachal",
+            "Bihar",
+            "Gujarat"
+          ],
+          "answer": 0,
+          "explanation": "Nanda Devi National Park (a UNESCO World Heritage Site) is located in Chamoli district, Uttarakhand."
+        },
+        {
+          "questionEn": "Who is known as the father of Indian Archaeology?",
+          "questionHi": "भारतीय पुरातत्व के जनक के नाम से किसे जाना जाता है?",
+          "options": [
+            "Lord Wellesley",
+            "Sir John Sor",
+            "Sir Charles Jones",
+            "Alexander Cunningham"
+          ],
+          "answer": 3,
+          "explanation": "Sir Alexander Cunningham, the first Director-General of the Archaeological Survey of India (ASI), is known as the Father of Indian Archaeology."
+        },
+        {
+          "questionEn": "Which is the Largest Peninsula in the world?",
+          "questionHi": "विश्व का सबसे बड़ा प्रायद्वीप कौन-सा है?",
+          "options": [
+            "Arabian Peninsula",
+            "Crimea Peninsula",
+            "Tasman Peninsula",
+            "Indian Peninsula"
+          ],
+          "answer": 0,
+          "explanation": "The Arabian Peninsula in West Asia is the world's largest peninsula (~3.2 million sq. km)."
+        },
+        {
+          "questionEn": "Who won the Men's single title at Wimbledon Championship in 2024.",
+          "questionHi": "2024 में विंबलडन चैंपियनशिप में किसने पुरुषों का एकल खिताब जीता था?",
+          "options": [
+            "Novak Djokovic",
+            "Carlos Alcaraz",
+            "Roger Federer",
+            "Pete Sampras"
+          ],
+          "answer": 1,
+          "explanation": "Carlos Alcaraz won the Wimbledon 2024 men's singles title, defeating Novak Djokovic in straight sets."
+        },
+        {
+          "questionEn": "Whose variety is Sonalika and Kalyan Sona?",
+          "questionHi": "सोनालिका और कल्याण सोना किसकी किस्म हैं?",
+          "options": [
+            "Peas",
+            "Maize",
+            "Wheat",
+            "Rice"
+          ],
+          "answer": 2,
+          "explanation": "Sonalika and Kalyan Sona are high-yielding dwarf varieties of wheat introduced during India's Green Revolution."
+        },
+        {
+          "questionEn": "In which year the Indian Institute of Advanced study started functioning?",
+          "questionHi": "किस वर्ष भारतीय उच्च अध्ययन संस्थान ने कार्य करना शुरू किया?",
+          "options": [
+            "1956",
+            "1965",
+            "1958",
+            "1962"
+          ],
+          "answer": 1,
+          "explanation": "The Indian Institute of Advanced Study (IIAS) at Rashtrapati Niwas (Viceregal Lodge), Shimla began functioning on 20 October 1965."
+        },
+        {
+          "questionEn": "In which state was the Kuka Movement organized against British Rule?",
+          "questionHi": "ब्रिटिश शासन के खिलाफ कूका आंदोलन किस राज्य में आयोजित किया गया था?",
+          "options": [
+            "Punjab",
+            "Himachal",
+            "Uttar Pradesh",
+            "Madhya Pradesh"
+          ],
+          "answer": 0,
+          "explanation": "The Kuka (Namdhari) Movement was started in Punjab by Baba Ram Singh in the 1850s–1870s against British rule."
+        },
+        {
+          "questionEn": "Which country hosted the Olympic Games in 2024?",
+          "questionHi": "2024 में ओलंपिक खेलों की मेजबानी कौन से देश ने की थी?",
+          "options": [
+            "Germany",
+            "England",
+            "France",
+            "Poland"
+          ],
+          "answer": 2,
+          "explanation": "France (Paris) hosted the 2024 Summer Olympic Games from 26 July to 11 August 2024."
+        },
+        {
+          "questionEn": "Which District has the Highest literacy Rate in Himachal Pradesh?",
+          "questionHi": "हिमाचल प्रदेश में सर्वाधिक साक्षरता वाला जिला कौन-सा है?",
+          "options": [
+            "Hamirpur",
+            "Bilaspur",
+            "Chamba",
+            "Mandi"
+          ],
+          "answer": 0,
+          "explanation": "As per Census 2011, Hamirpur has the highest literacy rate in HP (88.15%). Chamba has the lowest (72.17%)."
+        },
+        {
+          "questionEn": "Himachal Pradesh became which state of India?",
+          "questionHi": "हिमाचल प्रदेश भारत का कौन-सा राज्य बना?",
+          "options": [
+            "Fourteenth",
+            "Eleventh",
+            "Twelfth",
+            "Eighteenth"
+          ],
+          "answer": 3,
+          "explanation": "Himachal Pradesh achieved full statehood on 25 January 1971 as the 18th state of India."
+        },
+        {
+          "questionEn": "Which of the following mountain Pass connects the link between Kullu Valley with the Lahaul Spiti Valleys of Himachal Pradesh.",
+          "questionHi": "कौन-सा दर्रा कुल्लू घाटी को हिमाचल प्रदेश की लाहौल और स्पीति घाटियों से जोड़ता है?",
+          "options": [
+            "Bara Lacha Pass",
+            "Shipki Pass",
+            "Kunzum Pass",
+            "Rohtang Pass"
+          ],
+          "answer": 3,
+          "explanation": "Rohtang Pass (3,978 m) on the Pir Panjal range connects the Kullu Valley with the Lahaul and Spiti valleys."
+        },
+        {
+          "questionEn": "Which River of Himachal Pradesh has the highest power generation capacity",
+          "questionHi": "हिमाचल प्रदेश की किस नदी में सर्वाधिक विद्युत उत्पादन क्षमता है?",
+          "options": [
+            "Sutlej River",
+            "Yamuna River",
+            "Ravi River",
+            "Beas River"
+          ],
+          "answer": 0,
+          "explanation": "The Sutlej River holds the largest hydroelectric potential in HP (over 10,000 MW), hosting Nathpa Jhakri, Bhakra, and Karcham Wangtoo."
+        },
+        {
+          "questionEn": "Which is the Highest Hill of Himachal Pradesh?",
+          "questionHi": "हिमाचल प्रदेश की सबसे ऊँची चोटी कौनसी है?",
+          "options": [
+            "Shikar Beh",
+            "Shilla",
+            "Sigri",
+            "Rio Purgyil"
+          ],
+          "answer": 1,
+          "explanation": "In traditional HPBOSE/HP GK keys, Shilla (Kinnaur, ~7,025 m) is cited as the highest peak, though modern Survey of India maps measure Reo Purgyil (6,816 m) as higher."
+        },
+        {
+          "questionEn": "Who was the first Judge of Himachal Pradesh High Court?",
+          "questionHi": "हिमाचल प्रदेश के उच्च न्यायालय के प्रथम न्यायाधीश कौन थे?",
+          "options": [
+            "Hon'ble Justice M.H. Beg",
+            "Hon'ble Justice T.U. Mehta",
+            "Hon'ble Justice V.D. Mishra",
+            "Hon'ble Justice R.S. Pathak"
+          ],
+          "answer": 0,
+          "explanation": "Justice Mirza Hameedullah (M.H.) Beg was the first Chief Justice of the Himachal Pradesh High Court (appointed 25 Jan 1971)."
+        },
+        {
+          "questionEn": "When did Himachal Pradesh became Union Territory?",
+          "questionHi": "हिमाचल प्रदेश केन्द्र शासित प्रदेश कब बना?",
+          "options": [
+            "1st November, 1966",
+            "1st November, 1956",
+            "1st November, 1967",
+            "1st November, 1968"
+          ],
+          "answer": 1,
+          "explanation": "Himachal Pradesh became a Union Territory on 1 November 1956 following the States Reorganisation Act."
+        },
+        {
+          "questionEn": "Who built Sujanpur-Tihra Fort?",
+          "questionHi": "सुजानपुर टीहरा का किला किसने बनवाया?",
+          "options": [
+            "Kahal Chand",
+            "Bir Sen",
+            "Mahal Chand",
+            "Abhay Chand"
+          ],
+          "answer": 3,
+          "explanation": "Raja Abhay Chand of Kangra built the fort at Sujanpur Tira in 1748 AD."
+        },
+        {
+          "questionEn": "When was Bilaspur District of Himachal Pradesh formed?",
+          "questionHi": "हिमाचल प्रदेश के बिलासपुर जिले का गठन कब हुआ?",
+          "options": [
+            "4th July, 1960",
+            "5th July, 1972",
+            "1st September, 1972",
+            "1st July, 1954"
+          ],
+          "answer": 3,
+          "explanation": "The erstwhile Part-C state of Bilaspur (Kahlur) merged into Himachal Pradesh on 1 July 1954 as its 5th district."
+        },
+        {
+          "questionEn": "When was Kalka Shimla Railway built?",
+          "questionHi": "कालका शिमला रेलवे कब बनी थी?",
+          "options": [
+            "1903",
+            "1906",
+            "1940",
+            "1946"
+          ],
+          "answer": 0,
+          "explanation": "The narrow-gauge Kalka–Shimla Railway was opened in November 1903 by Lord Curzon and is now a UNESCO World Heritage Site."
+        },
+        {
+          "questionEn": "Which District of Himachal Pradesh is first in Tomatoes Production?",
+          "questionHi": "टमाटर उत्पादन में हिमाचल प्रदेश का कौन-सा जिला प्रथम स्थान पर है?",
+          "options": [
+            "Hamirpur",
+            "Kullu",
+            "Solan",
+            "Mandi"
+          ],
+          "answer": 2,
+          "explanation": "Solan district ranks first in tomato production in Himachal Pradesh (earning it the nickname 'Red Gold' hub)."
+        },
+        {
+          "questionEn": "Which is the Largest River of Himachal Pradesh in terms of volume of water?",
+          "questionHi": "हिमाचल प्रदेश में जल की मात्रा की दृष्टि से सबसे बड़ी नदी कौन सी है?",
+          "options": [
+            "Chenab",
+            "Ravi",
+            "Beas",
+            "Sutlej"
+          ],
+          "answer": 0,
+          "explanation": "Chenab (Chandrabhaga) is HP's largest river by water volume, while Sutlej is the longest river flowing through HP."
+        },
+        {
+          "questionEn": "How many female Members are there in Himachal Pradesh Vidhan Sabha at Present times?",
+          "questionHi": "वर्तमान समय में हिमाचल प्रदेश विधान सभा में कितनी महिला सदस्य हैं?",
+          "options": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "answer": 1,
+          "explanation": "As of June 2025, there are 3 women MLAs in the 14th HP Vidhan Sabha: Reena Kashyap (BJP, Pachhad), Anuradha Rana (INC, Lahaul-Spiti), and Kamlesh Thakur (INC, Dehra)."
+        },
+        {
+          "questionEn": "In which year did the Dhami Firing take place?",
+          "questionHi": "धामी गोली कांड किस वर्ष हुआ?",
+          "options": [
+            "1946",
+            "1939",
+            "1929",
+            "1942"
+          ],
+          "answer": 1,
+          "explanation": "The Dhami Firing tragedy took place on 16 July 1939 during the Praja Mandal movement against the Rana of Dhami."
+        },
+        {
+          "questionEn": "Who is the Author of History of Punjab Hill State?",
+          "questionHi": "'हिस्टरो ऑफ पंजाब हिल स्टेट्स' पुस्तक के रचयिता कौन हैं?",
+          "options": [
+            "L.C. Prarthi",
+            "Bikram Kayastha",
+            "Rahul Sanskrityayan",
+            "J. Hustrinson"
+          ],
+          "answer": 3,
+          "explanation": "Dr. J. Hutchison and J.Ph. Vogel co-authored the classic two-volume 'History of the Panjab Hill States' (1933)."
+        }
+      ]
+    },
+    {
+      "name": "English Language",
+      "questions": [
+        {
+          "questionEn": "Passage (Q61–64): 'Newspaper sell because of news and editorial coverage but it gets more revenue from advertisements... Co-ordination among the departments... is very essential.' — The growth of a newspaper depends on:",
+          "questionHi": "",
+          "options": [
+            "The editorial",
+            "Large Scale Subscribers",
+            "Subscribers and advertisers",
+            "Advertisers"
+          ],
+          "answer": 2,
+          "explanation": "The passage explicitly states: 'The growth of the press depends on both [subscribers and advertisers].'"
+        },
+        {
+          "questionEn": "Passage (Q61–64): The main idea of the first paragraph of the passage is:",
+          "questionHi": "",
+          "options": [
+            "The publishing of newspaper",
+            "The economics of newspaper publishing",
+            "Importance of advertisements.",
+            "Editorial of the paper"
+          ],
+          "answer": 1,
+          "explanation": "Paragraph 1 focuses on how revenue, costs, subscribers, and advertisements drive newspaper economics."
+        },
+        {
+          "questionEn": "Passage (Q61–64): The word 'goal' in the passage means:",
+          "questionHi": "",
+          "options": [
+            "conclusion",
+            "result",
+            "benefit",
+            "growth of the press"
+          ],
+          "answer": 3,
+          "explanation": "In context, department heads must stay aligned with management's goals—specifically sustaining the growth of the press."
+        },
+        {
+          "questionEn": "Passage (Q61–64): Second paragraph of the passage is about:",
+          "questionHi": "",
+          "options": [
+            "Economics of printing",
+            "Future of newspaper",
+            "Effectiveness of news coverage",
+            "Effectiveness newspaper management"
+          ],
+          "answer": 3,
+          "explanation": "Paragraph 2 discusses inter-departmental coordination and awareness of plans for effective newspaper management."
+        },
+        {
+          "questionEn": "Fill in the blank: The passenger were afraid but the captain _________ them, that there was no danger.",
+          "questionHi": "",
+          "options": [
+            "ordered",
+            "advised",
+            "assured",
+            "counselled"
+          ],
+          "answer": 2,
+          "explanation": "'Assured' means told someone confidently to dispel doubt or fear."
+        },
+        {
+          "questionEn": "Fill in the blank: Diseases are _________ through contact with infected animals.",
+          "questionHi": "",
+          "options": [
+            "Transmitted",
+            "Transported",
+            "Transplanted",
+            "Transferred"
+          ],
+          "answer": 0,
+          "explanation": "Diseases are 'transmitted' (passed from one host to another)."
+        },
+        {
+          "questionEn": "Fill in the blank: He has full facts _________ but is deliberately hiding them.",
+          "questionHi": "",
+          "options": [
+            "in his sleeves",
+            "upon his sleeves",
+            "up his sleeves",
+            "under his sleeves"
+          ],
+          "answer": 2,
+          "explanation": "The correct idiom is 'have something up one's sleeve' (keep a secret plan or fact ready)."
+        },
+        {
+          "questionEn": "Fill in the blank: Shivaji _________ a plan to escape from Jail",
+          "questionHi": "",
+          "options": [
+            "Hit against",
+            "Hit about",
+            "Hit out",
+            "Hit upon"
+          ],
+          "answer": 3,
+          "explanation": "The phrasal verb 'hit upon' means to discover or think of an idea/plan suddenly."
+        },
+        {
+          "questionEn": "Fill in the blank: _________ the accident, the train will arrive in time.",
+          "questionHi": "",
+          "options": [
+            "Beside",
+            "Barring",
+            "Despite",
+            "Accepting"
+          ],
+          "answer": 1,
+          "explanation": "'Barring' means 'except for' or 'unless prevented by' (Barring the accident = if no accident occurs)."
+        },
+        {
+          "questionEn": "Fill in the blank: He is _________ by nature and so avails [avoids] all company.",
+          "questionHi": "",
+          "options": [
+            "Timid",
+            "Gregarious",
+            "Cordial",
+            "Out going"
+          ],
+          "answer": 0,
+          "explanation": "A 'timid' (shy/reserved) person avoids company; gregarious, cordial, and outgoing all mean sociable."
+        },
+        {
+          "questionEn": "Idiom meaning: Merry as a cricket",
+          "questionHi": "",
+          "options": [
+            "To enjoy the game of cricket",
+            "To be good at sport",
+            "To be successful",
+            "To be carefree"
+          ],
+          "answer": 3,
+          "explanation": "'As merry as a cricket' means very cheerful, lively, and carefree."
+        },
+        {
+          "questionEn": "Idiom meaning: To rule the roast [roost]",
+          "questionHi": "",
+          "options": [
+            "To surrender",
+            "To domineer",
+            "To fight",
+            "To run away"
+          ],
+          "answer": 1,
+          "explanation": "'To rule the roost' means to be in complete control or dominate a group."
+        },
+        {
+          "questionEn": "Idiom meaning: To fly off the handle",
+          "questionHi": "",
+          "options": [
+            "To dislocate",
+            "To lose one's temper",
+            "To be airborne",
+            "To be different"
+          ],
+          "answer": 1,
+          "explanation": "'To fly off the handle' means to lose one's temper suddenly and violently."
+        },
+        {
+          "questionEn": "Idiom meaning: On the spur of the moment",
+          "questionHi": "",
+          "options": [
+            "At once, without any deliberation.",
+            "In accordance with the prevailing style",
+            "Open to blame",
+            "Be extremely fond of something"
+          ],
+          "answer": 0,
+          "explanation": "'On the spur of the moment' means acting impulsively without prior planning."
+        },
+        {
+          "questionEn": "Idiom meaning: A hard nut to crack",
+          "questionHi": "",
+          "options": [
+            "Confused",
+            "To change the things",
+            "A difficult problem to solve",
+            "To get injure"
+          ],
+          "answer": 2,
+          "explanation": "'A hard nut to crack' refers to a difficult problem or person to deal with."
+        },
+        {
+          "questionEn": "Idiom meaning: To Smell a rat",
+          "questionHi": "",
+          "options": [
+            "To smell bad odour",
+            "To do interesting things",
+            "Show unwillingness",
+            "To suspect a trick"
+          ],
+          "answer": 3,
+          "explanation": "'To smell a rat' means to suspect foul play, deceit, or a trick."
+        },
+        {
+          "questionEn": "Find the error: (A) The driver tried his best / (B) to avert the accident by / (C) bringing the car / (D) to a suddenly stop.",
+          "questionHi": "",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": 3,
+          "explanation": "Before the noun 'stop', use the adjective 'sudden', not the adverb 'suddenly' ('to a sudden stop')."
+        },
+        {
+          "questionEn": "Find the error: (A) The technician reminded / (B) them to have a / (C) thoroughly cleaning of the / (D) machine after each use.",
+          "questionHi": "",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": 2,
+          "explanation": "'Cleaning' is a noun here, so it needs the adjective 'thorough', not the adverb 'thoroughly'."
+        },
+        {
+          "questionEn": "Find the error: (A) I advised my son / (B) to engage two coolies instead of one / (C) because the luggage was too much heavy for a single coolie / (D) No error.",
+          "questionHi": "",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": 2,
+          "explanation": "'Too much' precedes nouns; before an adjective ('heavy'), use 'much too heavy' or simply 'too heavy'."
+        },
+        {
+          "questionEn": "Find the error: (A) The angry man walked hurriedly / (B) into the crowded room / (C) and shouted loud at / (D) the guest.",
+          "questionHi": "",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": 2,
+          "explanation": "Use the adverb 'loudly' to modify the verb 'shouted' ('shouted loudly at the guest')."
+        },
+        {
+          "questionEn": "Sentence improvement: Every morning I get up at 4 O'clock, but today I 'get up' at 7 O'clock.",
+          "questionHi": "",
+          "options": [
+            "Got up",
+            "Was getting up",
+            "am getting up",
+            "No improvement"
+          ],
+          "answer": 0,
+          "explanation": "The action of waking up today already happened, so simple past 'got up' is correct."
+        },
+        {
+          "questionEn": "Sentence improvement: Most children 'are liking' ice-cream",
+          "questionHi": "",
+          "options": [
+            "were like",
+            "can liking",
+            "like",
+            "No improvement"
+          ],
+          "answer": 2,
+          "explanation": "Stative verbs of preference like 'like' are used in the simple present tense, not continuous."
+        },
+        {
+          "questionEn": "Sentence improvement: The colour 'softened' as the sun went down.",
+          "questionHi": "",
+          "options": [
+            "brightened",
+            "mellowed",
+            "deepened",
+            "No improvement"
+          ],
+          "answer": 1,
+          "explanation": "'Mellowed' fits best poetically/idiomatically for fading evening light becoming gentler and softer."
+        },
+        {
+          "questionEn": "Sentence improvement: He took 'disadvantage' of the situation and cheated many people",
+          "questionHi": "",
+          "options": [
+            "disapproval",
+            "advantage",
+            "favour",
+            "No improvement"
+          ],
+          "answer": 1,
+          "explanation": "The correct collocation is 'take advantage of the situation' (exploit it)."
+        },
+        {
+          "questionEn": "Sentence improvement: He was 'released' from the hospital yesterday",
+          "questionHi": "",
+          "options": [
+            "Discharged",
+            "let out",
+            "dismissed",
+            "No improvement"
+          ],
+          "answer": 0,
+          "explanation": "The precise formal term for officially leaving hospital care is 'discharged'."
+        },
+        {
+          "questionEn": "One word substitution: Poem in short stanzas narrating a popular story.",
+          "questionHi": "",
+          "options": [
+            "Epic",
+            "Ballad",
+            "Ballet",
+            "Sonnet"
+          ],
+          "answer": 1,
+          "explanation": "A ballad is a narrative poem or song in short stanzas telling a popular or folk story."
+        },
+        {
+          "questionEn": "One word substitution: One who talks continuously",
+          "questionHi": "",
+          "options": [
+            "Loquacious",
+            "Voracious",
+            "Impecunious",
+            "Avaricious"
+          ],
+          "answer": 0,
+          "explanation": "Loquacious (or garrulous) means excessively talkative. Voracious = greedy for food/knowledge; impecunious = poor."
+        },
+        {
+          "questionEn": "One word substitution: A dramatic performance",
+          "questionHi": "",
+          "options": [
+            "Mask",
+            "Mosque",
+            "Masque",
+            "Mascot"
+          ],
+          "answer": 2,
+          "explanation": "A 'masque' is a form of festive courtly dramatic entertainment popular in 16th–17th century Europe."
+        },
+        {
+          "questionEn": "One word substitution: A place adjoining kitchen for washing dishes etc.",
+          "questionHi": "",
+          "options": [
+            "Cellar",
+            "Pantry",
+            "Wardrobe",
+            "Scullery"
+          ],
+          "answer": 3,
+          "explanation": "A scullery is a small room or back kitchen used for washing dishes and household chores."
+        },
+        {
+          "questionEn": "One word substitution: Anything which destroys the effect of poison.",
+          "questionHi": "",
+          "options": [
+            "Serum",
+            "Antidote",
+            "Antiseptic",
+            "Seramycin"
+          ],
+          "answer": 1,
+          "explanation": "An antidote is a substance that counteracts or neutralizes the effect of a poison."
+        }
+      ]
+    },
+    {
+      "name": "Social Studies",
+      "questions": [
+        {
+          "questionEn": "What is the name of Historian who used the word \"Hindustan\" first time?",
+          "questionHi": "उस इतिहासकार का क्या नाम है जिसने सबसे पहले हिन्दुस्तान शब्द का प्रयोग किया?",
+          "options": [
+            "Abul Fajal",
+            "Al-Idrishi",
+            "Minhaj-i-Siraj",
+            "None of them"
+          ],
+          "answer": 2,
+          "explanation": "According to NCERT Class 7 History, Minhaj-i-Siraj first used the term 'Hindustan' in the 13th century (in Persian) for Punjab, Haryana, and the Ganga-Yamuna doab."
+        },
+        {
+          "questionEn": "Where were manuscripts kept?",
+          "questionHi": "पांडुलीपियों को कहां रखा जाता था?",
+          "options": [
+            "Home",
+            "Archieves",
+            "Office",
+            "None of these"
+          ],
+          "answer": 1,
+          "explanation": "Manuscripts and official documents were preserved in Archives (abhi-lekhagar) and libraries."
+        },
+        {
+          "questionEn": "What was the Reign period of Prithivi Raj Chouhan?",
+          "questionHi": "पृथ्वीराज चौहान का शासन काल था?",
+          "options": [
+            "1216-1236",
+            "1175-1192",
+            "1266-1287",
+            "1130-1145"
+          ],
+          "answer": 1,
+          "explanation": "As listed in NCERT Class 7 History, Prithviraj Chauhan III ruled from 1175 to 1192 CE (defeated at the 2nd Battle of Tarain in 1192)."
+        },
+        {
+          "questionEn": "Name of the person who became the king at the age of 13?",
+          "questionHi": "उस व्यक्ति का नाम बताओ जो 13 वर्ष की आयु में सम्राट बना?",
+          "options": [
+            "Shahjahan",
+            "Babur",
+            "Ashoka",
+            "Akbar"
+          ],
+          "answer": 3,
+          "explanation": "Mughal Emperor Akbar ascended the throne in 1556 at the age of 13 under the regency of Bairam Khan."
+        },
+        {
+          "questionEn": "Which was the capital of Shahjahan in the earlier?",
+          "questionHi": "शाहजहाँ के आरम्भिक वर्षों में उसकी राजधानी कहां थी?",
+          "options": [
+            "Delhi",
+            "Agra",
+            "Calcutta",
+            "None of them"
+          ],
+          "answer": 1,
+          "explanation": "During the early years of Shah Jahan's reign, Agra was his capital before he shifted to Shahjahanabad (Delhi) in 1648."
+        },
+        {
+          "questionEn": "Who built the temple of Raj Rajeshwar?",
+          "questionHi": "राजराजेश्वर मंदिर किसने बनाया?",
+          "options": [
+            "Raja Raj-Raj Chola",
+            "Krishana Rai",
+            "Rana Sanga",
+            "None of them"
+          ],
+          "answer": 0,
+          "explanation": "The Rajarajeshvara (Brihadeeswarar) Temple at Thanjavur was built by Chola king Rajaraja I in 1010 CE."
+        },
+        {
+          "questionEn": "Who was the writer of National Anthem?",
+          "questionHi": "राष्ट्रगान के रचयिता कौन थे?",
+          "options": [
+            "Rabindra Nath Tagore",
+            "Nehru Ji",
+            "M.K. Gandhi",
+            "Subhash Chnadra Bose"
+          ],
+          "answer": 0,
+          "explanation": "India's National Anthem 'Jana Gana Mana' was composed by Rabindranath Tagore in Bengali."
+        },
+        {
+          "questionEn": "Okhali and Moosal was used to?",
+          "questionHi": "ओखली और मूसल का प्रयोग किसलिए किया जाता था?",
+          "options": [
+            "To grind grain",
+            "To cook grain",
+            "To store grain",
+            "None of these"
+          ],
+          "answer": 0,
+          "explanation": "Mortar and pestle (okhli and moosal) were used since the Neolithic era to grind and pound grain."
+        },
+        {
+          "questionEn": "Who was the court poet of Harshavardhana?",
+          "questionHi": "हर्षवर्धन का दरबारी कवि कौन था?",
+          "options": [
+            "Ravi Kirti",
+            "Bann Bhut",
+            "Pulkesin",
+            "None of them"
+          ],
+          "answer": 1,
+          "explanation": "Banabhatta was the court poet of King Harshavardhana and wrote 'Harshacharita' and 'Kadambari'."
+        },
+        {
+          "questionEn": "Where was 1st British factory started?",
+          "questionHi": "पहली इंग्लिश फैक्ट्री कहां शुरू हुई?",
+          "options": [
+            "Bank of Krishana River",
+            "Bank of Ganga River",
+            "Bank of Hugali River",
+            "None of these"
+          ],
+          "answer": 2,
+          "explanation": "As per NCERT Class 8 History, the first English factory in Bengal was set up on the banks of the Hugli River in 1651."
+        },
+        {
+          "questionEn": "When was the battle of Palasi fought?",
+          "questionHi": "प्लासी की लड़ाई कब लड़ी गई?",
+          "options": [
+            "1757",
+            "1746",
+            "1736",
+            "1726"
+          ],
+          "answer": 0,
+          "explanation": "The Battle of Plassey was fought on 23 June 1757 between Robert Clive (EIC) and Nawab Siraj-ud-Daulah."
+        },
+        {
+          "questionEn": "When was the Battle of Buxar fought?",
+          "questionHi": "बक्सर की लड़ाई कब लड़ी गई?",
+          "options": [
+            "1754",
+            "1764",
+            "1744",
+            "1784"
+          ],
+          "answer": 1,
+          "explanation": "The Battle of Buxar was fought in October 1764, cementing British political control over Bengal, Bihar, and Odisha."
+        },
+        {
+          "questionEn": "Who wad called the Ser-E-Mysore?",
+          "questionHi": "शेर-ए-मैसूर किसे कहा जाता था?",
+          "options": [
+            "Shujaudolla",
+            "Vir Surendra",
+            "Tipu Sultan",
+            "Ranjeet Singh"
+          ],
+          "answer": 2,
+          "explanation": "Tipu Sultan, ruler of Mysore, was called the 'Tiger of Mysore' (Sher-e-Mysore)."
+        },
+        {
+          "questionEn": "Dalhousie started the principle of _________?",
+          "questionHi": "डलहौजी ने _________ का सिद्धान्त लागू किया ?",
+          "options": [
+            "Lapse",
+            "Together",
+            "Separate",
+            "None of them"
+          ],
+          "answer": 0,
+          "explanation": "Lord Dalhousie implemented the Doctrine of Lapse (1848–1856) to annex princely states without a natural male heir."
+        },
+        {
+          "questionEn": "Which country grows the crop of Indigo?",
+          "questionHi": "कौन-सा देश नील की खेती करता था?",
+          "options": [
+            "India",
+            "England",
+            "U.S.A.",
+            "Russia"
+          ],
+          "answer": 0,
+          "explanation": "India (especially Bengal and Bihar) was a major producer of rich blue indigo dye demanded by European textile mills."
+        },
+        {
+          "questionEn": "Indian Parliament includes?",
+          "questionHi": "भारत की संसद में सम्मिलित है?",
+          "options": [
+            "Rajya Sabha, Lok Sabha, Judiciary",
+            "Cabinet, Rajya Sabha, Lok Sabha",
+            "Prime Minister, President, Lok Sabha",
+            "Lok Sabha, Rajya Sabha, and President"
+          ],
+          "answer": 3,
+          "explanation": "Under Article 79, the Parliament of India consists of the President, the Rajya Sabha, and the Lok Sabha."
+        },
+        {
+          "questionEn": "Who is the leader of Ruling party in Lok Sabha?",
+          "questionHi": "लोक सभा में सत्ताधारी दल का नेता कौन होता है?",
+          "options": [
+            "President",
+            "Prime Minister",
+            "Vice-President",
+            "None of these"
+          ],
+          "answer": 1,
+          "explanation": "The Prime Minister is the leader of the ruling party/majority coalition in the Lok Sabha."
+        },
+        {
+          "questionEn": "How many Nominated members were in Lok Sabha?",
+          "questionHi": "लोक सभा में कितने मनोनीत सदस्य होते थे?",
+          "options": [
+            "3",
+            "4",
+            "2",
+            "9"
+          ],
+          "answer": 2,
+          "explanation": "Earlier, the President could nominate 2 Anglo-Indian members to the Lok Sabha (provision discontinued by the 104th Amendment Act, 2019)."
+        },
+        {
+          "questionEn": "When was Jallian Wala Bagh massacre happened?",
+          "questionHi": "जलियांवाला बाग हत्याकांड कब हुआ?",
+          "options": [
+            "14 April, 1919",
+            "13 March, 1919",
+            "13 May, 1919",
+            "13 April, 1919"
+          ],
+          "answer": 3,
+          "explanation": "The Jallianwala Bagh massacre occurred on Baisakhi day, 13 April 1919, in Amritsar."
+        },
+        {
+          "questionEn": "Where is Indian Supreme Court situated?",
+          "questionHi": "भारत का सर्वोच्च न्यायालय कहां है?",
+          "options": [
+            "Mumbai",
+            "Kolkata",
+            "Delhi",
+            "Bangluru"
+          ],
+          "answer": 2,
+          "explanation": "The Supreme Court of India is situated in New Delhi (established 28 January 1950)."
+        },
+        {
+          "questionEn": "What is the minimum age below which it is illegal to employ a child for labour at home or factories?",
+          "questionHi": "कितनी वर्ष तक की आयु के बच्चों से घर या उद्योगों में काम नहीं करा सकते?",
+          "options": [
+            "14 year",
+            "12 year",
+            "16 year",
+            "15 year"
+          ],
+          "answer": 0,
+          "explanation": "Article 24 of the Constitution prohibits employment of children below the age of 14 years in factories, mines, or hazardous jobs."
+        },
+        {
+          "questionEn": "When was the IInd world war ended?",
+          "questionHi": "दूसरा विश्व युद्ध कब समाप्त हुआ?",
+          "options": [
+            "1944",
+            "1945",
+            "1939",
+            "1914"
+          ],
+          "answer": 1,
+          "explanation": "World War II lasted from 1939 to 1945 (ended September 1945 after Japan's surrender)."
+        },
+        {
+          "questionEn": "What was the age of the Bhagat Singh when he was hanged?",
+          "questionHi": "भगत सिंह की आयु कितनी थी जब उन्हें फांसी दी गई?",
+          "options": [
+            "26 year",
+            "22 year",
+            "21 year",
+            "23 year"
+          ],
+          "answer": 3,
+          "explanation": "Shaheed Bhagat Singh (born 28 Sep 1907) was executed on 23 March 1931 at the age of 23."
+        },
+        {
+          "questionEn": "Who started the Temple Entry movement?",
+          "questionHi": "मन्दिर प्रवेश आंदोलन किसने चलाया?",
+          "options": [
+            "Ambedkar",
+            "Gandhi",
+            "Nehru",
+            "None of them"
+          ],
+          "answer": 0,
+          "explanation": "Dr. B.R. Ambedkar led the Temple Entry Movement (e.g., Kalaram Temple, Nashik in 1930) between 1927 and 1935."
+        },
+        {
+          "questionEn": "Who said \"Hindu Religion crushed the women?\"",
+          "questionHi": "यह किसने कहा \"हिन्दू धर्म महिलाओं का दमन करता है?\"",
+          "options": [
+            "Begam Rukeya",
+            "Ras Sunderi",
+            "Pandita Rama bai",
+            "None of them"
+          ],
+          "answer": 2,
+          "explanation": "In NCERT Class 8 History, Pandita Ramabai wrote critically about how upper-caste Hindu society oppressed women and widows."
+        },
+        {
+          "questionEn": "The Sword of Tipu Sultan was made of which steel?",
+          "questionHi": "टीपू सुल्तान की तलवार किस स्टील से बनी थी?",
+          "options": [
+            "Iron steel",
+            "Wootz Steel",
+            "Carbon Steel",
+            "None of these"
+          ],
+          "answer": 1,
+          "explanation": "Tipu Sultan's legendary sword was forged from high-carbon 'Wootz' steel produced across South India."
+        },
+        {
+          "questionEn": "How many colours were there in French Revolutions Flag?",
+          "questionHi": "फ्रांसीसी क्रान्ति का झंडा कितने रंग का था?",
+          "options": [
+            "Two",
+            "Four",
+            "Three",
+            "Five"
+          ],
+          "answer": 2,
+          "explanation": "The French Revolutionary tricolour flag had three colours: blue, white, and red."
+        },
+        {
+          "questionEn": "When did Simon Commission reach in India?",
+          "questionHi": "साईमन कमीशन कब भारत आया?",
+          "options": [
+            "1919",
+            "1928",
+            "1931",
+            "1939"
+          ],
+          "answer": 1,
+          "explanation": "Appointed in November 1927, the Simon Commission arrived in India in February 1928."
+        },
+        {
+          "questionEn": "What was old name of \"Tokyo\"?",
+          "questionHi": "\"तोक्यों\" का पुराना नाम क्या था?",
+          "options": [
+            "Edo",
+            "Prachark",
+            "Meto",
+            "None of them"
+          ],
+          "answer": 0,
+          "explanation": "Tokyo was formerly known as 'Edo' until 1868 when it became the imperial capital of Japan."
+        },
+        {
+          "questionEn": "Who started Chipko Movement?",
+          "questionHi": "चिपको आंदोलन किसने चलाया?",
+          "options": [
+            "Sunder Lal Bahuguna",
+            "Trivedi",
+            "Balkrishana",
+            "None of them"
+          ],
+          "answer": 0,
+          "explanation": "Sunderlal Bahuguna was the prominent leader of the Chipko forest conservation movement in Uttarakhand (1973)."
+        },
+        {
+          "questionEn": "The Government has _________ organs?",
+          "questionHi": "सरकार के _________ अंग होते हैं?",
+          "options": [
+            "Three",
+            "Two",
+            "Four",
+            "None of them"
+          ],
+          "answer": 0,
+          "explanation": "Modern democratic governments have three organs: Legislature, Executive, and Judiciary."
+        },
+        {
+          "questionEn": "What was the literacy rate of women in India according to 2011 Census?",
+          "questionHi": "2011 की जनगणना के अनुसार भारत में स्त्रियों की साक्षरता दर कितनी थी?",
+          "options": [
+            "52%",
+            "42%",
+            "56%",
+            "65%"
+          ],
+          "answer": 3,
+          "explanation": "Per Census 2011, female literacy in India was 65.46% (~65%), while male literacy was 82.14%."
+        },
+        {
+          "questionEn": "Who was the last Ruler of Nepal?",
+          "questionHi": "नेपाल का अंतिम शासक कौन था?",
+          "options": [
+            "Virendra",
+            "Gyanedra",
+            "Rajbahadur",
+            "Virpratap"
+          ],
+          "answer": 1,
+          "explanation": "King Gyanendra Shah was the last monarch of Nepal before monarchy was abolished in 2008."
+        },
+        {
+          "questionEn": "Which country has two party system?",
+          "questionHi": "किस देश में दो दलीय व्यवस्था है?",
+          "options": [
+            "China",
+            "India",
+            "Britain",
+            "Pakistan"
+          ],
+          "answer": 2,
+          "explanation": "The United Kingdom (Britain) and the USA are classic examples of two-party systems (India = multi-party; China = one-party)."
+        },
+        {
+          "questionEn": "In the world maximum countries have _________ Government?",
+          "questionHi": "संसार में अधिकतर देशों में _________ सरकार मौजूद है?",
+          "options": [
+            "Army",
+            "Democratic",
+            "President",
+            "None of them"
+          ],
+          "answer": 1,
+          "explanation": "Democratic government is the most widespread form of government across the world today."
+        },
+        {
+          "questionEn": "Democracy has the rule of _________?",
+          "questionHi": "लोकतन्त्र में _________ शासन चलाते हैं?",
+          "options": [
+            "People",
+            "Women",
+            "Rich",
+            "None of them"
+          ],
+          "answer": 0,
+          "explanation": "Democracy derives from Greek 'demos' (people) + 'kratos' (rule)—rule of the people."
+        },
+        {
+          "questionEn": "Which calamity Himachal faced last year 2023?",
+          "questionHi": "हिमाचल में पिछले वर्ष 2023 में कौनसी आपदा आई?",
+          "options": [
+            "Earthquake",
+            "Storm",
+            "Heavy Rain",
+            "None of them"
+          ],
+          "answer": 2,
+          "explanation": "During monsoon 2023, Himachal Pradesh suffered catastrophic heavy rains, flash floods, and landslides."
+        },
+        {
+          "questionEn": "What are the shape of Building of Anti Earthquake should be?",
+          "questionHi": "भूकम्परोधी भवन की आकृति कैसी होनी चाहिए?",
+          "options": [
+            "Circular",
+            "Square",
+            "Rectangular",
+            "Triangular"
+          ],
+          "answer": 2,
+          "explanation": "In standard HPBOSE/SCERT Disaster Management curriculum, simple symmetrical rectangular/box shapes are recommended for earthquake-resistant buildings."
+        },
+        {
+          "questionEn": "What is the minimum age of voting in India?",
+          "questionHi": "भारत में वोट डालने की न्यूनतम आयु कितनी है?",
+          "options": [
+            "21 year",
+            "18 year",
+            "19 year",
+            "17 year"
+          ],
+          "answer": 1,
+          "explanation": "The 61st Constitutional Amendment Act (1988) lowered the minimum voting age in India from 21 to 18 years."
+        },
+        {
+          "questionEn": "Who said, \"I am the State and my words are law\"?",
+          "questionHi": "किसने कहा \"मैं ही राज्य और मेरे शब्द ही कानून हैं\"?",
+          "options": [
+            "Louis xv",
+            "Louis xiv",
+            "Louis xviii",
+            "None of them"
+          ],
+          "answer": 1,
+          "explanation": "French absolutist monarch King Louis XIV ('Sun King') famously declared 'L'État, c'est moi' (I am the State)."
+        },
+        {
+          "questionEn": "The former [farmers] of Soviet Union were known as?",
+          "questionHi": "सोवियत रूस के किसान को क्या कहते थे?",
+          "options": [
+            "Duma",
+            "Kulak",
+            "Kaminten",
+            "None of them"
+          ],
+          "answer": 1,
+          "explanation": "Wealthy/well-to-do peasants in Tsarist Russia and the early Soviet Union were called 'Kulaks'."
+        },
+        {
+          "questionEn": "According to Area which state is biggest in India?",
+          "questionHi": "क्षेत्रफल के आधार पर भारत का सबसे बड़ा राज्य?",
+          "options": [
+            "Madhya Pradesh",
+            "Rajasthan",
+            "Gujarat",
+            "None of them"
+          ],
+          "answer": 1,
+          "explanation": "Rajasthan is India's largest state by area (342,239 sq. km), followed by Madhya Pradesh."
+        },
+        {
+          "questionEn": "Which is the most productive Areas of India?",
+          "questionHi": "भारत का सर्वाधिक उत्पादक क्षेत्र कौन-सा है?",
+          "options": [
+            "Peninsular Plateau",
+            "Indian Desert",
+            "Northern Plains",
+            "None of them"
+          ],
+          "answer": 2,
+          "explanation": "The fertile alluvial Northern Plains (Indo-Gangetic Plains) form India's most agriculturally productive region."
+        },
+        {
+          "questionEn": "Length of Ganga River is?",
+          "questionHi": "गंगा नदी की लम्बाई है?",
+          "options": [
+            "2000 km",
+            "2500 km",
+            "2900 km",
+            "3000 km"
+          ],
+          "answer": 1,
+          "explanation": "The Ganga River is approximately 2,525 km (~2,500 km) long."
+        },
+        {
+          "questionEn": "When did the Indian Constitution Implemented?",
+          "questionHi": "भारत का संविधान कब लागू किया गया?",
+          "options": [
+            "24th November, 1949",
+            "26th November, 1949",
+            "26th January, 1950",
+            "None of them"
+          ],
+          "answer": 2,
+          "explanation": "Adopted on 26 November 1949, the Constitution of India came into force on 26 January 1950."
+        },
+        {
+          "questionEn": "How many members Election Commission has?",
+          "questionHi": "निर्वाचन आयोग के कितने सदस्य होते हैं?",
+          "options": [
+            "Two",
+            "Five",
+            "Three",
+            "Four"
+          ],
+          "answer": 2,
+          "explanation": "The Election Commission of India is a 3-member body: 1 Chief Election Commissioner + 2 Election Commissioners."
+        },
+        {
+          "questionEn": "How many Houses Indian Parliament has?",
+          "questionHi": "भारतीय संसद के कितने सदन हैं?",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": 1,
+          "explanation": "India's bicameral Parliament has 2 Houses: Lok Sabha (House of the People) and Rajya Sabha (Council of States)."
+        },
+        {
+          "questionEn": "Who is the present Vice President of India?",
+          "questionHi": "भारत के वर्तमान उप-राष्ट्रपति कौन हैं?",
+          "options": [
+            "Sh. Jagdish Dhankhad",
+            "Meera Devi",
+            "Raj Nath Singh",
+            "None of them"
+          ],
+          "answer": 0,
+          "explanation": "Jagdeep Dhankhar served as the 14th Vice President of India when this June 2025 exam was held (printed as 'Jagdish Dhankhad' in booklet)."
+        },
+        {
+          "questionEn": "How many fundamental right are in Indian Constitution?",
+          "questionHi": "भारतीय संविधान में मूल अधिकार कितने हैं?",
+          "options": [
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "answer": 1,
+          "explanation": "There are 6 Fundamental Rights in Part III (Articles 12–35). Originally 7; Right to Property was moved to Art. 300A by the 44th Amendment (1978)."
+        },
+        {
+          "questionEn": "What is the name of Ancient Indian civilization?",
+          "questionHi": "भारत की प्राचीन सभ्यता का क्या नाम है?",
+          "options": [
+            "Harappa civilization",
+            "Vedic civilization",
+            "Maurya civilization",
+            "Gupta civilization"
+          ],
+          "answer": 0,
+          "explanation": "The Harappan (Indus Valley) Civilization is India's earliest known urban civilization (c. 2600–1900 BCE)."
+        },
+        {
+          "questionEn": "Who was the last Ruler of Nand Dynasty?",
+          "questionHi": "नंद वंश का अंतिम शासक कौन था?",
+          "options": [
+            "Mahapadmananda",
+            "Dhananand",
+            "Ashoka",
+            "Udyan"
+          ],
+          "answer": 1,
+          "explanation": "Dhanananda was the last ruler of the Nanda Dynasty; Chandragupta Maurya overthrew him with Chanakya's help."
+        },
+        {
+          "questionEn": "Bimbisara was the king of?",
+          "questionHi": "बिंबिसार कहाँ का शासक था?",
+          "options": [
+            "Magadh",
+            "Koshal",
+            "Gandhar",
+            "Anga"
+          ],
+          "answer": 0,
+          "explanation": "Bimbisara (Haryanka dynasty) was the ruler of Magadha and a contemporary of Gautama Buddha."
+        },
+        {
+          "questionEn": "Who was called the Napoleon of India?",
+          "questionHi": "भारतीय नेपोलियन किसे कहा जाता है?",
+          "options": [
+            "Chandragupt Maurya",
+            "Samudragupta",
+            "Ashok",
+            "Kanishak"
+          ],
+          "answer": 1,
+          "explanation": "Historian V.A. Smith called Gupta emperor Samudragupta the 'Napoleon of India' for his undefeated military conquests."
+        },
+        {
+          "questionEn": "How many Varna are there in Varna system?",
+          "questionHi": "वर्ण व्यवस्था में कितने वर्ण हैं?",
+          "options": [
+            "4",
+            "8",
+            "6",
+            "5"
+          ],
+          "answer": 0,
+          "explanation": "The traditional Varna system classifies society into 4 varnas: Brahmin, Kshatriya, Vaishya, and Shudra."
+        },
+        {
+          "questionEn": "What was the Ancient name of Gujarat?",
+          "questionHi": "गुजरात का प्राचीन नाम क्या था?",
+          "options": [
+            "Indraprastha",
+            "Pataliputra",
+            "Purshpur",
+            "Laat"
+          ],
+          "answer": 3,
+          "explanation": "Laat (Lata) was the ancient name of southern/central Gujarat. Indraprastha = Delhi; Pataliputra = Patna; Purushapura = Peshawar."
+        },
+        {
+          "questionEn": "Who was Draupadi?",
+          "questionHi": "द्रौपदी कौन थी?",
+          "options": [
+            "Wife of Pandavas",
+            "Wife of Samudragupta",
+            "Wife of Kauravas",
+            "Wife of Eklavya"
+          ],
+          "answer": 0,
+          "explanation": "Draupadi (daughter of King Drupada of Panchala) was the common wife of the five Pandava brothers in the Mahabharata."
+        },
+        {
+          "questionEn": "Where is Sanchi Stupa situated?",
+          "questionHi": "सांची का स्तूप कहाँ स्थित है?",
+          "options": [
+            "Delhi",
+            "Shimla",
+            "Kanpur",
+            "Bhopal"
+          ],
+          "answer": 3,
+          "explanation": "The Great Sanchi Stupa lies near Bhopal (~46 km away) in Raisen district, Madhya Pradesh."
+        },
+        {
+          "questionEn": "When was Swami Mahavir born?",
+          "questionHi": "स्वामी महावीर का जन्म कब हुआ?",
+          "options": [
+            "589 B.C.",
+            "599 B.C.",
+            "567 B.C.",
+            "568 B.C."
+          ],
+          "answer": 1,
+          "explanation": "In traditional Jain chronology (and standard HP exams), Lord Mahavira was born in 599 BCE at Kundagrama near Vaishali."
+        },
+        {
+          "questionEn": "Who came with Mahmud Gajnavi in India?",
+          "questionHi": "महमूद गजनवी के साथ भारत कौन आया?",
+          "options": [
+            "Ibanbatuta",
+            "Firdoshi",
+            "Bernier",
+            "Al-Biruni"
+          ],
+          "answer": 3,
+          "explanation": "The Persian scholar Al-Biruni accompanied Mahmud of Ghazni to India and authored 'Kitab-ul-Hind'."
+        },
+        {
+          "questionEn": "What is the scientific name of Modern man?",
+          "questionHi": "आधुनिक मानव का वैज्ञानिक नाम क्या है?",
+          "options": [
+            "Homosapionse",
+            "Homo Erectus",
+            "Homohabilus",
+            "None of them"
+          ],
+          "answer": 0,
+          "explanation": "The scientific name of modern humans is Homo sapiens (printed as 'Homosapionse' in the booklet)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1833 @@
+{
+  "durationMinutes": 150,
+  "totalMarks": 150,
+  "negativeMarking": "0",
+  "customInstructions": [
+    "Exam Pattern: 150 Multiple Choice Questions (MCQs) • Total Marks: 150 • Duration: 150 Minutes (2.5 Hours).",
+    "Marking Scheme: +1 mark for each correct answer. No Negative Marking (0) for incorrect or unattempted questions.",
+    "Qualifying Marks (HPBOSE): General Category — 60% (90/150); Reserved Categories (SC/ST/OBC/PwD) — 55% (82/150).",
+    "Source Note: Official HP TET TGT (Arts) paper held on 11 Dec 2022 [N-2218 Series-C]. Missing scan p.(15) (English Q43–47) verified directly from official N-2218 Series-B booklet."
+  ],
+  "sections": [
+    {
+      "name": "Section-I: Child Psychology and Development, Pedagogy, Teaching Learning Processes",
+      "questions": [
+        {
+          "questionEn": "The concept of 'Style of life' is associated with:",
+          "questionHi": "जीवन शैली (Style of life) के सिद्धांत का संबंध किससे है?",
+          "options": [
+            "Adler / एडलर",
+            "Jung / युंग",
+            "Freud / फ्रायड",
+            "Piaget / पियाजे"
+          ],
+          "answer": 0,
+          "explanation": "Alfred Adler proposed the concept of 'Style of Life' in his Individual Psychology, describing the unique way an individual strives toward superiority and overcomes feelings of inferiority."
+        },
+        {
+          "questionEn": "'Identical elements' is closely associated with:",
+          "questionHi": "'समरूप तत्व' (Identical elements) निम्नलिखित में से किससे गहन संबंध रखता है?",
+          "options": [
+            "Similar test questions / समान परीक्षा प्रश्न",
+            "Transfer of Learning / अधिगम का स्थानान्तरण",
+            "Jealousy between peers / सहयोगियों से ईर्ष्या",
+            "Group instructions / समूह निर्देशन"
+          ],
+          "answer": 1,
+          "explanation": "E. L. Thorndike's Theory of Identical Elements explains transfer of learning: the greater the similarity (identical elements) between two tasks, the greater the positive transfer from one to the other."
+        },
+        {
+          "questionEn": "Which of the following is NOT a part of the operant conditioning procedure? (Note: English booklet omitted 'NOT'; Hindi booklet specifies 'नहीं है')",
+          "questionHi": "निम्न में से कौन-सा क्रिया-प्रसूत अनुबंधन प्रक्रिया का भाग नहीं है?",
+          "options": [
+            "Imitation learning / अनुकरण सीखना",
+            "Shaping / आकार देना",
+            "Chaining / श्रृंखलाबद्धता",
+            "None of these / इनमें से कोई नहीं"
+          ],
+          "answer": 0,
+          "explanation": "Shaping and chaining are core techniques of B. F. Skinner's operant conditioning. Imitation learning (observational learning) belongs to Albert Bandura's Social Learning Theory. Note: The original English print omitted 'NOT', whereas the Hindi version correctly printed 'नहीं है'."
+        },
+        {
+          "questionEn": "Psychology generally relates to which domain?",
+          "questionHi": "मनोविज्ञान सामान्यतः किस क्षेत्र से संबंधित है?",
+          "options": [
+            "Cognition / संज्ञान",
+            "Affective / भावात्मक",
+            "Behavioural / व्यवहार",
+            "All the above / उपरोक्त सभी"
+          ],
+          "answer": 3,
+          "explanation": "Modern psychology studies mental processes (cognitive), emotions/feelings (affective), and observable actions (behavioural) together."
+        },
+        {
+          "questionEn": "Psychic distress characterised by fear, apprehension and physiological arousal is called:",
+          "questionHi": "भय, आशंका तथा शारीरिक उत्तेजना से उत्पन्न होने वाला मानसिक विकार है:",
+          "options": [
+            "Anxiety / चिंता",
+            "Depression / अवसाद",
+            "Hallucination / मतिभ्रम",
+            "Illusion / भ्रम"
+          ],
+          "answer": 0,
+          "explanation": "Anxiety is characterized by subjective feelings of dread, worry, fear, and heightened autonomic nervous system arousal (rapid heartbeat, sweating, tension)."
+        },
+        {
+          "questionEn": "The forces that cause group members to remain in a group are called:",
+          "questionHi": "वे बल जो समूह के सदस्यों को समूह में बनाए रखते हैं, कहलाते हैं:",
+          "options": [
+            "Cohesiveness / समरसता (संसक्ति)",
+            "Uniformity / एकरूपता",
+            "Group Norms / समूह मानदण्ड",
+            "Conformity / अनुरूपता"
+          ],
+          "answer": 0,
+          "explanation": "Group cohesiveness refers to the interpersonal attractions and forces binding members together and motivating them to stay in the group."
+        },
+        {
+          "questionEn": "According to Maslow, the highest human motive is:",
+          "questionHi": "मैस्लो के अनुसार सबसे उच्च अभिप्रेरक कौन-सा है?",
+          "options": [
+            "Safety needs / सुरक्षा की आवश्यकता",
+            "Esteem needs / आत्मसम्मान की आवश्यकता",
+            "Belongingness needs / संबद्धता की आवश्यकता",
+            "Self-Actualisation / आत्म-सिद्धि"
+          ],
+          "answer": 3,
+          "explanation": "In Abraham Maslow's Hierarchy of Needs, Self-Actualisation sits at the apex, representing the realization of one's fullest personal potential."
+        },
+        {
+          "questionEn": "Id, Ego and Superego are structural parts of:",
+          "questionHi": "इदम्, अहम् एवं पराअहम् (Id, Ego, Superego) किसके संरचनात्मक भाग हैं?",
+          "options": [
+            "Intelligence / बुद्धि",
+            "Personality / व्यक्तित्व",
+            "Attitude / अभिवृत्ति",
+            "Aptitude / अभिक्षमता"
+          ],
+          "answer": 1,
+          "explanation": "Sigmund Freud's psychoanalytic theory divides the structure of human personality into three interacting components: Id, Ego, and Superego."
+        },
+        {
+          "questionEn": "The general term referring to difficulty in reading is:",
+          "questionHi": "पढ़ने में कठिनाई से संबंधित सामान्य शब्द है:",
+          "options": [
+            "Dyslexia / डिस्लेक्सिया",
+            "Dysgraphia / डिस्ग्राफिया",
+            "Dyscalculia / डिस्कैलकुलिया",
+            "None of these / इनमें से कोई नहीं"
+          ],
+          "answer": 0,
+          "explanation": "Dyslexia is a specific learning disability involving difficulty with accurate and/or fluent word recognition and reading comprehension. Dysgraphia relates to writing and Dyscalculia to math."
+        },
+        {
+          "questionEn": "Kohler's experiment on Chimpanzee (Sultan) shows:",
+          "questionHi": "कोहलर द्वारा चिंपांजी (सुल्तान) पर किया गया प्रयोग दर्शाता है:",
+          "options": [
+            "Trial and error / प्रयत्न एवं त्रुटि",
+            "Classical Conditioning / शास्त्रीय अनुबंधन",
+            "Learning by Insight / सूझ द्वारा सीखना",
+            "Operant Conditioning / क्रिया-प्रसूत अनुबंधन"
+          ],
+          "answer": 2,
+          "explanation": "Wolfgang Kohler demonstrated Insight Learning (sudden perception of relationships and solutions) through experiments where the chimpanzee Sultan joined sticks and stacked boxes to reach bananas."
+        },
+        {
+          "questionEn": "'Mind mapping' refers to:",
+          "questionHi": "'माइंड मैपिंग' (Mind Mapping) का अर्थ है:",
+          "options": [
+            "A technique to enhance comprehension / समझ बढ़ाने की एक तकनीक",
+            "A plan of action for an adventure / एक साहसिक कार्य योजना",
+            "Drawing the picture of a mind / मस्तिष्क का चित्र बनाना",
+            "Researching the functioning of the mind / मस्तिष्क की कार्यप्रणाली पर शोध"
+          ],
+          "answer": 0,
+          "explanation": "Mind mapping (popularized by Tony Buzan) is a visual diagramming technique that organizes concepts around a central idea to improve comprehension, memory, and creativity."
+        },
+        {
+          "questionEn": "Which field is related to understanding the potentialities of students?",
+          "questionHi": "निम्न में से कौन-सा क्षेत्र विद्यार्थियों की क्षमताओं (योग्यताओं) को समझने से संबंधित है?",
+          "options": [
+            "Social Psychology / सामाजिक मनोविज्ञान",
+            "Educational Psychology / शिक्षा मनोविज्ञान",
+            "Experimental Psychology / प्रायोगिक मनोविज्ञान",
+            "Abnormal Psychology / असामान्य मनोविज्ञान"
+          ],
+          "answer": 1,
+          "explanation": "Educational Psychology applies psychological principles to understand learners' abilities, individual differences, motivation, and optimal teaching-learning strategies."
+        },
+        {
+          "questionEn": "Which assessment method reflects Vygotsky's social constructivist approach?",
+          "questionHi": "कौन-सी मूल्यांकन विधि वायगोत्स्की के सामाजिक रचनावादी दृष्टिकोण को दर्शाती है?",
+          "options": [
+            "Collaborative projects / सहयोगात्मक परियोजनाएँ",
+            "Standardised tests / मानकीकृत परीक्षण",
+            "Fact-based recall questions / तथ्य-आधारित प्रत्यास्मरण प्रश्न",
+            "Objective multiple-choice type questions / वस्तुनिष्ठ बहुविकल्पीय प्रश्न"
+          ],
+          "answer": 0,
+          "explanation": "Lev Vygotsky emphasized social interaction and co-construction of knowledge; collaborative projects assess how learners build understanding together with peers."
+        },
+        {
+          "questionEn": "A diverse classroom enriches learning experiences because:",
+          "questionHi": "एक विविधतापूर्ण कक्षा सीखने के अनुभवों को समृद्ध बनाती है क्योंकि:",
+          "options": [
+            "Incorrect, because it leads to unnecessary competition / गलत, क्योंकि यह अनावश्यक प्रतिस्पर्धा पैदा करती है",
+            "Correct, because children learn many skills from their peers / सही, क्योंकि बच्चे अपने साथियों से अनेक कौशल सीखते हैं",
+            "Correct, because it makes the classroom more hierarchical / सही, क्योंकि यह कक्षा को अधिक पदानुक्रमित बनाती है",
+            "Incorrect, because it creates unnecessary barriers / गलत, क्योंकि यह अनावश्यक बाधाएँ पैदा करती है"
+          ],
+          "answer": 1,
+          "explanation": "Heterogeneous/diverse classrooms foster peer learning, empathy, communication skills, and multiple perspectives among students."
+        },
+        {
+          "questionEn": "Ankita solves a problem with the help of an adult or a more capable peer. This guidance is called:",
+          "questionHi": "अंकिता किसी समस्या को वयस्क या अधिक सक्षम सहपाठी की सहायता से हल करती है। इस मार्गदर्शन को कहते हैं:",
+          "options": [
+            "Lateralization / पार्श्वीकरण",
+            "Pre-operational thinking / पूर्व-संक्रियात्मक चिंतन",
+            "Zone of Proximal Development / समीपस्थ विकास का क्षेत्र",
+            "Scaffolding / पाड़ (ढाँचा निर्माण)"
+          ],
+          "answer": 3,
+          "explanation": "In Vygotsky's theory, the temporary support or guidance provided by a More Knowledgeable Other (MKO) is called Scaffolding. The gap itself is the Zone of Proximal Development (ZPD)."
+        },
+        {
+          "questionEn": "Hrishita reads storybooks for enjoyment without any prompting. She is an:",
+          "questionHi": "हृषिता बिना किसी के कहे आनंद के लिए कहानी की पुस्तकें पढ़ती है। वह है:",
+          "options": [
+            "Extrinsically motivated learner / बाह्य रूप से अभिप्रेरित शिक्षार्थी",
+            "Avoidant learner / अपसारी/बचावकारी शिक्षार्थी",
+            "Passive learner / निष्क्रिय शिक्षार्थी",
+            "Intrinsically motivated learner / आंतरिक रूप से अभिप्रेरित शिक्षार्थी"
+          ],
+          "answer": 3,
+          "explanation": "When a learner engages in an activity for inherent pleasure, curiosity, or satisfaction rather than external rewards, they are intrinsically motivated."
+        },
+        {
+          "questionEn": "Rajesh encourages students to suggest answers and hold group discussions. This promotes:",
+          "questionHi": "राजेश विद्यार्थियों को उत्तर सुझाने और समूह चर्चा करने के लिए प्रोत्साहित करता है। यह बढ़ावा देता है:",
+          "options": [
+            "Passive listening / निष्क्रिय श्रवण",
+            "Rote memorization / रटकर याद करना",
+            "Active participation / सक्रिय भागीदारी",
+            "Strict discipline / कठोर अनुशासन"
+          ],
+          "answer": 2,
+          "explanation": "Student-centered strategies like group discussions and brainstorming directly promote active participation and deeper conceptual learning."
+        },
+        {
+          "questionEn": "The way we perceive ourselves and the ideas we hold about our competencies and attributes is:",
+          "questionHi": "हम स्वयं को जिस रूप में देखते हैं और अपनी क्षमताओं व गुणों के बारे में जो विचार रखते हैं, वह है:",
+          "options": [
+            "Self-esteem / आत्मसम्मान",
+            "Self-efficacy / आत्म-प्रभावकारिता",
+            "Self-concept / आत्म-संप्रत्यय",
+            "Self-regulation / आत्म-नियमन"
+          ],
+          "answer": 2,
+          "explanation": "Self-concept is the overall cognitive perception and set of beliefs an individual holds about who they are, including their traits, roles, and competencies."
+        },
+        {
+          "questionEn": "Human development starts from:",
+          "questionHi": "मानव विकास कहाँ से प्रारंभ होता है?",
+          "options": [
+            "Infancy / शैशवावस्था",
+            "Pre-natal stage / प्रसव-पूर्व अवस्था",
+            "Early childhood / प्रारंभिक बाल्यावस्था",
+            "Post-childhood / उत्तर बाल्यावस्था"
+          ],
+          "answer": 1,
+          "explanation": "Human development is a lifelong process that begins at conception (the pre-natal stage) and continues until death."
+        },
+        {
+          "questionEn": "According to Piaget, abstract logic and reasoning skills develop during the:",
+          "questionHi": "पियाजे के अनुसार, अमूर्त तर्क एवं चिंतन कौशल किस अवस्था में विकसित होते हैं?",
+          "options": [
+            "Sensorimotor stage / संवेदी-गामक अवस्था",
+            "Pre-operational stage / पूर्व-संक्रियात्मक अवस्था",
+            "Formal operational stage / अमूर्त संक्रियात्मक अवस्था",
+            "Concrete operational stage / मूर्त संक्रियात्मक अवस्था"
+          ],
+          "answer": 2,
+          "explanation": "In Jean Piaget's cognitive development theory, the Formal Operational Stage (11+ years) is marked by abstract, hypothetical-deductive reasoning."
+        },
+        {
+          "questionEn": "'Out-of-the-box' thinking is related to:",
+          "questionHi": "'आउट-ऑफ-द-बॉक्स' (लीक से हटकर) चिंतन संबंधित है:",
+          "options": [
+            "Consistent thinking / संगत चिंतन",
+            "Memory-based thinking / स्मृति-आधारित चिंतन",
+            "Divergent thinking / अपसारी चिंतन",
+            "Convergent thinking / अभिसारी चिंतन"
+          ],
+          "answer": 2,
+          "explanation": "J. P. Guilford distinguished divergent thinking (generating multiple creative, out-of-the-box solutions) from convergent thinking (finding one single correct answer)."
+        },
+        {
+          "questionEn": "In learning, motivation:",
+          "questionHi": "अधिगम में अभिप्रेरणा:",
+          "options": [
+            "Sharpens the memory of learners / शिक्षार्थियों की स्मृति को तेज करती है",
+            "Differentiates new learning from old / नए अधिगम को पुराने से अलग करती है",
+            "Makes learners think unidirectionally / शिक्षार्थियों को एक दिशा में सोचने पर मजबूर करती है",
+            "Creates interest for learning among young learners / युवा शिक्षार्थियों में सीखने के प्रति रुचि पैदा करती है"
+          ],
+          "answer": 3,
+          "explanation": "Motivation energizes, directs, and sustains behaviour, arousing curiosity and interest among learners toward acquiring new knowledge."
+        },
+        {
+          "questionEn": "The idea that 'practice helps in reducing errors' was given by:",
+          "questionHi": "'अभ्यास से त्रुटियों को कम करने में सहायता मिलती है' यह विचार किसने दिया?",
+          "options": [
+            "E. L. Thorndike / ई. एल. थॉर्नडाइक",
+            "B. F. Skinner / बी. एफ. स्किनर",
+            "Ivan Pavlov / इवान पावलोव",
+            "Jean Piaget / जीन पियाजे"
+          ],
+          "answer": 0,
+          "explanation": "Thorndike's Law of Exercise (within his Trial and Error Theory) states that repeated practice strengthens stimulus-response bonds and gradually reduces errors."
+        },
+        {
+          "questionEn": "'Insight theory of Learning' was promoted by:",
+          "questionHi": "'अंतर्दृष्टि (सूझ) द्वारा सीखने के सिद्धांत' का प्रतिपादन किसने किया?",
+          "options": [
+            "'Gestalt' theorists / 'गेस्टाल्ट' सिद्धांतवादियों ने",
+            "Pavlov / पावलोव ने",
+            "Jean Piaget / जीन पियाजे ने",
+            "Vygotsky / वायगोत्स्की ने"
+          ],
+          "answer": 0,
+          "explanation": "The Gestalt school of psychology (Max Wertheimer, Wolfgang Kohler, Kurt Koffka) promoted the Insight Theory of Learning."
+        },
+        {
+          "questionEn": "According to Piaget, the sensory-motor stage is associated with:",
+          "questionHi": "पियाजे के अनुसार संवेदी-गामक अवस्था संबंधित है:",
+          "options": [
+            "Ability to interpret and analyse options / विकल्पों की व्याख्या एवं विश्लेषण की क्षमता",
+            "Concerns about social issues / सामाजिक मुद्दों से सरोकार",
+            "Ability to solve problems in logical fashion / तार्किक रूप से समस्या समाधान की क्षमता",
+            "Imitation, memory and mental representation / अनुकरण, स्मृति और मानसिक निरूपण"
+          ],
+          "answer": 3,
+          "explanation": "During the Sensorimotor stage (0–2 years), infants learn through senses and motor actions, eventually developing object permanence, imitation, memory, and mental representation."
+        },
+        {
+          "questionEn": "Which of the following fosters creativity among learners?",
+          "questionHi": "निम्न में से कौन-सा शिक्षार्थियों में सृजनात्मकता का पोषण करता है?",
+          "options": [
+            "Good education to the practical values of good life / अच्छे जीवन के व्यावहारिक मूल्यों की अच्छी शिक्षा",
+            "Providing opportunities to question every learner / प्रत्येक शिक्षार्थी को प्रश्न पूछने के अवसर देना",
+            "Emphasizing achievement goals from the beginning / शुरू से ही उपलब्धि लक्ष्यों पर जोर देना",
+            "Coaching students for good marks in examinations / परीक्षा में अच्छे अंकों के लिए छात्रों को कोचिंग देना"
+          ],
+          "answer": 1,
+          "explanation": "Encouraging learners to ask questions, explore ideas, and think independently creates a psychologically safe environment that fosters creativity."
+        },
+        {
+          "questionEn": "A child responds to a new situation on the basis of a similar situation in the past. This relates to:",
+          "questionHi": "एक बच्चा अतीत की समान स्थिति के आधार पर नई स्थिति के प्रति प्रतिक्रिया करता है। यह संबंधित है:",
+          "options": [
+            "'Law of Analogy' of learning / सीखने का 'सादृश्यता का नियम'",
+            "'Law of Effect' of learning / सीखने का 'प्रभाव का नियम'",
+            "'Law of Attitude' of learning / सीखने का 'अभिवृत्ति का नियम'",
+            "'Law of Readiness' of learning / सीखने का 'तत्परता का नियम'"
+          ],
+          "answer": 0,
+          "explanation": "Thorndike's subordinate 'Law of Analogy' (Assimilation) explains that when faced with a new situation, learners respond in ways similar to how they responded to comparable past situations."
+        },
+        {
+          "questionEn": "Who proposed the Information Processing Model of memory?",
+          "questionHi": "स्मृति का सूचना प्रसंस्करण मॉडल किसने प्रस्तावित किया?",
+          "options": [
+            "Ebbinghaus / एबिंगहॉस",
+            "Bartlett / बार्टलेट",
+            "Craik and Lockhart / क्रेक एवं लॉकहार्ट",
+            "Atkinson and Shiffrin / एटकिंसन एवं शिफ्रिन"
+          ],
+          "answer": 3,
+          "explanation": "Richard Atkinson and Richard Shiffrin (1968) proposed the classic multi-store Information Processing Model of memory: Sensory Register, Short-Term Memory (STM), and Long-Term Memory (LTM)."
+        },
+        {
+          "questionEn": "The Rorschach Ink-blot test is an example of:",
+          "questionHi": "रोर्शा स्याही-धब्बा परीक्षण (Rorschach Ink-blot test) किसका उदाहरण है?",
+          "options": [
+            "Objective technique / वस्तुनिष्ठ तकनीक",
+            "Projective technique of personality assessment / व्यक्तित्व मूल्यांकन की प्रक्षेपी तकनीक",
+            "Subjective technique / आत्मनिष्ठ तकनीक",
+            "Intelligence test / बुद्धि परीक्षण"
+          ],
+          "answer": 1,
+          "explanation": "Developed by Hermann Rorschach, the Ink-blot test uses ambiguous stimuli to uncover unconscious motives, thoughts, and personality traits—a classic projective technique."
+        },
+        {
+          "questionEn": "Karl Spearman gave the rendering of:",
+          "questionHi": "चार्ल्स/कार्ल स्पीयरमैन ने किसका प्रतिपादन किया?",
+          "options": [
+            "Two factor theory of intelligence / बुद्धि का द्विकारक सिद्धांत",
+            "Multi-factor theory of intelligence / बहुकारक सिद्धांत",
+            "Group factor theory / समूह कारक सिद्धांत",
+            "Structure of intellect / बुद्धि की संरचना सिद्धांत"
+          ],
+          "answer": 0,
+          "explanation": "Charles Spearman proposed the Two-Factor Theory of Intelligence consisting of a general factor ('g') and specific factors ('s')."
+        }
+      ]
+    },
+    {
+      "name": "Section-II: English",
+      "questions": [
+        {
+          "questionEn": "Choose the correct meaning of the idiom/phrasal verb: 'Look up'",
+          "questionHi": "",
+          "options": [
+            "give up",
+            "reject",
+            "investigate",
+            "destroy"
+          ],
+          "answer": 2,
+          "explanation": "'Look up' means to search for information, check, or investigate (e.g., look up a word in a dictionary)."
+        },
+        {
+          "questionEn": "Choose the correct meaning of the idiom: 'Down and Out'",
+          "questionHi": "",
+          "options": [
+            "rich and famous",
+            "destitute",
+            "very happy",
+            "careful"
+          ],
+          "answer": 1,
+          "explanation": "'Down and out' refers to someone who is destitute—lacking money, home, or means of support."
+        },
+        {
+          "questionEn": "Identify the part of speech of the underlined word: \"That child has a *slight* cold.\"",
+          "questionHi": "",
+          "options": [
+            "Noun",
+            "Verb",
+            "Adjective",
+            "Adverb"
+          ],
+          "answer": 2,
+          "explanation": "'Slight' modifies the noun 'cold' (telling us how mild it is), so it functions as an Adjective."
+        },
+        {
+          "questionEn": "Choose the synonym of: 'Chide'",
+          "questionHi": "",
+          "options": [
+            "To praise",
+            "To Rebuke",
+            "To encourage",
+            "To forgive"
+          ],
+          "answer": 1,
+          "explanation": "'Chide' means to scold or rebuke mildly but firmly."
+        },
+        {
+          "questionEn": "Choose the synonym of: 'Ameliorate'",
+          "questionHi": "",
+          "options": [
+            "To worsen",
+            "To improve",
+            "To delay",
+            "To destroy"
+          ],
+          "answer": 1,
+          "explanation": "'Ameliorate' means to make something bad or unsatisfactory better; to improve."
+        },
+        {
+          "questionEn": "Identify the part of speech of 'What' in: \"*What* evidence have you got to prove your innocence?\"",
+          "questionHi": "",
+          "options": [
+            "Interrogative pronoun",
+            "Relative pronoun",
+            "Interrogative adjective",
+            "Adverb"
+          ],
+          "answer": 2,
+          "explanation": "Because 'What' directly precedes and modifies the noun 'evidence', it functions as an Interrogative adjective."
+        },
+        {
+          "questionEn": "Identify the part of speech of 'The' in: \"*The* higher you go the cooler it is.\"",
+          "questionHi": "",
+          "options": [
+            "Definite article",
+            "Adjective",
+            "Conjunction",
+            "Adverb"
+          ],
+          "answer": 3,
+          "explanation": "In comparative correlative constructions ('the higher... the cooler'), 'the' modifies the comparative adjectives and functions as an Adverb of degree."
+        },
+        {
+          "questionEn": "In the sentence \"Mind your own Business\", the subject of the verb 'mind' is:",
+          "questionHi": "",
+          "options": [
+            "Business",
+            "You",
+            "Own",
+            "Your"
+          ],
+          "answer": 1,
+          "explanation": "In an imperative sentence giving a command or advice, the subject 'You' is understood/implied."
+        },
+        {
+          "questionEn": "Fill in the blank with the appropriate article: \"___ children are playful by nature.\"",
+          "questionHi": "",
+          "options": [
+            "A",
+            "An",
+            "The",
+            "No article is required"
+          ],
+          "answer": 3,
+          "explanation": "Plural countable nouns used in a general sense ('children in general') do not take an article."
+        },
+        {
+          "questionEn": "Identify the tense of the sentence: \"She will have been waited for.\"",
+          "questionHi": "",
+          "options": [
+            "Future Simple",
+            "Future Continuous",
+            "Future Perfect Continuous tense",
+            "Future Perfect"
+          ],
+          "answer": 2,
+          "explanation": "Per the official HP TET booklet answer key, this follows the 'will have been + ...' pattern linked to Future Perfect Continuous tense (grammatically it resembles Future Perfect Passive)."
+        },
+        {
+          "questionEn": "One word substitution: One who is preoccupied with one's own thoughts and feelings:",
+          "questionHi": "",
+          "options": [
+            "Extrovert",
+            "Ambivert",
+            "Introvert",
+            "Altruist"
+          ],
+          "answer": 2,
+          "explanation": "An introvert is someone focused primarily on their internal thoughts, feelings, and solitude rather than external social stimulation."
+        },
+        {
+          "questionEn": "One word substitution: A strand of beads used in counting prayers:",
+          "questionHi": "",
+          "options": [
+            "Rosary",
+            "Garland",
+            "Bracelet",
+            "Wreath"
+          ],
+          "answer": 0,
+          "explanation": "A rosary is a string or strand of beads used by devotees to keep count while reciting prayers."
+        },
+        {
+          "questionEn": "The correct Masculine gender for 'Duchess' is:",
+          "questionHi": "",
+          "options": [
+            "Drake",
+            "Duke",
+            "Dog",
+            "Horse"
+          ],
+          "answer": 1,
+          "explanation": "Verified from official N-2218 Series-B booklet (missing p.15 in Series-C scan). The masculine counterpart of 'Duchess' is 'Duke'. (Drake↔Duck, Dog↔Bitch, Horse↔Mare.)"
+        },
+        {
+          "questionEn": "Give the collective noun: A ___ of hay.",
+          "questionHi": "",
+          "options": [
+            "pile",
+            "mass",
+            "stack",
+            "collection"
+          ],
+          "answer": 2,
+          "explanation": "Verified from official N-2218 Series-B booklet. The standard collective noun for hay is a 'stack' (haystack)."
+        },
+        {
+          "questionEn": "Give the collective noun: A ___ of oxen.",
+          "questionHi": "",
+          "options": [
+            "pair",
+            "flock",
+            "litter",
+            "yoke"
+          ],
+          "answer": 3,
+          "explanation": "Verified from official N-2218 Series-B booklet. A team or pair of oxen harnessed together is called a 'yoke'."
+        },
+        {
+          "questionEn": "Choose the correct form of indirect speech: The teacher said to me, \"You were absent from the class yesterday.\"",
+          "questionHi": "",
+          "options": [
+            "The teacher told me that I was absent from the class yesterday",
+            "The teacher told me that you has been absent from the class the previous day",
+            "The teacher told me that I had been absent from the class yesterday",
+            "The teacher told me that I had been absent from the class the previous day."
+          ],
+          "answer": 3,
+          "explanation": "Verified from official N-2218 Series-B booklet. Simple Past ('were absent') backshifts to Past Perfect ('had been absent'), 'you' becomes 'I' (matching object 'me'), and 'yesterday' becomes 'the previous day'."
+        },
+        {
+          "questionEn": "Choose the correct form of indirect speech: He said to her, \"Will you play now.\"",
+          "questionHi": "",
+          "options": [
+            "He asked her if you would play now",
+            "He asked her if she would play then",
+            "He asked her if she would play now",
+            "He asked her if she would be played then."
+          ],
+          "answer": 1,
+          "explanation": "Verified from official N-2218 Series-B booklet. For yes/no interrogatives, use 'asked + object + if', change 'you' to 'she', backshift 'will' to 'would', and change 'now' to 'then'."
+        },
+        {
+          "questionEn": "Change into Indirect Speech: Alice said, \"How clever I am !\"",
+          "questionHi": "",
+          "options": [
+            "Alice asked how clever she was.",
+            "Alice said that she is very clever.",
+            "Alice exclaimed that she was very clever.",
+            "Alice exclaimed that I was very clever."
+          ],
+          "answer": 2,
+          "explanation": "Exclamatory direct speech with 'How + adjective!' changes to 'exclaimed that + subject + past verb + very + adjective'."
+        },
+        {
+          "questionEn": "Fill in the blank with the correct preposition: \"Don't put off ___ tomorrow what you can do today.\"",
+          "questionHi": "",
+          "options": [
+            "for",
+            "until",
+            "by",
+            "from"
+          ],
+          "answer": 1,
+          "explanation": "'Put off until tomorrow' is the standard idiomatic expression meaning to postpone something to a later time."
+        },
+        {
+          "questionEn": "Fill in the blank with the correct preposition: \"He walked ___ the end of the street.\"",
+          "questionHi": "",
+          "options": [
+            "on",
+            "in",
+            "to",
+            "at"
+          ],
+          "answer": 2,
+          "explanation": "Use 'to' to indicate direction toward a destination ('walked to the end of the street')."
+        },
+        {
+          "questionEn": "Fill in the blank with the correct preposition: \"The cost of funding elections would run ___ hundreds of crores.\"",
+          "questionHi": "",
+          "options": [
+            "on",
+            "at",
+            "into",
+            "for"
+          ],
+          "answer": 2,
+          "explanation": "'Run into' is a phrasal verb meaning to reach a large amount or figure (e.g., run into hundreds of crores)."
+        },
+        {
+          "questionEn": "Complete the simile: \"As bold as ___\"",
+          "questionHi": "",
+          "options": [
+            "iron",
+            "gold",
+            "brass",
+            "stone"
+          ],
+          "answer": 2,
+          "explanation": "'As bold as brass' is a classic English simile meaning extremely confident or shamelessly bold."
+        },
+        {
+          "questionEn": "Complete the simile: \"As watchful as a ___\"",
+          "questionHi": "",
+          "options": [
+            "owl",
+            "hawk",
+            "dog",
+            "cat"
+          ],
+          "answer": 1,
+          "explanation": "'As watchful as a hawk' describes someone keeping very sharp, keen, and constant watch."
+        },
+        {
+          "questionEn": "Complete the simile: \"As tough as ___\"",
+          "questionHi": "",
+          "options": [
+            "wood",
+            "plastic",
+            "paper",
+            "leather"
+          ],
+          "answer": 3,
+          "explanation": "'As tough as leather' (or 'old boots') is a standard English simile meaning very strong, durable, or resilient."
+        },
+        {
+          "questionEn": "Choose the antonym of: 'ADVERSARY'",
+          "questionHi": "",
+          "options": [
+            "Enemy",
+            "Rival",
+            "Friend",
+            "Opponent"
+          ],
+          "answer": 2,
+          "explanation": "An 'adversary' is an opponent or enemy. Its exact opposite (antonym) is 'Friend'."
+        },
+        {
+          "questionEn": "Choose the antonym of: 'LITHE'",
+          "questionHi": "",
+          "options": [
+            "Graceful",
+            "Rigid",
+            "Supple",
+            "Agile"
+          ],
+          "answer": 1,
+          "explanation": "'Lithe' means thin, supple, and gracefully flexible. Its antonym is 'Rigid' (stiff/inflexible)."
+        },
+        {
+          "questionEn": "Choose the antonym of: 'STOUT'",
+          "questionHi": "",
+          "options": [
+            "Weak",
+            "Strong",
+            "Brave",
+            "Sturdy"
+          ],
+          "answer": 0,
+          "explanation": "'Stout' means strong, sturdy, or robust. Among the options, its antonym is 'Weak'."
+        },
+        {
+          "questionEn": "Fill in the blank: \"I wish I ___ a bird.\"",
+          "questionHi": "",
+          "options": [
+            "was",
+            "am",
+            "will be",
+            "were"
+          ],
+          "answer": 3,
+          "explanation": "Unreal or hypothetical wishes take the subjunctive mood 'were' for all subjects ('I wish I were...')."
+        },
+        {
+          "questionEn": "Fill in the blank: \"When I left the school, it ___\"",
+          "questionHi": "",
+          "options": [
+            "rains",
+            "is raining",
+            "was raining",
+            "will rain"
+          ],
+          "answer": 2,
+          "explanation": "A past action ('left') coinciding with an ongoing past action uses the Past Continuous tense ('was raining')."
+        },
+        {
+          "questionEn": "A dog lives in a:",
+          "questionHi": "",
+          "options": [
+            "stable",
+            "burrow",
+            "kennel",
+            "sty"
+          ],
+          "answer": 2,
+          "explanation": "A dog's shelter is a kennel (horses live in a stable, rabbits in a burrow, pigs in a sty)."
+        }
+      ]
+    },
+    {
+      "name": "Section-III: Social Studies",
+      "questions": [
+        {
+          "questionEn": "Who had the shortest tenure as the President of India?",
+          "questionHi": "भारत के राष्ट्रपति के रूप में सबसे छोटा कार्यकाल किसका रहा?",
+          "options": [
+            "Dr. Rajendra Prasad / डॉ. राजेन्द्र प्रसाद",
+            "V. V. Giri / वी. वी. गिरि",
+            "Dr. Zakir Hussain / डॉ. जाकिर हुसैन",
+            "Fakhruddin Ali Ahmed / फखरुद्दीन अली अहमद"
+          ],
+          "answer": 2,
+          "explanation": "Dr. Zakir Hussain served as the 3rd President of India from 13 May 1967 until his death on 3 May 1969 (less than 2 years)—the shortest full-term presidency."
+        },
+        {
+          "questionEn": "Mohammedan Anglo-Oriental College was later known as:",
+          "questionHi": "मोहम्मडन एंग्लो-ओरिएंटल कॉलेज को बाद में किस नाम से जाना गया?",
+          "options": [
+            "Aligarh Muslim University / अलीगढ़ मुस्लिम विश्वविद्यालय",
+            "Jamia Millia Islamia / जामिया मिलिया इस्लामिया",
+            "Osmania University / उस्मानिया विश्वविद्यालय",
+            "Banaras Hindu University / बनारस हिंदू विश्वविद्यालय"
+          ],
+          "answer": 0,
+          "explanation": "Founded by Sir Syed Ahmad Khan in 1875 at Aligarh, the Mohammedan Anglo-Oriental College was elevated to Aligarh Muslim University (AMU) in 1920."
+        },
+        {
+          "questionEn": "Who led the Revolt of 1857 in Kanpur?",
+          "questionHi": "कानपुर में 1857 के विद्रोह का नेतृत्व किसने किया?",
+          "options": [
+            "Rani Lakshmibai / रानी लक्ष्मीबाई",
+            "Nana Saheb / नाना साहेब",
+            "Kunwar Singh / कुंवर सिंह",
+            "Begum Hazrat Mahal / बेगम हजरत महल"
+          ],
+          "answer": 1,
+          "explanation": "Nana Saheb (adopted son of Peshwa Baji Rao II) led the 1857 revolt in Kanpur, assisted by Tatya Tope."
+        },
+        {
+          "questionEn": "The deity 'Purandar' in the Rig Veda refers to:",
+          "questionHi": "ऋग्वेद में 'पुरंदर' देवता किसे कहा गया है?",
+          "options": [
+            "Indra / इंद्र",
+            "Agni / अग्नि",
+            "Varuna / वरुण",
+            "Soma / सोम"
+          ],
+          "answer": 0,
+          "explanation": "In the Rig Veda, Lord Indra is called 'Purandar' meaning 'destroyer of forts'."
+        },
+        {
+          "questionEn": "Who presides over the Joint Session of Parliament?",
+          "questionHi": "संसद के संयुक्त अधिवेशन की अध्यक्षता कौन करता है?",
+          "options": [
+            "President of India / भारत के राष्ट्रपति",
+            "Vice President / उपराष्ट्रपति",
+            "Speaker of Lok Sabha / लोकसभा अध्यक्ष",
+            "Prime Minister / प्रधानमंत्री"
+          ],
+          "answer": 2,
+          "explanation": "Under Article 118(4) of the Constitution, the Speaker of the Lok Sabha presides over a joint sitting of Parliament summoned by the President under Article 108."
+        },
+        {
+          "questionEn": "Who is known as the 'Bismarck of India'?",
+          "questionHi": "'भारत का बिस्मार्क' किसे कहा जाता है?",
+          "options": [
+            "Mahatma Gandhi / महात्मा गांधी",
+            "Jawaharlal Nehru / जवाहरलाल नेहरू",
+            "Sardar Patel / सरदार पटेल",
+            "Subhas Chandra Bose / सुभाष चंद्र बोस"
+          ],
+          "answer": 2,
+          "explanation": "Sardar Vallabhbhai Patel earned the title 'Bismarck of India' for successfully integrating over 560 princely states into the Indian Union."
+        },
+        {
+          "questionEn": "Which industry is known as the 'Sunrise Industry'?",
+          "questionHi": "कौन-सा उद्योग 'सनराइज' उद्योग के नाम से जाना जाता है?",
+          "options": [
+            "Cotton Industry / सूती उद्योग",
+            "Information Technology / सूचना प्रौद्योगिकी",
+            "Industry of Coal / कोयला उद्योग",
+            "Insurance / इन्स्योरेन्स"
+          ],
+          "answer": 1,
+          "explanation": "Information Technology (IT) is called a 'Sunrise Industry' because of its rapid growth, high innovation potential, and rising global demand."
+        },
+        {
+          "questionEn": "Who is the author of the book 'Mudrarakshasa'?",
+          "questionHi": "'मुद्राराक्षस' नामक पुस्तक का लेखक कौन था?",
+          "options": [
+            "Kautilya / कौटिल्य",
+            "Vishakhadatta / विशाखदत्त",
+            "Banabhatta / बाणभट्ट",
+            "Kalidasa / कालिदास"
+          ],
+          "answer": 1,
+          "explanation": "Vishakhadatta authored the Sanskrit political drama 'Mudrarakshasa', narrating Chandragupta Maurya's rise to power with Chanakya's help."
+        },
+        {
+          "questionEn": "Which one of the following Sikh Gurus wrote 'Zafarnama' in Persian?",
+          "questionHi": "किस सिक्ख गुरु ने फारसी में 'जफरनामा' लिखा था?",
+          "options": [
+            "Guru Gobind Singh / गुरु गोबिंद सिंह",
+            "Guru Angad Dev / गुरु अंगद देव",
+            "Guru Ram Das / गुरु राम दास",
+            "Guru Har Rai / गुरु हर राय"
+          ],
+          "answer": 0,
+          "explanation": "Guru Gobind Singh, the 10th Sikh Guru, wrote the 'Zafarnama' (Epistle of Victory) in Persian to Mughal Emperor Aurangzeb in 1705."
+        },
+        {
+          "questionEn": "Which countries are the group of 'Fourth World'?",
+          "questionHi": "चतुर्थ विश्व किन देशों का समूह है?",
+          "options": [
+            "Coal Producing Countries / कोयला उत्पादक देश",
+            "Gold Producing Countries / सोना उत्पादक देश",
+            "Silver Producing Countries / चाँदी उत्पादक देश",
+            "Oil Producing Countries / तेल उत्पादक देश"
+          ],
+          "answer": 3,
+          "explanation": "Per classic Indian exam usage (HPBOSE/SSC), oil-producing countries (OPEC) or least-developed nations have been termed 'Fourth World'; in this specific option set, (D) Oil Producing Countries is the intended key."
+        },
+        {
+          "questionEn": "The Greek historian Megasthenes visited India during the reign of which Indian ruler?",
+          "questionHi": "प्रसिद्ध यूनानी इतिहासकार मेगस्थनीज किस भारतीय शासक के शासनकाल में भारत आये थे?",
+          "options": [
+            "Ashoka / अशोक",
+            "Harshvardhan / हर्षवर्धन",
+            "Chandragupta Maurya / चन्द्रगुप्त मौर्य",
+            "Samudragupta / समुद्रगुप्त"
+          ],
+          "answer": 2,
+          "explanation": "Megasthenes was the ambassador of Seleucus I Nicator to the court of Chandragupta Maurya and wrote 'Indica'."
+        },
+        {
+          "questionEn": "What was 'Chauth'?",
+          "questionHi": "'चौथ' क्या था?",
+          "options": [
+            "A Religious tax imposed by Aurangzeb / औरंगजेब द्वारा लगाया गया एक धार्मिक कर",
+            "A Road tax imposed by Rajiya Begam / रजिया बेगम द्वारा लगाया गया एक मार्ग कर",
+            "An Irrigation tax imposed by Akbar / अकबर द्वारा लगाया गया सिंचाई कर",
+            "A Revenue tax imposed by Shivaji on neighbouring states / शिवाजी द्वारा पड़ोसी राज्यों पर लगाया गया भूमि कर"
+          ],
+          "answer": 3,
+          "explanation": "Chauth was a 25% (one-fourth) revenue levy collected by the Marathas under Shivaji from neighbouring non-Maratha territories in exchange for protection from raids."
+        },
+        {
+          "questionEn": "Who was the Governor General of India during the Revolt of 1857 A.D.?",
+          "questionHi": "1857 ई. के विद्रोह के समय भारत का गवर्नर जनरल कौन था?",
+          "options": [
+            "Lord Canning / लार्ड कैनिंग",
+            "Lord Dalhousie / लार्ड डलहौजी",
+            "William Bentinck / विलियम बेंटिंक",
+            "Lord Ripon / लार्ड रिपन"
+          ],
+          "answer": 0,
+          "explanation": "Lord Canning was the Governor-General of India during the Revolt of 1857 and later became the first Viceroy of India under the Government of India Act, 1858."
+        },
+        {
+          "questionEn": "Who is the writer of 'Anandamath'?",
+          "questionHi": "आनंदमठ के लेखक कौन हैं?",
+          "options": [
+            "Rabindranath Tagore / रवीन्द्रनाथ टैगोर",
+            "Bankim Chandra Chatterjee / बंकिम चंद्र चटर्जी",
+            "Sarojini Naidu / सरोजिनी नायडू",
+            "Aurobindo Ghosh / अरबिंदो घोष"
+          ],
+          "answer": 1,
+          "explanation": "Bankim Chandra Chatterjee published the Bengali novel 'Anandamath' in 1882, which contains India's national song 'Vande Mataram'."
+        },
+        {
+          "questionEn": "Which Article of the Indian Constitution prescribes Hindi as the Official Language of the Union?",
+          "questionHi": "भारतीय संविधान के किस अनुच्छेद हिन्दी को संघ की राजभाषा का दर्जा दिया गया है?",
+          "options": [
+            "Article 342 / अनुच्छेद 342",
+            "Article 343 (1) / अनुच्छेद 343 (1)",
+            "Article 345 (1) / अनुच्छेद 345 (1)",
+            "Article 350 / अनुच्छेद 350"
+          ],
+          "answer": 1,
+          "explanation": "Article 343(1) states that the official language of the Union shall be Hindi in Devanagari script."
+        },
+        {
+          "questionEn": "Who wrote the 'Tughlaqnama'?",
+          "questionHi": "'तुगलकनामा' किसने लिखा था?",
+          "options": [
+            "Chand Bardai / चंदबरदाई",
+            "Amir Khusro / अमीर खुसरो",
+            "Firdausi / फिरदौसी",
+            "None of these / इनमें से कोई नहीं"
+          ],
+          "answer": 1,
+          "explanation": "Amir Khusro wrote 'Tughlaqnama' documenting the rise of Ghiyas-ud-din Tughlaq."
+        },
+        {
+          "questionEn": "Who composed the Gayatri Mantra?",
+          "questionHi": "गायत्री मंत्र की रचना किसने की थी?",
+          "options": [
+            "Vishwamitra / विश्वामित्र",
+            "Vashishth / वशिष्ठ",
+            "Indra / इन्द्र",
+            "Tulsidas / तुलसीदास"
+          ],
+          "answer": 0,
+          "explanation": "The Gayatri Mantra (in Mandala 3 of the Rig Veda) was composed by Sage Vishwamitra and is dedicated to the solar deity Savitr."
+        },
+        {
+          "questionEn": "Which day is observed as the National Safe Motherhood Day?",
+          "questionHi": "राष्ट्रीय सुरक्षित मातृत्व दिवस कब मनाया जाता है?",
+          "options": [
+            "11 April / 11 अप्रैल",
+            "7 January / 7 जनवरी",
+            "18 September / 18 सितम्बर",
+            "22 December / 22 दिसम्बर"
+          ],
+          "answer": 0,
+          "explanation": "National Safe Motherhood Day is observed annually on 11 April in India—the birth anniversary of Kasturba Gandhi."
+        },
+        {
+          "questionEn": "Who was the last Governor General of Independent India?",
+          "questionHi": "स्वतंत्र भारत के अन्तिम गवर्नर जनरल कौन थे?",
+          "options": [
+            "Lord Mountbatten / लार्ड मॉउंटबेटन",
+            "C. Rajagopalachari / सी. राजगोपालाचारी",
+            "Attlee / एटली",
+            "Sukumar Sen / सुकुमार सेन"
+          ],
+          "answer": 1,
+          "explanation": "C. Rajagopalachari was the first Indian and the last Governor-General of Independent India (June 1948 – January 1950)."
+        },
+        {
+          "questionEn": "Which Constitutional Amendment reduced the voting age from 21 to 18 years for General Elections?",
+          "questionHi": "किस संवैधानिक संशोधन द्वारा मत (वोट) देने की आयु 21 वर्ष से कम करके 18 वर्ष की गई थी?",
+          "options": [
+            "42nd Amendment / 42वें संशोधन",
+            "44th Amendment / 44वें संशोधन",
+            "73rd Amendment / 73वें संशोधन",
+            "61st Amendment / 61वें संशोधन"
+          ],
+          "answer": 3,
+          "explanation": "The 61st Constitutional Amendment Act, 1988 (effective March 1989) lowered the voting age for Lok Sabha and State Assembly elections from 21 to 18 years."
+        },
+        {
+          "questionEn": "Who administers the Oath to the President of India?",
+          "questionHi": "भारत के राष्ट्रपति को शपथ कौन दिलाता है?",
+          "options": [
+            "Chief Justice of Supreme Court / सर्वोच्च न्यायालय का मुख्य न्यायाधीश",
+            "Speaker of Lok Sabha / लोकसभा अध्यक्ष",
+            "Vice President / उपराष्ट्रपति",
+            "Attorney General of India / भारत के महान्यायवादी"
+          ],
+          "answer": 0,
+          "explanation": "Under Article 60, the Chief Justice of India (or the senior-most judge of the Supreme Court in their absence) administers the oath of office to the President."
+        },
+        {
+          "questionEn": "Which Operation was carried out by the Government of India to evacuate its citizens from war-torn Ukraine?",
+          "questionHi": "युद्ध ग्रस्त यूक्रेन से भारतीयों की वापसी के लिए भारत सरकार द्वारा कौन-सा ऑपरेशन चलाया गया था?",
+          "options": [
+            "Operation Ganga / ऑपरेशन गंगा",
+            "Operation Kyiv / ऑपरेशन कीव",
+            "Operation Vijay / ऑपरेशन विजय",
+            "Operation Sangam / ऑपरेशन संगम"
+          ],
+          "answer": 0,
+          "explanation": "Launched in February 2022, Operation Ganga evacuated thousands of stranded Indian citizens (mostly students) from Ukraine via neighbouring countries."
+        },
+        {
+          "questionEn": "Where is the Bibi Ka Maqbara situated in India?",
+          "questionHi": "भारत में बीबी का मकबरा कहाँ स्थित है?",
+          "options": [
+            "Hyderabad / हैदराबाद",
+            "Delhi / दिल्ली",
+            "Aurangabad / औरंगाबाद",
+            "Panipat / पानीपत"
+          ],
+          "answer": 2,
+          "explanation": "Bibi Ka Maqbara, built by Aurangzeb's son Azam Shah in 1678 in memory of Dilras Banu Begum, is located in Aurangabad (now Chhatrapati Sambhajinagar), Maharashtra."
+        },
+        {
+          "questionEn": "Who wrote the poem 'Sare Jahan Se Achha Hindustan Hamara'?",
+          "questionHi": "'सारे जहाँ से अच्छा हिंदुस्तान हमारा' के रचनाकार हैं:",
+          "options": [
+            "Rabindranath Tagore / रवीन्द्रनाथ टैगोर",
+            "Atal Bihari Vajpayee / अटल बिहारी वाजपेयी",
+            "Muhammad Iqbal / मुहम्मद इकबाल",
+            "Rahmat Ali / रहमत अली"
+          ],
+          "answer": 2,
+          "explanation": "Written by poet Muhammad Iqbal in Urdu in 1904, it is also known as 'Tarana-e-Hind'."
+        },
+        {
+          "questionEn": "Who was the British Monarch at the time of Indian Independence in 1947 A.D.?",
+          "questionHi": "1947 ई. में भारत की आजादी के समय इंग्लैंड के सम्राट कौन था/थी?",
+          "options": [
+            "Queen Elizabeth / रानी एलिजाबेथ",
+            "George V / जॉर्ज पंचम",
+            "George VI / जॉर्ज षष्टम",
+            "Queen Victoria / रानी विक्टोरिया"
+          ],
+          "answer": 2,
+          "explanation": "King George VI was the British monarch (and last Emperor of India) at the time of Indian independence on 15 August 1947."
+        },
+        {
+          "questionEn": "How many total members are there in the UN Security Council?",
+          "questionHi": "सुरक्षा परिषद में कुल कितने सदस्य हैं:",
+          "options": [
+            "5",
+            "8",
+            "10",
+            "15"
+          ],
+          "answer": 3,
+          "explanation": "The UN Security Council has 15 members: 5 permanent veto-holding members (P5: USA, UK, France, Russia, China) and 10 non-permanent members elected for 2-year terms."
+        },
+        {
+          "questionEn": "'Buddhacharita', also known as the 'Ramayana of Buddhists', was composed by:",
+          "questionHi": "बुद्धचरित जिसे 'बौद्धों का रामायण' कहा जाता है, के रचनाकार हैं:",
+          "options": [
+            "Ashwaghosh / अश्वघोष",
+            "Nagarjuna / नागार्जुन",
+            "Vasumitra / वसुमित्र",
+            "Amrapali / आम्रपाली"
+          ],
+          "answer": 0,
+          "explanation": "Ashwaghosha, a court poet of Kanishka, composed the Sanskrit epic poem 'Buddhacharita' narrating the life of Gautama Buddha."
+        },
+        {
+          "questionEn": "Who has the distinction of serving as the Chief Justice of India, President and Vice President of India?",
+          "questionHi": "निम्नलिखित में से किसे भारत का मुख्य न्यायाधीश, राष्ट्रपति और उप-राष्ट्रपति की सेवा करने का गौरव प्राप्त है?",
+          "options": [
+            "Justice M. Hidayatullah / जस्टिस एम. हिदायतुल्लाह",
+            "Dr. Abdul Kalam / डॉ. अब्दुल कलाम",
+            "Dr. Radhakrishnan / राधाकृष्णन",
+            "V. V. Giri / वी. वी. गिरि"
+          ],
+          "answer": 0,
+          "explanation": "Justice Mohammad Hidayatullah served as Chief Justice of India (1968–70), Acting President of India (1969), and Vice President of India (1979–84)."
+        },
+        {
+          "questionEn": "Which of the following bills can originate ONLY in the Lok Sabha?",
+          "questionHi": "निम्न में से किस बिल को केवल लोकसभा में ही पेश किया जाता है?",
+          "options": [
+            "Money Bill / धन विधेयक",
+            "Constitutional Amendment Bill / संविधान संशोधन विधेयक",
+            "Ordinary Bill / साधारण बिल",
+            "Election Reform Bill / चुनाव सुधार बिल"
+          ],
+          "answer": 0,
+          "explanation": "Under Article 109 and 110 of the Constitution, a Money Bill can only be introduced in the Lok Sabha with the prior recommendation of the President."
+        },
+        {
+          "questionEn": "Which layer of the atmosphere is free from clouds?",
+          "questionHi": "वायुमण्डल की कौन-सी परत बादल से विहीन है?",
+          "options": [
+            "Troposphere / क्षोभ मण्डल",
+            "Stratosphere / समताप मण्डल",
+            "Mesosphere / मध्य मण्डल",
+            "None of the above / उपरोक्त में से कोई नहीं"
+          ],
+          "answer": 1,
+          "explanation": "The Stratosphere is virtually free from clouds and weather disturbances, making it ideal for commercial jet flights. It also contains the ozone layer."
+        },
+        {
+          "questionEn": "Which Strait separates India from Sri Lanka?",
+          "questionHi": "कौन-सी जलसंधि भारत को श्रीलंका से पृथक करती है?",
+          "options": [
+            "Malacca / मालक्का",
+            "Palk Strait / पाक जलसंधि",
+            "Sunda Strait / सुण्डा जलसंधि",
+            "Bass Strait / बास जलसंधि"
+          ],
+          "answer": 1,
+          "explanation": "The Palk Strait lies between Tamil Nadu (India) and the Jaffna District of Sri Lanka, connecting the Bay of Bengal with the Gulf of Mannar."
+        },
+        {
+          "questionEn": "Which Pass connects Kashmir to the rest of India?",
+          "questionHi": "कश्मीर को शेष भारत से जोड़ने वाला दर्रा कौन-सा है?",
+          "options": [
+            "Bolan Pass / बोलन दर्रा",
+            "Niti Pass / नीति दर्रा",
+            "Banihal Pass / बनिहाल दर्रा",
+            "Karakoram Pass / कराकोरम दर्रा"
+          ],
+          "answer": 2,
+          "explanation": "The Banihal Pass (across the Pir Panjal range, traversed by the Jawahar Tunnel and Banihal-Qazigund road tunnel) connects the Kashmir Valley with Jammu and the rest of India."
+        },
+        {
+          "questionEn": "The Tropic of Cancer passes through which of the following States?",
+          "questionHi": "कर्क रेखा निम्न में से किस राज्य से होकर गुजरती है?",
+          "options": [
+            "Himachal Pradesh / हिमाचल प्रदेश",
+            "Maharashtra / महाराष्ट्र",
+            "Odisha / ओडिसा",
+            "Rajasthan / राजस्थान"
+          ],
+          "answer": 3,
+          "explanation": "The Tropic of Cancer (23.5° N) passes through 8 Indian states: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura, and Mizoram."
+        },
+        {
+          "questionEn": "In which of the following places is the Shompen tribe found?",
+          "questionHi": "निम्नलिखित में से किस स्थान में शोम्पेन जनजाति पायी जाती है?",
+          "options": [
+            "Nilgiri Hills / नीलगिरि पर्वतमाला",
+            "Nicobar Island / निकोबार द्वीप",
+            "Spiti Valley / स्पिति घाटी",
+            "Lakshadweep Island / लक्षद्वीप टापू"
+          ],
+          "answer": 1,
+          "explanation": "The Shompen are an indigenous Particularly Vulnerable Tribal Group (PVTG) inhabiting the interior of Great Nicobar Island."
+        },
+        {
+          "questionEn": "Zila Parishad is the ___ tier of the Panchayati Raj system.",
+          "questionHi": "जिला परिषद् पंचायती राज प्रणाली का ___ स्तर है।",
+          "options": [
+            "First / पहला",
+            "Second / दूसरा",
+            "Third / तीसरा",
+            "None of the above / उपरोक्त में से कोई नहीं"
+          ],
+          "answer": 2,
+          "explanation": "Under the 73rd Constitutional Amendment, the 3-tier Panchayati Raj system comprises: Gram Panchayat (1st/village), Panchayat Samiti (2nd/block), and Zila Parishad (3rd/district)."
+        },
+        {
+          "questionEn": "Which one of the following was an Extremist Leader?",
+          "questionHi": "निम्न में से कौन चरमपंथी नेता था?",
+          "options": [
+            "Aurobindo Ghosh / अरबिंदो घोष",
+            "Dadabhai Naoroji / दादा भाई नौरोजी",
+            "Womesh Chandra Bonnerjee / उमेश चन्द्र बनर्जी",
+            "Pherozeshah Mehta / फिरोजशाह मेहता"
+          ],
+          "answer": 0,
+          "explanation": "Aurobindo Ghosh (along with Lal-Bal-Pal) belonged to the Extremist wing of the Indian National Congress, while Naoroji, Bonnerjee, and Mehta were Moderates."
+        },
+        {
+          "questionEn": "The word 'VETO' is derived from which language?",
+          "questionHi": "'वीटो' किस भाषा का शब्द है?",
+          "options": [
+            "Latin / लैटिन",
+            "French / फ्रांसीसी",
+            "English / अंग्रेजी",
+            "Chinese / चीनी"
+          ],
+          "answer": 0,
+          "explanation": "'Veto' is a Latin word meaning 'I forbid'."
+        },
+        {
+          "questionEn": "The split between the Extremists and Moderates took place in which session of the Indian National Congress?",
+          "questionHi": "भारतीय राष्ट्रीय कांग्रेस के किस अधिवेशन में नरमपंथी नेताओं और चरमपंथी नेताओं के बीच विभाजन हुआ?",
+          "options": [
+            "Surat / सूरत",
+            "Calcutta / कलकत्ता",
+            "Lahore / लाहौर",
+            "Bombay / बम्बई"
+          ],
+          "answer": 0,
+          "explanation": "The famous Surat Split occurred in the 1907 Surat Session of the Indian National Congress, presided over by Rash Behari Ghosh."
+        },
+        {
+          "questionEn": "The largest Peninsula in the world is:",
+          "questionHi": "विश्व का सबसे बड़ा प्रायद्वीप है:",
+          "options": [
+            "India / भारत",
+            "Arabian Peninsula / अरब प्रायद्वीप",
+            "Greenland / ग्रीनलैण्ड",
+            "Qatar / कतर"
+          ],
+          "answer": 1,
+          "explanation": "The Arabian Peninsula (about 3.2 million sq km) is the world's largest peninsula. (Greenland is the largest island.)"
+        },
+        {
+          "questionEn": "Ashoka learned Buddhism from which Buddhist Monk?",
+          "questionHi": "अशोक ने किस बौद्ध भिक्षु से बौद्ध धर्म की शिक्षा ग्रहण की थी?",
+          "options": [
+            "Brahmagupta / ब्रह्मगुप्त",
+            "Dev Gupta / देव गुप्त",
+            "Shashi Gupta / शशि गुप्त",
+            "Upagupta / उप गुप्त"
+          ],
+          "answer": 3,
+          "explanation": "According to Buddhist tradition (Ashokavadana), Emperor Ashoka was initiated into Buddhism by the monk Upagupta."
+        },
+        {
+          "questionEn": "Where did the 'Quit India' movement start?",
+          "questionHi": "'भारत छोड़ो' आंदोलन कहाँ से प्रारम्भ हुआ था?",
+          "options": [
+            "Delhi / दिल्ली",
+            "Calcutta / कोलकाता",
+            "Nagpur / नागपुर",
+            "Bombay / बम्बई"
+          ],
+          "answer": 3,
+          "explanation": "Mahatma Gandhi launched the Quit India Movement on 8 August 1942 at Gowalia Tank Maidan (August Kranti Maidan) in Bombay (now Mumbai)."
+        },
+        {
+          "questionEn": "The National Judicial Appointments Commission (NJAC) was constituted by which Constitutional Amendment?",
+          "questionHi": "राष्ट्रीय न्यायिक नियुक्ति आयोग का गठन किस संवैधानिक संशोधन के द्वारा किया गया है?",
+          "options": [
+            "99th Constitutional Amendment / 99वाँ संवैधानिक संशोधन",
+            "98th Constitutional Amendment / 98वाँ संवैधानिक संशोधन",
+            "97th Constitutional Amendment / 97वाँ संवैधानिक संशोधन",
+            "100th Constitutional Amendment / 100वाँ संवैधानिक संशोधन"
+          ],
+          "answer": 0,
+          "explanation": "The 99th Constitutional Amendment Act, 2014 created the NJAC to replace the Collegium system; the Supreme Court struck it down as unconstitutional in 2015."
+        },
+        {
+          "questionEn": "In which Article of the Constitution has the Right to Education been kept?",
+          "questionHi": "शिक्षा के अधिकार को संविधान के किस अनुच्छेद में रखा गया है?",
+          "options": [
+            "Article 21(A) / अनुच्छेद 21(A)",
+            "Article 51(A) / अनुच्छेद 51(A)",
+            "Article 39(A) / अनुच्छेद 39(A)",
+            "None of the above / उपरोक्त में से कोई नहीं"
+          ],
+          "answer": 0,
+          "explanation": "Inserted by the 86th Constitutional Amendment Act, 2002, Article 21A guarantees free and compulsory education to children aged 6 to 14 years."
+        },
+        {
+          "questionEn": "Who was the President of India on 25 June 1975 when the Emergency was imposed?",
+          "questionHi": "25 जून, 1975 को जब देश में आपातकाल लागू हुआ था उस समय देश के राष्ट्रपति कौन थे?",
+          "options": [
+            "Dr. Zakir Hussain / डॉ. जाकिर हुसैन",
+            "Fakhruddin Ali Ahmed / फखरुद्दीन अली अहमद",
+            "Giani Zail Singh / ज्ञानी जैल सिंह",
+            "Dr. Radhakrishnan / डॉ. राधाकृष्णन"
+          ],
+          "answer": 1,
+          "explanation": "President Fakhruddin Ali Ahmed signed the proclamation of National Emergency on 25 June 1975 on the advice of PM Indira Gandhi."
+        },
+        {
+          "questionEn": "When was the National Flag of India adopted by the Constituent Assembly?",
+          "questionHi": "संविधान सभा द्वारा भारत के राष्ट्रीय ध्वज को कब अपनाया गया था?",
+          "options": [
+            "22 July, 1946 A.D. / 22 जुलाई, 1946 ई.",
+            "22 July, 1947 A.D. / 22 जुलाई, 1947 ई.",
+            "22 July, 1948 A.D. / 22 जुलाई, 1948 ई.",
+            "22 July, 1949 A.D. / 22 जुलाई, 1949 ई."
+          ],
+          "answer": 1,
+          "explanation": "The Constituent Assembly formally adopted the Tricolour (designed by Pingali Venkayya) as India's National Flag on 22 July 1947."
+        },
+        {
+          "questionEn": "The Election Process in India is described in:",
+          "questionHi": "भारत में चुनाव प्रक्रिया का वर्णन किया गया है:",
+          "options": [
+            "Representation of the People Act, 1951 / जनप्रतिनिधित्व कानून 1951 में",
+            "Representation of the People Act, 1952 / जनप्रतिनिधित्व कानून 1952 में",
+            "Representation of the People Act, 1950 / जनप्रतिनिधित्व कानून 1950 में",
+            "None of the above / उपरोक्त में से कोई नहीं"
+          ],
+          "answer": 0,
+          "explanation": "The Representation of the People Act, 1951 governs the actual conduct of elections, qualifications/disqualifications of candidates, and corrupt practices."
+        },
+        {
+          "questionEn": "Under which Article of the Constitution has the provision of the Office of the President been made?",
+          "questionHi": "संविधान के किस अनुच्छेद के अन्तर्गत राष्ट्रपति के पद का प्रावधान किया गया है?",
+          "options": [
+            "Article 61 / अनुच्छेद 61",
+            "Article 51 / अनुच्छेद 51",
+            "Article 53 / अनुच्छेद 53",
+            "Article 52 / अनुच्छेद 52"
+          ],
+          "answer": 3,
+          "explanation": "Article 52 states: 'There shall be a President of India.' Article 53 deals with executive power, and Article 61 covers impeachment."
+        },
+        {
+          "questionEn": "When was the Wildlife Protection Act implemented in India?",
+          "questionHi": "भारत में वन्यजीव सुरक्षा अधिनियम कब लागू किया गया था?",
+          "options": [
+            "1970 A.D. / 1970 ई.",
+            "1971 A.D. / 1971 ई.",
+            "1972 A.D. / 1972 ई.",
+            "1973 A.D. / 1973 ई."
+          ],
+          "answer": 2,
+          "explanation": "The Wildlife (Protection) Act was enacted by the Parliament of India in 1972 to protect wild animals, birds, and plants."
+        },
+        {
+          "questionEn": "Rubber is related to which type of vegetation?",
+          "questionHi": "रबड़ का सम्बन्ध किस प्रकार की वनस्पति से है?",
+          "options": [
+            "Tundra / टुंड्रा",
+            "Himalaya / हिमालय",
+            "Mangrove / मैंग्रोव",
+            "Tropical Rainforest / उष्णकटिबंधीय वर्षा वन"
+          ],
+          "answer": 3,
+          "explanation": "Natural rubber (Hevea brasiliensis) thrives in hot, humid Tropical Rainforest climates with heavy annual rainfall."
+        },
+        {
+          "questionEn": "Which of the following industries uses Limestone as raw material?",
+          "questionHi": "निम्न में से कौन-सा उद्योग चूना पत्थर को कच्चे माल के रूप में प्रयुक्त करता है?",
+          "options": [
+            "Aluminium / एल्यूमिनियम",
+            "Cement / सीमेंट",
+            "Plastic / प्लास्टिक",
+            "Motor Vehicle / मोटरगाड़ी"
+          ],
+          "answer": 1,
+          "explanation": "Limestone (calcium carbonate) is the primary raw material in cement manufacturing."
+        },
+        {
+          "questionEn": "Which is the country with the highest Human Development Index (as per UNDP 2021–22 report)?",
+          "questionHi": "सबसे उच्च मानव विकास सूचकांक वाला देश कौन-सा है?",
+          "options": [
+            "Norway / नॉर्वे",
+            "Ireland / आयरलैंड",
+            "Switzerland / स्विट्जरलैंड",
+            "Hong Kong / हांगकांग"
+          ],
+          "answer": 2,
+          "explanation": "In the UNDP Human Development Report 2021–22 (released September 2022, just before this exam), Switzerland ranked #1 globally (HDI 0.962), narrowly ahead of Norway (0.961). Historically Norway held #1 for many years, and Iceland led the 2025 HDR."
+        },
+        {
+          "questionEn": "A landmass bounded by sea on three sides is referred to as:",
+          "questionHi": "तीन ओर से घिरे भू-भाग को कहा जाता है:",
+          "options": [
+            "Coast / तट",
+            "Isthmus / स्थलडमरूमध्य",
+            "Island / द्वीप",
+            "Peninsula / प्रायद्वीप"
+          ],
+          "answer": 3,
+          "explanation": "A peninsula is surrounded by water on three sides (e.g., the Indian Peninsula and Arabian Peninsula)."
+        },
+        {
+          "questionEn": "Gandhi Sagar Dam was constructed over which river?",
+          "questionHi": "गांधी सागर बांध किस नदी पर बनाया गया?",
+          "options": [
+            "Son / सोन",
+            "Chambal / चम्बल",
+            "Betwa / बेतवा",
+            "Mahi / माही"
+          ],
+          "answer": 1,
+          "explanation": "Gandhi Sagar Dam (Madhya Pradesh) is one of the four major dams built on the Chambal River."
+        },
+        {
+          "questionEn": "Who wrote the book 'Poverty and Un-British Rule in India'?",
+          "questionHi": "'पॉवर्टी एण्ड अन-ब्रिटिश रूल इन इंडिया' पुस्तक किसने लिखी?",
+          "options": [
+            "Mahatma Gandhi / महात्मा गांधी",
+            "Bhimrao Ambedkar / भीमराव अम्बेडकर",
+            "Dadabhai Naoroji / दादा भाई नौरोजी",
+            "Shashi Tharoor / शशि थरूर"
+          ],
+          "answer": 2,
+          "explanation": "Dadabhai Naoroji, the 'Grand Old Man of India', published this landmark work in 1901 formulating the 'Drain of Wealth' theory."
+        },
+        {
+          "questionEn": "Who gave the title 'Gurudev' to Rabindranath Tagore?",
+          "questionHi": "रविन्द्रनाथ टैगोर को 'गुरुदेव' उपाधि किसने दी?",
+          "options": [
+            "Bal Gangadhar Tilak / बाल गंगाधर तिलक",
+            "Gopal Krishna Gokhale / गोपाल कृष्ण गोखले",
+            "Mahatma Gandhi / महात्मा गांधी",
+            "Sarojini Naidu / सरोजिनी नायडू"
+          ],
+          "answer": 2,
+          "explanation": "Mahatma Gandhi gave Rabindranath Tagore the title 'Gurudev', and Tagore in turn called Gandhi 'Mahatma'."
+        },
+        {
+          "questionEn": "Who was the first Indian to use the word 'Swaraj' in 1906 A.D.?",
+          "questionHi": "1906 ई. में स्वराज शब्द का प्रयोग करने वाले प्रथम भारतीय कौन थे?",
+          "options": [
+            "Bal Gangadhar Tilak / बाल गंगाधर तिलक",
+            "Gopal Krishna Gokhale / गोपाल कृष्ण गोखले",
+            "Dadabhai Naoroji / दादा भाई नौरोजी",
+            "Lala Lajpat Rai / लाला लाजपत राय"
+          ],
+          "answer": 2,
+          "explanation": "Dadabhai Naoroji first declared 'Swaraj' (self-rule) as the official goal of the Indian National Congress during the 1906 Calcutta Session."
+        },
+        {
+          "questionEn": "Who founded the Naujawan Bharat Sabha?",
+          "questionHi": "नौजवान भारत सभा की स्थापना किसने की थी?",
+          "options": [
+            "Bhagat Singh / भगत सिंह",
+            "Master Tara Chand / मास्टर तारा चन्द",
+            "Krishan Mohan / कृष्ण मोहन",
+            "Yashpal / यशपाल"
+          ],
+          "answer": 0,
+          "explanation": "Shaheed Bhagat Singh founded the Naujawan Bharat Sabha in March 1926 in Lahore to mobilize youth against British rule."
+        },
+        {
+          "questionEn": "Which is the only continent through which the Equator, Tropic of Cancer and Tropic of Capricorn pass?",
+          "questionHi": "वह एकमात्र महाद्वीप कौन-सा है जो भूमध्य रेखा, कर्क रेखा और मकर कटिबंध से होकर जाती है?",
+          "options": [
+            "Asia / एशिया",
+            "Europe / यूरोप",
+            "Africa / अफ्रीका",
+            "South America / दक्षिण अमेरिका"
+          ],
+          "answer": 2,
+          "explanation": "Africa is the only continent crossed by all three major latitude lines: the Tropic of Cancer, the Equator, and the Tropic of Capricorn."
+        },
+        {
+          "questionEn": "The famous King Pulakeshin II belonged to which of the following dynasties?",
+          "questionHi": "पुलकेशिन द्वितीय किस राजवंश के एक प्रसिद्ध शासक थे?",
+          "options": [
+            "Chola / चोल",
+            "Chera / चेरा",
+            "Rashtrakuta / राष्ट्रकूट",
+            "Chalukya / चालुक्य"
+          ],
+          "answer": 3,
+          "explanation": "Pulakeshin II (610–642 CE) was the greatest ruler of the Badami Chalukya dynasty; he famously defeated Emperor Harshavardhana on the banks of the Narmada."
+        },
+        {
+          "questionEn": "In which language was the newspaper 'Kesari' published?",
+          "questionHi": "अखबार 'केसरी' किस भाषा में प्रकाशित होता था?",
+          "options": [
+            "Hindi / हिन्दी",
+            "Marathi / मराठी",
+            "Bangla / बांग्ला",
+            "English / अंग्रेजी"
+          ],
+          "answer": 1,
+          "explanation": "Bal Gangadhar Tilak founded two newspapers in 1881: 'Kesari' in Marathi and 'Mahratta' in English."
+        }
+      ]
+    },
+    {
+      "name": "Section-IV: General Awareness including Himachal Pradesh Current Affairs & Environmental Studies",
+      "questions": [
+        {
+          "questionEn": "Where were the Commonwealth Games 2022 held?",
+          "questionHi": "राष्ट्रमण्डल खेलों का आयोजन, 2022 में कहाँ हुआ?",
+          "options": [
+            "Beijing / बीजिंग",
+            "Tokyo / टोकियो",
+            "Moscow / मास्को",
+            "Birmingham / बर्मिंघम"
+          ],
+          "answer": 3,
+          "explanation": "The 2022 Commonwealth Games (22nd edition) were held in Birmingham, England, from 28 July to 8 August 2022."
+        },
+        {
+          "questionEn": "What was the real name of Munshi Premchand?",
+          "questionHi": "मुंशी प्रेमचंद का वास्तविक नाम क्या था?",
+          "options": [
+            "Jaishankar Prasad / जयशंकर प्रसाद",
+            "Rahul Sankrityayan / राहुल सांकृत्यायन",
+            "Rambola / रंबोला",
+            "Dhanpat Rai / धनपत राय"
+          ],
+          "answer": 3,
+          "explanation": "Munshi Premchand's real name was Dhanpat Rai Shrivastava (he also initially wrote under the pen name 'Nawab Rai')."
+        },
+        {
+          "questionEn": "Who was the Vice President of America at the time of this exam (Dec 2022)?",
+          "questionHi": "वर्तमान में अमेरिका के उपराष्ट्रपति का क्या नाम है? (दिसंबर 2022 परीक्षा संदर्भ)",
+          "options": [
+            "Joe Biden / जो बाइडन",
+            "Kamala Harris / कमला हैरिस",
+            "Mike Pence / माईक पैंस",
+            "None of these / इनमें से कोई नहीं"
+          ],
+          "answer": 1,
+          "explanation": "At the time of the December 2022 exam, Kamala Harris was the 49th Vice President of the United States (2021–2025)."
+        },
+        {
+          "questionEn": "Which of the following districts of Himachal Pradesh is situated in the 'Shivalik Region'?",
+          "questionHi": "इनमें से कौन-सा हिमाचल प्रदेश का जिला 'शिवालिक श्रेणी' में आता है?",
+          "options": [
+            "Kangra / कांगड़ा",
+            "Lahaul-Spiti / लाहौल-स्पीति",
+            "Kinnaur / किन्नौर",
+            "Una / ऊना"
+          ],
+          "answer": 3,
+          "explanation": "Una lies completely in the Outer Himalayan / Shivalik Foothills zone (though lower parts of Kangra also touch Shivalik, HPBOSE traditionally keys Una for pure Shivalik district)."
+        },
+        {
+          "questionEn": "The Mani Mahesh temple of Bharmour was built by:",
+          "questionHi": "मणि महेश मन्दिर जो भरमौर में स्थित है किसने बनवाया?",
+          "options": [
+            "Meru Varman / मेरु वर्मन",
+            "Yugantar Varman / युगान्तर वर्मन",
+            "Balabhadra Varman / बलभद्र वर्मन",
+            "Sahil Varman / साहिल वर्मन"
+          ],
+          "answer": 0,
+          "explanation": "Raja Meru Varman of Chamba built the famous Manimahesh Temple at Bharmour (along with Lakshana Devi, Ganesh, and Narsingh temples) around 680 CE."
+        },
+        {
+          "questionEn": "How many Rajya Sabha seats are there in Himachal Pradesh?",
+          "questionHi": "हिमाचल प्रदेश में राज्यसभा के लिए कितने सदस्य हैं?",
+          "options": [
+            "2",
+            "4",
+            "3",
+            "1"
+          ],
+          "answer": 2,
+          "explanation": "Himachal Pradesh sends 3 members to the Rajya Sabha and 4 members to the Lok Sabha."
+        },
+        {
+          "questionEn": "In the 'Pajhota Movement' of Sirmaur, who was the main freedom fighter?",
+          "questionHi": "सिरमौर के 'पझौता आन्दोलन' में किस स्वतंत्रता सेनानी का नाम मुख्य रूप से लिया जाता है?",
+          "options": [
+            "Vaid Surat Singh / वैद्य सूरत सिंह",
+            "Chaudhary Sher Jung / चौधरी शेर जंग",
+            "Shivanand Ramaul / शिवानंद रमौल",
+            "Nahar Singh / नाहर सिंह"
+          ],
+          "answer": 0,
+          "explanation": "Vaid Surat Singh (along with Lakshmi Singh and Madan Singh) was a prominent leader of the 1942 Pajhota Kisan Andolan in Sirmaur."
+        },
+        {
+          "questionEn": "Major Somnath Sharma was awarded the Param Vir Chakra posthumously; he belonged to which Regiment?",
+          "questionHi": "मेजर सोमनाथ शर्मा को परमवीर चक्र मरणोपरान्त दिया गया था, वह किस रेजीमेंट में थे?",
+          "options": [
+            "Dogra Regiment / डोगरा रेजीमेंट",
+            "Kumaon Regiment / कुमाऊँ रेजीमेंट",
+            "Garhwal Regiment / गढ़वाल रेजीमेंट",
+            "Punjab Regiment / पंजाब रेजीमेंट"
+          ],
+          "answer": 1,
+          "explanation": "Major Somnath Sharma (born in Dadh, Kangra district, HP) belonged to the 4th Battalion, Kumaon Regiment, and was India's first Param Vir Chakra recipient (1947)."
+        },
+        {
+          "questionEn": "How many Assembly Constituencies are there in Kangra district?",
+          "questionHi": "कांगड़ा जिले में कितने विधानसभा क्षेत्र हैं?",
+          "options": [
+            "15",
+            "12",
+            "16",
+            "14"
+          ],
+          "answer": 0,
+          "explanation": "Kangra is the largest district of Himachal Pradesh by population and has the highest number of Vidhan Sabha seats: 15 out of 68."
+        },
+        {
+          "questionEn": "Pin Valley National Park is located in which district of Himachal Pradesh?",
+          "questionHi": "पिन वैली नेशनल पार्क हिमाचल प्रदेश के किस जिले में है?",
+          "options": [
+            "Bilaspur / बिलासपुर",
+            "Lahaul-Spiti / लाहौल-स्पीति",
+            "Shimla / शिमला",
+            "Kangra / कांगड़ा"
+          ],
+          "answer": 1,
+          "explanation": "Pin Valley National Park is located in the cold desert Spiti region of Lahaul-Spiti district (established in 1987)."
+        },
+        {
+          "questionEn": "Between which two countries is the 49th Parallel line located?",
+          "questionHi": "49वीं समानांतर रेखा किन दो देशों के मध्य स्थित है?",
+          "options": [
+            "Germany–France / जर्मनी और फ्रांस",
+            "South Korea–North Korea / दक्षिण कोरिया और उत्तर कोरिया",
+            "Canada–America / कनाडा और अमेरिका",
+            "Chile–Peru / चिली और पेरू"
+          ],
+          "answer": 2,
+          "explanation": "The 49th Parallel forms the longest undefended international land border between Canada and the United States."
+        },
+        {
+          "questionEn": "If a Panchayat is dissolved, within what period will elections be held?",
+          "questionHi": "यदि पंचायत विघटित होती है तो किस अवधि के अंदर चुनाव होंगे?",
+          "options": [
+            "1 Month / 1 माह",
+            "3 Months / 3 माह",
+            "4 Months / 4 माह",
+            "6 Months / 6 माह"
+          ],
+          "answer": 3,
+          "explanation": "Under Article 243E of the Constitution, fresh elections must be completed within 6 months from the date of dissolution of a Panchayat."
+        },
+        {
+          "questionEn": "What is the name of the first Lokpal of India?",
+          "questionHi": "भारत के प्रथम लोकपाल का नाम क्या है?",
+          "options": [
+            "Pinaki Chandra Ghose / पिनाकी चंद्र घोष",
+            "Tushar Mehta / तुषार मेहता",
+            "Arun Kumar Mishra / अरुण कुमार मिश्रा",
+            "Harish Salve / हरीश साल्वे"
+          ],
+          "answer": 0,
+          "explanation": "Former Supreme Court judge Justice Pinaki Chandra Ghose was appointed India's first Lokpal in March 2019."
+        },
+        {
+          "questionEn": "The 101st Constitutional Amendment Act, 2016 is related to:",
+          "questionHi": "101वां संविधान संशोधन अधिनियम, 2016 किस से संबंधित है?",
+          "options": [
+            "Anti-defection / दल बदल विरोधी",
+            "Constitutional Status to OBCs / OBC को संवैधानिक दर्जा",
+            "Goods and Services Tax / वस्तु एवं सेवा कर",
+            "Narcotics Drugs Substances Prevention Act / मादक पदार्थ रोकथाम अधिनियम"
+          ],
+          "answer": 2,
+          "explanation": "The 101st Constitutional Amendment Act, 2016 introduced the Goods and Services Tax (GST) regime in India, effective 1 July 2017."
+        },
+        {
+          "questionEn": "Which of the following countries is the leading producer of Copper?",
+          "questionHi": "निम्नलिखित में से कौन-सा देश तांबे का अग्रणी उत्पादक है?",
+          "options": [
+            "Ghana / घाना",
+            "Chile / चिली",
+            "Peru / पेरू",
+            "Russia / रूस"
+          ],
+          "answer": 1,
+          "explanation": "Chile is consistently the world's largest producer of copper, followed by Peru."
+        },
+        {
+          "questionEn": "Which mountain range separates Asia from Europe?",
+          "questionHi": "कौन-सी पर्वत श्रृंखला एशिया को यूरोप से अलग करती है?",
+          "options": [
+            "Andes / एंडीज",
+            "Himalaya / हिमालय",
+            "Rocky / रॉकी",
+            "Ural / यूराल"
+          ],
+          "answer": 3,
+          "explanation": "The Ural Mountains (and Ural River) form the traditional geographical boundary separating Europe and Asia."
+        },
+        {
+          "questionEn": "Which of the following is a Non-renewable source of energy?",
+          "questionHi": "निम्नलिखित में से कौन-सा ऊर्जा का अनवीकरणीय स्रोत है?",
+          "options": [
+            "Water / जल",
+            "Thermal / ताप",
+            "Solar / सौर",
+            "Wind / पवन"
+          ],
+          "answer": 1,
+          "explanation": "Thermal energy (coal/gas/petroleum-based power) depends on finite fossil fuels and is therefore non-renewable, unlike hydro, solar, and wind energy."
+        },
+        {
+          "questionEn": "Which Indian woman was appointed as the Permanent Representative to the United Nations Organisation in 2022?",
+          "questionHi": "संयुक्त राष्ट्र संघ में हाल ही में भारत की किस महिला को स्थायी प्रतिनिधि के तौर पर नियुक्त किया गया है?",
+          "options": [
+            "Nidhi Chhibber / निधि छिब्बर",
+            "Gita Gopinath / गीता गोपीनाथ",
+            "Ruchira Kamboj / रुचिरा कंबोज",
+            "Geetanjali Shree / गीतांजलि श्री"
+          ],
+          "answer": 2,
+          "explanation": "Senior IFS officer Ruchira Kamboj became India's first woman Permanent Representative to the UN in New York in August 2022."
+        },
+        {
+          "questionEn": "Where was the 2nd Quad Summit held in May 2022?",
+          "questionHi": "क्वाड (Quad) का दूसरा शिखर सम्मेलन मई, 2022 को कहाँ आयोजित हुआ?",
+          "options": [
+            "Tokyo / टोकियो",
+            "Delhi / दिल्ली",
+            "Canberra / केनबरा",
+            "New York / न्यूयॉर्क"
+          ],
+          "answer": 0,
+          "explanation": "The second in-person Quad Leaders' Summit (India, USA, Japan, Australia) was held in Tokyo, Japan, in May 2022."
+        },
+        {
+          "questionEn": "Which player won the 'Purple Cap' title in the 15th Edition of the Indian Premier League (IPL) 2022?",
+          "questionHi": "I.P.L. इंडियन प्रीमियर लीग 2022 के 15वें संस्करण में पर्पल कैप (Purple Cap) का खिताब किस खिलाड़ी को मिला?",
+          "options": [
+            "Kuldeep Yadav / कुलदीप यादव",
+            "Jasprit Bumrah / जसप्रीत बुमराह",
+            "Yuzvendra Chahal / युजवेंद्र चहल",
+            "Umran Malik / उमरान मलिक"
+          ],
+          "answer": 2,
+          "explanation": "Rajasthan Royals leg-spinner Yuzvendra Chahal won the IPL 2022 Purple Cap by taking 27 wickets in 17 matches."
+        },
+        {
+          "questionEn": "Who became the new Chief Minister of Maharashtra in June 2022?",
+          "questionHi": "अभी हाल ही में महाराष्ट्र के नए मुख्यमंत्री कौन बने हैं? (2022 संदर्भ)",
+          "options": [
+            "Aditya Thackeray / आदित्य ठाकरे",
+            "Eknath Shinde / एकनाथ शिंदे",
+            "Devendra Fadnavis / देवेन्द्र फडनवीस",
+            "Narayan Rane / नारायण राणे"
+          ],
+          "answer": 1,
+          "explanation": "Eknath Shinde took oath as the 20th Chief Minister of Maharashtra on 30 June 2022."
+        },
+        {
+          "questionEn": "What is the rank of India in the World Happiness Index 2022?",
+          "questionHi": "विश्व प्रसन्नता सूचकांक 2022 में भारत की रैंक कौन-सी है?",
+          "options": [
+            "136th / 136वीं",
+            "137th / 137वीं",
+            "140th / 140वीं",
+            "142nd / 142वीं"
+          ],
+          "answer": 0,
+          "explanation": "In the World Happiness Report 2022 (146 countries), India ranked 136th (up from 139th in 2021). Finland ranked 1st for the 5th consecutive year."
+        },
+        {
+          "questionEn": "Which of the following pairs is NOT correctly matched?",
+          "questionHi": "निम्नलिखित में से कौन-सा युग्म सुमेलित नहीं है?",
+          "options": [
+            "Vinegar – Acetic Acid / सिरका – ऐसीटिक अम्ल",
+            "Orange – Citric Acid / संतरा – सिट्रिक अम्ल",
+            "Tamarind – Tartaric Acid / इमली – टार्टरिक अम्ल",
+            "Milk – Oxalic Acid / दूध – ऑक्सालिक अम्ल"
+          ],
+          "answer": 3,
+          "explanation": "Milk (especially sour milk/curd) contains Lactic Acid, NOT Oxalic Acid (oxalic acid is found in spinach and tomatoes)."
+        },
+        {
+          "questionEn": "Which of the following is also known as 'Stranger Gas'?",
+          "questionHi": "निम्नलिखित में से किसे एक को स्ट्रेंजर गैस (Stranger Gas) भी कहते हैं?",
+          "options": [
+            "Argon / आर्गन",
+            "Neon / नियॉन",
+            "Xenon / जीनान",
+            "Bromine / ब्रोमीन"
+          ],
+          "answer": 2,
+          "explanation": "Xenon (Xe), a noble gas, is called 'Stranger Gas'—from the Greek word 'xenos' meaning 'strange' or 'foreign'."
+        },
+        {
+          "questionEn": "Which Hilly Princely State enacted the first Panchayati Raj Law in 1934 A.D.?",
+          "questionHi": "1934 ई. में किस पहाड़ी रियासत ने प्रथम पंचायती राज कानून बनाया था?",
+          "options": [
+            "Chamba / चंबा",
+            "Kangra / कांगड़ा",
+            "Sirmaur / सिरमौर",
+            "Mandi / मंडी"
+          ],
+          "answer": 3,
+          "explanation": "Mandi was the first hill princely state in Himachal Pradesh to enact a Panchayati Raj law in 1934."
+        },
+        {
+          "questionEn": "'Japro Dance' is a dance form of which region?",
+          "questionHi": "'जापरो नृत्य' किस क्षेत्र का नृत्य है?",
+          "options": [
+            "Sangla Valley / सांगला घाटी",
+            "Ropa Valley / रोपा घाटी",
+            "Hangrang Valley / हांगरांग घाटी",
+            "Spiti Valley / स्पीति घाटी"
+          ],
+          "answer": 2,
+          "explanation": "Japro Dance is a traditional folk dance of the Hangrang Valley in Kinnaur district, Himachal Pradesh."
+        },
+        {
+          "questionEn": "What was the main theme of the Kangra Painting Style?",
+          "questionHi": "कांगड़ा चित्र शैली का मुख्य विषय क्या था?",
+          "options": [
+            "Battle Field / युद्ध क्षेत्र",
+            "Royal Court / राजदरबार",
+            "Natural Beauty / प्राकृतिक सौंदर्य",
+            "Radha-Krishna / राधा-कृष्ण"
+          ],
+          "answer": 3,
+          "explanation": "Kangra Pahari miniature painting is world-renowned for its lyrical, devotional depiction of the eternal love of Radha and Krishna."
+        },
+        {
+          "questionEn": "On which Dhar is the Mandi Shiv Dham being constructed?",
+          "questionHi": "मण्डी शिवधाम का निर्माण कौन-सी धार में किया जा रहा है?",
+          "options": [
+            "Sikandar Dhar / सिकंदर धार",
+            "Berkot Dhar / बेरकोट धार",
+            "Kangni Dhar / कांगणी धार",
+            "Dhaula Dhar / धौला धार"
+          ],
+          "answer": 2,
+          "explanation": "The Mandi Shiv Dham project is situated on Kangni Dhar near Mandi town."
+        },
+        {
+          "questionEn": "Renuka Thakur, a player of the Indian Women's cricket team that participated in the Commonwealth Games 2022, belongs to which district?",
+          "questionHi": "राष्ट्रमंडल खेलों में भाग लेने वाली भारतीय महिला क्रिकेट टीम की खिलाड़ी रेणुका ठाकुर किस जिले से हैं?",
+          "options": [
+            "Mandi / मंडी",
+            "Sirmaur / सिरमौर",
+            "Chamba / चंबा",
+            "Shimla / शिमला"
+          ],
+          "answer": 3,
+          "explanation": "Fast bowler Renuka Singh Thakur hails from Parsa village in Rohru tehsil, Shimla district, Himachal Pradesh."
+        },
+        {
+          "questionEn": "Newly elected President of India Smt. Droupadi Murmu belongs to which State?",
+          "questionHi": "नव निर्वाचित राष्ट्रपति श्रीमति द्रौपदी मुर्मू भारत के किस राज्य से संबंधित हैं?",
+          "options": [
+            "Manipur / मणिपुर",
+            "Arunachal Pradesh / अरुणाचल प्रदेश",
+            "Odisha / ओडिशा",
+            "Nagaland / नागालैंड"
+          ],
+          "answer": 2,
+          "explanation": "Droupadi Murmu, India's 15th President (sworn in July 2022), hails from Mayurbhanj district in Odisha."
+        }
+      ]
+    }
+  ]
+}
