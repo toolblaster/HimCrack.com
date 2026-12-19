@@ -236,7 +236,7 @@
             main { padding: 8px 12px 28px 12px; }
         }
 
-        .hero-glass-card, .indicator-card, .series-card, .section-glass-panel, .faq-static-card, .related-modules-box {
+        .hero-glass-card, .indicator-card, .section-glass-panel, .faq-static-card, .related-modules-box {
             transform: translate3d(0, 0, 0);
             -webkit-transform: translate3d(0, 0, 0);
             backface-visibility: hidden;
@@ -413,14 +413,14 @@
             background: var(--card-bg);
             backdrop-filter: blur(16px);
             -webkit-backdrop-filter: blur(16px);
-            border: 1.5px solid rgba(15, 23, 42, 0.12);
+            border: 1px solid rgba(15, 23, 42, 0.12);
             border-top: 4px solid var(--series-color, var(--primary));
             box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08), 0 18px 36px -12px rgba(37, 99, 235, 0.16);
             border-radius: var(--radius-lg);
             padding: 13px 14px;
             text-decoration: none;
             color: var(--text-main);
-            transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+            transition: border-color 0.2s ease, box-shadow 0.2s ease;
             display: flex;
             flex-direction: column;
             position: relative;
@@ -433,9 +433,8 @@
         }
 
         .series-card:hover {
-            transform: translate3d(0, -2px, 0);
             border-color: var(--series-color, var(--primary));
-            box-shadow: 0 12px 26px rgba(15, 23, 42, 0.11), 0 20px 40px -10px rgba(37, 99, 235, 0.22);
+            box-shadow: 0 12px 26px rgba(15, 23, 42, 0.13), 0 20px 40px -10px rgba(37, 99, 235, 0.26);
         }
         [data-theme="dark"] .series-card:hover {
             box-shadow: 0 12px 28px rgba(0, 0, 0, 0.55), 0 20px 42px -10px rgba(59, 130, 246, 0.25);
