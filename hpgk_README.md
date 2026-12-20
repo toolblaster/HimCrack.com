@@ -189,6 +189,7 @@ Edge-cached static asset delivery.
 
 
 
+
 ⚙️ 4. Core System Subsystem Architectures
 
 A. Session & Pass Validator (js/core.js)
@@ -235,6 +236,40 @@ Static HTML Hero + Centralized style.css: Each mock series HTML page contains it
 
 Renders Mock, Official PYP, Shift, and PDF tabs, displays shimmer loading states while verifying Mock Master Pass status in Firestore via syncMockSeriesCardsUI(), injects Score: X/Y badges on completed attempts, routes to ?mode=summary, and handles secure test resets via a custom confirmation modal (#reattemptModal).
 
+Quick Maintenance Map (What to Edit Where)
+
+What you want to change
+
+Where to edit
+
+Scope
+
+Static hero look, <h1> size, colors, spacing, dark mode & mobile rules
+
+js/style.css
+
+All 6 mock pages at once (zero-FOUC, instant first paint)
+
+Static hero text (<h1> wording, description, stat pill counts, trust pillars)
+
+hp-exam-full-mock-test/<slug>/index.html (#static-hero-source)
+
+Only that exam's page (SEO & instant LCP)
+
+Dynamic mock cards, tabs, badges, shimmer, FAQ grid & modal CSS (ensureSeriesStyles())
+
+js/mock-series-engine.js
+
+All 6 mock pages at once
+
+Mock tests, PYPs, shifts, PDF links, free/paid flags & related series
+
+SERIES_REGISTRY in js/mock-series-engine.js
+
+Centralized registry
+
+Note: When SERIES_REGISTRY grows past ~10–12 exam series, split per-exam registry entries into js/series-data/<exam-slug>.js so each page loads only its own data.
+
 F. Dynamic Layout & Modal Manager (js/layout.js)
 
 Injects the global header (renderHeader(), #site-header { min-height: 64px; }), compact footer (renderFooter()), slide-out navigation menu (inert attribute when closed + focus restoration in setSideMenuState(isOpen) for Lighthouse accessibility, stationary hover states, zero Leaderboard links), light/dark theme toggle, Back-to-Top button, Google Login Modal, and non-blocking floating toast notifications (HPGK_Layout.showToast()).
@@ -260,6 +295,7 @@ window.TOPIC_META = {
 
 
 
+
 topic-page-engine.js automatically populates window.PAGE_ACCESS for MCQ pages:
 
 window.PAGE_ACCESS = {
@@ -267,6 +303,7 @@ window.PAGE_ACCESS = {
     loginLimit: 30,                 // Free preview questions for anonymous guests
     freeWithLogin: true             // All topic MCQs unlocked free after Google sign-in
 };
+
 
 
 
@@ -301,6 +338,7 @@ window.PAGE_ACCESS = {
 
 
 
+
 Frontend Razorpay Checkout Configuration (user/upgrade.html):
 
 var options = {
@@ -318,6 +356,7 @@ var options = {
         "planId": "mock_master_pass"
     }
 };
+
 
 
 
@@ -381,6 +420,7 @@ artifacts/
     │   └── {reportId}                   # Validated MCQ error reports (exam, testId, questionNumber, reason <= 120, uid, timestamp)
     └── admin_logs/
         └── {logId}                      # Immutable admin action log (adminEmail, actionType, targetUid, details)
+
 
 
 
