@@ -24,7 +24,7 @@ Centralized Zero-Flicker Page Engines:
 
 js/topic-page-engine.js synchronously injects shared styles, quiz toolbars, stats dashboards, mobile "Jump to MCQ Quiz" CTAs, help modals, and header/footer layouts in <head> to eliminate Flash of Unstyled Content (FOUC).
 
-js/mock-series-engine.js renders all exam mock series hubs (HP Patwari, HP Panchayat Secretary, HP Police Constable, and HRTC Conductor) from a single central registry (SERIES_REGISTRY) with isolated pass sync shimmer states (syncMockSeriesCardsUI()), 2+1 mobile toggle grids, min-height CLS prevention (#series-app { min-height: 760px; }), and static SEO FAQ reveal after render.
+js/mock-series-engine.js renders all 6 exam mock series hubs (HP TET TGT (Arts), HP JOA IT, HP Patwari, HP Panchayat Secretary, HP Police Constable, and HRTC Conductor) from a single central registry (SERIES_REGISTRY) with hasStaticHero support (pairing with static HTML #static-hero-source hero blocks styled centrally in js/style.css for zero-FOUC, zero-CLS first paint), isolated pass sync shimmer states (syncMockSeriesCardsUI()), 2+1 mobile toggle grids, #series-app { min-height: 460px; } CLS prevention, and static SEO FAQ reveal after render.
 
 Free-With-Login MCQ Model: Guests receive 30 free preview questions per topic (loginLimit: 30), while authenticated Google users unlock all 6,500+ topic-wise MCQs 100% free (freeWithLogin: true).
 
@@ -95,16 +95,18 @@ Edge-cached static asset delivery.
 /
 ├── index.html                           # Main Platform Landing Page
 ├── README.md                            # Master Technical Documentation (This File)
+├── .htaccess                            # Hardened Apache Security, Canonical 301 & True HTTP 404 Rules
+├── llms.txt                             # AI/LLM Site Discovery Index (https://himcrack.com/llms.txt)
 ├── firestore.rules                      # Production Firestore Security & Anti-Tampering Rules
 ├── index.js                             # GCP Cloud Functions Gen 2 (razorpayWebhook & claimXpReward)
 ├── js/
 │   ├── core.js                          # Global User Session, Pass Expiration Validator & Decoy Token Injector
 │   ├── layout.js                        # Global Header, Footer, Slide-Out Menu, Login Modal & Toast System
-│   ├── style.css                        # Core Theme Tokens, Typography & Global Component Styles
+│   ├── style.css                        # Core Theme Tokens, Typography & Centralized Static-Hero / Mock Series Styles
 │   ├── access-guard.js                  # Guest 30-Question Preview Quota & Login Gatekeeper
 │   ├── mcq-main.js                      # Bilingual Topic MCQ Engine (Quick 10, Bookmarks, Mistakes, Cloud Sync)
 │   ├── topic-page-engine.js             # Shared CSS, Quiz Toolbar, Stats Bar, Print Toggle & Mobile CTA Engine
-│   ├── mock-series-engine.js            # Central Mock Series Registry, CSS, Shimmer Sync & Re-Attempt Engine
+│   ├── mock-series-engine.js            # Central Mock Series Registry (6 Exams), Shimmer Sync, hasStaticHero & Re-Attempt Engine
 │   └── mock-engine.js                   # TCS/NTA Full-Length Exam Simulator & Solution Renderer
 ├── mock-engine/
 │   └── index.html                       # Bilingual TCS/NTA Full-Length Mock Test Interface
@@ -132,12 +134,14 @@ Edge-cached static asset delivery.
 │   └── general-agriculture/             # Specialized General Agriculture Hub (507+ Bilingual MCQs)
 ├── agriculture-quiz/
 │   └── index.html                       # SEO Redirect to /subject-quiz/general-agriculture/
-├── hp-exam-full-mock-test/              # Full-Length Mock Exam Hub & 35-Line HTML Series Shells
-│   ├── index.html                       # Mock Test Series Hub (Patwari, Panchayat Secretary, Police, HRTC)
-│   ├── hp-patwari-mock/index.html       # 24 HPRCA 2026 Shifts + 12 Full-Length Mock Tests
-│   ├── hp-panchayat-secretary-mock/index.html # 9 HPRCA 2026 Shifts + 12 Full-Length Mock Tests
-│   ├── hp-police-constable-mock/index.html
-│   └── hp-hrtc-conductor-mock/index.html
+├── hp-exam-full-mock-test/              # Full-Length Mock Exam Hub (3×2 Grid) & Static-Hero HTML Pages
+│   ├── index.html                       # Mock Test Series Hub (All 6 HP Exam Series)
+│   ├── hp-tet-arts-mock/index.html      # 10 Full Mock Tests + 8 Official HPBOSE PYPs + Solved PDFs
+│   ├── hp-joa-it-mock/index.html        # 10 Full Mock Tests + 7 Official PYPs + 8 HPRCA 2026 Shifts
+│   ├── hp-patwari-mock/index.html       # 12 Full Mock Tests + 5 Official PYPs + 24 HPRCA 2026 Shifts
+│   ├── hp-panchayat-secretary/index.html # 12 Full Mock Tests + 1 Official PYP + 9 HPRCA 2026 Shifts
+│   ├── hp-police-constable-mock/index.html # 12 Full Mock Tests + 8 Official PYPs
+│   └── hp-hrtc-conductor-mock/index.html # 12 Full Mock Tests + 4 Official PYPs
 └── study-notes/                         # HP GK Revision Notes & Bilingual One-Liners (Glass Hero Style)
     ├── index.html                       # Study Notes Master Hub (6 Core Modules)
     ├── hp-govt-schemes.html             # HP Government Schemes Study Guide
@@ -184,6 +188,7 @@ Edge-cached static asset delivery.
 
 
 
+
 ⚙️ 4. Core System Subsystem Architectures
 
 A. Session & Pass Validator (js/core.js)
@@ -224,9 +229,11 @@ Batches Firestore score updates every 10 solved questions (and on beforeunload) 
 
 E. Central Mock Series Engine (js/mock-series-engine.js)
 
-Drives all exam hub pages (hp-patwari-mock, hp-panchayat-secretary, hp-police-constable-mock, hp-hrtc-conductor-mock) from SERIES_REGISTRY.
+Drives all 6 exam hub pages (hp-tet-arts-mock, hp-joa-it-mock, hp-patwari-mock, hp-panchayat-secretary, hp-police-constable-mock, hp-hrtc-conductor-mock) from SERIES_REGISTRY (up to 5 related-series cross-links via .slice(0, 5)).
 
-Injects shared CSS in <head> to prevent FOUC, renders Mock & PYP tabs, displays shimmer loading states while verifying Mock Master Pass status in Firestore via syncMockSeriesCardsUI(), injects Score: X/Y badges on completed attempts, routes to ?mode=summary, and handles secure test resets via a custom confirmation modal (#reattemptModal).
+Static HTML Hero + Centralized style.css: Each mock series HTML page contains its own static #static-hero-source block (breadcrumb, <h1>, description, stat pills, 3 trust pillars) for instant LCP and SEO indexing. All hero CSS (.static-hero-wrap, .hero-glass-card, .hero-title, .hero-stats-row, .trust-pillars, dark mode, and mobile rules) lives centrally in js/style.css—duplicate hero CSS and the fallback dynamicHeroHtml template have been removed from mock-series-engine.js (1,739 lines). The legacy standalone mock-series.css is unused and superseded by js/style.css.
+
+Renders Mock, Official PYP, Shift, and PDF tabs, displays shimmer loading states while verifying Mock Master Pass status in Firestore via syncMockSeriesCardsUI(), injects Score: X/Y badges on completed attempts, routes to ?mode=summary, and handles secure test resets via a custom confirmation modal (#reattemptModal).
 
 F. Dynamic Layout & Modal Manager (js/layout.js)
 
@@ -252,6 +259,7 @@ window.TOPIC_META = {
 
 
 
+
 topic-page-engine.js automatically populates window.PAGE_ACCESS for MCQ pages:
 
 window.PAGE_ACCESS = {
@@ -259,6 +267,7 @@ window.PAGE_ACCESS = {
     loginLimit: 30,                 // Free preview questions for anonymous guests
     freeWithLogin: true             // All topic MCQs unlocked free after Google sign-in
 };
+
 
 
 
@@ -291,6 +300,7 @@ window.PAGE_ACCESS = {
 
 
 
+
 Frontend Razorpay Checkout Configuration (user/upgrade.html):
 
 var options = {
@@ -308,6 +318,7 @@ var options = {
         "planId": "mock_master_pass"
     }
 };
+
 
 
 
@@ -375,11 +386,12 @@ artifacts/
 
 
 
+
 Note on Leaderboard Removal: The standalone public leaderboard.html page and leaderboard navigation links have been permanently retired to streamline the student workspace around personal XP milestones, streaks, and Mock Master rewards.
 
 Anti-Tampering Protection (firestore.rules): Students can read/write their own scores and mock_results and create-once referrals (non-anonymous signed-in accounts only; updates/deletes Admin-only), while passes, adminNote, and claimedRewards fields are strictly blocked from client writes—writable only by the Cloud Functions Gen 2 backend (razorpayWebhook, claimXpReward) or the verified Admin account (amanrana7350@gmail.com with email_verified == true). question_reports allows validated creates (reason <= 120 chars) with Admin-only read/resolve/delete.
 
-Storage Bucket Path: gs://hpgk-quiz.firebasestorage.app/premium_mocks/{exam_category}/{test_id}.json
+Storage Bucket Path: gs://hpgk-quiz.firebasestorage.app/premium_mocks/{exam_category}/{test_id}.json (e.g., HP TET TGT Arts stores compact mock & PYP JSONs at premium_mocks/hp-tet-arts-mock/, solved Mock PDFs at premium_mocks/hp-tet-arts-mock/hp-tet-arts-mocks-pdf/, and solved PYP PDFs at premium_mocks/hp-tet-arts-mock/hp-tet-arts-pyp-pdf/).
 
 👑 8. Super Admin Control Room (user/admin.html)
 
@@ -425,7 +437,7 @@ Prepare the exam JSON question bank and upload it to Firebase Cloud Storage at g
 
 Add the exam configuration (or new mock/PYP item) inside SERIES_REGISTRY in js/mock-series-engine.js.
 
-Create hp-exam-full-mock-test/{exam_slug}/index.html with <div id="series-app" data-series="{exam_slug}"></div> and <script src="../../js/mock-series-engine.js"></script> in <head>.
+Create hp-exam-full-mock-test/{exam_slug}/index.html linking ../../js/style.css and <script src="../../js/mock-series-engine.js"></script> in <head>, include the static HTML hero block (#static-hero-source) for instant paint and SEO, and add <div id="series-app" data-series="{exam_slug}"></div> (min-height: 460px).
 
 🌐 10. Complete Live URL Directory (https://himcrack.com)
 
@@ -435,9 +447,13 @@ Home: https://himcrack.com/
 
 Mock Test Hub: https://himcrack.com/hp-exam-full-mock-test/
 
+HP TET TGT (Arts) Mock Series: https://himcrack.com/hp-exam-full-mock-test/hp-tet-arts-mock/
+
+HP JOA IT Mock Series: https://himcrack.com/hp-exam-full-mock-test/hp-joa-it-mock/
+
 HP Patwari Mock Series: https://himcrack.com/hp-exam-full-mock-test/hp-patwari-mock/
 
-HP Panchayat Secretary Mock Series: https://himcrack.com/hp-exam-full-mock-test/hp-panchayat-secretary-mock/
+HP Panchayat Secretary Mock Series: https://himcrack.com/hp-exam-full-mock-test/hp-panchayat-secretary/
 
 HP Police Constable Mock Series: https://himcrack.com/hp-exam-full-mock-test/hp-police-constable-mock/
 
@@ -450,6 +466,8 @@ About Us: https://himcrack.com/user/legal/about.html
 Privacy Policy: https://himcrack.com/user/legal/privacy.html
 
 Terms & Conditions: https://himcrack.com/user/legal/terms.html
+
+AI / LLM Discovery Index: https://himcrack.com/llms.txt
 
 Himachal Pradesh GK & Subject Quizzes
 
