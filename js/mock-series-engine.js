@@ -727,31 +727,6 @@
             main { flex: 1; width: 100%; padding: 8px 15px 32px 15px; box-sizing: border-box; max-width: var(--site-width); margin: 0 auto; display: flex; flex-direction: column; gap: 12px; }
             .hero-glass-card, .trust-pillar-card, .oneliner-parts-strip, .section-glass-panel, .test-card, .faq-item, .modal-box { transform: translateZ(0); -webkit-transform: translateZ(0); backface-visibility: hidden; -webkit-backface-visibility: hidden; }
             .soft-glass { background: var(--card-bg); border: 1px solid var(--card-border); box-shadow: var(--card-highlight), var(--glass-shadow); }
-            .top-meta-bar { display: flex; justify-content: space-between; align-items: center; width: 100%; margin: 0 auto; padding: 0; flex-wrap: nowrap; gap: 8px; box-sizing: border-box; }
-            .breadcrumb-nav { margin: 0; flex-shrink: 1; display: flex; align-items: center; height: 20px; overflow-x: auto; scrollbar-width: none; }
-            .breadcrumb-nav::-webkit-scrollbar { display: none; }
-            .breadcrumb-list { list-style: none; padding: 0 8px; margin: 0; display: flex; flex-wrap: nowrap; align-items: center; gap: 4px; background: rgba(255, 255, 255, 0.35); border-radius: 10px; border: 1px solid var(--card-border); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); box-shadow: 0 1px 2px rgba(0,0,0,0.05); height: 100%; box-sizing: border-box; }
-            [data-theme="dark"] .breadcrumb-list { background: rgba(30, 41, 59, 0.4); box-shadow: 0 1px 3px rgba(0,0,0,0.2); }
-            .breadcrumb-item { font-size: 0.58rem; font-weight: 600; color: var(--text-sec); display: flex; align-items: center; white-space: nowrap; height: 100%; }
-            .breadcrumb-item a { color: var(--text-sec); text-decoration: none; transition: color 0.2s; display: flex; align-items: center; gap: 4px; }
-            .breadcrumb-item a:hover { color: var(--primary); }
-            .breadcrumb-item.active { color: var(--primary); pointer-events: none; }
-            .breadcrumb-separator { font-size: 0.52rem; color: var(--text-sec); opacity: 0.6; margin: 0 2px; display: inline-block; width: 7px; text-align: center; }
-            .hero-badge { display: inline-flex; align-items: center; justify-content: center; height: 20px; background: var(--primary-light); color: var(--primary); padding: 0 8px; border-radius: 10px; font-size: 0.58rem; font-weight: 800; text-transform: uppercase; margin: 0; border: 1px solid rgba(37, 99, 235, 0.22); letter-spacing: 0.4px; white-space: nowrap; flex-shrink: 0; box-sizing: border-box; }
-            .hero-glass-card { background: var(--card-bg) !important; backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border-radius: var(--radius-xl); padding: 18px 18px; text-align: center; position: relative; overflow: hidden; display: flex; flex-direction: column; align-items: center; gap: 10px; border: 1px solid rgba(37, 99, 235, 0.18); box-shadow: 0 6px 18px rgba(15, 23, 42, 0.07), 0 18px 38px -10px rgba(37, 99, 235, 0.14); }
-            [data-theme="dark"] .hero-glass-card { border-color: rgba(96, 165, 250, 0.24); box-shadow: 0 8px 22px rgba(0, 0, 0, 0.45), 0 18px 40px -10px rgba(37, 99, 235, 0.18); }
-            .hero-title-wrap { max-width: 800px; }
-            .hero-title { margin: 0 0 8px 0; letter-spacing: -0.5px; background: linear-gradient(135deg, var(--text-main) 0%, var(--primary) 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; color: var(--primary); font-size: 28px !important; font-weight: 800; line-height: 1.2; }
-            .hero-desc { margin: 0 auto; text-align: center; max-width: 800px; font-size: 13.5px !important; line-height: 1.5; color: var(--text-sec); font-weight: 500; }
-            .hero-stats-row { display: flex; align-items: center; justify-content: center; gap: 6px; flex-wrap: wrap; width: 100%; max-width: 780px; }
-            .stat-pill { background: var(--input-bg); border: 1px solid var(--card-border); padding: 4px 10px; border-radius: 20px; font-size: 0.68rem; font-weight: 700; color: var(--text-main); display: flex; align-items: center; gap: 5px; }
-            .stat-pill i { color: var(--primary); font-size: 0.75rem; display: inline-block; width: 14px; text-align: center; flex-shrink: 0; }
-            .trust-pillars { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 6px; width: 100%; max-width: 900px; }
-            .trust-pillar-card { border-radius: var(--radius-md); padding: 6px 10px; display: flex; align-items: center; gap: 8px; text-align: left; border: 1px solid var(--card-border); }
-            .trust-pillar-icon { background: var(--input-bg); color: var(--primary); width: 28px; height: 28px; border-radius: 6px; display: flex; align-items: center; justify-content: center; font-size: 0.8rem; flex-shrink: 0; border: 1px solid var(--card-border); }
-            .trust-pillar-text { display: flex; flex-direction: column; gap: 1px; }
-            .trust-pillar-title { margin: 0; font-size: 0.74rem; font-weight: 800; color: var(--text-main); }
-            .trust-pillar-text p { margin: 0; font-size: 0.65rem; color: var(--text-sec); line-height: 1.25; font-weight: 500; }
             .section-glass-panel { background: var(--card-bg); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border-radius: var(--radius-xl); padding: 16px 16px; display: flex; flex-direction: column; gap: 10px; border: 1px solid var(--card-border); box-shadow: var(--card-highlight), var(--glass-shadow); }
             .section-header-box { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; border-bottom: 1px solid var(--card-border); padding-bottom: 8px; }
             .section-title-group h2 { margin: 0 0 2px 0; font-size: 1.02rem; font-weight: 800; color: var(--text-main); display: flex; align-items: center; gap: 8px; }
@@ -891,14 +866,6 @@
             @media (max-width: 600px) {
                 .hero-glass-card, .oneliner-parts-strip, .section-glass-panel, .breadcrumb-list { backdrop-filter: none; -webkit-backdrop-filter: none; }
                 main { padding: 8px 12px 24px 12px; gap: 10px; }
-                .top-meta-bar { flex-wrap: nowrap; justify-content: space-between; }
-                .breadcrumb-nav { height: 18px; }
-                .hero-badge { display: none !important; }
-                .hero-glass-card { padding: 14px 12px; gap: 8px; }
-                .hero-title { font-size: 22px !important; white-space: normal; padding: 0 8px; line-height: 1.2; margin-bottom: 6px; }
-                .hero-desc { font-size: 12px !important; line-height: 1.4 !important; max-width: 96%; }
-                .stat-pill { font-size: 0.64rem; padding: 3px 8px; }
-                .trust-pillars { grid-template-columns: 1fr; gap: 5px; }
                 .oneliner-parts-strip { flex-direction: column; align-items: center; text-align: center; padding: 10px 10px; gap: 8px; }
                 .oneliner-parts-label { font-size: 0.74rem; justify-content: center; width: 100%; }
                 .oneliner-parts-btns { display: grid; grid-template-columns: auto minmax(0, 1fr); width: 100%; gap: 6px; }
@@ -1030,12 +997,13 @@
             { slug: 'hp-police-constable-mock', title: 'HP Police Constable', comingSoon: false },
             { slug: 'hp-hrtc-conductor-mock', title: 'HP HRTC Conductor', comingSoon: false },
             { slug: 'hp-panchayat-secretary', title: 'HP Panchayat Secretary', comingSoon: false },
-            { slug: 'hp-joa-it-mock', title: 'HP JOA IT', comingSoon: false }
+            { slug: 'hp-joa-it-mock', title: 'HP JOA IT', comingSoon: false },
+            { slug: 'hp-tet-arts-mock', title: 'HP TET TGT (Arts)', comingSoon: false }
         ];
         const relatedItems = (Array.isArray(config.relatedSeries) && config.relatedSeries.length
             ? config.relatedSeries.filter(item => item.slug !== examSlug)
             : allExamStripItems.filter(item => item.slug !== examSlug)
-        ).slice(0, 4);
+        ).slice(0, 5);
         const relatedHtml = relatedItems.map(item => {
             if (item.comingSoon) {
                 return `<span class="part-pill-btn soon">${item.title} <span class="soon-tag">Soon</span></span>`;
@@ -1045,61 +1013,6 @@
 
         appContainer.innerHTML = `
             <main>
-                <!-- Top Breadcrumbs Navigation -->
-                <div class="top-meta-bar">
-                    <nav aria-label="breadcrumb" class="breadcrumb-nav">
-                        <ol class="breadcrumb-list soft-glass">
-                            <li class="breadcrumb-item"><a href="../../"><i class="fa-solid fa-house"></i> Home</a></li>
-                            <li class="breadcrumb-separator"><i class="fa-solid fa-chevron-right"></i></li>
-                            <li class="breadcrumb-item"><a href="../">Mock Tests</a></li>
-                            <li class="breadcrumb-separator"><i class="fa-solid fa-chevron-right"></i></li>
-                            <li class="breadcrumb-item active" aria-current="page">${config.breadcrumbName}</li>
-                        </ol>
-                    </nav>
-                    <span class="hero-badge soft-glass">${config.badgeText}</span>
-                </div>
-
-                <!-- HERO GLASS BANNER SECTION -->
-                <section class="hero-glass-card soft-glass">
-                    <div class="hero-title-wrap">
-                        <h1 class="hero-title">${config.heroTitle}</h1>
-                        <p class="hero-desc">${config.heroDesc}</p>
-                    </div>
-
-                    <div class="hero-stats-row">
-                        <div class="stat-pill"><i class="fa-solid fa-list-check"></i> ${config.mocks.length} Full Mock Tests</div>
-                        <div class="stat-pill"><i class="fa-solid fa-clock-rotate-left"></i> ${config.pyps.length} Official PYPs</div>
-                        ${hasShifts ? `<div class="stat-pill"><i class="fa-solid fa-layer-group"></i> ${config.shifts.length} HPRCA 2026 Shifts</div>` : ''}
-                        <div class="stat-pill"><i class="fa-solid fa-clock"></i> ${config.mocks[0].qs} Qs &bull; ${config.mocks[0].mins} Mins</div>
-                        <div class="stat-pill"><i class="${config.thirdPill.icon}"></i> ${config.thirdPill.text}</div>
-                    </div>
-
-                    <div class="trust-pillars">
-                        <div class="trust-pillar-card soft-glass">
-                            <div class="trust-pillar-icon"><i class="fa-solid fa-language"></i></div>
-                            <div class="trust-pillar-text">
-                                <div class="trust-pillar-title">Bilingual Question Engine</div>
-                                <p>Switch seamlessly between English &amp; Hindi anytime.</p>
-                            </div>
-                        </div>
-                        <div class="trust-pillar-card soft-glass">
-                            <div class="trust-pillar-icon"><i class="fa-solid fa-laptop-code"></i></div>
-                            <div class="trust-pillar-text">
-                                <div class="trust-pillar-title">CBT Exam Interface</div>
-                                <p>${config.simulatorDesc}</p>
-                            </div>
-                        </div>
-                        <div class="trust-pillar-card soft-glass">
-                            <div class="trust-pillar-icon"><i class="fa-solid fa-chart-pie"></i></div>
-                            <div class="trust-pillar-text">
-                                <div class="trust-pillar-title">In-Depth Analytics</div>
-                                <p>Subject-wise accuracy breakdown &amp; detailed solutions.</p>
-                            </div>
-                        </div>
-                    </div>
-
-                </section>
-
                 <!-- EXAM SERIES NAVIGATION STRIP (Full Width Below Hero Card) -->
                 <div class="oneliner-parts-strip">
                     <span class="oneliner-parts-label">
