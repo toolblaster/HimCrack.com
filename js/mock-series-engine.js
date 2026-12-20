@@ -126,7 +126,8 @@
                 { slug: 'hp-police-constable-mock', title: 'HP Police Constable', comingSoon: false },
                 { slug: 'hp-hrtc-conductor-mock', title: 'HP HRTC Conductor', comingSoon: false },
                 { slug: 'hp-panchayat-secretary', title: 'HP Panchayat Secretary', comingSoon: false },
-                { slug: 'hp-joa-it-mock', title: 'HP JOA IT', comingSoon: false }
+                { slug: 'hp-joa-it-mock', title: 'HP JOA IT', comingSoon: false },
+                { slug: 'hp-tet-arts-mock', title: 'HP TET TGT (Arts)', comingSoon: false }
             ]
         },
 
@@ -233,7 +234,8 @@
                 { slug: 'hp-patwari-mock', title: 'HP Patwari', comingSoon: false },
                 { slug: 'hp-hrtc-conductor-mock', title: 'HP HRTC Conductor', comingSoon: false },
                 { slug: 'hp-panchayat-secretary', title: 'HP Panchayat Secretary', comingSoon: false },
-                { slug: 'hp-joa-it-mock', title: 'HP JOA IT', comingSoon: false }
+                { slug: 'hp-joa-it-mock', title: 'HP JOA IT', comingSoon: false },
+                { slug: 'hp-tet-arts-mock', title: 'HP TET TGT (Arts)', comingSoon: false }
             ]
         },
 
@@ -308,7 +310,8 @@
                 { slug: 'hp-patwari-mock', title: 'HP Patwari', comingSoon: false },
                 { slug: 'hp-police-constable-mock', title: 'HP Police Constable', comingSoon: false },
                 { slug: 'hp-panchayat-secretary', title: 'HP Panchayat Secretary', comingSoon: false },
-                { slug: 'hp-joa-it-mock', title: 'HP JOA IT', comingSoon: false }
+                { slug: 'hp-joa-it-mock', title: 'HP JOA IT', comingSoon: false },
+                { slug: 'hp-tet-arts-mock', title: 'HP TET TGT (Arts)', comingSoon: false }
             ]
         },
 
@@ -380,7 +383,8 @@
                 { slug: 'hp-patwari-mock', title: 'HP Patwari', comingSoon: false },
                 { slug: 'hp-police-constable-mock', title: 'HP Police Constable', comingSoon: false },
                 { slug: 'hp-hrtc-conductor-mock', title: 'HP HRTC Conductor', comingSoon: false },
-                { slug: 'hp-joa-it-mock', title: 'HP JOA IT', comingSoon: false }
+                { slug: 'hp-joa-it-mock', title: 'HP JOA IT', comingSoon: false },
+                { slug: 'hp-tet-arts-mock', title: 'HP TET TGT (Arts)', comingSoon: false }
             ]
         },
 
@@ -547,7 +551,116 @@
                 { slug: 'hp-patwari-mock', title: 'HP Patwari', comingSoon: false },
                 { slug: 'hp-police-constable-mock', title: 'HP Police Constable', comingSoon: false },
                 { slug: 'hp-hrtc-conductor-mock', title: 'HP HRTC Conductor', comingSoon: false },
-                { slug: 'hp-panchayat-secretary', title: 'HP Panchayat Secretary', comingSoon: false }
+                { slug: 'hp-panchayat-secretary', title: 'HP Panchayat Secretary', comingSoon: false },
+                { slug: 'hp-tet-arts-mock', title: 'HP TET TGT (Arts)', comingSoon: false }
+            ]
+        },
+
+        'hp-tet-arts-mock': {
+            headerTitle: 'HP TET Arts Mock',
+            breadcrumbName: 'HP TET Arts Series',
+            badgeText: 'HP TET TGT (Arts) Series',
+            heroTitle: 'HP TET TGT (Arts) Full Mock Test Series',
+            heroDesc: 'Practice latest HPBOSE 2024–2026 pattern 150-question bilingual mock tests and 8 official solved previous year papers covering Child Psychology, GA & EVS, English, and Social Studies.',
+            iconClass: 'fa-solid fa-graduation-cap',
+            thirdPill: { icon: 'fa-solid fa-check-double', text: 'No Negative Marking' },
+            simulatorDesc: 'HPBOSE-aligned 150-question bilingual interface with question palette & instant explanations.',
+            mocks: Array.from({ length: 10 }, (_, idx) => {
+                const num = idx + 1;
+                return {
+                    testId: `hpgkdata.tet-arts-mock-test-${num}`,
+                    title: `HP TET TGT (Arts) Full Mock Test ${num}`,
+                    qs: 150,
+                    mins: 150,
+                    pos: '+1',
+                    neg: '0',
+                    isFree: num === 1
+                };
+            }),
+            pyps: [
+                { testId: 'hpgkdata.tet-arts-pyp-2026-nov', title: 'HPBOSE HP TET TGT (Arts) Official Paper (22 Nov 2026)', qs: 150, mins: 150, pos: '+1', neg: '0', tag: 'LATEST PYP', isFree: true },
+                { testId: 'hpgkdata.tet-arts-pyp-2026-june', title: 'HPBOSE HP TET TGT (Arts) Official Paper (June 2026)', qs: 150, mins: 150, pos: '+1', neg: '0', tag: 'OFFICIAL PYP', isFree: false },
+                { testId: 'hpgkdata.tet-arts-pyp-2025-nov', title: 'HPBOSE HP TET TGT (Arts) Official Paper (Nov 2025)', qs: 150, mins: 150, pos: '+1', neg: '0', tag: 'OFFICIAL PYP', isFree: false },
+                { testId: 'hpgkdata.tet-arts-pyp-2025-june', title: 'HPBOSE HP TET TGT (Arts) Official Paper (June 2025)', qs: 150, mins: 150, pos: '+1', neg: '0', tag: 'OFFICIAL PYP', isFree: false },
+                { testId: 'hpgkdata.tet-arts-pyp-2024-nov', title: 'HPBOSE HP TET TGT (Arts) Official Paper (Nov 2024)', qs: 150, mins: 150, pos: '+1', neg: '0', tag: 'OFFICIAL PYP', isFree: false },
+                { testId: 'hpgkdata.tet-arts-pyp-2024-july', title: 'HPBOSE HP TET TGT (Arts) Official Paper (July 2024)', qs: 150, mins: 150, pos: '+1', neg: '0', tag: 'OFFICIAL PYP', isFree: false },
+                { testId: 'hpgkdata.tet-arts-pyp-2023-dec', title: 'HPBOSE HP TET TGT (Arts) Official Paper (Dec 2023)', qs: 150, mins: 150, pos: '+1', neg: '0', tag: 'OFFICIAL PYP', isFree: false },
+                { testId: 'hpgkdata.tet-arts-pyp-2022-dec', title: 'HPBOSE HP TET TGT (Arts) Official Paper (Dec 2022)', qs: 150, mins: 150, pos: '+1', neg: '0', tag: 'OFFICIAL PYP', isFree: false }
+            ],
+            mockPdfs: Array.from({ length: 10 }, (_, idx) => {
+                const num = idx + 1;
+                return {
+                    title: `HP TET TGT (Arts) Full Mock Test ${num} (Solved PDF)`,
+                    meta: '150 Qs • Bilingual + Answer Key & Explanations',
+                    tag: 'PRO PDF',
+                    category: 'mock',
+                    storagePath: `premium_mocks/hp-tet-arts-mock/hp-tet-arts-mocks-pdf/tet-arts-mock-test-${num}.pdf`
+                };
+            }),
+            pypPdfs: [
+                {
+                    title: 'HPBOSE HP TET TGT (Arts) Official Paper — 22 Nov 2026 (Solved PDF)',
+                    meta: '150 Qs • Bilingual + Answer Key & Explanations',
+                    tag: 'PRO PDF',
+                    category: 'pyp',
+                    storagePath: 'premium_mocks/hp-tet-arts-mock/hp-tet-arts-pyp-pdf/tet-arts-pyp-2026-nov-official.pdf'
+                },
+                {
+                    title: 'HPBOSE HP TET TGT (Arts) Official Paper — June 2026 (Solved PDF)',
+                    meta: '150 Qs • Bilingual + Answer Key & Explanations',
+                    tag: 'PRO PDF',
+                    category: 'pyp',
+                    storagePath: 'premium_mocks/hp-tet-arts-mock/hp-tet-arts-pyp-pdf/tet-arts-pyp-2026-june-official.pdf'
+                },
+                {
+                    title: 'HPBOSE HP TET TGT (Arts) Official Paper — Nov 2025 (Solved PDF)',
+                    meta: '150 Qs • Bilingual + Answer Key & Explanations',
+                    tag: 'PRO PDF',
+                    category: 'pyp',
+                    storagePath: 'premium_mocks/hp-tet-arts-mock/hp-tet-arts-pyp-pdf/tet-arts-pyp-2025-nov-official.pdf'
+                },
+                {
+                    title: 'HPBOSE HP TET TGT (Arts) Official Paper — June 2025 (Solved PDF)',
+                    meta: '150 Qs • Bilingual + Answer Key & Explanations',
+                    tag: 'PRO PDF',
+                    category: 'pyp',
+                    storagePath: 'premium_mocks/hp-tet-arts-mock/hp-tet-arts-pyp-pdf/tet-arts-pyp-2025-june-official.pdf'
+                },
+                {
+                    title: 'HPBOSE HP TET TGT (Arts) Official Paper — Nov 2024 (Solved PDF)',
+                    meta: '150 Qs • Bilingual + Answer Key & Explanations',
+                    tag: 'PRO PDF',
+                    category: 'pyp',
+                    storagePath: 'premium_mocks/hp-tet-arts-mock/hp-tet-arts-pyp-pdf/tet-arts-pyp-2024-nov-official.pdf'
+                },
+                {
+                    title: 'HPBOSE HP TET TGT (Arts) Official Paper — July 2024 (Solved PDF)',
+                    meta: '150 Qs • Bilingual + Answer Key & Explanations',
+                    tag: 'PRO PDF',
+                    category: 'pyp',
+                    storagePath: 'premium_mocks/hp-tet-arts-mock/hp-tet-arts-pyp-pdf/tet-arts-pyp-2024-july-official.pdf'
+                },
+                {
+                    title: 'HPBOSE HP TET TGT (Arts) Official Paper — Dec 2023 (Solved PDF)',
+                    meta: '150 Qs • Bilingual + Answer Key & Explanations',
+                    tag: 'PRO PDF',
+                    category: 'pyp',
+                    storagePath: 'premium_mocks/hp-tet-arts-mock/hp-tet-arts-pyp-pdf/tet-arts-pyp-2023-dec-official.pdf'
+                },
+                {
+                    title: 'HPBOSE HP TET TGT (Arts) Official Paper — Dec 2022 (Solved PDF)',
+                    meta: '150 Qs • Bilingual + Answer Key & Explanations',
+                    tag: 'PRO PDF',
+                    category: 'pyp',
+                    storagePath: 'premium_mocks/hp-tet-arts-mock/hp-tet-arts-pyp-pdf/tet-arts-pyp-2022-dec-official.pdf'
+                }
+            ],
+            relatedSeries: [
+                { slug: 'hp-patwari-mock', title: 'HP Patwari', comingSoon: false },
+                { slug: 'hp-police-constable-mock', title: 'HP Police Constable', comingSoon: false },
+                { slug: 'hp-hrtc-conductor-mock', title: 'HP HRTC Conductor', comingSoon: false },
+                { slug: 'hp-panchayat-secretary', title: 'HP Panchayat Secretary', comingSoon: false },
+                { slug: 'hp-joa-it-mock', title: 'HP JOA IT', comingSoon: false }
             ]
         }
     };
