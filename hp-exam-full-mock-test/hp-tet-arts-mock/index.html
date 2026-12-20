@@ -19,7 +19,9 @@
     <link rel="stylesheet" href="../../js/style.css">
     <style>
         #site-header { min-height: 64px; }
-        #series-app { min-height: 760px; }
+        #series-app { min-height: 460px; }
+        .static-hero-wrap { width: 100%; max-width: var(--site-width); margin: 0 auto; padding: 8px 15px 4px 15px; box-sizing: border-box; display: flex; flex-direction: column; gap: 12px; }
+        @media (max-width: 768px) { .static-hero-wrap { padding: 8px 12px 2px 12px; gap: 10px; } }
         .static-syllabus-wrap { display: none; }
         .static-faq-wrap { display: none; width: 100%; max-width: var(--site-width); margin: -20px auto 0 auto; padding: 0 15px 32px 15px; box-sizing: border-box; }
         @media (max-width: 600px) { .static-faq-wrap { margin-top: -14px; padding: 0 12px 24px 12px; } }
@@ -30,6 +32,61 @@
 </head>
 <body>
     <div id="site-header"></div>
+    <div id="static-hero-source" class="static-hero-wrap">
+        <!-- Top Breadcrumbs Navigation -->
+        <div class="top-meta-bar">
+            <nav aria-label="breadcrumb" class="breadcrumb-nav">
+                <ol class="breadcrumb-list soft-glass">
+                    <li class="breadcrumb-item"><a href="../../"><i class="fa-solid fa-house"></i> Home</a></li>
+                    <li class="breadcrumb-separator"><i class="fa-solid fa-chevron-right"></i></li>
+                    <li class="breadcrumb-item"><a href="../">Mock Tests</a></li>
+                    <li class="breadcrumb-separator"><i class="fa-solid fa-chevron-right"></i></li>
+                    <li class="breadcrumb-item active" aria-current="page">HP TET Arts Series</li>
+                </ol>
+            </nav>
+            <span class="hero-badge soft-glass">HP TET TGT (Arts) Series</span>
+        </div>
+
+        <!-- HERO GLASS BANNER SECTION -->
+        <section class="hero-glass-card soft-glass">
+            <div class="hero-title-wrap">
+                <h1 class="hero-title">HP TET TGT (Arts) Full Mock Test Series</h1>
+                <p class="hero-desc">Practice latest HPBOSE 2024&ndash;2026 pattern 150-question bilingual mock tests and 8 official solved previous year papers covering Child Psychology, GA &amp; EVS, English, and Social Studies.</p>
+            </div>
+
+            <div class="hero-stats-row">
+                <div class="stat-pill"><i class="fa-solid fa-list-check"></i> 10 Full Mock Tests</div>
+                <div class="stat-pill"><i class="fa-solid fa-clock-rotate-left"></i> 8 Official PYPs</div>
+                <div class="stat-pill"><i class="fa-solid fa-clock"></i> 150 Qs &bull; 150 Mins</div>
+                <div class="stat-pill"><i class="fa-solid fa-check-double"></i> No Negative Marking</div>
+            </div>
+
+            <div class="trust-pillars">
+                <div class="trust-pillar-card soft-glass">
+                    <div class="trust-pillar-icon"><i class="fa-solid fa-language"></i></div>
+                    <div class="trust-pillar-text">
+                        <div class="trust-pillar-title">Bilingual Question Engine</div>
+                        <p>Switch seamlessly between English &amp; Hindi anytime.</p>
+                    </div>
+                </div>
+                <div class="trust-pillar-card soft-glass">
+                    <div class="trust-pillar-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                    <div class="trust-pillar-text">
+                        <div class="trust-pillar-title">CBT Exam Interface</div>
+                        <p>HPBOSE-aligned 150-question bilingual interface with question palette &amp; instant explanations.</p>
+                    </div>
+                </div>
+                <div class="trust-pillar-card soft-glass">
+                    <div class="trust-pillar-icon"><i class="fa-solid fa-chart-pie"></i></div>
+                    <div class="trust-pillar-text">
+                        <div class="trust-pillar-title">In-Depth Analytics</div>
+                        <p>Subject-wise accuracy breakdown &amp; detailed solutions.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
     <div id="series-app" data-series="hp-tet-arts-mock"></div>
 
     <!-- OFFICIAL HPBOSE HP TET TGT (ARTS) SYLLABUS & BLUEPRINT (STATIC HTML) -->
