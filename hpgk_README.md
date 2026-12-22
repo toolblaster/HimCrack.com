@@ -24,7 +24,7 @@ Centralized Zero-Flicker Page Engines:
 
 js/topic-page-engine.js synchronously injects shared styles, quiz toolbars, stats dashboards, mobile "Jump to MCQ Quiz" CTAs, help modals, and header/footer layouts in <head> to eliminate Flash of Unstyled Content (FOUC).
 
-js/mock-series-engine.js renders all 6 exam mock series hubs (HP TET TGT (Arts), HP JOA IT, HP Patwari, HP Panchayat Secretary, HP Police Constable, and HRTC Conductor) from a single central registry (SERIES_REGISTRY) with hasStaticHero support (pairing with static HTML #static-hero-source hero blocks styled centrally in js/style.css for zero-FOUC, zero-CLS first paint), isolated pass sync shimmer states (syncMockSeriesCardsUI()), 2+1 mobile toggle grids, #series-app { min-height: 460px; } CLS prevention, and static SEO FAQ reveal after render.
+js/mock-series-engine.js renders all 6 exam mock series hubs (HP TET TGT (Arts), HP JOA IT, HP Patwari, HP Panchayat Secretary, HP Police Constable, and HRTC Conductor) from a single central registry (SERIES_REGISTRY) with hasStaticHero support (pairing with static HTML #static-hero-source hero blocks styled centrally in js/mock-series.css for zero-FOUC, zero-CLS first paint), isolated pass sync shimmer states (syncMockSeriesCardsUI()), 2+1 mobile toggle grids, #series-app { min-height: 460px; } CLS prevention, and static SEO FAQ reveal after render.
 
 Free-With-Login MCQ Model: Guests receive 30 free preview questions per topic (loginLimit: 30), while authenticated Google users unlock all 6,500+ topic-wise MCQs 100% free (freeWithLogin: true).
 
@@ -102,7 +102,8 @@ Edge-cached static asset delivery.
 ├── js/
 │   ├── core.js                          # Global User Session, Pass Expiration Validator & Decoy Token Injector
 │   ├── layout.js                        # Global Header, Footer, Slide-Out Menu, Login Modal & Toast System
-│   ├── style.css                        # Core Theme Tokens, Typography & Centralized Static-Hero / Mock Series Styles
+│   ├── style.css                        # Core Theme Tokens, Typography & Global Site Styles (933 lines)
+│   ├── mock-series.css                  # Centralized Static-Hero & Breadcrumb CSS for All 6 Mock Series Pages (45 lines)
 │   ├── access-guard.js                  # Guest 30-Question Preview Quota & Login Gatekeeper
 │   ├── mcq-main.js                      # Bilingual Topic MCQ Engine (Quick 10, Bookmarks, Mistakes, Cloud Sync)
 │   ├── topic-page-engine.js             # Shared CSS, Quiz Toolbar, Stats Bar, Print Toggle & Mobile CTA Engine
@@ -190,6 +191,7 @@ Edge-cached static asset delivery.
 
 
 
+
 ⚙️ 4. Core System Subsystem Architectures
 
 A. Session & Pass Validator (js/core.js)
@@ -232,7 +234,7 @@ E. Central Mock Series Engine (js/mock-series-engine.js)
 
 Drives all 6 exam hub pages (hp-tet-arts-mock, hp-joa-it-mock, hp-patwari-mock, hp-panchayat-secretary, hp-police-constable-mock, hp-hrtc-conductor-mock) from SERIES_REGISTRY (up to 5 related-series cross-links via .slice(0, 5)).
 
-Static HTML Hero + Centralized style.css: Each mock series HTML page contains its own static #static-hero-source block (breadcrumb, <h1>, description, stat pills, 3 trust pillars) for instant LCP and SEO indexing. All hero CSS (.static-hero-wrap, .hero-glass-card, .hero-title, .hero-stats-row, .trust-pillars, dark mode, and mobile rules) lives centrally in js/style.css—duplicate hero CSS and the fallback dynamicHeroHtml template have been removed from mock-series-engine.js (1,739 lines). The legacy standalone mock-series.css is unused and superseded by js/style.css.
+Static HTML Hero + Dedicated js/mock-series.css: Each mock series HTML page contains its own static #static-hero-source block (breadcrumb, <h1>, description, stat pills, 3 trust pillars) for instant LCP and SEO indexing. Only the static hero & breadcrumb CSS (.static-hero-wrap, .hero-glass-card, .hero-title, .hero-stats-row, .trust-pillars, dark mode, and mobile rules) lives centrally in js/mock-series.css (45 lines, linked right after js/style.css on all 6 mock pages). js/style.css stays purely global (933 lines), and js/mock-series-engine.js (1,739 lines) remains intact with ensureSeriesStyles() for dynamic mock cards, tabs, badges, shimmer, FAQ grid, and modals.
 
 Renders Mock, Official PYP, Shift, and PDF tabs, displays shimmer loading states while verifying Mock Master Pass status in Firestore via syncMockSeriesCardsUI(), injects Score: X/Y badges on completed attempts, routes to ?mode=summary, and handles secure test resets via a custom confirmation modal (#reattemptModal).
 
@@ -246,7 +248,7 @@ Scope
 
 Static hero look, <h1> size, colors, spacing, dark mode & mobile rules
 
-js/style.css
+js/mock-series.css
 
 All 6 mock pages at once (zero-FOUC, instant first paint)
 
@@ -296,6 +298,7 @@ window.TOPIC_META = {
 
 
 
+
 topic-page-engine.js automatically populates window.PAGE_ACCESS for MCQ pages:
 
 window.PAGE_ACCESS = {
@@ -303,6 +306,7 @@ window.PAGE_ACCESS = {
     loginLimit: 30,                 // Free preview questions for anonymous guests
     freeWithLogin: true             // All topic MCQs unlocked free after Google sign-in
 };
+
 
 
 
@@ -339,6 +343,7 @@ window.PAGE_ACCESS = {
 
 
 
+
 Frontend Razorpay Checkout Configuration (user/upgrade.html):
 
 var options = {
@@ -356,6 +361,7 @@ var options = {
         "planId": "mock_master_pass"
     }
 };
+
 
 
 
@@ -427,6 +433,7 @@ artifacts/
 
 
 
+
 Note on Leaderboard Removal: The standalone public leaderboard.html page and leaderboard navigation links have been permanently retired to streamline the student workspace around personal XP milestones, streaks, and Mock Master rewards.
 
 Anti-Tampering Protection (firestore.rules): Students can read/write their own scores and mock_results and create-once referrals (non-anonymous signed-in accounts only; updates/deletes Admin-only), while passes, adminNote, and claimedRewards fields are strictly blocked from client writes—writable only by the Cloud Functions Gen 2 backend (razorpayWebhook, claimXpReward) or the verified Admin account (amanrana7350@gmail.com with email_verified == true). question_reports allows validated creates (reason <= 120 chars) with Admin-only read/resolve/delete.
@@ -477,7 +484,7 @@ Prepare the exam JSON question bank and upload it to Firebase Cloud Storage at g
 
 Add the exam configuration (or new mock/PYP item) inside SERIES_REGISTRY in js/mock-series-engine.js.
 
-Create hp-exam-full-mock-test/{exam_slug}/index.html linking ../../js/style.css and <script src="../../js/mock-series-engine.js"></script> in <head>, include the static HTML hero block (#static-hero-source) for instant paint and SEO, and add <div id="series-app" data-series="{exam_slug}"></div> (min-height: 460px).
+Create hp-exam-full-mock-test/{exam_slug}/index.html linking ../../js/style.css, ../../js/mock-series.css, and <script src="../../js/mock-series-engine.js"></script> in <head>, include the static HTML hero block (#static-hero-source) for instant paint and SEO, and add <div id="series-app" data-series="{exam_slug}"></div> (min-height: 460px).
 
 🌐 10. Complete Live URL Directory (https://himcrack.com)
 
