@@ -1641,10 +1641,15 @@ document.addEventListener('keydown', (e) => {
         function updatePartVisibility() {
             var cards = document.querySelectorAll('.oneliner-part-card, .section-card');
             for (var c = 0; c < cards.length; c++) {
-                if (cards[c].querySelector('.fact-row.is-bookmarked')) {
-                    cards[c].classList.add('has-saved');
-                } else {
-                    cards[c].classList.remove('has-saved');
+                cards[c].classList.toggle('has-saved', !!cards[c].querySelector('.fact-row.is-bookmarked'));
+            }
+            var lists = document.querySelectorAll('.facts-list');
+            for (var l = 0; l < lists.length; l++) {
+                var has = !!lists[l].querySelector('.fact-row.is-bookmarked');
+                lists[l].classList.toggle('has-saved', has);
+                var prev = lists[l].previousElementSibling;
+                if (prev && prev.classList.contains('ol-block-head')) {
+                    prev.classList.toggle('has-saved', has);
                 }
             }
         }
@@ -1657,7 +1662,7 @@ document.addEventListener('keydown', (e) => {
                 savedPill.className = 'jump-pill ol-saved-pill';
                 strip.appendChild(savedPill);
                 savedPill.addEventListener('click', function() {
-                    toggleSavedFilter(false);
+                    toggleSavedFilter(true);
                 });
             }
             if (savedPill) {
