@@ -19,7 +19,15 @@ const SiteConfig = {
         gkSeries: '/himachal-pradesh-gk/',
         studyNotes: '/study-notes/',
         agriculture: '/subject-quiz/general-agriculture/',
+        computer: '/subject-quiz/computer/',
+        mockPatwari: '/hp-exam-full-mock-test/hp-patwari-mock/',
+        mockJoaIt: '/hp-exam-full-mock-test/hp-joa-it-mock/',
+        mockPolice: '/hp-exam-full-mock-test/hp-police-constable-mock/',
+        mockHrtc: '/hp-exam-full-mock-test/hp-hrtc-conductor-mock/',
         oneLiners: '/study-notes/hpgk-one-liners/',
+        districts: '/study-notes/hp-district-mastery/',
+        revenueLaws: '/study-notes/hp-revenue-and-land-laws/',
+        economicSurvey: '/study-notes/economic-survey/',
         revenueLawsQuiz: '/study-notes/hp-revenue-and-land-laws/quiz/',
         dashboard: '/user/dashboard.html',
         upgrade: '/user/upgrade.html',
@@ -64,7 +72,7 @@ function initMobileMenu() {
                     <i class="fa-solid fa-mountain-sun brand-icon" style="color:var(--primary); font-size:1.25rem; margin:0;"></i>
                     <div class="brand-name" style="color:var(--text-main); font-weight:800; font-size:1.05rem; line-height:1.15; letter-spacing:-0.4px; display:block;">
                         <span style="display:inline-flex; align-items:baseline; white-space:nowrap; color:inherit;">${SiteConfig.brandName}<span style="font-size:0.78em; font-weight:700; color:inherit;">.com</span></span>
-                        <span class="brand-sub" style="display:block; font-size:0.62rem; color:var(--text-sec); font-weight:600; letter-spacing:0; margin-top:2px;">${SiteConfig.slogan}</span>
+                        <span class="brand-sub" style="display:block; font-size:0.62rem; color:var(--text-sec); font-weight:600; letter-spacing:0; margin-top:0; line-height:1.1;">${SiteConfig.slogan}</span>
                     </div>
                 </a>
                 <div style="display:flex; align-items:center; gap:10px;">
@@ -79,54 +87,86 @@ function initMobileMenu() {
             
             <div class="side-menu-content">
                 <div class="menu-section">
-                    <div class="menu-label">Explore ${SiteConfig.brandName}</div>
-                    <a href="${SiteConfig.url(SiteConfig.routes.home)}" class="menu-link">
+                    <a href="${SiteConfig.url(SiteConfig.routes.home)}" class="menu-link is-top-pill">
                         <div class="menu-icon icon-primary"><i class="fa-solid fa-house"></i></div>
                         <span>Home</span>
                     </a>
-                    <a href="${SiteConfig.url(SiteConfig.routes.mocks)}" class="menu-link">
-                        <div class="menu-icon" style="color: #3b82f6;"><i class="fa-solid fa-file-signature"></i></div>
-                        <span>HP Mock Tests</span>
-                    </a>
-                    <a href="${SiteConfig.url(SiteConfig.routes.gkSeries)}" class="menu-link">
-                        <div class="menu-icon"><i class="fa-solid fa-layer-group"></i></div>
+                    <a href="${SiteConfig.url(SiteConfig.routes.gkSeries)}" class="menu-link is-top-pill">
+                        <div class="menu-icon" style="color: #2563eb;"><i class="fa-solid fa-layer-group"></i></div>
                         <span>HP GK Series</span>
                     </a>
-                    <a href="${SiteConfig.url(SiteConfig.routes.studyNotes)}" class="menu-link">
-                        <div class="menu-icon"><i class="fa-solid fa-book-open"></i></div>
-                        <span>HP Study Notes</span>
+                </div>
+
+                <div class="menu-section">
+                    <div class="menu-label">
+                        <span>Subjects &amp; Study Notes</span>
+                        <a href="${SiteConfig.url(SiteConfig.routes.studyNotes)}" class="menu-label-all">All &rarr;</a>
+                    </div>
+                    <a href="${SiteConfig.url(SiteConfig.routes.computer)}" class="menu-link">
+                        <div class="menu-icon" style="color: #0284c7;"><i class="fa-solid fa-laptop-code"></i></div>
+                        <span>Computer</span>
                     </a>
                     <a href="${SiteConfig.url(SiteConfig.routes.agriculture)}" class="menu-link">
                         <div class="menu-icon icon-green"><i class="fa-solid fa-seedling"></i></div>
-                        <span>General Agriculture</span>
+                        <span>Agriculture</span>
                     </a>
                     <a href="${SiteConfig.url(SiteConfig.routes.oneLiners)}" class="menu-link">
                         <div class="menu-icon" style="color: #d97706;"><i class="fa-solid fa-bolt"></i></div>
                         <span>2250+ One-Liners</span>
                     </a>
-                    <a href="${SiteConfig.url(SiteConfig.routes.revenueLawsQuiz)}" class="menu-link">
+                    <a href="${SiteConfig.url(SiteConfig.routes.districts)}" class="menu-link">
+                        <div class="menu-icon" style="color: #059669;"><i class="fa-solid fa-map-location-dot"></i></div>
+                        <span>HP Districts</span>
+                    </a>
+                    <a href="${SiteConfig.url(SiteConfig.routes.revenueLaws)}" class="menu-link">
                         <div class="menu-icon" style="color: #0d9488;"><i class="fa-solid fa-gavel"></i></div>
-                        <span>Revenue Laws Quiz</span>
+                        <span>Revenue Laws</span>
+                    </a>
+                    <a href="${SiteConfig.url(SiteConfig.routes.economicSurvey)}" class="menu-link">
+                        <div class="menu-icon" style="color: #7c3aed;"><i class="fa-solid fa-chart-line"></i></div>
+                        <span>Economic Survey</span>
                     </a>
                 </div>
 
                 <div class="menu-section">
-                    <div class="menu-label">My Account</div>
+                    <div class="menu-label">
+                        <span>Top Mock Tests</span>
+                        <a href="${SiteConfig.url(SiteConfig.routes.mocks)}" class="menu-label-all">All &rarr;</a>
+                    </div>
+                    <a href="${SiteConfig.url(SiteConfig.routes.mockPatwari)}" class="menu-link">
+                        <div class="menu-icon" style="color: #2563eb;"><i class="fa-solid fa-file-signature"></i></div>
+                        <span>HP Patwari</span>
+                    </a>
+                    <a href="${SiteConfig.url(SiteConfig.routes.mockJoaIt)}" class="menu-link">
+                        <div class="menu-icon" style="color: #0ea5e9;"><i class="fa-solid fa-desktop"></i></div>
+                        <span>HP JOA IT</span>
+                    </a>
+                    <a href="${SiteConfig.url(SiteConfig.routes.mockPolice)}" class="menu-link">
+                        <div class="menu-icon" style="color: #4f46e5;"><i class="fa-solid fa-shield-halved"></i></div>
+                        <span>Police Constable</span>
+                    </a>
+                    <a href="${SiteConfig.url(SiteConfig.routes.mockHrtc)}" class="menu-link">
+                        <div class="menu-icon" style="color: #0891b2;"><i class="fa-solid fa-bus"></i></div>
+                        <span>HRTC Conductor</span>
+                    </a>
+                </div>
+
+                <div class="menu-section">
+                    <div class="menu-label"><span>Account</span></div>
                     <a href="${SiteConfig.url(SiteConfig.routes.dashboard)}" class="menu-link">
                         <div class="menu-icon icon-purple"><i class="fa-solid fa-circle-user"></i></div>
-                        <span>My Dashboard</span>
+                        <span>Dashboard</span>
                     </a>
                     <a href="${SiteConfig.url(SiteConfig.routes.upgrade)}" class="menu-link">
                         <div class="menu-icon" style="color: #ef4444;"><i class="fa-solid fa-crown"></i></div>
-                        <span>Mock Master Plans</span>
+                        <span>Mock Plans</span>
                     </a>
                     <a href="${SiteConfig.url(SiteConfig.routes.admin)}" id="sideMenuAdminLink" class="menu-link" style="display: none;">
                         <div class="menu-icon" style="color: #3b82f6;"><i class="fa-solid fa-server"></i></div>
-                        <span>Admin Control Room</span>
+                        <span>Admin Room</span>
                     </a>
                 </div>
             </div>
-            
             <div class="side-menu-footer">
                 &copy; ${new Date().getFullYear()} ${SiteConfig.brandName} &bull; ${SiteConfig.domain}
             </div>
@@ -144,7 +184,7 @@ function initMobileMenu() {
 
             .mobile-side-menu {
                 position: fixed; top: 0; right: 0; bottom: 0;
-                width: 320px; max-width: 85vw;
+                width: 376px; max-width: 92vw;
                 background: var(--card-bg, #ffffff);
                 backdrop-filter: blur(24px); -webkit-backdrop-filter: blur(24px);
                 box-shadow: -10px 0 40px rgba(0,0,0,0.15);
@@ -159,7 +199,7 @@ function initMobileMenu() {
             .mobile-side-menu.open { transform: translateX(0); }
 
             .side-menu-header {
-                padding: 12px 15px; display: flex; justify-content: space-between; align-items: center;
+                padding: 8px 14px; display: flex; justify-content: space-between; align-items: center;
                 border-bottom: 1px solid var(--card-border); background: rgba(37, 99, 235, 0.02);
             }
             .close-menu-btn, .theme-icon-btn {
@@ -172,41 +212,63 @@ function initMobileMenu() {
             .close-menu-btn:hover { background: #ef4444; color: white; border-color: #ef4444; transform: rotate(90deg); }
             .theme-icon-btn:hover { background: var(--primary); color: white; border-color: var(--primary); transform: translateY(-2px); box-shadow: 0 4px 10px rgba(37,99,235,0.2); }
 
-            .side-menu-content { padding: 12px 15px; overflow-y: auto; flex: 1; }
-            .menu-section { margin-bottom: 15px; }
-            .menu-label {
-                font-size: 0.7rem; font-weight: 800; color: var(--text-sec);
-                text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px;
-                padding-left: 5px; opacity: 0.8;
+            .side-menu-content { padding: 10px 14px; overflow-y: auto; flex: 1; }
+            .menu-section {
+                display: grid; grid-template-columns: 1fr 1fr; gap: 5px;
+                margin-bottom: 10px; padding-top: 9px;
+                border-top: 1px solid rgba(148, 163, 184, 0.16);
             }
-            
+            .menu-section:first-child { padding-top: 0; border-top: none; }
+            .menu-label {
+                grid-column: 1 / -1;
+                display: flex; align-items: center; justify-content: space-between;
+                font-size: 0.62rem; font-weight: 800; color: var(--text-sec);
+                text-transform: uppercase; letter-spacing: 0.85px; margin-bottom: 2px;
+                padding: 0 2px; opacity: 0.78;
+            }
+            .menu-label-all {
+                font-size: 0.63rem; font-weight: 700; color: var(--primary);
+                text-decoration: none; text-transform: none; letter-spacing: 0;
+                white-space: nowrap;
+            }
+            .menu-label-all:hover { text-decoration: underline; }
             .menu-link {
-                display: flex; align-items: center; gap: 8px;
-                padding: 6px 8px; border-radius: 8px; 
+                display: flex; align-items: center; gap: 7px;
+                padding: 6px 8px; border-radius: 9px;
                 color: var(--text-main); text-decoration: none;
-                font-size: 13px; font-weight: 700; 
-                transition: background-color 0.18s ease, color 0.18s ease; margin-bottom: 2px;
+                font-size: 11.6px; font-weight: 600; line-height: 1.15;
+                transition: background 0.18s ease, color 0.18s ease, border-color 0.18s ease, transform 0.14s ease;
+                margin-bottom: 0;
                 border: 1px solid transparent;
+                background: rgba(148, 163, 184, 0.07);
+                min-width: 0;
+            }
+            .menu-link span {
+                white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
             }
             .menu-link:hover {
                 background: var(--primary-light); color: var(--primary);
+                border-color: rgba(37, 99, 235, 0.18);
+                transform: translateY(-1px);
             }
             .menu-link.active {
                 background: var(--primary-light); color: var(--primary);
-                border-color: rgba(37, 99, 235, 0.2); font-weight: 800;
+                border-color: rgba(37, 99, 235, 0.25);
+                font-weight: 700;
             }
-            [data-theme="dark"] .menu-link.active { border-color: rgba(96, 165, 250, 0.25); }
-            
-            .icon-primary { color: var(--primary); }
-            .icon-green { color: #10b981; }
-            .icon-purple { color: #8b5cf6; }
-
+            .menu-link.is-top-pill {
+                background: rgba(37, 99, 235, 0.07);
+                font-weight: 700;
+            }
             .menu-icon {
-                width: 24px; height: 24px; border-radius: 6px; 
-                background: var(--input-bg); 
+                width: 22px; height: 22px; border-radius: 7px; flex-shrink: 0;
+                background: rgba(255, 255, 255, 0.72);
+                box-shadow: 0 1px 2px rgba(15, 23, 42, 0.06);
                 display: flex; align-items: center; justify-content: center;
-                font-size: 0.75rem;
+                font-size: 0.68rem;
             }
+            [data-theme="dark"] .menu-link { background: rgba(255, 255, 255, 0.05); }
+            [data-theme="dark"] .menu-icon { background: rgba(15, 23, 42, 0.55); box-shadow: none; }
 
             .side-menu-footer {
                 padding: 12px 15px; border-top: 1px solid var(--card-border);
@@ -1360,3 +1422,345 @@ document.addEventListener('keydown', (e) => {
     if (upgradeModal) upgradeModal.classList.remove('active');
     if (countdownInterval) { clearInterval(countdownInterval); countdownInterval = null; }
 });
+
+// =========================================================================
+// CENTRALIZED SUB-TOPIC AUTO-RESUME & READING PROGRESS BAR
+// Guarded: runs ONLY on pages containing .fact-row one-liners.
+// Zero extra files, zero HTML edits needed for 50+ sub-topic pages.
+// =========================================================================
+(function initSubtopicReadingProgress() {
+    function run() {
+        var rows = document.querySelectorAll('.fact-row');
+        if (!rows || !rows.length) return;
+
+        var total = rows.length;
+        var keyPath = (window.location.pathname || '/').replace(/\/+$/, '') || '/';
+        var storageKey = 'hc_ol_prog_' + keyPath;
+
+        function readState() {
+            try {
+                var raw = localStorage.getItem(storageKey);
+                if (!raw) return { last: 0, max: 0 };
+                var parsed = JSON.parse(raw);
+                return {
+                    last: Math.max(0, Math.min(total, parseInt(parsed.last, 10) || 0)),
+                    max: Math.max(0, Math.min(total, parseInt(parsed.max, 10) || 0))
+                };
+            } catch (e) {
+                return { last: 0, max: 0 };
+            }
+        }
+
+        function writeState(lastNum, maxNum) {
+            try {
+                localStorage.setItem(storageKey, JSON.stringify({
+                    last: lastNum,
+                    max: maxNum,
+                    total: total,
+                    t: Date.now()
+                }));
+            } catch (e) {}
+        }
+
+        function getRowNum(row, fallbackIdx) {
+            var numEl = row.querySelector('.fact-num');
+            var n = numEl ? parseInt(numEl.textContent, 10) : NaN;
+            return isNaN(n) ? (fallbackIdx + 1) : n;
+        }
+
+        var rowByNum = {};
+        for (var i = 0; i < rows.length; i++) {
+            rowByNum[getRowNum(rows[i], i)] = rows[i];
+        }
+
+        var state = readState();
+        var savedLast = state.last;
+        var maxSeen = state.max;
+
+        // Slim top progress bar
+        var bar = document.createElement('div');
+        bar.className = 'ol-progress-bar';
+        bar.setAttribute('aria-hidden', 'true');
+        var fill = document.createElement('div');
+        fill.className = 'ol-progress-fill';
+        bar.appendChild(fill);
+        document.body.appendChild(bar);
+
+        var scrollRaf = null;
+        function updateLiveScrollBar() {
+            scrollRaf = null;
+            var docEl = document.documentElement;
+            var scrollTop = window.scrollY || window.pageYOffset || docEl.scrollTop || 0;
+            var maxScroll = Math.max(1, (docEl.scrollHeight || 0) - window.innerHeight);
+            var ratio = Math.max(0, Math.min(1, scrollTop / maxScroll));
+            fill.style.transform = 'scaleX(' + ratio.toFixed(4) + ')';
+        }
+        function requestBarSync() {
+            if (scrollRaf === null) scrollRaf = requestAnimationFrame(updateLiveScrollBar);
+        }
+        window.addEventListener('scroll', requestBarSync, { passive: true });
+        window.addEventListener('resize', requestBarSync, { passive: true });
+        updateLiveScrollBar();
+
+        // Floating Resume pill (only if returning user stopped between #5 and total-1)
+        if (savedLast >= 5 && savedLast < total && rowByNum[savedLast]) {
+            var pct = Math.round((Math.max(maxSeen, savedLast) / total) * 100);
+            var pill = document.createElement('div');
+            pill.className = 'ol-resume-pill';
+            pill.setAttribute('role', 'status');
+
+            var goBtn = document.createElement('button');
+            goBtn.type = 'button';
+            goBtn.className = 'ol-resume-go';
+            goBtn.innerHTML = '<span>Resume from #' + savedLast + ' &rarr;</span><span class="ol-resume-meta">' + Math.max(maxSeen, savedLast) + '/' + total + ' &middot; ' + pct + '%</span>';
+
+            var closeBtn = document.createElement('button');
+            closeBtn.type = 'button';
+            closeBtn.className = 'ol-resume-close';
+            closeBtn.setAttribute('aria-label', 'Dismiss resume prompt');
+            closeBtn.innerHTML = '&times;';
+
+            pill.appendChild(goBtn);
+            pill.appendChild(closeBtn);
+            document.body.appendChild(pill);
+
+            requestAnimationFrame(function() {
+                setTimeout(function() { pill.classList.add('is-visible'); }, 300);
+            });
+
+            goBtn.addEventListener('click', function() {
+                var target = rowByNum[savedLast];
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                    target.classList.add('ol-resume-focus');
+                    setTimeout(function() { target.classList.remove('ol-resume-focus'); }, 2600);
+                }
+                pill.classList.remove('is-visible');
+                setTimeout(function() { if (pill.parentNode) pill.parentNode.removeChild(pill); }, 300);
+            });
+
+            closeBtn.addEventListener('click', function() {
+                pill.classList.remove('is-visible');
+                setTimeout(function() { if (pill.parentNode) pill.parentNode.removeChild(pill); }, 300);
+            });
+        }
+
+        // Track reading position smoothly via IntersectionObserver
+        var saveTimer = null;
+        var pendingLast = savedLast;
+        function scheduleSave(num) {
+            if (!num || num < 1) return;
+            pendingLast = num;
+            if (num > maxSeen) maxSeen = num;
+            if (saveTimer) clearTimeout(saveTimer);
+            saveTimer = setTimeout(function() {
+                writeState(pendingLast, maxSeen);
+            }, 350);
+        }
+
+        if ('IntersectionObserver' in window) {
+            var io = new IntersectionObserver(function(entries) {
+                var highestInView = 0;
+                for (var j = 0; j < entries.length; j++) {
+                    if (entries[j].isIntersecting) {
+                        var idx = Array.prototype.indexOf.call(rows, entries[j].target);
+                        var n = getRowNum(entries[j].target, idx);
+                        if (n > highestInView) highestInView = n;
+                    }
+                }
+                if (highestInView > 0) scheduleSave(highestInView);
+            }, { rootMargin: '-15% 0px -35% 0px', threshold: 0.1 });
+
+            for (var k = 0; k < rows.length; k++) {
+                io.observe(rows[k]);
+            }
+        }
+    }
+
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', run);
+    } else {
+        run();
+    }
+})();
+
+// =========================================================================
+// TRIAL: SUB-TOPIC BOOKMARK STARS (1-block removable)
+// Guarded: runs ONLY on pages containing .fact-row one-liners.
+// =========================================================================
+(function initSubtopicBookmarks() {
+    function run() {
+        var rows = document.querySelectorAll('.fact-row');
+        if (!rows || !rows.length) return;
+
+        var keyPath = (window.location.pathname || '/').replace(/\/+$/, '') || '/';
+        var bmKey = 'hc_ol_bm_' + keyPath;
+
+        function loadSet() {
+            try {
+                var arr = JSON.parse(localStorage.getItem(bmKey) || '[]');
+                return Array.isArray(arr) ? arr.map(Number).filter(function(n) { return n > 0; }) : [];
+            } catch (e) { return []; }
+        }
+        function saveSet(arr) {
+            try { localStorage.setItem(bmKey, JSON.stringify(arr)); } catch (e) {}
+        }
+
+        var saved = loadSet();
+        var savedMap = {};
+        for (var s = 0; s < saved.length; s++) savedMap[saved[s]] = true;
+
+        var savedPill = null;
+        var strip = document.querySelector('.oneliner-parts-strip');
+        var filterActive = false;
+        var preFilterScrollY = 0;
+
+        function toggleSavedFilter(scrollFirstOnOpen) {
+            if (!filterActive) {
+                preFilterScrollY = window.scrollY || window.pageYOffset || 0;
+                filterActive = true;
+            } else {
+                filterActive = false;
+            }
+            document.body.classList.toggle('ol-filter-saved', filterActive);
+            if (savedPill) savedPill.classList.toggle('is-active', filterActive);
+            updatePartVisibility();
+            refreshPill();
+            if (filterActive) {
+                if (scrollFirstOnOpen) {
+                    var firstSaved = document.querySelector('.fact-row.is-bookmarked');
+                    if (firstSaved) firstSaved.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }
+            } else {
+                requestAnimationFrame(function() {
+                    window.scrollTo({ top: preFilterScrollY, behavior: 'smooth' });
+                });
+            }
+        }
+
+        function updatePartVisibility() {
+            var cards = document.querySelectorAll('.oneliner-part-card, .section-card');
+            for (var c = 0; c < cards.length; c++) {
+                if (cards[c].querySelector('.fact-row.is-bookmarked')) {
+                    cards[c].classList.add('has-saved');
+                } else {
+                    cards[c].classList.remove('has-saved');
+                }
+            }
+        }
+
+        function refreshPill() {
+            var count = Object.keys(savedMap).length;
+            if (!savedPill && strip) {
+                savedPill = document.createElement('button');
+                savedPill.type = 'button';
+                savedPill.className = 'jump-pill ol-saved-pill';
+                strip.appendChild(savedPill);
+                savedPill.addEventListener('click', function() {
+                    toggleSavedFilter(false);
+                });
+            }
+            if (savedPill) {
+                if (count > 0) {
+                    savedPill.style.display = '';
+                    savedPill.textContent = filterActive ? ('★ Show All (' + count + ' saved)') : ('★ Saved (' + count + ')');
+                } else {
+                    savedPill.style.display = 'none';
+                    if (filterActive) {
+                        filterActive = false;
+                        document.body.classList.remove('ol-filter-saved');
+                        savedPill.classList.remove('is-active');
+                    }
+                }
+            }
+            updatePartVisibility();
+            syncFab(count, false);
+        }
+
+        var fab = document.createElement('button');
+        fab.type = 'button';
+        fab.className = 'ol-saved-fab';
+        fab.setAttribute('aria-label', 'Filter bookmarked one-liners');
+        document.body.appendChild(fab);
+
+        function isScrolledPastJump() {
+            var qj = document.querySelector('.quick-jump-wrap');
+            if (qj) {
+                var r = qj.getBoundingClientRect();
+                return r.bottom < 0;
+            }
+            return (window.scrollY || window.pageYOffset || 0) > 360;
+        }
+
+        function syncFab(count, pulse) {
+            if (typeof count !== 'number') count = Object.keys(savedMap).length;
+            fab.classList.toggle('is-active', filterActive);
+            if (count > 0) {
+                fab.textContent = filterActive ? ('★ Show All (' + count + ')') : ('★ ' + count + ' Saved');
+                var show = filterActive || isScrolledPastJump();
+                fab.classList.toggle('is-visible', show);
+                if (pulse && show) {
+                    fab.classList.remove('is-pulse');
+                    void fab.offsetWidth;
+                    fab.classList.add('is-pulse');
+                }
+            } else {
+                fab.classList.remove('is-visible');
+            }
+        }
+
+        fab.addEventListener('click', function() {
+            toggleSavedFilter(true);
+        });
+
+        window.addEventListener('scroll', function() { syncFab(Object.keys(savedMap).length, false); }, { passive: true });
+        window.addEventListener('resize', function() { syncFab(Object.keys(savedMap).length, false); }, { passive: true });
+
+        for (var i = 0; i < rows.length; i++) {
+            (function(row, idx) {
+                if (row.querySelector('.ol-star-btn')) return;
+                var numEl = row.querySelector('.fact-num');
+                var num = numEl ? parseInt(numEl.textContent, 10) : (idx + 1);
+                if (isNaN(num)) num = idx + 1;
+
+                var btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = 'ol-star-btn';
+                btn.setAttribute('aria-label', 'Bookmark fact #' + num);
+
+                function syncBtn() {
+                    var on = !!savedMap[num];
+                    btn.classList.toggle('is-saved', on);
+                    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+                    btn.innerHTML = on ? '&#9733;' : '&#9734;';
+                    row.classList.toggle('is-bookmarked', on);
+                }
+
+                btn.addEventListener('click', function(e) {
+                    e.stopPropagation();
+                    if (savedMap[num]) {
+                        delete savedMap[num];
+                    } else {
+                        savedMap[num] = true;
+                    }
+                    var list = Object.keys(savedMap).map(Number).sort(function(a, b) { return a - b; });
+                    saveSet(list);
+                    syncBtn();
+                    refreshPill();
+                    syncFab(list.length, true);
+                });
+
+                syncBtn();
+                row.appendChild(btn);
+            })(rows[i], i);
+        }
+
+        refreshPill();
+    }
+
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', run);
+    } else {
+        run();
+    }
+})();
