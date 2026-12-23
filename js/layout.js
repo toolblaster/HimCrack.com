@@ -1764,3 +1764,39 @@ document.addEventListener('keydown', (e) => {
         run();
     }
 })();
+
+// =========================================================================
+// CENTRALIZED: AUTO-SCROLL ACTIVE CHAPTER PILL INTO VIEW ON PAGE LOAD
+// Guarded: runs ONLY on pages with .chapter-rail and .ch-pill.active.
+// Also dispatches 'scroll' so the 2px hairpin thumb syncs immediately.
+// =========================================================================
+(function initActiveChapterPillScroll() {
+    function centerActive() {
+        var rail = document.querySelector('.chapter-rail');
+        if (!rail) return;
+        var active = rail.querySelector('.ch-pill.active, .ch-pill[aria-current="page"]');
+        if (!active) return;
+        var max = rail.scrollWidth - rail.clientWidth;
+        if (max <= 2) return;
+        var railRect = rail.getBoundingClientRect();
+        var activeRect = active.getBoundingClientRect();
+        var delta = (activeRect.left + (activeRect.width / 2)) - (railRect.left + (railRect.width / 2));
+        var target = Math.max(0, Math.min(max, rail.scrollLeft + delta));
+        var prevBehavior = rail.style.scrollBehavior;
+        rail.style.scrollBehavior = 'auto';
+        rail.scrollLeft = target;
+        rail.style.scrollBehavior = prevBehavior;
+        try { rail.dispatchEvent(new Event('scroll')); } catch (e) {}
+    }
+
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', function() {
+            centerActive();
+            setTimeout(centerActive, 180);
+        });
+    } else {
+        centerActive();
+        setTimeout(centerActive, 180);
+    }
+    window.addEventListener('load', centerActive);
+})();
