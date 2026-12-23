@@ -41,12 +41,16 @@
 }
 .qj-label i { color: var(--primary); font-size: 0.8rem; }
 .oneliner-parts-strip {
-    display: flex; flex-wrap: nowrap; gap: 5px; justify-content: space-between;
+    display: flex; flex-wrap: nowrap; gap: 5px; justify-content: flex-start;
     align-items: center; margin: 0; padding: 0; flex: 1; min-width: 0;
+    overflow-x: auto; -webkit-overflow-scrolling: touch;
+    scrollbar-width: none; -ms-overflow-style: none;
+    border-radius: 999px;
 }
+.oneliner-parts-strip::-webkit-scrollbar { display: none; }
 .jump-pill {
     display: inline-flex; align-items: center; justify-content: center; gap: 4px; flex: 1 1 auto;
-    padding: 5.5px 9px; border-radius: 999px; font-size: 0.71rem; font-weight: 700;
+    padding: 5.5px 8px; border-radius: 999px; font-size: 0.69rem; font-weight: 700;
     line-height: 1.2; white-space: nowrap; text-align: center;
     text-decoration: none; color: var(--text-main); background: var(--input-bg);
     border: 1px solid var(--card-border); transition: background 0.16s, color 0.16s, border-color 0.16s, box-shadow 0.16s;
