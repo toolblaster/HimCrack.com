@@ -61,6 +61,8 @@ window.HimCrack = window.HimCrack || {
 // =========================================================================
 // PREMIUM MOBILE HAMBURGER MENU (Slide-out Navigation)
 // =========================================================================
+const HIMCRACK_BRAND_SVG = (cls, extraStyle) => `<svg class="${cls} hc-brand-svg" viewBox="2 2.5 26.5 18.5" fill="none" aria-hidden="true" style="${extraStyle || ''}"><circle cx="23.5" cy="6.5" r="4" fill="#f97316"/><path d="M2 21L10.8 5.2c.5-.9 1.9-.9 2.4 0L22 21H2z" fill="var(--primary)"/><path d="M14.5 21l5.6-9.4c.5-.8 1.7-.8 2.2 0L28.5 21h-14z" fill="var(--primary)" opacity="0.88"/></svg>`;
+
 function initMobileMenu() {
     if (document.getElementById('mobileSideMenu')) return;
 
@@ -69,7 +71,7 @@ function initMobileMenu() {
         <nav id="mobileSideMenu" class="mobile-side-menu" role="dialog" aria-modal="true" aria-label="Main Navigation" aria-hidden="true" inert>
             <div class="side-menu-header">
                 <a href="${SiteConfig.url(SiteConfig.routes.home)}" class="brand" style="text-decoration:none; display:flex; align-items:center; gap:8px;">
-                    <i class="fa-solid fa-mountain-sun brand-icon" style="color:var(--primary); font-size:1.25rem; margin:0;"></i>
+                    ${HIMCRACK_BRAND_SVG('brand-icon', 'font-size:1.25rem; margin:0;')}
                     <div class="brand-name" style="color:var(--text-main); font-weight:800; font-size:1.05rem; line-height:1.15; letter-spacing:-0.4px; display:block;">
                         <span style="display:inline-flex; align-items:baseline; white-space:nowrap; color:inherit;">${SiteConfig.brandName}<span style="font-size:0.78em; font-weight:700; color:inherit;">.com</span></span>
                         <span class="brand-sub" style="display:block; font-size:0.62rem; color:var(--text-sec); font-weight:600; letter-spacing:0; margin-top:0; line-height:1.1;">${SiteConfig.slogan}</span>
@@ -539,7 +541,7 @@ function renderHeader(options = {}) {
         <div class="header-content" style="position: relative; display: flex; align-items: center; justify-content: space-between;">
             
             <a href="${cleanLink}" class="brand" style="display: inline-flex; align-items: center; gap: 6px; text-decoration: none;">
-                <i class="${iconClass} brand-icon" style="margin: 0 !important; flex-shrink: 0; ${isQuizPage ? 'font-size:1.15rem;' : ''}"></i>
+                ${/fa-mountain-sun/.test(iconClass) ? HIMCRACK_BRAND_SVG('brand-icon', 'margin:0 !important; flex-shrink:0;' + (isQuizPage ? ' font-size:1.15rem;' : '')) : `<i class="${iconClass} brand-icon" style="margin: 0 !important; flex-shrink: 0; ${isQuizPage ? 'font-size:1.15rem;' : ''}"></i>`}
                 <div class="brand-name" style="margin: 0; line-height: 1.15;">
                     ${displayTitleHTML}
                     <span class="brand-sub">${subtitle}</span>
@@ -641,6 +643,13 @@ function renderHeader(options = {}) {
                 margin: 0 !important;
                 flex-shrink: 0 !important;
             }
+            .hc-brand-svg {
+                width: 1.25em;
+                height: 1em;
+                display: inline-block;
+                vertical-align: -0.125em;
+                flex-shrink: 0;
+            }
             .brand-name {
                 display: block !important;
                 margin: 0 !important;
@@ -724,7 +733,7 @@ function renderFooter(rootPath = '.') {
             <div class="footer-container">
                 <div class="footer-top-row">
                     <a href="${cleanRoot}/" class="footer-brand-box">
-                        <i class="fa-solid fa-mountain-sun footer-brand-icon"></i>
+                        ${HIMCRACK_BRAND_SVG('footer-brand-icon', '')}
                         <div style="display:flex; flex-direction:column;">
                             <span class="footer-brand-text" style="display:inline-flex; align-items:baseline; white-space:nowrap;">${SiteConfig.brandName}<span style="font-size:0.78em; font-weight:700; color:inherit;">.com</span></span>
                             <span class="footer-brand-sub">${SiteConfig.slogan}</span>
