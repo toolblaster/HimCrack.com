@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Master Operating System &amp; Windows for HPRCA JOA IT, HP Patwari, HRTC Conductor &amp; TCS iON exams. Booting, CPU Scheduling, Deadlock, Memory Paging, FAT32/NTFS, Shortcuts, Linux cheat-sheets, 18 exam traps &amp; 350 bilingual one-liners.">
+    <meta name="keywords" content="Operating System One Liners, Windows Shortcuts HPRCA, CPU Scheduling Deadlock, Paging Virtual Memory, FAT32 vs NTFS, Linux Commands, JOA IT Computer Notes, HimCrack">
+    <title>Operating System &amp; Windows | Cheat-Sheet &amp; 350 One-Liners | HimCrack</title>
+
+    <link rel="canonical" href="https://himcrack.com/subject-quiz/computer/operating-system-and-windows.html">
+
+    <meta property="og:title" content="Operating System &amp; Windows | Cheat-Sheet &amp; 350 One-Liners | HimCrack">
+    <meta property="og:description" content="HPRCA JOA IT &amp; TCS iON textbook-replacement guide: OS Types, CPU Scheduling, Deadlock, Memory Paging, Windows Shortcuts &amp; Linux cheat-sheets, 18 exam traps &amp; 350 bilingual one-liners.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://himcrack.com/subject-quiz/computer/operating-system-and-windows.html">
+    <meta property="og:image" content="https://himcrack.com/js/favicon/web-app-manifest-512x512.png">
+    <meta property="twitter:card" content="summary">
+    <meta property="twitter:title" content="Operating System &amp; Windows | 350 Bilingual One-Liners | HimCrack">
+    <meta property="twitter:description" content="Complete HPRCA &amp; TCS iON cheat-sheet, 18 exam traps, and 350 bilingual one-liners on Operating System &amp; Windows.">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "headline": "Operating System & Windows — Cheat-Sheet, 18 Traps & 350 Bilingual One-Liners",
+      "description": "Textbook-replacement bilingual study guide on Operating System & Windows aligned to HPRCA JOA IT, HP Patwari, HRTC Conductor, Panchayat Secretary, and TCS iON exams.",
+      "url": "https://himcrack.com/subject-quiz/computer/operating-system-and-windows.html",
+      "publisher": {
+        "@type": "Organization",
+        "name": "HimCrack",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://himcrack.com/js/favicon/android-chrome-192x192.png"
+        }
+      }
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://himcrack.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Computer", "item": "https://himcrack.com/subject-quiz/computer/" },
+        { "@type": "ListItem", "position": 3, "name": "OS & Windows", "item": "https://himcrack.com/subject-quiz/computer/operating-system-and-windows.html" }
+      ]
+    }
+    </script>
+
+    <link rel="apple-touch-icon" sizes="180x180" href="../../js/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="../../js/favicon/web-app-manifest-512x512.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="../../js/favicon/web-app-manifest-192x192.png">
+    <link rel="shortcut icon" href="../../js/favicon/favicon.ico">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Poppins:wght@600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="../../js/style.css">
+    <link rel="stylesheet" href="../../js/subject-subtopic.css">
+
+    <script>
+        document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') || 'light');
+        window.TOPIC_META = {
+            category: 'operating-system-windows',
+            title: 'OS & Windows',
+            subtitle: '350 One-Liners',
+            iconClass: 'fa-brands fa-windows',
+            headerLink: './',
+            isQuizPage: false,
+            showPrint: false,
+            rootPath: '../..'
+        };
+    </script>
+    <script src="../../js/topic-page-engine.js"></script>
+</head>
+<body>
+
+<div id="site-header"></div>
+
+<main>
+    <div class="top-meta-bar">
+        <nav aria-label="breadcrumb" class="breadcrumb-nav">
+            <ol class="breadcrumb-list">
+                <li class="breadcrumb-item"><a href="../../"><i class="fa-solid fa-house"></i> Home</a></li>
+                <li class="breadcrumb-separator"><i class="fa-solid fa-chevron-right"></i></li>
+                <li class="breadcrumb-item"><a href="./">Computer</a></li>
+                <li class="breadcrumb-separator"><i class="fa-solid fa-chevron-right"></i></li>
+                <li class="breadcrumb-item active" aria-current="page">OS &amp; Windows</li>
+            </ol>
+        </nav>
+    </div>
+
+    <div class="page-header-top">
+        <div class="hero-glass-section" data-ch="04">
+            <div class="chapter-meta-row" aria-label="Chapter metadata">
+                <span class="cm-badge cm-ch"><i class="fa-solid fa-book-open"></i> Chapter 04 of 14</span>
+                <span class="cm-badge cm-basic"><i class="fa-solid fa-layer-group"></i> Medium</span>
+                <span class="cm-badge cm-priority"><i class="fa-solid fa-fire"></i> High Priority</span>
+            </div>
+            <h1 class="hero-title">Operating System &amp; Windows</h1>
+            <p class="hero-desc">
+                Complete competitive exam revision guide (JOA IT, Patwari, SSC, Banking, Railway &amp; State Exams) — Booting, CPU Scheduling, Deadlock, Paging, Shortcuts &amp; Linux Cheat-Sheets, 18 exam traps &amp; 350 bilingual one-liners.
+                <span class="hi-desc">ऑपरेटिंग सिस्टम एवं विंडोज़ — बूटिंग, CPU शेड्यूलिंग, डेडलॉक, पेजिंग, शॉर्टकट व लिनक्स चीट-शीट, 18 परीक्षा ट्रैप्स एवं 350 द्विभाषी वन-लाइनर।</span>
+            </p>
+
+            <div class="key-indicators-grid">
+                <div class="indicator-card">
+                    <div class="indicator-icon"><i class="fa-solid fa-bolt"></i></div>
+                    <div class="indicator-content">
+                        <div class="indicator-value">350 Facts</div>
+                        <div class="indicator-label">Bilingual EN+HI</div>
+                    </div>
+                </div>
+                <div class="indicator-card">
+                    <div class="indicator-icon"><i class="fa-solid fa-chart-line"></i></div>
+                    <div class="indicator-content">
+                        <div class="indicator-value">8–14 Qs</div>
+                        <div class="indicator-label">Exam Weightage</div>
+                    </div>
+                </div>
+                <div class="indicator-card">
+                    <div class="indicator-icon"><i class="fa-solid fa-microchip"></i></div>
+                    <div class="indicator-content">
+                        <div class="indicator-value">Scheduling</div>
+                        <div class="indicator-label">Deadlock + Paging</div>
+                    </div>
+                </div>
+                <div class="indicator-card">
+                    <div class="indicator-icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                    <div class="indicator-content">
+                        <div class="indicator-value">18 Traps</div>
+                        <div class="indicator-label">Avoid Mistakes</div>
+                    </div>
+                </div>
+                <div class="indicator-card">
+                    <div class="indicator-icon"><i class="fa-brands fa-linux"></i></div>
+                    <div class="indicator-content">
+                        <div class="indicator-value">Win &amp; Linux</div>
+                        <div class="indicator-label">Shortcuts + CLI</div>
+                    </div>
+                </div>
+                <div class="indicator-card">
+                    <div class="indicator-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                    <div class="indicator-content">
+                        <div class="indicator-value">2026+ Trend</div>
+                        <div class="indicator-label">WSL2, TPM, Docker</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="page-layout">
+
+        <div class="quick-jump-wrap">
+            <span class="qj-label"><i class="fa-solid fa-bolt"></i> Quick Jump:</span>
+            <nav class="oneliner-parts-strip" aria-label="Section navigation">
+                <a class="jump-pill primary" href="#ol-1">1–50 Core</a>
+                <a class="jump-pill" href="#ol-51">51–100 Booting</a>
+                <a class="jump-pill" href="#ol-101">101–150 Process</a>
+                <a class="jump-pill" href="#ol-151">151–200 Memory</a>
+                <a class="jump-pill" href="#ol-201">201–250 Windows</a>
+                <a class="jump-pill" href="#ol-251">251–300 Shortcuts</a>
+                <a class="jump-pill" href="#ol-301">301–350 Linux</a>
+            </nav>
+        </div>
+
+        <div class="chapter-roadmap-wrap" aria-label="Computer syllabus roadmap">
+            <div class="roadmap-head">
+                <span class="rh-left"><i class="fa-solid fa-layer-group"></i> Computer Syllabus (1–14)</span>
+                <a class="rh-next" href="ms-word.html">Next: Ch 05 MS Word <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+            <div class="chapter-rail-box">
+                <nav class="chapter-rail" aria-label="Jump to other Computer chapters">
+                <a class="ch-pill" href="computer-fundamentals-and-history.html"><span class="ch-no">01</span> Fundamentals <span class="ch-lvl-dot lvl-basic" title="Basic"></span></a>
+                <a class="ch-pill" href="computer-hardware-and-memory.html"><span class="ch-no">02</span> Hardware &amp; Memory <span class="ch-lvl-dot lvl-basic" title="Basic"></span></a>
+                <a class="ch-pill" href="software-and-programming-languages.html"><span class="ch-no">03</span> Software &amp; Languages <span class="ch-lvl-dot lvl-basic" title="Basic"></span></a>
+                <a class="ch-pill active" aria-current="page" href="operating-system-and-windows.html"><span class="ch-no">04</span> OS &amp; Windows <span class="ch-lvl-dot lvl-med" title="Medium"></span></a>
+                <a class="ch-pill" href="ms-word.html"><span class="ch-no">05</span> MS Word <span class="ch-lvl-dot lvl-med" title="Medium"></span></a>
+                <a class="ch-pill" href="ms-excel.html"><span class="ch-no">06</span> MS Excel <span class="ch-lvl-dot lvl-med" title="Medium"></span></a>
+                <a class="ch-pill" href="ms-powerpoint.html"><span class="ch-no">07</span> MS PowerPoint <span class="ch-lvl-dot lvl-med" title="Medium"></span></a>
+                <a class="ch-pill" href="computer-networks.html"><span class="ch-no">08</span> Networks <span class="ch-lvl-dot lvl-med" title="Medium"></span></a>
+                <a class="ch-pill" href="internet-browser-and-email.html"><span class="ch-no">09</span> Internet &amp; E-mail <span class="ch-lvl-dot lvl-basic" title="Basic"></span></a>
+                <a class="ch-pill" href="cyber-security.html"><span class="ch-no">10</span> Cyber Security <span class="ch-lvl-dot lvl-med" title="Medium"></span></a>
+                <a class="ch-pill" href="digital-payments-and-e-governance.html"><span class="ch-no">11</span> E-Gov &amp; Payments <span class="ch-lvl-dot lvl-basic" title="Basic"></span></a>
+                <a class="ch-pill" href="number-system-and-logic-gates.html"><span class="ch-no">12</span> Number &amp; Logic <span class="ch-lvl-dot lvl-adv" title="Advanced"></span></a>
+                <a class="ch-pill" href="dbms-and-sql.html"><span class="ch-no">13</span> DBMS &amp; SQL <span class="ch-lvl-dot lvl-adv" title="Advanced"></span></a>
+                <a class="ch-pill" href="web-technology.html"><span class="ch-no">14</span> Web Technology <span class="ch-lvl-dot lvl-adv" title="Advanced"></span></a>
+                </nav>
+                <div class="hairpin-track" aria-hidden="true"><div class="hairpin-thumb"></div></div>
+            </div>
+            <a class="roadmap-hub-btn" href="./"><i class="fa-solid fa-compass"></i> Computer Hub</a>
+        </div>
+
+        <div class="section-heading-divider">
+            <span class="divider-tag"><span class="divider-tag-lead"><i class="fa-solid fa-table-cells"></i> Master</span> <span>Cheat-Sheet &amp; Concept Core</span></span>
+        </div>
+
+        <div class="cheat-card">
+            <div class="cheat-card-head">
+                <h2><i class="fa-solid fa-microchip"></i> CPU Scheduling Algorithms &amp; OS Types (Most-Asked Exam Table)</h2>
+                <span class="table-swipe-hint">Swipe <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+            <div class="cheat-card-body">
+                <div class="table-scroll">
+                <table class="cs-table">
+                    <thead>
+                        <tr><th>Algorithm</th><th>Type</th><th>Criteria / Priority</th><th>Key Exam Fact</th><th>Main Drawback</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><strong>FCFS</strong></td><td>Non-Preemptive</td><td>Arrival Time (FIFO)</td><td>Simplest scheduling queue</td><td>Convoy Effect</td></tr>
+                        <tr><td><strong>SJF</strong></td><td>Non-Preemptive</td><td>Shortest CPU Burst</td><td><strong>Minimum avg waiting time</strong></td><td>Starvation / Burst guess</td></tr>
+                        <tr><td><strong>SRTF</strong></td><td>Preemptive</td><td>Remaining Burst Time</td><td>Preemptive version of SJF</td><td>High context switch</td></tr>
+                        <tr><td><strong>Round Robin</strong></td><td>Preemptive</td><td>Fixed Time Quantum</td><td>Best for <strong>Time-Sharing</strong></td><td>Large Q → FCFS</td></tr>
+                        <tr><td><strong>Priority</strong></td><td>Both</td><td>Priority Number</td><td>Urgent system jobs first</td><td>Starvation (fix: <strong>Aging</strong>)</td></tr>
+                        <tr><td><strong>MLQ / MLFQ</strong></td><td>Preemptive</td><td>Multiple Job Queues</td><td>MLFQ allows queue movement</td><td>Complex tuning</td></tr>
+                    </tbody>
+                </table>
+            </div>
+                <div class="hairpin-track table-hairpin" aria-hidden="true"><div class="hairpin-thumb"></div></div>
+            </div>
+        </div>
+
+        <div class="cheat-card">
+            <div class="cheat-card-head">
+                <h2><i class="fa-solid fa-hard-drive"></i> File Systems, Partitioning &amp; Key Shortcuts (Direct Exam Qs)</h2>
+                <span class="table-swipe-hint">Swipe <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+            <div class="cheat-card-body">
+                <div class="table-scroll">
+                <table class="cs-table">
+                    <thead>
+                        <tr><th>System / Tool</th><th>Platform</th><th>Max File / Disk Limit</th><th>Key Feature</th><th>Exam Note</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><strong>FAT32</strong></td><td>Win / USB / SD</td><td><strong>4 GB max single file</strong></td><td>Universal compatibility</td><td>Cannot hold HD ISOs</td></tr>
+                        <tr><td><strong>exFAT</strong></td><td>Win / macOS / SD</td><td>No 4 GB practical limit</td><td>Flash-drive friendly</td><td>No journaling/ACL</td></tr>
+                        <tr><td><strong>NTFS</strong></td><td>Windows</td><td>Huge (TB+ / PB+)</td><td>Journaling, ACL, EFS</td><td>Standard Windows FS</td></tr>
+                        <tr><td><strong>ext4 / APFS</strong></td><td>Linux / Apple</td><td>TB+ / EB scale</td><td>Journaling, Inodes</td><td>Modern UNIX-like FS</td></tr>
+                        <tr><td><strong>MBR</strong></td><td>Legacy BIOS</td><td><strong>2 TB / 4 primary</strong></td><td>First 512-byte sector</td><td>3 primary + 1 extended</td></tr>
+                        <tr><td><strong>GPT</strong></td><td>Modern UEFI</td><td><strong>&gt;2 TB / 128 primary</strong></td><td>Backup header + CRC</td><td>Required for Win 11</td></tr>
+                    </tbody>
+                </table>
+            </div>
+                <div class="hairpin-track table-hairpin" aria-hidden="true"><div class="hairpin-thumb"></div></div>
+            </div>
+        </div>
+
+        <div class="cheat-card">
+            <div class="cheat-card-head">
+                <h2><i class="fa-solid fa-diagram-project"></i> Core OS Mechanisms — Quick Snapshot</h2>
+            </div>
+            <div class="cheat-card-body">
+                <div class="mini-grid">
+                    <div class="mini-box">
+                        <h3><i class="fa-solid fa-power-off"></i> Booting Sequence</h3>
+                        <ul>
+                            <li><strong>1.</strong> Power ON &rarr; BIOS/UEFI firmware</li>
+                            <li><strong>2.</strong> <strong>POST</strong> hardware diagnostic check</li>
+                            <li><strong>3.</strong> MBR / GPT &rarr; Bootloader (BCD / GRUB)</li>
+                            <li><strong>4.</strong> OS Kernel loads into RAM &rarr; Login</li>
+                        </ul>
+                    </div>
+                    <div class="mini-box">
+                        <h3><i class="fa-solid fa-lock"></i> Deadlock (Coffman's 4)</h3>
+                        <ul>
+                            <li><strong>Mutual Exclusion</strong> &amp; <strong>Hold and Wait</strong></li>
+                            <li><strong>No Preemption</strong> &amp; <strong>Circular Wait</strong></li>
+                            <li><strong>Avoidance:</strong> Banker's Algorithm (Safe State)</li>
+                            <li><strong>Starvation fix:</strong> Aging (gradual priority boost)</li>
+                        </ul>
+                    </div>
+                    <div class="mini-box">
+                        <h3><i class="fa-solid fa-memory"></i> Memory &amp; Paging</h3>
+                        <ul>
+                            <li><strong>Paging:</strong> Fixed pages/frames (no ext. frag)</li>
+                            <li><strong>TLB:</strong> Fast associative page-table cache</li>
+                            <li><strong>FIFO:</strong> Belady's Anomaly &bull; <strong>LRU:</strong> Free of it</li>
+                            <li><strong>Thrashing:</strong> Excessive RAM&harr;Disk swapping</li>
+                        </ul>
+                    </div>
+                    <div class="mini-box">
+                        <h3><i class="fa-solid fa-terminal"></i> Top Shortcuts &amp; CLI</h3>
+                        <ul>
+                            <li><code>Ctrl+Shift+Esc</code> Task Mgr &bull; <code>Win+L</code> Lock</li>
+                            <li><code>Win+D</code> Desktop &bull; <code>Win+E</code> File Explorer</li>
+                            <li><code>Shift+Del</code> Permanent delete &bull; <code>chmod 755</code></li>
+                            <li><code>SFC /SCANNOW</code> Repair Windows core files</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-heading-divider">
+            <span class="divider-tag"><span class="divider-tag-lead"><i class="fa-solid fa-triangle-exclamation"></i> Top 18</span> <span>Exam Traps &amp; Confusions</span></span>
+        </div>
+
+        <div class="traps-grid">
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 1: Cold Boot vs Warm Boot</div>
+                <p class="trap-desc"><strong>Cold Boot (Hard Boot)</strong> = starting PC from completely OFF power state. <strong>Warm Boot (Soft Boot)</strong> = restarting an already ON PC (<code>Ctrl+Alt+Del</code> / Restart) — skips full POST hardware checks.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 2: Kernel vs Shell</div>
+                <p class="trap-desc"><strong>Kernel</strong> = core inner layer of OS talking directly to CPU, RAM &amp; hardware. <strong>Shell</strong> = outer command/GUI interface (CMD, Bash, Explorer) that takes user commands and passes them to the kernel.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 3: Multiprogramming vs Multitasking</div>
+                <p class="trap-desc"><strong>Multiprogramming</strong> keeps multiple jobs in RAM to maximize CPU use (no forced time-slice). <strong>Multitasking (Time-Sharing)</strong> rapidly switches CPU via time quantum for interactive users.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 4: Process vs Thread</div>
+                <p class="trap-desc"><strong>Process</strong> = program in execution with its own isolated memory space (heavyweight). <strong>Thread</strong> = smallest CPU execution unit inside a process, sharing the process's memory (lightweight).</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 5: Paging vs Segmentation</div>
+                <p class="trap-desc"><strong>Paging</strong> divides memory into <strong>fixed-size</strong> blocks (pages/frames) — causes <em>internal</em> fragmentation. <strong>Segmentation</strong> uses <strong>variable-size</strong> logical modules — causes <em>external</em> fragmentation.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 6: Internal vs External Fragmentation</div>
+                <p class="trap-desc"><strong>Internal</strong> = wasted space <em>inside</em> an allocated fixed block. <strong>External</strong> = enough total free RAM exists, but it is split into small <em>non-contiguous</em> gaps.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 7: Deadlock vs Starvation</div>
+                <p class="trap-desc"><strong>Deadlock</strong> = circular wait where processes are blocked <em>forever</em> (0 progress). <strong>Starvation</strong> = low-priority process waits indefinitely because higher-priority jobs keep arriving — solved by <strong>Aging</strong>.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 8: Preemptive vs Non-Preemptive</div>
+                <p class="trap-desc"><strong>Preemptive</strong> (RR, SRTF, Preemptive Priority) = OS can interrupt a running process mid-way. <strong>Non-Preemptive</strong> (FCFS, SJF) = CPU stays until process finishes or blocks itself.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 9: Hard vs Soft Real-Time OS</div>
+                <p class="trap-desc"><strong>Hard RTOS</strong> (pacemaker, airbag, missile) = missing a deadline causes <em>catastrophic failure</em>. <strong>Soft RTOS</strong> (video streaming, audio) = occasional delay only degrades quality.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 10: FAT32 vs NTFS (4 GB Trap)</div>
+                <p class="trap-desc"><strong>FAT32</strong> cannot store a single file larger than <strong>4 GB</strong> (USB compatibility). <strong>NTFS</strong> supports huge files (TB+), encryption (EFS), compression, permissions &amp; journaling.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 11: MBR vs GPT Partitioning</div>
+                <p class="trap-desc"><strong>MBR</strong> = older BIOS style, max <strong>2 TB</strong> disk &amp; <strong>4 primary partitions</strong>. <strong>GPT</strong> = modern UEFI style, supports &gt;2 TB (ZB range) &amp; up to <strong>128 partitions</strong> in Windows.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 12: Virtual Memory vs Cache</div>
+                <p class="trap-desc"><strong>Cache (SRAM)</strong> bridges fast CPU &amp; slower RAM. <strong>Virtual Memory (Pagefile/Swap)</strong> uses SSD/HDD space as an overflow extension of RAM to run larger apps.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 13: DOS Internal vs External Cmds</div>
+                <p class="trap-desc"><strong>Internal</strong> (<code>DIR, CLS, COPY, MD, RD, DATE</code>) load inside <code>COMMAND.COM</code> RAM. <strong>External</strong> (<code>FORMAT, CHKDSK, XCOPY, ATTRIB</code>) need separate executable files on disk.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 14: Delete vs Shift + Delete</div>
+                <p class="trap-desc"><strong>Delete</strong> moves files to Recycle Bin (recoverable). <strong>Shift + Delete</strong> permanently bypasses Recycle Bin (only recovery tools can attempt rescue before overwrite).</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 15: Ctrl + W vs Alt + F4</div>
+                <p class="trap-desc"><strong>Ctrl + W</strong> closes only the <em>active tab or document</em> inside an app. <strong>Alt + F4</strong> closes the <em>entire application window</em> (or opens Shut Down dialog on Desktop).</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 16: Ctrl + Shift + Esc vs Ctrl + Alt + Del</div>
+                <p class="trap-desc"><strong>Ctrl + Shift + Esc</strong> opens <em>Task Manager directly</em> in 1 step. <strong>Ctrl + Alt + Del</strong> opens the blue Windows Security screen (Lock, Sign out, Switch user, Task Manager).</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 17: Windows Backslash vs Linux Slash</div>
+                <p class="trap-desc"><strong>Windows</strong> uses drive letters + backslash (<code>C:\Users\Docs</code>, case-insensitive). <strong>Linux/UNIX</strong> uses a single root + forward slash (<code>/home/user</code>, strictly <strong>case-sensitive</strong>).</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 18: chmod 755 vs 777 (Linux)</div>
+                <p class="trap-desc">Permission digits: <strong>Read=4, Write=2, Execute=1</strong>. <strong>755</strong> = Owner rwx, Group/Others r-x (safe default). <strong>777</strong> = everyone has full read/write/execute (major security risk).</p>
+            </div>
+        </div>
+
+        <div class="section-heading-divider">
+            <span class="divider-tag"><span class="divider-tag-lead"><i class="fa-solid fa-bolt"></i> 350 Bilingual</span> <span>High-Yield One-Liners</span></span>
+        </div>
+
+        <div class="ol-block-head" id="ol-1">
+            <h3>Part 1: Core Concepts, Functions &amp; Types of OS</h3>
+            <span>Facts 1–50</span>
+        </div>
+        <div class="facts-list">
+<div class="fact-row"><div class="fact-num">1</div><div class="fact-body"><div class="fact-en">An Operating System (OS) is the primary system software that manages computer hardware and provides services for application programs. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">ऑपरेटिंग सिस्टम (OS) मुख्य सिस्टम सॉफ्टवेयर है जो हार्डवेयर का प्रबंधन करता है और ऐप प्रोग्राम को सेवाएँ देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">2</div><div class="fact-body"><div class="fact-en">The OS acts as an intermediary (interface) between the computer user and computer hardware. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">OS उपयोगकर्ता और कंप्यूटर हार्डवेयर के बीच एक इंटरफेस (मध्यस्थ) का कार्य करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">3</div><div class="fact-body"><div class="fact-en">Major OS functions include process, memory, file, device (I/O), security, and user-interface management. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">OS के मुख्य कार्य प्रोसेस, मेमोरी, फाइल, डिवाइस (I/O), सुरक्षा और यूजर इंटरफेस प्रबंधन हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">4</div><div class="fact-body"><div class="fact-en">The OS is also called a Resource Manager because it allocates CPU time, RAM, storage, and I/O devices fairly. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">OS को रिसोर्स मैनेजर भी कहते हैं क्योंकि यह CPU समय, RAM, स्टोरेज और I/O डिवाइस बाँटता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">5</div><div class="fact-body"><div class="fact-en">The very first OS in computing history was GM-NAA I/O (1956), developed for the IBM 704 mainframe. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">कंप्यूटिंग इतिहास का पहला OS GM-NAA I/O (1956) था, जिसे IBM 704 के लिए बनाया गया था।</div></div></div>
+<div class="fact-row"><div class="fact-num">6</div><div class="fact-body"><div class="fact-en">Batch Processing OS groups similar jobs together into batches and executes them without direct user interaction. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">बैच प्रोसेसिंग OS समान कार्यों को समूह (बैच) में रखकर बिना यूजर हस्तक्षेप के चलाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">7</div><div class="fact-body"><div class="fact-en">Main drawback of Batch OS is high turnaround time and idle CPU during slow I/O operations.</div><div class="fact-hi">बैच OS की मुख्य कमी अधिक टर्नअराउंड समय और I/O के दौरान CPU का खाली रहना है।</div></div></div>
+<div class="fact-row"><div class="fact-num">8</div><div class="fact-body"><div class="fact-en">Payroll systems and bank statement generation are classic real-world examples of Batch Processing. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">पेरोल सिस्टम और बैंक स्टेटमेंट बनाना बैच प्रोसेसिंग के प्रमुख उदाहरण हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">9</div><div class="fact-body"><div class="fact-en">Multiprogramming OS loads multiple jobs into main memory (RAM) simultaneously to keep the CPU busy. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">मल्टीप्रोग्रामिंग OS CPU को व्यस्त रखने के लिए एक साथ कई जॉब्स को RAM में रखता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">10</div><div class="fact-body"><div class="fact-en">When a running job waits for I/O in Multiprogramming, the OS switches the CPU to another ready job.</div><div class="fact-hi">मल्टीप्रोग्रामिंग में I/O इंतज़ार के दौरान OS CPU को किसी अन्य तैयार जॉब पर स्विच कर देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">11</div><div class="fact-body"><div class="fact-en">Time-Sharing (Multitasking) OS allocates a small fixed CPU time slice (quantum) to each user/process rapidly. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">टाइम-शेयरिंग (मल्टीटास्किंग) OS प्रत्येक प्रोसेस को बहुत छोटा निश्चित समय-स्लाइस (क्वांटम) देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">12</div><div class="fact-body"><div class="fact-en">Multitasking ensures fast response time so multiple users or apps appear to run simultaneously. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">मल्टीटास्किंग तेज़ रिस्पॉन्स टाइम देता है जिससे कई ऐप एक साथ चलते हुए प्रतीत होते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">13</div><div class="fact-body"><div class="fact-en">Multiprocessing OS uses two or more physical CPUs/cores working in parallel to increase throughput. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">मल्टीप्रोसेसिंग OS दो या अधिक CPU/कोर का समानांतर उपयोग कर थ्रूपुट बढ़ाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">14</div><div class="fact-body"><div class="fact-en">Symmetric Multiprocessing (SMP) lets all CPUs share a single OS copy and equal access to memory.</div><div class="fact-hi">सिमेट्रिक मल्टीप्रोसेसिंग (SMP) में सभी CPU एक ही OS और समान मेमोरी एक्सेस साझा करते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">15</div><div class="fact-body"><div class="fact-en">Asymmetric Multiprocessing (AMP) assigns a master CPU to control tasks delegated to slave CPUs.</div><div class="fact-hi">एसिमेट्रिक मल्टीप्रोसेसिंग (AMP) में मास्टर CPU अन्य स्लेव CPU को कार्य सौंपता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">16</div><div class="fact-body"><div class="fact-en">Real-Time OS (RTOS) guarantees task completion within strict, deterministic time deadlines. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">रियल-टाइम OS (RTOS) सख्त निर्धारित समय-सीमा के भीतर कार्य पूरा करने की गारंटी देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">17</div><div class="fact-body"><div class="fact-en">Hard RTOS (air traffic control, pacemaker, ABS brakes) fails catastrophically if any deadline is missed. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">हार्ड RTOS (एयर ट्रैफिक, पेसमेकर, ABS) में समय-सीमा चूकने पर गंभीर विफलता होती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">18</div><div class="fact-body"><div class="fact-en">Soft RTOS (live video streaming, VoIP, online gaming) tolerates minor delays with reduced quality. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">सॉफ्ट RTOS (लाइव स्ट्रीमिंग, VoIP) में हल्की देरी से केवल गुणवत्ता घटती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">19</div><div class="fact-body"><div class="fact-en">Examples of RTOS include VxWorks, QNX, FreeRTOS, RTLinux, and Windows IoT. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">VxWorks, QNX, FreeRTOS और RTLinux प्रमुख RTOS उदाहरण हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">20</div><div class="fact-body"><div class="fact-en">Distributed OS connects independent computers over a network so they appear to users as a single system. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">डिस्ट्रीब्यूटेड OS नेटवर्क से जुड़े कई कंप्यूटरों को यूजर के लिए एक सिंगल सिस्टम जैसा दिखाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">21</div><div class="fact-body"><div class="fact-en">Network OS (NOS) runs on a server to manage shared files, printers, and user permissions over a LAN. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">नेटवर्क OS (NOS) सर्वर पर चलकर LAN में फाइल, प्रिंटर और यूजर अनुमतियाँ नियंत्रित करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">22</div><div class="fact-body"><div class="fact-en">Examples of Network OS include Windows Server, Linux Server, Novell NetWare, and macOS Server.</div><div class="fact-hi">Windows Server, Linux Server और Novell NetWare नेटवर्क OS के उदाहरण हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">23</div><div class="fact-body"><div class="fact-en">Embedded OS is compact, ROM/flash-resident software built inside appliances, ATMs, cars, and IoT devices. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">एम्बेडेड OS छोटे ROM/फ्लैश में रहने वाले सॉफ्टवेयर हैं जो ATM, कार और IoT में होते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">24</div><div class="fact-body"><div class="fact-en">Single-User, Single-Task OS allows only one user to run one task at a time — classic example: MS-DOS. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">सिंगल-यूजर सिंगल-टास्क OS में एक समय में एक यूजर एक कार्य करता है, जैसे MS-DOS।</div></div></div>
+<div class="fact-row"><div class="fact-num">25</div><div class="fact-body"><div class="fact-en">Single-User, Multitasking OS lets one user run multiple apps simultaneously (Windows 11, macOS). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">सिंगल-यूजर मल्टीटास्किंग OS में एक यूजर कई ऐप एक साथ चलाता है (Windows 11, macOS)।</div></div></div>
+<div class="fact-row"><div class="fact-num">26</div><div class="fact-body"><div class="fact-en">Multi-User OS allows many users to access the same system concurrently via terminals (UNIX, Linux). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">मल्टी-यूजर OS में कई यूजर टर्मिनल से एक ही सिस्टम का साथ उपयोग करते हैं (UNIX, Linux)।</div></div></div>
+<div class="fact-row"><div class="fact-num">27</div><div class="fact-body"><div class="fact-en">CLI (Command Line Interface) requires typing text commands; uses less RAM and is fast for power users. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">CLI (कमांड लाइन इंटरफेस) में टेक्स्ट कमांड टाइप होते हैं; यह कम RAM में तेज़ चलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">28</div><div class="fact-body"><div class="fact-en">GUI (Graphical User Interface) uses WIMP — Windows, Icons, Menus, and Pointer (mouse). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">GUI में WIMP — विंडोज़, आइकन, मेन्यू और पॉइंटर (माउस) का उपयोग होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">29</div><div class="fact-body"><div class="fact-en">The GUI concept was pioneered at Xerox PARC (Alto, 1973) and popularized by Apple Macintosh (1984). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">GUI की शुरुआत Xerox PARC (1973) में हुई और Apple Macintosh (1984) ने इसे लोकप्रिय बनाया।</div></div></div>
+<div class="fact-row"><div class="fact-num">30</div><div class="fact-body"><div class="fact-en">Dual-Mode Operation protects the OS using User Mode (restricted) and Kernel Mode (privileged hardware access). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">ड्यूल-मोड ऑपरेशन OS की सुरक्षा के लिए यूजर मोड और कर्नेल मोड का उपयोग करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">31</div><div class="fact-body"><div class="fact-en">A Mode Bit distinguishes modes in hardware: 0 = Kernel (Supervisor) Mode, 1 = User Mode. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">हार्डवेयर में मोड बिट बताता है: 0 = कर्नेल (सुपरवाइजर) मोड, 1 = यूजर मोड।</div></div></div>
+<div class="fact-row"><div class="fact-num">32</div><div class="fact-body"><div class="fact-en">Spooling (Simultaneous Peripheral Operations On-Line) uses disk buffers so fast CPUs do not wait for slow printers. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">स्पूलिंग (Spooling) डिस्क बफर से धीमे प्रिंटर के लिए CPU को इंतज़ार से बचाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">33</div><div class="fact-body"><div class="fact-en">Buffering temporarily holds data inside RAM during transfer between devices operating at different speeds.</div><div class="fact-hi">बफरिंग अलग गति वाले डिवाइस के बीच डेटा ट्रांसफर के दौरान RAM में अस्थायी रूप से डेटा रखता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">34</div><div class="fact-body"><div class="fact-en">Interrupt is a hardware or software signal alerting the CPU that an event needs immediate attention. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">इंटरप्ट एक हार्डवेयर या सॉफ्टवेयर सिग्नल है जो CPU का तत्काल ध्यान आकर्षित करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">35</div><div class="fact-body"><div class="fact-en">Trap (Exception) is a software-generated interrupt caused by errors like divide-by-zero or illegal memory access. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">ट्रैप (एक्सेप्शन) एक सॉफ्टवेयर इंटरप्ट है जो शून्य से भाग जैसी त्रुटि पर उत्पन्न होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">36</div><div class="fact-body"><div class="fact-en">Device Driver is a specialized translator program allowing the OS to communicate with a specific hardware device. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">डिवाइस ड्राइवर विशेष प्रोग्राम है जो OS को किसी हार्डवेयर डिवाइस से संवाद कराता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">37</div><div class="fact-body"><div class="fact-en">Plug and Play (PnP) allows the OS to automatically detect newly connected hardware and install drivers. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">प्लग एंड प्ले (PnP) नए हार्डवेयर को स्वचालित पहचानकर ड्राइवर इंस्टॉल करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">38</div><div class="fact-body"><div class="fact-en">Throughput is the total number of processes completed per unit of time. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">थ्रूपुट प्रति इकाई समय में पूर्ण होने वाले प्रोसेस की कुल संख्या है।</div></div></div>
+<div class="fact-row"><div class="fact-num">39</div><div class="fact-body"><div class="fact-en">Turnaround Time = Completion Time − Arrival Time (total time a job spends in the system). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">टर्नअराउंड टाइम = पूर्ण होने का समय − आगमन समय (कुल सिस्टम समय)।</div></div></div>
+<div class="fact-row"><div class="fact-num">40</div><div class="fact-body"><div class="fact-en">Waiting Time = Turnaround Time − Burst Time (total time spent waiting in the ready queue). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">वेटिंग टाइम = टर्नअराउंड टाइम − बर्स्ट टाइम (रेडी क्यू में प्रतीक्षा समय)।</div></div></div>
+<div class="fact-row"><div class="fact-num">41</div><div class="fact-body"><div class="fact-en">Response Time is the interval from request submission until the very FIRST output/response appears. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">रिस्पॉन्स टाइम अनुरोध देने से पहले आउटपुट मिलने तक का समय है।</div></div></div>
+<div class="fact-row"><div class="fact-num">42</div><div class="fact-body"><div class="fact-en">Burst Time is the exact CPU execution time required by a process to complete.</div><div class="fact-hi">बर्स्ट टाइम किसी प्रोसेस को पूरा करने हेतु आवश्यक CPU समय है।</div></div></div>
+<div class="fact-row"><div class="fact-num">43</div><div class="fact-body"><div class="fact-en">Idle process (System Idle Process) runs whenever no user process is ready, keeping CPU utilization metrics valid.</div><div class="fact-hi">जब कोई यूजर प्रोसेस तैयार न हो, तब सिस्टम आइडल प्रोसेस चलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">44</div><div class="fact-body"><div class="fact-en">Open-source OS lets anyone view, modify, and redistribute source code (Linux, FreeBSD, Android AOSP). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">ओपन-सोर्स OS में स्रोत कोड देखा और बदला जा सकता है (Linux, FreeBSD, Android AOSP)।</div></div></div>
+<div class="fact-row"><div class="fact-num">45</div><div class="fact-body"><div class="fact-en">Proprietary (Closed-source) OS restricts source code access and requires licenses (Windows, macOS, iOS). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">प्रोप्राइटरी OS में स्रोत कोड गोपनीय रहता है और लाइसेंस चाहिए (Windows, macOS, iOS)।</div></div></div>
+<div class="fact-row"><div class="fact-num">46</div><div class="fact-body"><div class="fact-en">Firmware is permanent low-level software stored in ROM/Flash/EEPROM (BIOS, UEFI, router OS). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">फर्मवेयर ROM/Flash में संग्रहीत स्थायी लो-लेवल सॉफ्टवेयर है (BIOS, UEFI)।</div></div></div>
+<div class="fact-row"><div class="fact-num">47</div><div class="fact-body"><div class="fact-en">A Virtual Machine (VM) emulates a complete computer inside another host OS using a Hypervisor. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">वर्चुअल मशीन (VM) हाइपरवाइजर की मदद से एक OS के अंदर दूसरा कंप्यूटर चलाती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">48</div><div class="fact-body"><div class="fact-en">Type-1 (Bare-Metal) Hypervisor runs directly on hardware (VMware ESXi, Hyper-V); Type-2 runs on host OS (VirtualBox). <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">टाइप-1 हाइपरवाइजर सीधे हार्डवेयर पर चलता है; टाइप-2 होस्ट OS पर (VirtualBox)।</div></div></div>
+<div class="fact-row"><div class="fact-num">49</div><div class="fact-body"><div class="fact-en">Multi-Booting installs two or more OS on the same PC, letting you pick which one starts at power-on. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">मल्टी-बूटिंग में एक ही PC पर दो या अधिक OS रहते हैं जिन्हें बूट पर चुन सकते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">50</div><div class="fact-body"><div class="fact-en">Live OS (Live USB) runs directly from a pen drive/CD in RAM without modifying the hard drive.</div><div class="fact-hi">लाइव OS हार्ड ड्राइव बदले बिना सीधे पेन ड्राइव/RAM से चलता है।</div></div></div>
+        </div>
+
+        <div class="ol-block-head" id="ol-51">
+            <h3>Part 2: Booting Sequence, BIOS/UEFI, Kernel &amp; System Calls</h3>
+            <span>Facts 51–100</span>
+        </div>
+        <div class="facts-list">
+<div class="fact-row"><div class="fact-num">51</div><div class="fact-body"><div class="fact-en">Booting is the startup process that loads the Operating System from secondary storage into main memory (RAM). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">बूटिंग वह प्रक्रिया है जो OS को सेकेंडरी स्टोरेज से RAM में लोड करती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">52</div><div class="fact-body"><div class="fact-en">Step 1 of booting: Power ON triggers the CPU to jump to the reset vector address in BIOS/UEFI firmware. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">बूटिंग चरण 1: पावर ऑन होते ही CPU BIOS/UEFI फर्मवेयर के रीसेट वेक्टर पर जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">53</div><div class="fact-body"><div class="fact-en">Step 2: POST (Power-On Self-Test) checks RAM, CPU, keyboard, video card, and drives for hardware faults. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">चरण 2: POST (पावर-ऑन सेल्फ-टेस्ट) RAM, CPU, कीबोर्ड और ड्राइव की जाँच करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">54</div><div class="fact-body"><div class="fact-en">BIOS beep codes during POST indicate specific hardware errors (e.g., faulty RAM or loose display card). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">POST के दौरान बीप कोड हार्डवेयर त्रुटि (जैसे RAM खराबी) दर्शाते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">55</div><div class="fact-body"><div class="fact-en">BIOS stands for Basic Input/Output System, stored on a non-volatile flash ROM chip on the motherboard. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">BIOS का पूर्ण रूप Basic Input/Output System है जो मदरबोर्ड की ROM चिप में रहता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">56</div><div class="fact-body"><div class="fact-en">UEFI (Unified Extensible Firmware Interface) replaces legacy BIOS with faster boot, mouse GUI, and >2 TB drive support. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">UEFI पुराने BIOS का आधुनिक विकल्प है जो तेज़ बूट, GUI और >2 TB ड्राइव सपोर्ट देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">57</div><div class="fact-body"><div class="fact-en">Secure Boot is a UEFI security feature that verifies digital signatures of bootloaders to stop rootkits/bootkits. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">सिक्योर बूट UEFI सुरक्षा फीचर है जो रूटकिट रोकने हेतु बूटलोडर हस्ताक्षर जाँचता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">58</div><div class="fact-body"><div class="fact-en">CMOS chip (powered by the CR2032 coin battery) stores BIOS settings, boot order, and real-time clock (RTC). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">CMOS चिप (CR2032 बैटरी से) BIOS सेटिंग्स, बूट ऑर्डर और घड़ी का समय रखती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">59</div><div class="fact-body"><div class="fact-en">MBR (Master Boot Record) sits in the very first 512-byte sector of a legacy BIOS boot disk. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">MBR (मास्टर बूट रिकॉर्ड) पुराने BIOS डिस्क के पहले 512-बाइट सेक्टर में होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">60</div><div class="fact-body"><div class="fact-en">MBR supports disks up to 2 TB and a maximum of 4 primary partitions (or 3 primary + 1 extended). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">MBR अधिकतम 2 TB डिस्क और 4 प्राइमरी पार्टीशन सपोर्ट करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">61</div><div class="fact-body"><div class="fact-en">GPT (GUID Partition Table) supports disks beyond 2 TB and up to 128 primary partitions in Windows. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">GPT 2 TB से बड़ी डिस्क और विंडोज़ में 128 प्राइमरी पार्टीशन सपोर्ट करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">62</div><div class="fact-body"><div class="fact-en">EFI System Partition (ESP) is a small FAT32 partition storing UEFI bootloaders (e.g., bootmgfw.efi). <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">EFI सिस्टम पार्टीशन (ESP) एक छोटा FAT32 पार्टीशन है जहाँ UEFI बूटलोडर रहता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">63</div><div class="fact-body"><div class="fact-en">A Bootloader (Windows Boot Manager, GRUB, LILO) locates and loads the OS kernel into RAM. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">बूटलोडर (Windows Boot Manager, GRUB) OS कर्नेल को खोजकर RAM में लोड करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">64</div><div class="fact-body"><div class="fact-en">GRUB (GRand Unified Bootloader) is the most widely used bootloader for Linux dual-boot systems. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">GRUB लिनक्स और डुअल-बूट सिस्टम में सर्वाधिक प्रयुक्त बूटलोडर है।</div></div></div>
+<div class="fact-row"><div class="fact-num">65</div><div class="fact-body"><div class="fact-en">Bootstrap Loader is the tiny initial firmware program that starts loading the OS from disk. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">बूटस्ट्रैप लोडर वह छोटा प्रारंभिक प्रोग्राम है जो डिस्क से OS लोड करना शुरू करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">66</div><div class="fact-body"><div class="fact-en">Cold Boot (Hard Boot) starts a computer from a powered-off state and performs the complete POST. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">कोल्ड बूट कंप्यूटर को बंद अवस्था से चालू करता है और पूरा POST चलाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">67</div><div class="fact-body"><div class="fact-en">Warm Boot (Soft Boot) restarts a running system without cutting power, skipping full hardware checks. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">वॉर्म बूट चलते कंप्यूटर को बिना बिजली काटे रीस्टार्ट करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">68</div><div class="fact-body"><div class="fact-en">Windows Boot Manager is stored in BCD (Boot Configuration Data), replacing the older XP boot.ini file. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">विंडोज़ बूट कॉन्फ़िगरेशन BCD में रहता है, जिसने पुराने boot.ini की जगह ली।</div></div></div>
+<div class="fact-row"><div class="fact-num">69</div><div class="fact-body"><div class="fact-en">Windows Fast Startup saves the kernel session to hiberfil.sys on shutdown for quicker next cold boot. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">फास्ट स्टार्टअप कर्नेल सेशन को hiberfil.sys में सहेजकर बूट तेज़ करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">70</div><div class="fact-body"><div class="fact-en">Hibernate saves the entire RAM contents to hard disk (hiberfil.sys) and powers OFF completely (0 watts). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">हाइबरनेट पूरी RAM को डिस्क (hiberfil.sys) में सेव कर सिस्टम पूर्णतः बंद करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">71</div><div class="fact-body"><div class="fact-en">Sleep (Standby) keeps the session inside powered RAM for instant wake-up while using minimal power. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">स्लीप (स्टैंडबाय) कम बिजली पर RAM में सेशन रखकर तुरंत रीज़्यूम देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">72</div><div class="fact-body"><div class="fact-en">Safe Mode boots Windows with only essential core drivers and services to troubleshoot crashes or malware. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">सेफ मोड केवल ज़रूरी ड्राइवर के साथ विंडोज़ चलाता है ताकि खराबी/मालवेयर ठीक हो सके।</div></div></div>
+<div class="fact-row"><div class="fact-num">73</div><div class="fact-body"><div class="fact-en">Kernel is the central core of an OS that remains resident in RAM from boot until shutdown. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">कर्नेल OS का मुख्य भाग है जो बूट से शटडाउन तक RAM में बना रहता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">74</div><div class="fact-body"><div class="fact-en">Monolithic Kernel runs OS services (file system, drivers, scheduling) inside one large kernel space — e.g., Linux. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">मोनोलिथिक कर्नेल में सभी सेवाएँ एक ही कर्नेल स्पेस में चलती हैं (जैसे Linux)।</div></div></div>
+<div class="fact-row"><div class="fact-num">75</div><div class="fact-body"><div class="fact-en">Microkernel keeps only minimal IPC, scheduling &amp; memory inside kernel space; drivers run in user space (QNX, Minix). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">माइक्रोकर्नेल में केवल न्यूनतम सेवाएँ कर्नेल में रहती हैं (जैसे QNX, Minix)।</div></div></div>
+<div class="fact-row"><div class="fact-num">76</div><div class="fact-body"><div class="fact-en">Hybrid Kernel combines speed of monolithic with modularity of microkernel — Windows NT and macOS (XNU). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">हाइब्रिड कर्नेल दोनों का मिश्रण है — Windows NT और macOS (XNU)।</div></div></div>
+<div class="fact-row"><div class="fact-num">77</div><div class="fact-body"><div class="fact-en">Shell is the outer command interpreter connecting user input to kernel services (Bash, Zsh, CMD, PowerShell). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">शेल यूजर कमांड को कर्नेल तक पहुँचाने वाला इंटरफेस है (Bash, CMD, PowerShell)।</div></div></div>
+<div class="fact-row"><div class="fact-num">78</div><div class="fact-body"><div class="fact-en">System Call is the programmatic gateway enabling a user-space program to request privileged kernel services. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">सिस्टम कॉल वह माध्यम है जिससे ऐप प्रोग्राम कर्नेल की सेवाएँ माँगता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">79</div><div class="fact-body"><div class="fact-en">Five categories of System Calls: Process Control, File Management, Device Management, Information &amp; Communications.</div><div class="fact-hi">सिस्टम कॉल्स की 5 श्रेणियाँ हैं: प्रोसेस, फाइल, डिवाइस, इन्फॉर्मेशन एवं कम्युनिकेशन।</div></div></div>
+<div class="fact-row"><div class="fact-num">80</div><div class="fact-body"><div class="fact-en">fork() system call in UNIX/Linux creates a new child process as an exact copy of the parent. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">UNIX/Linux में fork() सिस्टम कॉल चाइल्ड प्रोसेस बनाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">81</div><div class="fact-body"><div class="fact-en">exec() system call replaces the current process's memory image with a new executable program. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">exec() सिस्टम कॉल वर्तमान प्रोसेस को नए प्रोग्राम से बदल देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">82</div><div class="fact-body"><div class="fact-en">wait() system call pauses a parent process until one of its child processes terminates.</div><div class="fact-hi">wait() सिस्टम कॉल चाइल्ड प्रोसेस खत्म होने तक पेरेंट को रोकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">83</div><div class="fact-body"><div class="fact-en">exit() system call cleanly terminates a running process and returns a status code to its parent.</div><div class="fact-hi">exit() प्रोसेस को समाप्त करके स्टेटस कोड पेरेंट को लौटाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">84</div><div class="fact-body"><div class="fact-en">API (Application Programming Interface) like Win32 or POSIX wraps raw system calls for easier developer use. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">API (Win32, POSIX) डेवलपर के लिए सिस्टम कॉल्स का आसान आवरण प्रदान करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">85</div><div class="fact-body"><div class="fact-en">POSIX stands for Portable Operating System Interface (IEEE 1003 standard for UNIX compatibility). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">POSIX का पूर्ण रूप Portable Operating System Interface है।</div></div></div>
+<div class="fact-row"><div class="fact-num">86</div><div class="fact-body"><div class="fact-en">Context Switching saves the state (PCB/registers) of one process and loads the state of the next process. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">कॉन्टेक्स्ट स्विचिंग एक प्रोसेस की स्थिति सहेजकर दूसरे की स्थिति लोड करती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">87</div><div class="fact-body"><div class="fact-en">Context Switch time is pure overhead because the CPU executes no useful user instructions during switching. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">कॉन्टेक्स्ट स्विच समय शुद्ध ओवरहेड है क्योंकि इसमें कोई यूजर कार्य नहीं होता।</div></div></div>
+<div class="fact-row"><div class="fact-num">88</div><div class="fact-body"><div class="fact-en">PCB (Process Control Block) stores PID, state, program counter, CPU registers, priority &amp; memory pointers. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">PCB में PID, स्टेट, प्रोग्राम काउंटर, रजिस्टर, प्राथमिकता और मेमोरी पॉइंटर रहते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">89</div><div class="fact-body"><div class="fact-en">The Boot Sector virus infects the MBR/VBR and loads before the operating system starts. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">बूट सेक्टर वायरस MBR को संक्रमित कर OS से पहले लोड हो जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">90</div><div class="fact-body"><div class="fact-en">MS-DOS startup files historically included IO.SYS, MSDOS.SYS, and COMMAND.COM. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">MS-DOS की मुख्य बूट फाइलें IO.SYS, MSDOS.SYS और COMMAND.COM थीं।</div></div></div>
+<div class="fact-row"><div class="fact-num">91</div><div class="fact-body"><div class="fact-en">CONFIG.SYS configured device drivers while AUTOEXEC.BAT ran startup commands automatically in DOS. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">DOS में CONFIG.SYS ड्राइवर सेट करता था और AUTOEXEC.BAT बूट कमांड चलाता था।</div></div></div>
+<div class="fact-row"><div class="fact-num">92</div><div class="fact-body"><div class="fact-en">NTLDR loaded Windows NT/2000/XP; Windows Vista onward switched to winload.exe / winload.efi.</div><div class="fact-hi">XP तक NTLDR लोडर था; Vista से winload.exe / winload.efi प्रयुक्त होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">93</div><div class="fact-body"><div class="fact-en">Windows Recovery Environment (WinRE) provides Startup Repair, System Restore, and Command Prompt recovery. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">WinRE में स्टार्टअप रिपेयर, सिस्टम रिस्टोर और रिकवरी कमांड प्रॉम्प्ट मिलते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">94</div><div class="fact-body"><div class="fact-en">BSOD (Blue Screen of Death) — Stop Error — occurs when the Windows kernel hits an unrecoverable fatal error. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">BSOD (ब्लू स्क्रीन ऑफ डेथ) कर्नेल में गंभीर त्रुटि आने पर दिखता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">95</div><div class="fact-body"><div class="fact-en">Linux equivalent of Windows BSOD is called a Kernel Panic. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">लिनक्स में BSOD के समतुल्य गंभीर त्रुटि को कर्नेल पैनिक कहते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">96</div><div class="fact-body"><div class="fact-en">PID 0 in Linux is the swapper/idle process; PID 1 is systemd (formerly init), parent of all processes. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">लिनक्स में PID 1 (systemd/init) सभी प्रोसेस का जनक होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">97</div><div class="fact-body"><div class="fact-en">Windows System Idle Process has PID 0; System process has PID 4.</div><div class="fact-hi">विंडोज़ में सिस्टम आइडल प्रोसेस PID 0 और सिस्टम प्रोसेस PID 4 है।</div></div></div>
+<div class="fact-row"><div class="fact-num">98</div><div class="fact-body"><div class="fact-en">POST checks the video adapter before RAM display, which is why beep codes work without a monitor.</div><div class="fact-hi">POST बिना मॉनिटर के भी बीप कोड द्वारा हार्डवेयर खराबी बताता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">99</div><div class="fact-body"><div class="fact-en">TPM 2.0 (Trusted Platform Module) chip is mandatory for Windows 11 to store cryptographic keys &amp; BitLocker. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">Windows 11 में BitLocker और सुरक्षा कुंजियों के लिए TPM 2.0 चिप अनिवार्य है।</div></div></div>
+<div class="fact-row"><div class="fact-num">100</div><div class="fact-body"><div class="fact-en">PXE Boot (Preboot Execution Environment) boots a computer over a LAN network without a local drive. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">PXE बूट नेटवर्क (LAN) के माध्यम से बिना लोकल ड्राइव कंप्यूटर बूट करता है।</div></div></div>
+        </div>
+
+        <div class="ol-block-head" id="ol-101">
+            <h3>Part 3: Processes, Threads, CPU Scheduling &amp; Deadlock</h3>
+            <span>Facts 101–150</span>
+        </div>
+        <div class="facts-list">
+<div class="fact-row"><div class="fact-num">101</div><div class="fact-body"><div class="fact-en">A Program is a passive file stored on disk; a Process is an active program currently executing in RAM. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">प्रोग्राम डिस्क पर एक निष्क्रिय फाइल है; प्रोसेस RAM में चलता हुआ सक्रिय प्रोग्राम है।</div></div></div>
+<div class="fact-row"><div class="fact-num">102</div><div class="fact-body"><div class="fact-en">Memory sections of a Process: Text (code), Data (globals), Heap (dynamic allocations) &amp; Stack (local vars). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">प्रोसेस मेमोरी के 4 भाग: टेक्स्ट, डेटा, हीप (डायनामिक) और स्टैक (लोकल)।</div></div></div>
+<div class="fact-row"><div class="fact-num">103</div><div class="fact-body"><div class="fact-en">Five classic Process States: New → Ready → Running → Waiting (Blocked) → Terminated. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">प्रोसेस की 5 अवस्थाएँ: New → Ready → Running → Waiting → Terminated।</div></div></div>
+<div class="fact-row"><div class="fact-num">104</div><div class="fact-body"><div class="fact-en">Long-Term Scheduler (Job Scheduler) controls the degree of multiprogramming by moving jobs from disk to Ready Queue. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">लॉन्ग-टर्म शेड्यूलर डिस्क से रेडी क्यू में जॉब लाकर मल्टीप्रोग्रामिंग नियंत्रित करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">105</div><div class="fact-body"><div class="fact-en">Short-Term Scheduler (CPU Scheduler) picks which Ready process gets the CPU next — executes milliseconds apart. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">शॉर्ट-टर्म शेड्यूलर (CPU शेड्यूलर) अगले चलने वाले प्रोसेस का चयन करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">106</div><div class="fact-body"><div class="fact-en">Medium-Term Scheduler performs Swapping — suspends idle processes to disk to free up RAM. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">मीडियम-टर्म शेड्यूलर स्वैपिंग द्वारा RAM खाली करने हेतु प्रोसेस डिस्क पर भेजता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">107</div><div class="fact-body"><div class="fact-en">Dispatcher gives actual CPU control to the process selected by the Short-Term Scheduler. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">डिस्पैचर शॉर्ट-टर्म शेड्यूलर द्वारा चुने गए प्रोसेस को CPU सौंपता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">108</div><div class="fact-body"><div class="fact-en">Dispatch Latency is the time taken by the dispatcher to stop one process and start another.</div><div class="fact-hi">डिस्पैच लेटेंसी एक प्रोसेस रोककर दूसरा शुरू करने में लगा समय है।</div></div></div>
+<div class="fact-row"><div class="fact-num">109</div><div class="fact-body"><div class="fact-en">Thread is a lightweight process; threads within the same process share code, data, and open files. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">थ्रेड लाइटवेट प्रोसेस है; समान प्रोसेस के थ्रेड कोड, डेटा और फाइलें साझा करते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">110</div><div class="fact-body"><div class="fact-en">Each thread maintains its own private Stack, Registers, and Program Counter (PC). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">प्रत्येक थ्रेड का अपना अलग स्टैक, रजिस्टर और प्रोग्राम काउंटर होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">111</div><div class="fact-body"><div class="fact-en">Multithreading improves responsiveness, resource sharing, and parallelism on multi-core CPUs. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">मल्टीथ्रेडिंग मल्टी-कोर CPU पर रिस्पॉन्स, संसाधन साझाकरण और गति बढ़ाती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">112</div><div class="fact-body"><div class="fact-en">FCFS (First-Come, First-Served) is the simplest non-preemptive scheduling algorithm using a FIFO queue. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">FCFS सबसे सरल नॉन-प्रिएम्प्टिव एल्गोरिथ्म है जो FIFO क्यू उपयोग करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">113</div><div class="fact-body"><div class="fact-en">Convoy Effect occurs in FCFS when short processes get stuck waiting behind one very long CPU-bound job. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">FCFS में लंबे प्रोसेस के पीछे छोटे प्रोसेस फँसने को कॉन्वॉय इफेक्ट कहते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">114</div><div class="fact-body"><div class="fact-en">SJF (Shortest Job First) selects the job with smallest CPU burst — gives MINIMUM average waiting time. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">SJF सबसे छोटे बर्स्ट वाले जॉब को चुनता है और न्यूनतम औसत वेटिंग टाइम देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">115</div><div class="fact-body"><div class="fact-en">Main limitation of SJF is predicting the exact future CPU burst time (and possible starvation of long jobs). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">SJF की मुख्य सीमा भविष्य के बर्स्ट टाइम का अनुमान और लंबे जॉब का स्टार्वेशन है।</div></div></div>
+<div class="fact-row"><div class="fact-num">116</div><div class="fact-body"><div class="fact-en">SRTF (Shortest Remaining Time First) is the preemptive version of SJF. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">SRTF, SJF का प्रिएम्प्टिव संस्करण है।</div></div></div>
+<div class="fact-row"><div class="fact-num">117</div><div class="fact-body"><div class="fact-en">Round Robin (RR) is preemptive, designed for time-sharing — assigns each process a fixed Time Quantum. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">राउंड रॉबिन (RR) टाइम-शेयरिंग हेतु प्रिएम्प्टिव एल्गोरिथ्म है जो टाइम क्वांटम देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">118</div><div class="fact-body"><div class="fact-en">If Time Quantum in Round Robin is too large, it behaves identically to FCFS. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">यदि राउंड रॉबिन में टाइम क्वांटम बहुत बड़ा हो तो यह FCFS जैसा बन जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">119</div><div class="fact-body"><div class="fact-en">If Time Quantum in Round Robin is too small, excessive context switches degrade system efficiency. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">यदि टाइम क्वांटम बहुत छोटा हो तो अधिक कॉन्टेक्स्ट स्विच से गति घटती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">120</div><div class="fact-body"><div class="fact-en">Priority Scheduling assigns CPU to the highest-priority process (can be preemptive or non-preemptive). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">प्रायोरिटी शेड्यूलिंग उच्चतम प्राथमिकता वाले प्रोसेस को CPU देती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">121</div><div class="fact-body"><div class="fact-en">Starvation (Indefinite Blocking) happens in Priority Scheduling when low-priority jobs wait forever. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">प्रायोरिटी शेड्यूलिंग में कम प्राथमिकता वाले प्रोसेस के अनंत इंतज़ार को स्टार्वेशन कहते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">122</div><div class="fact-body"><div class="fact-en">Aging prevents starvation by gradually increasing the priority of processes waiting for a long time. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">एजिंग लंबे समय से प्रतीक्षित प्रोसेस की प्राथमिकता बढ़ाकर स्टार्वेशन रोकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">123</div><div class="fact-body"><div class="fact-en">Multilevel Queue (MLQ) splits processes into permanent separate queues (e.g., System, Interactive, Batch). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">मल्टीलेवल क्यू (MLQ) प्रोसेस को अलग स्थायी कतारों में विभाजित करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">124</div><div class="fact-body"><div class="fact-en">Multilevel Feedback Queue (MLFQ) allows processes to move dynamically between queues based on CPU behavior. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">MLFQ में प्रोसेस अपने CPU व्यवहार के आधार पर कतारें बदल सकते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">125</div><div class="fact-body"><div class="fact-en">Critical Section is a code segment accessing shared resources that must NOT run concurrently by two processes. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">क्रिटिकल सेक्शन वह कोड भाग है जहाँ एक साथ दो प्रोसेस प्रवेश नहीं कर सकते।</div></div></div>
+<div class="fact-row"><div class="fact-num">126</div><div class="fact-body"><div class="fact-en">Three requirements for Critical Section solutions: Mutual Exclusion, Progress, and Bounded Waiting. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">क्रिटिकल सेक्शन की 3 शर्तें: म्यूचुअल एक्सक्लूजन, प्रोग्रेस और बाउंडेड वेटिंग।</div></div></div>
+<div class="fact-row"><div class="fact-num">127</div><div class="fact-body"><div class="fact-en">Race Condition occurs when output depends unpredictably on the execution order of concurrent processes. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">रेस कंडीशन में आउटपुट प्रोसेस के चलने के क्रम पर अनियमित रूप से निर्भर करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">128</div><div class="fact-body"><div class="fact-en">Mutex (Mutual Exclusion Lock) is a binary locking mechanism ensuring only one thread enters a critical section. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">म्यूटेक्स लॉक सुनिश्चित करता है कि एक समय में केवल एक थ्रेड क्रिटिकल सेक्शन में जाए।</div></div></div>
+<div class="fact-row"><div class="fact-num">129</div><div class="fact-body"><div class="fact-en">Semaphore (invented by Edsger Dijkstra) is an integer sync variable using wait() [P] and signal() [V]. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">सेमाफोर (Edsger Dijkstra) wait() और signal() ऑपरेशंस वाला सिंक्रोनाइज़ेशन टूल है।</div></div></div>
+<div class="fact-row"><div class="fact-num">130</div><div class="fact-body"><div class="fact-en">Binary Semaphore holds only 0 or 1; Counting Semaphore tracks multiple identical available resources. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">बाइनरी सेमाफोर 0 या 1 रखता है; काउंटिंग सेमाफोर कई संसाधनों को ट्रैक करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">131</div><div class="fact-body"><div class="fact-en">Deadlock is a permanent standstill where every process waits for a resource held by another process. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">डेडलॉक वह स्थिति है जहाँ सभी प्रोसेस एक-दूसरे के संसाधन का अनंत इंतज़ार करते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">132</div><div class="fact-body"><div class="fact-en">Coffman's 4 Necessary Conditions for Deadlock: Mutual Exclusion, Hold &amp; Wait, No Preemption, Circular Wait. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">डेडलॉक की 4 आवश्यक शर्तें: म्यूचुअल एक्सक्लूजन, होल्ड एंड वेट, नो प्रिएम्पशन, सर्कुलर वेट।</div></div></div>
+<div class="fact-row"><div class="fact-num">133</div><div class="fact-body"><div class="fact-en">Deadlock happens ONLY when all 4 Coffman conditions hold simultaneously; breaking ANY one prevents deadlock. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">डेडलॉक तभी होता है जब चारों शर्तें एक साथ हों; किसी एक को तोड़ने से डेडलॉक रुकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">134</div><div class="fact-body"><div class="fact-en">Banker's Algorithm (by Dijkstra) is the famous Deadlock AVOIDANCE algorithm checking for a Safe State. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">बैंकर एल्गोरिथ्म (Dijkstra) सेफ स्टेट जाँचने वाला प्रसिद्ध डेडलॉक अवॉयडेंस तरीका है।</div></div></div>
+<div class="fact-row"><div class="fact-num">135</div><div class="fact-body"><div class="fact-en">Resource Allocation Graph (RAG): for single-instance resources, a cycle strictly proves Deadlock. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">RAG में सिंगल-इंस्टेंस संसाधन पर साइकिल होना डेडलॉक सिद्ध करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">136</div><div class="fact-body"><div class="fact-en">Ostrich Algorithm ignores rare deadlocks completely — used by Windows and Linux for pragmatic performance. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">ऑस्ट्रिच एल्गोरिथ्म दुर्लभ डेडलॉक को नज़रअंदाज़ करता है (Windows/Linux)।</div></div></div>
+<div class="fact-row"><div class="fact-num">137</div><div class="fact-body"><div class="fact-en">IPC (Inter-Process Communication) exchanges data via Shared Memory (fastest) or Message Passing. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">IPC साझा मेमोरी (सबसे तेज़) या मैसेज पासिंग द्वारा प्रोसेस संवाद कराता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">138</div><div class="fact-body"><div class="fact-en">Pipe (|) in UNIX/Windows sends output of one process directly as input into another. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">पाइप (|) एक प्रोसेस का आउटपुट दूसरे का इनपुट बनाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">139</div><div class="fact-body"><div class="fact-en">Zombie Process has finished executing, but its entry remains in the process table until parent reads exit status. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">ज़ॉम्बी प्रोसेस समाप्त हो चुका है, पर उसकी प्रविष्टि टेबल में बची रहती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">140</div><div class="fact-body"><div class="fact-en">Orphan Process is still running after its parent terminates — adopted by PID 1 (init/systemd) in Linux. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">ऑर्फन प्रोसेस के पेरेंट की मृत्यु पर Linux में PID 1 उसे अपना लेता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">141</div><div class="fact-body"><div class="fact-en">Daemon is a background service process running silently without user terminal control (Linux names often end in 'd'). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">डेमन बिना यूजर नियंत्रण के बैकग्राउंड में चलने वाली सेवा है (जैसे sshd, httpd)।</div></div></div>
+<div class="fact-row"><div class="fact-num">142</div><div class="fact-body"><div class="fact-en">Classic synchronization problems include Producer-Consumer, Readers-Writers, and Dining Philosophers. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">प्रोड्यूसर-कंज्यूमर, रीडर्स-राइटर्स और डाइनिंग फिलॉसफर्स प्रमुख सिंक्रोनाइज़ेशन समस्याएँ हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">143</div><div class="fact-body"><div class="fact-en">CPU-bound process spends most time doing calculations; I/O-bound spends most time waiting for disk/network.</div><div class="fact-hi">CPU-बाउंड प्रोसेस गणना करता है; I/O-बाउंड डिस्क/नेटवर्क की प्रतीक्षा करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">144</div><div class="fact-body"><div class="fact-en">Priority Inversion happens when a low-priority task holds a lock needed by a high-priority task.</div><div class="fact-hi">प्रायोरिटी इन्वर्जन में कम प्राथमिकता वाला कार्य उच्च प्राथमिकता को रोक देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">145</div><div class="fact-body"><div class="fact-en">SMP scheduling keeps Load Balancing across all CPU cores to prevent one core from sitting idle.</div><div class="fact-hi">SMP शेड्यूलिंग लोड बैलेंसिंग द्वारा सभी कोर को सक्रिय रखती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">146</div><div class="fact-body"><div class="fact-en">Asynchronous I/O lets a process continue working while waiting for slow disk or network operations.</div><div class="fact-hi">एसिंक्रोनस I/O में प्रोसेस डिस्क/नेटवर्क इंतज़ार के बिना काम जारी रखता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">147</div><div class="fact-body"><div class="fact-en">Monitor is a high-level synchronization construct combining shared data and mutual-exclusion procedures.</div><div class="fact-hi">मॉनिटर साझा डेटा और म्यूचुअल-एक्सक्लूजन को जोड़ने वाला हाई-लेवल टूल है।</div></div></div>
+<div class="fact-row"><div class="fact-num">148</div><div class="fact-body"><div class="fact-en">Spinlock keeps a thread continuously looping while waiting for a lock (best for very short multi-core waits).</div><div class="fact-hi">स्पिनलॉक लॉक मिलने तक लूप में प्रतीक्षा करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">149</div><div class="fact-body"><div class="fact-en">Task Manager in Windows shows live CPU, RAM, Disk, Network usage, and running background processes. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">विंडोज़ टास्क मैनेजर लाइव CPU, RAM, डिस्क और चल रहे प्रोसेस दिखाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">150</div><div class="fact-body"><div class="fact-en">Degree of Multiprogramming refers to the maximum number of concurrent processes loaded in main memory. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">डिग्री ऑफ मल्टीप्रोग्रामिंग मुख्य मेमोरी में मौजूद प्रोसेस की संख्या बताती है।</div></div></div>
+        </div>
+
+        <div class="ol-block-head" id="ol-151">
+            <h3>Part 4: Memory Management, Paging, Virtual Memory &amp; Disks</h3>
+            <span>Facts 151–200</span>
+        </div>
+        <div class="facts-list">
+<div class="fact-row"><div class="fact-num">151</div><div class="fact-body"><div class="fact-en">Logical (Virtual) Address is generated by the CPU; Physical Address refers to the actual RAM hardware location. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">लॉजिकल एड्रेस CPU बनाता है; फिजिकल एड्रेस वास्तविक RAM स्थान दर्शाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">152</div><div class="fact-body"><div class="fact-en">MMU (Memory Management Unit) hardware converts logical addresses into physical RAM addresses at runtime. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">MMU हार्डवेयर रनटाइम पर लॉजिकल एड्रेस को फिजिकल एड्रेस में बदलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">153</div><div class="fact-body"><div class="fact-en">Address Binding happens at three stages: Compile time, Load time, or Execution (Run) time.</div><div class="fact-hi">एड्रेस बाइंडिंग तीन चरणों में होती है: कम्पाइल, लोड या रन टाइम।</div></div></div>
+<div class="fact-row"><div class="fact-num">154</div><div class="fact-body"><div class="fact-en">Contiguous Allocation fits each process into a single unbroken block of RAM (Fixed or Dynamic Partitioning).</div><div class="fact-hi">कॉन्टिग्यूअस एलोकेशन में प्रत्येक प्रोसेस को RAM का एक अखंड ब्लॉक मिलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">155</div><div class="fact-body"><div class="fact-en">First Fit allocates the first free hole large enough — generally fastest strategy. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">फर्स्ट फिट सबसे पहले पर्याप्त खाली ब्लॉक को चुनता है — यह सबसे तेज़ है।</div></div></div>
+<div class="fact-row"><div class="fact-num">156</div><div class="fact-body"><div class="fact-en">Best Fit picks the smallest hole that fits — leaves tiny unusable leftover fragments. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">बेस्ट फिट सबसे छोटा पर्याप्त ब्लॉक चुनता है जिससे छोटे बेकार टुकड़े बचते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">157</div><div class="fact-body"><div class="fact-en">Worst Fit picks the largest available hole — tries to leave larger reusable leftover blocks. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">वर्स्ट फिट सबसे बड़ा खाली ब्लॉक आवंटित करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">158</div><div class="fact-body"><div class="fact-en">Internal Fragmentation wastes unused memory INSIDE an allocated fixed-size block. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">इंटरनल फ्रेग्मेंटेशन आवंटित ब्लॉक के अंदर खाली जगह की बर्बादी है।</div></div></div>
+<div class="fact-row"><div class="fact-num">159</div><div class="fact-body"><div class="fact-en">External Fragmentation scatters free RAM into non-contiguous holes too small for a waiting process. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">एक्सटर्नल फ्रेग्मेंटेशन में खाली RAM छोटे बिखरे टुकड़ों में बँट जाती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">160</div><div class="fact-body"><div class="fact-en">Compaction eliminates External Fragmentation by sliding allocated blocks together into one free region. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">कॉम्पैक्शन सभी ब्लॉक को एक साथ खिसकाकर एक्सटर्नल फ्रेग्मेंटेशन दूर करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">161</div><div class="fact-body"><div class="fact-en">Paging breaks Logical Memory into fixed-size Pages and Physical RAM into equal-size Frames. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">पेजिंग लॉजिकल मेमोरी को निश्चित पेज और RAM को समान फ्रेम में बाँटती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">162</div><div class="fact-body"><div class="fact-en">Paging completely eliminates External Fragmentation, though tiny Internal Fragmentation occurs on the last page. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">पेजिंग एक्सटर्नल फ्रेग्मेंटेशन समाप्त करती है, पर आखिरी पेज में हल्की इंटरनल हो सकती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">163</div><div class="fact-body"><div class="fact-en">Page Table maps each logical page number to its corresponding physical frame number in RAM. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">पेज टेबल लॉजिकल पेज नंबर को फिजिकल फ्रेम नंबर से जोड़ती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">164</div><div class="fact-body"><div class="fact-en">TLB (Translation Lookaside Buffer) is a fast associative cache speeding up Page Table address lookups. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">TLB एक तेज़ कैश है जो पेज टेबल अनुवाद को तीव्र बनाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">165</div><div class="fact-body"><div class="fact-en">Segmentation divides memory into variable-size logical modules (code, stack, data, functions). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">सेगमेंटेशन मेमोरी को तार्किक और परिवर्ती आकार के भागों में बाँटता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">166</div><div class="fact-body"><div class="fact-en">Virtual Memory lets a PC execute programs larger than physical RAM by keeping inactive pages on disk. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">वर्चुअल मेमोरी निष्क्रिय पेजों को डिस्क पर रखकर RAM से बड़े प्रोग्राम चलाती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">167</div><div class="fact-body"><div class="fact-en">Demand Paging loads a page into RAM ONLY when the CPU actually requests it (lazy swapping). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">डिमांड पेजिंग केवल आवश्यकता पड़ने पर पेज को RAM में लोड करती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">168</div><div class="fact-body"><div class="fact-en">Page Fault occurs when a requested page is NOT currently in RAM and must be fetched from disk. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">पेज फॉल्ट तब होता है जब माँगा गया पेज RAM में उपलब्ध न हो।</div></div></div>
+<div class="fact-row"><div class="fact-num">169</div><div class="fact-body"><div class="fact-en">Swap Space (Linux) / Pagefile (pagefile.sys in Windows) is the disk area backing Virtual Memory. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Linux में स्वैप स्पेस और Windows में pagefile.sys वर्चुअल मेमोरी हेतु उपयोग होते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">170</div><div class="fact-body"><div class="fact-en">Thrashing occurs when the OS spends more time swapping pages between RAM and disk than executing code. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">थ्रैशिंग में OS काम करने से ज़्यादा समय पेज स्वैप करने में लगाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">171</div><div class="fact-body"><div class="fact-en">Adding more RAM or reducing multiprogramming degree are the primary fixes for Thrashing. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">RAM बढ़ाना या मल्टीप्रोग्रामिंग घटाना थ्रैशिंग का मुख्य समाधान है।</div></div></div>
+<div class="fact-row"><div class="fact-num">172</div><div class="fact-body"><div class="fact-en">FIFO (First-In, First-Out) page replacement evicts the oldest loaded page from RAM. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">FIFO सबसे पुराने लोड किए गए पेज को RAM से हटाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">173</div><div class="fact-body"><div class="fact-en">Belady's Anomaly: in FIFO, increasing the number of RAM frames can unexpectedly INCREASE page faults. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">बेलेडी अनॉमली: FIFO में फ्रेम बढ़ाने पर भी कभी-कभी पेज फॉल्ट बढ़ जाते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">174</div><div class="fact-body"><div class="fact-en">LRU (Least Recently Used) replaces the page unused for the longest time — free from Belady's Anomaly. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">LRU सबसे लंबे समय से अप्रयुक्त पेज हटाता है और बेलेडी अनॉमली से मुक्त है।</div></div></div>
+<div class="fact-row"><div class="fact-num">175</div><div class="fact-body"><div class="fact-en">Optimal (OPT / Belady's) algorithm replaces the page unused furthest in the future — theoretical minimum faults. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">ऑप्टिमल एल्गोरिथ्म भविष्य में सबसे बाद में ज़रूरी पेज हटाता है (न्यूनतम फॉल्ट)।</div></div></div>
+<div class="fact-row"><div class="fact-num">176</div><div class="fact-body"><div class="fact-en">Dirty Bit (Modified Bit) flags pages edited in RAM so unchanged pages skip writing back to disk. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">डर्टी बिट बदली हुई मेमोरी पेज को चिह्नित कर अनावश्यक डिस्क राइट रोकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">177</div><div class="fact-body"><div class="fact-en">Working Set Model tracks the active set of pages recently used by a process to prevent thrashing. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">वर्किंग सेट मॉडल प्रोसेस द्वारा हाल ही में प्रयुक्त पेजों का समूह ट्रैक करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">178</div><div class="fact-body"><div class="fact-en">Disk Scheduling moves the read/write head efficiently across tracks to minimize Seek Time. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">डिस्क शेड्यूलिंग सीक टाइम घटाने हेतु रीड/राइट हेड की गति अनुकूलित करती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">179</div><div class="fact-body"><div class="fact-en">Seek Time = moving arm to correct track; Rotational Latency = waiting for target sector to spin under head. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">सीक टाइम = ट्रैक तक पहुँचना; रोटेशनल लेटेंसी = सेक्टर के हेड के नीचे आने की प्रतीक्षा।</div></div></div>
+<div class="fact-row"><div class="fact-num">180</div><div class="fact-body"><div class="fact-en">Disk Access Time = Seek Time + Rotational Latency + Data Transfer Time. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">डिस्क एक्सेस टाइम = सीक टाइम + रोटेशनल लेटेंसी + ट्रांसफर टाइम।</div></div></div>
+<div class="fact-row"><div class="fact-num">181</div><div class="fact-body"><div class="fact-en">SSTF (Shortest Seek Time First) serves the closest track next; fast but may cause starvation. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">SSTF निकटतम ट्रैक को पहले प्रोसेस करता है; पर स्टार्वेशन संभव है।</div></div></div>
+<div class="fact-row"><div class="fact-num">182</div><div class="fact-body"><div class="fact-en">SCAN (Elevator Algorithm) sweeps the disk head back and forth across the entire platter. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">SCAN (एलेवेटर एल्गोरिथ्म) हेड को डिस्क के एक छोर से दूसरे तक घुमाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">183</div><div class="fact-body"><div class="fact-en">C-SCAN (Circular SCAN) moves in one direction only, returning rapidly to start for uniform wait times. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">C-SCAN एक दिशा में सर्विस देकर वापस शुरुआत पर लौटता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">184</div><div class="fact-body"><div class="fact-en">LOOK / C-LOOK stop at the last actual request instead of travelling all the way to physical disk edges.</div><div class="fact-hi">LOOK/C-LOOK डिस्क किनारे के बजाय अंतिम अनुरोध तक ही जाते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">185</div><div class="fact-body"><div class="fact-en">Formatting prepares a storage device with a file system (FAT32/NTFS/ext4); Quick Format erases only the table. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">फॉर्मेटिंग ड्राइव में फाइल सिस्टम बनाती है; क्विक फॉर्मेट केवल टेबल मिटाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">186</div><div class="fact-body"><div class="fact-en">Defragmentation rearranges scattered file fragments contiguously on HDDs (NOT needed on SSDs!). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">डीफ्रेग्मेंटेशन HDD पर बिखरी फाइलें जोड़ता है (SSD पर इसकी ज़रूरत नहीं होती)।</div></div></div>
+<div class="fact-row"><div class="fact-num">187</div><div class="fact-body"><div class="fact-en">TRIM command keeps SSD performance fast by notifying the drive which deleted blocks can be erased internally. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">TRIM कमांड SSD को बताती है कि हटाए गए ब्लॉक खाली किए जा सकते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">188</div><div class="fact-body"><div class="fact-en">A Sector is the smallest physical storage unit on a disk (traditionally 512 bytes; modern 4 KB). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">सेक्टर डिस्क की सबसे छोटी फिजिकल इकाई है (पारंपरिक 512 बाइट, आधुनिक 4 KB)।</div></div></div>
+<div class="fact-row"><div class="fact-num">189</div><div class="fact-body"><div class="fact-en">A Cluster (Allocation Unit) is a group of contiguous sectors managed by the file system. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">क्लस्टर कई सेक्टरों का समूह है जिसे फाइल सिस्टम एक इकाई मानता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">190</div><div class="fact-body"><div class="fact-en">Disk Partitioning divides one physical drive into multiple logical drives (C:, D:, E:). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">पार्टीशनिंग एक फिजिकल ड्राइव को कई लॉजिकल ड्राइव (C:, D:) में बाँटती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">191</div><div class="fact-body"><div class="fact-en">Dynamic Linking (.dll in Windows, .so in Linux) shares one library copy in RAM across multiple apps. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">डायनामिक लिंकिंग (.dll/.so) कई ऐप के बीच एक लाइब्रेरी साझा करती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">192</div><div class="fact-body"><div class="fact-en">Overlay allows running programs larger than available RAM in older systems without hardware virtual memory.</div><div class="fact-hi">ओवरले पुराने सिस्टम में RAM से बड़े प्रोग्राम चलाने की तकनीक थी।</div></div></div>
+<div class="fact-row"><div class="fact-num">193</div><div class="fact-body"><div class="fact-en">Inode (Index Node) in Linux stores file metadata (owner, permissions, size, timestamps, disk pointers) — NOT the name. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">Linux में Inode फाइल का मेटाडेटा रखता है (पर फाइल का नाम नहीं)।</div></div></div>
+<div class="fact-row"><div class="fact-num">194</div><div class="fact-body"><div class="fact-en">Directory maps human-readable file names to their corresponding Inode/file record numbers. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">डायरेक्टरी फाइल के नाम को उसके Inode नंबर से जोड़ती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">195</div><div class="fact-body"><div class="fact-en">DMA (Direct Memory Access) lets disk/NIC transfer bulk data directly to RAM without CPU bottlenecking. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">DMA बिना CPU हस्तक्षेप के डेटा सीधे RAM में स्थानांतरित करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">196</div><div class="fact-body"><div class="fact-en">File Allocation Methods: Contiguous (fast), Linked (no ext. frag), Indexed (direct random access). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">फाइल एलोकेशन के 3 तरीके: कॉन्टिग्यूअस, लिंक्ड और इंडेक्स्ड।</div></div></div>
+<div class="fact-row"><div class="fact-num">197</div><div class="fact-body"><div class="fact-en">RAID 0 = Striping (speed, 0 redundancy); RAID 1 = Mirroring (backup); RAID 5 = Striping + Parity. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">RAID 0 = स्पीड; RAID 1 = मिररिंग (बैकअप); RAID 5 = पैरिटी सुरक्षा।</div></div></div>
+<div class="fact-row"><div class="fact-num">198</div><div class="fact-body"><div class="fact-en">Copy-on-Write (CoW) lets forked processes share RAM pages until one modifies a page, saving memory. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">कॉपी-ऑन-राइट बदलाव होने तक साझा पेज की कॉपी नहीं बनाता।</div></div></div>
+<div class="fact-row"><div class="fact-num">199</div><div class="fact-body"><div class="fact-en">Memory Leak happens when a running app fails to release unused Heap memory, slowly consuming all RAM. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">मेमोरी लीक में ऐप अप्रयुक्त RAM खाली नहीं करता जिससे मेमोरी भरती जाती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">200</div><div class="fact-body"><div class="fact-en">Garbage Collection automatically frees unreferenced Heap memory in managed runtimes (Java, Python, .NET). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">गार्बेज कलेक्शन अप्रयुक्त हीप मेमोरी को स्वचालित मुक्त करता है।</div></div></div>
+        </div>
+
+        <div class="ol-block-head" id="ol-201">
+            <h3>Part 5: Windows OS Architecture, GUI, Tools &amp; Versions</h3>
+            <span>Facts 201–250</span>
+        </div>
+        <div class="facts-list">
+<div class="fact-row"><div class="fact-num">201</div><div class="fact-body"><div class="fact-en">Microsoft released Windows 1.0 in November 1985 as a graphical shell over MS-DOS. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">माइक्रोसॉफ्ट ने नवंबर 1985 में MS-DOS के ऊपर Windows 1.0 लॉन्च किया था।</div></div></div>
+<div class="fact-row"><div class="fact-num">202</div><div class="fact-body"><div class="fact-en">Windows 95 (1995) introduced the iconic Start button, Taskbar, and Plug &amp; Play support. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Windows 95 ने स्टार्ट बटन, टास्कबार और प्लग एंड प्ले की शुरुआत की।</div></div></div>
+<div class="fact-row"><div class="fact-num">203</div><div class="fact-body"><div class="fact-en">Windows XP (2001) unified consumer and business NT kernels, becoming one of the most iconic OS releases. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">Windows XP (2001) ने उपभोक्ता व बिजनेस NT कर्नेल को एकीकृत किया।</div></div></div>
+<div class="fact-row"><div class="fact-num">204</div><div class="fact-body"><div class="fact-en">Windows 7 (2009) fixed Vista's issues and introduced Jump Lists, Aero Snap, and Libraries. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">Windows 7 (2009) ने Aero Snap, जंप लिस्ट और लाइब्रेरीज़ पेश कीं।</div></div></div>
+<div class="fact-row"><div class="fact-num">205</div><div class="fact-body"><div class="fact-en">Windows 10 (2015) introduced Microsoft Edge, Cortana, Virtual Desktops, and Windows-as-a-Service. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Windows 10 ने Microsoft Edge और वर्चुअल डेस्कटॉप पेश किए।</div></div></div>
+<div class="fact-row"><div class="fact-num">206</div><div class="fact-body"><div class="fact-en">Windows 11 (2021) requires 64-bit CPU, UEFI Secure Boot, TPM 2.0, and centers the Start/Taskbar. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">Windows 11 में 64-bit CPU, UEFI, TPM 2.0 अनिवार्य हैं और टास्कबार केंद्र में है।</div></div></div>
+<div class="fact-row"><div class="fact-num">207</div><div class="fact-body"><div class="fact-en">Desktop is the primary workspace screen containing icons, wallpaper, and the Taskbar. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">डेस्कटॉप मुख्य स्क्रीन है जिस पर आइकन, वॉलपेपर और टास्कबार होते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">208</div><div class="fact-body"><div class="fact-en">Taskbar sits at the bottom by default, housing Start, Search, pinned apps, open windows, and System Tray. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">टास्कबार में स्टार्ट, सर्च, पिन किए ऐप और सिस्टम ट्रे रहते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">209</div><div class="fact-body"><div class="fact-en">Notification Area (System Tray) at the far right shows clock, battery, Wi-Fi, volume, and background icons. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">सिस्टम ट्रे में घड़ी, बैटरी, वाई-फाई, वॉल्यूम और बैकग्राउंड आइकन दिखते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">210</div><div class="fact-body"><div class="fact-en">File Explorer (formerly Windows Explorer) manages files, folders, drives, and Quick Access. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">फाइल एक्सप्लोरर फाइलों, फोल्डरों और ड्राइव्स का प्रबंधन करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">211</div><div class="fact-body"><div class="fact-en">Recycle Bin temporarily stores deleted local files so they can be restored; does NOT store USB/network deletes. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">रीसायकल बिन डिलीट की गई लोकल फाइलों को अस्थायी रखता है (USB डिलीट नहीं)।</div></div></div>
+<div class="fact-row"><div class="fact-num">212</div><div class="fact-body"><div class="fact-en">Control Panel (legacy) and Settings app (modern) adjust display, accounts, network, and system options. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">कंट्रोल पैनल और सेटिंग्स ऐप सिस्टम, डिस्प्ले और नेटवर्क विकल्प बदलते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">213</div><div class="fact-body"><div class="fact-en">Task Manager displays running processes, startup apps, CPU/RAM graphs, and lets you End frozen tasks. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">टास्क मैनेजर चल रहे प्रोसेस, स्टार्टअप ऐप और CPU/RAM उपयोग दिखाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">214</div><div class="fact-body"><div class="fact-en">Device Manager inspects connected hardware, checks error flags (yellow triangle), and updates drivers. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">डिवाइस मैनेजर हार्डवेयर स्थिति जाँचता और ड्राइवर अपडेट करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">215</div><div class="fact-body"><div class="fact-en">Disk Management (diskmgmt.msc) creates, formats, shrinks, extends, and assigns drive letters to partitions. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">डिस्क मैनेजमेंट पार्टीशन बनाने, फॉर्मेट करने व ड्राइव लेटर बदलने में काम आता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">216</div><div class="fact-body"><div class="fact-en">Windows Registry (regedit) is the hierarchical database storing OS, hardware, and app settings. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">विंडोज़ रजिस्ट्री एक डेटाबेस है जो OS और ऐप की सभी सेटिंग्स रखता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">217</div><div class="fact-body"><div class="fact-en">Windows Registry has 5 root keys (hives): HKCR, HKCU, HKLM, HKU, and HKCC. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">विंडोज़ रजिस्ट्री की 5 मुख्य रूट कुंजियाँ (HKCR, HKCU, HKLM, HKU, HKCC) हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">218</div><div class="fact-body"><div class="fact-en">Disk Cleanup (cleanmgr) safely removes temporary files, system cache, and Recycle Bin leftovers. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">डिस्क क्लीनअप अस्थायी फाइलें व कैश हटाकर जगह खाली करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">219</div><div class="fact-body"><div class="fact-en">System Restore rolls back Windows system files and registry to an earlier Restore Point without erasing personal files. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">सिस्टम रिस्टोर पर्सनल फाइलें मिटाए बिना OS सेटिंग्स पुरानी तारीख पर लौटाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">220</div><div class="fact-body"><div class="fact-en">UAC (User Account Control) prompts permission before apps make system-wide administrator changes. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">UAC एडमिन बदलावों से पहले यूजर से अनुमति माँगता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">221</div><div class="fact-body"><div class="fact-en">BitLocker provides full-disk drive encryption in Windows Pro/Enterprise editions using TPM 2.0. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">बिट्लॉकर Windows Pro/Enterprise में पूर्ण डिस्क एन्क्रिप्शन देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">222</div><div class="fact-body"><div class="fact-en">Windows Defender (Microsoft Defender Antivirus) is the built-in real-time malware protection engine. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">विंडोज़ डिफेंडर इनबिल्ट रियल-टाइम एंटीवायरस सुरक्षा है।</div></div></div>
+<div class="fact-row"><div class="fact-num">223</div><div class="fact-body"><div class="fact-en">Snipping Tool (Win + Shift + S) captures rectangular, window, full-screen, or freeform screenshots. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">स्निपिंग टूल (Win + Shift + S) स्क्रीनशॉट लेने का इनबिल्ट टूल है।</div></div></div>
+<div class="fact-row"><div class="fact-num">224</div><div class="fact-body"><div class="fact-en">Clipboard History (Win + V) stores multiple recently copied text/image items instead of just one. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">क्लिपबोर्ड हिस्ट्री (Win + V) हाल में कॉपी किए कई आइटम याद रखती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">225</div><div class="fact-body"><div class="fact-en">Snap Layouts (Win + Z in Windows 11) organizes multiple open windows neatly into side-by-side grids. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">स्नैप लेआउट्स (Win + Z) विंडोज़ को ग्रिड में व्यवस्थित करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">226</div><div class="fact-body"><div class="fact-en">Virtual Desktops (Win + Ctrl + D) let you separate work, study, and personal windows cleanly. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">वर्चुअल डेस्कटॉप कार्य और पढ़ाई की विंडोज़ अलग रखने में मदद करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">227</div><div class="fact-body"><div class="fact-en">Maximum Windows filename/path length historically was 260 characters (MAX_PATH); can be lifted in modern Win 10/11. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">पारंपरिक विंडोज़ पथ सीमा 260 वर्ण (MAX_PATH) थी।</div></div></div>
+<div class="fact-row"><div class="fact-num">228</div><div class="fact-body"><div class="fact-en">Reserved illegal characters in Windows filenames: \ / : * ? &quot; &lt; &gt; | <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">विंडोज़ फाइल नाम में वर्जित वर्ण: \ / : * ? &quot; &lt; &gt; |</div></div></div>
+<div class="fact-row"><div class="fact-num">229</div><div class="fact-body"><div class="fact-en">Reserved DOS/Windows device names that cannot be file names: CON, PRN, AUX, NUL, COM1–9, LPT1–9. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">CON, PRN, AUX, NUL जैसे नामों से विंडोज़ में फाइल नहीं बन सकती।</div></div></div>
+<div class="fact-row"><div class="fact-num">230</div><div class="fact-body"><div class="fact-en">Windows executable/system extensions: .exe (app), .dll (library), .sys (driver), .msi (installer), .bat (batch). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">.exe (ऐप), .dll (लाइब्रेरी), .sys (ड्राइवर), .msi (इंस्टॉलर) प्रमुख एक्सटेंशन हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">231</div><div class="fact-body"><div class="fact-en">Shortcut icon on desktop has a tiny curved arrow and uses the .lnk file extension. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">डेस्कटॉप शॉर्टकट पर छोटा तीर होता है और इसका एक्सटेंशन .lnk होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">232</div><div class="fact-body"><div class="fact-en">Path in Windows: Absolute path starts from drive root (C:\Docs\a.txt); Relative path starts from current folder. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">एब्सोल्यूट पाथ ड्राइव रूट से (C:\...) व रिलेटिव पाथ वर्तमान फोल्डर से शुरू होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">233</div><div class="fact-body"><div class="fact-en">Wildcard '?' matches ANY single character; '*' matches zero or more characters in file searches. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">वाइल्डकार्ड '?' एक वर्ण और '*' शून्य या अधिक वर्णों से मेल खाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">234</div><div class="fact-body"><div class="fact-en">File Attributes in Windows include Read-Only (R), Hidden (H), System (S), and Archive (A). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">विंडोज़ फाइल एट्रिब्यूट: रीड-ओनली (R), हिडन (H), सिस्टम (S) और आर्काइव (A)।</div></div></div>
+<div class="fact-row"><div class="fact-num">235</div><div class="fact-body"><div class="fact-en">Event Viewer (eventvwr.msc) logs Application, Security, and System errors/warnings for diagnostics. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">इवेंट व्यूअर सिस्टम व सुरक्षा लॉग्स दिखाकर त्रुटियाँ ढूँढने में मदद करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">236</div><div class="fact-body"><div class="fact-en">Services console (services.msc) starts, stops, and sets startup types (Auto/Manual/Disabled) for background services. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">services.msc बैकग्राउंड सेवाओं को चालू/बंद और नियंत्रित करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">237</div><div class="fact-body"><div class="fact-en">System Configuration (msconfig) configures boot options, safe boot, and diagnostic startup. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">msconfig बूट विकल्प और सेफ बूट कॉन्फ़िगर करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">238</div><div class="fact-body"><div class="fact-en">Resource Monitor (resmon) provides deeper real-time CPU, Disk I/O, and TCP network details than Task Manager.</div><div class="fact-hi">रिसोर्स मॉनिटर CPU, डिस्क व नेटवर्क का विस्तृत रियल-टाइम विवरण देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">239</div><div class="fact-body"><div class="fact-en">Windows Firewall filters incoming and outgoing network traffic based on security rules. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">विंडोज़ फ़ायरवॉल सुरक्षा नियमों से इनकमिंग/आउटगोइंग नेटवर्क ट्रैफिक छानता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">240</div><div class="fact-body"><div class="fact-en">Run Dialog (Win + R) quickly launches utilities like cmd, control, regedit, msconfig, calc, notepad. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">रन डायलॉग (Win + R) से cmd, control, regedit आदि तुरंत खुलते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">241</div><div class="fact-body"><div class="fact-en">Windows Update delivers monthly security patches (Patch Tuesday) and major annual feature builds. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">विंडोज़ अपडेट मासिक सुरक्षा पैच व नए फीचर अपडेट देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">242</div><div class="fact-body"><div class="fact-en">Remote Desktop Protocol (RDP, mstsc, Port 3389) lets users control another Windows PC remotely. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">RDP (पोर्ट 3389) दूसरे विंडोज़ कंप्यूटर को दूर से नियंत्रित करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">243</div><div class="fact-body"><div class="fact-en">System Properties shows RAM, CPU model, 64-bit OS type, Windows edition, and activation status.</div><div class="fact-hi">सिस्टम प्रॉपर्टीज़ RAM, CPU, OS बिट और विंडोज़ संस्करण दिखाती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">244</div><div class="fact-body"><div class="fact-en">Microsoft Store distributes sandboxed, auto-updating UWP and desktop apps safely.</div><div class="fact-hi">माइक्रोसॉफ्ट स्टोर सुरक्षित और ऑटो-अपडेट होने वाले ऐप प्रदान करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">245</div><div class="fact-body"><div class="fact-en">Focus Assist / Do Not Disturb silences notifications while studying, presenting, or gaming.</div><div class="fact-hi">डू नॉट डिस्टर्ब पढ़ाई या प्रेजेंटेशन के दौरान नोटिफिकेशन शांत रखता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">246</div><div class="fact-body"><div class="fact-en">Narrator, Magnifier, On-Screen Keyboard &amp; Live Captions are built-in Windows accessibility tools. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">नैरेटर, मैग्निफायर और लाइव कैप्शन विंडोज़ के प्रमुख एक्सेसिबिलिटी टूल हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">247</div><div class="fact-body"><div class="fact-en">NTFS Alternate Data Streams (ADS) can attach hidden metadata (like 'Mark of the Web' download zone).</div><div class="fact-hi">NTFS ADS फाइल के साथ छिपा मेटाडेटा सहेज सकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">248</div><div class="fact-body"><div class="fact-en">Volume Shadow Copy Service (VSS) creates snapshots for backups even while files are open.</div><div class="fact-hi">VSS खुली फाइलों का भी सुरक्षित बैकअप स्नैपशॉट बनाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">249</div><div class="fact-body"><div class="fact-en">Windows Sandbox (Pro/Enterprise) provides a lightweight disposable desktop to safely test suspicious files. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">विंडोज़ सैंडबॉक्स संदिग्ध फाइलों को सुरक्षित टेस्ट करने हेतु अस्थायी डेस्कटॉप देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">250</div><div class="fact-body"><div class="fact-en">Copilot in Windows 11 integrates AI assistance directly into the OS taskbar and workflow. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">Windows 11 में Copilot सीधे OS टास्कबार पर AI सहायता देता है।</div></div></div>
+        </div>
+
+        <div class="ol-block-head" id="ol-251">
+            <h3>Part 6: Windows Shortcuts, File Systems &amp; DOS/CMD Commands</h3>
+            <span>Facts 251–300</span>
+        </div>
+        <div class="facts-list">
+<div class="fact-row"><div class="fact-num">251</div><div class="fact-body"><div class="fact-en">Ctrl + C = Copy | Ctrl + X = Cut | Ctrl + V = Paste | Ctrl + Z = Undo | Ctrl + Y = Redo. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Ctrl+C कॉपी | Ctrl+X कट | Ctrl+V पेस्ट | Ctrl+Z अनडू | Ctrl+Y रीडू।</div></div></div>
+<div class="fact-row"><div class="fact-num">252</div><div class="fact-body"><div class="fact-en">Ctrl + A selects all items; F2 renames the selected file or folder instantly. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Ctrl+A सब चयन करता है; F2 चुनी हुई फाइल/फोल्डर का नाम बदलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">253</div><div class="fact-body"><div class="fact-en">F5 refreshes the active window or browser page; F1 opens Help in almost every Windows app. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">F5 विंडो रिफ्रेश करता है; F1 सहायता (Help) खोलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">254</div><div class="fact-body"><div class="fact-en">Alt + Tab switches between open applications; Alt + Esc cycles open windows in exact order. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Alt+Tab खुले ऐप बदलता है; Alt+Esc क्रम में विंडो बदलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">255</div><div class="fact-body"><div class="fact-en">Win + D shows/hides the Desktop; Win + M minimizes all open windows. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Win+D डेस्कटॉप दिखाता/छुपाता है; Win+M सभी विंडो मिनिमाइज़ करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">256</div><div class="fact-body"><div class="fact-en">Win + L locks your PC immediately (essential office/exam-lab security shortcut). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Win+L कंप्यूटर को तुरंत लॉक कर देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">257</div><div class="fact-body"><div class="fact-en">Win + E opens File Explorer; Win + I opens the Windows Settings app. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Win+E फाइल एक्सप्लोरर खोलता है; Win+I सेटिंग्स ऐप खोलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">258</div><div class="fact-body"><div class="fact-en">Win + R opens the Run dialog box; Win + X opens the Quick Link (Power User) menu. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">Win+R रन डायलॉग खोलता है; Win+X पावर यूजर मेन्यू खोलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">259</div><div class="fact-body"><div class="fact-en">Win + PrtScn captures full screen and auto-saves a PNG inside Pictures → Screenshots. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">Win+PrtScn पूरा स्क्रीनशॉट लेकर सीधे Pictures → Screenshots में सेव करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">260</div><div class="fact-body"><div class="fact-en">Win + Shift + S launches Snipping Tool overlay; Win + V opens Clipboard History. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">Win+Shift+S स्निपिंग टूल और Win+V क्लिपबोर्ड हिस्ट्री खोलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">261</div><div class="fact-body"><div class="fact-en">Alt + Enter displays Properties of the selected file/folder (or toggles full screen in legacy apps). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Alt+Enter चुनी फाइल/फोल्डर की प्रॉपर्टीज़ दिखाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">262</div><div class="fact-body"><div class="fact-en">Ctrl + Shift + N creates a New Folder inside File Explorer (or Incognito window in Chrome/Edge). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Ctrl+Shift+N फाइल एक्सप्लोरर में नया फोल्डर बनाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">263</div><div class="fact-body"><div class="fact-en">Ctrl + Shift + Esc opens Task Manager directly without the intermediate security menu. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Ctrl+Shift+Esc सीधे टास्क मैनेजर खोलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">264</div><div class="fact-body"><div class="fact-en">Ctrl + Alt + Del opens the Windows Security options screen (Lock, Sign out, Task Manager). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Ctrl+Alt+Del विंडोज़ सुरक्षा स्क्रीन खोलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">265</div><div class="fact-body"><div class="fact-en">Delete moves to Recycle Bin; Shift + Delete deletes permanently bypassing Recycle Bin. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Delete रीसायकल बिन में भेजता है; Shift+Delete स्थायी रूप से हटाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">266</div><div class="fact-body"><div class="fact-en">Alt + F4 closes the active application (or opens Shut Down menu when Desktop is focused). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Alt+F4 पूरा ऐप बंद करता है (डेस्कटॉप पर शटडाउन मेन्यू खोलता है)।</div></div></div>
+<div class="fact-row"><div class="fact-num">267</div><div class="fact-body"><div class="fact-en">Ctrl + W closes only the current active tab or document window. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Ctrl+W केवल सक्रिय टैब या डॉक्यूमेंट बंद करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">268</div><div class="fact-body"><div class="fact-en">Win + Pause/Break opens System Information / About specs page instantly. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">Win+Pause/Break सीधे सिस्टम जानकारी पेज खोलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">269</div><div class="fact-body"><div class="fact-en">Win + P switches display projection modes (PC screen only, Duplicate, Extend, Second screen only). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">Win+P प्रोजेक्टर/डुअल मॉनिटर मोड बदलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">270</div><div class="fact-body"><div class="fact-en">Win + Arrow Keys snap windows to Left, Right, Maximize (Up), or Restore/Minimize (Down). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">Win+Arrow कुंजियाँ विंडो को स्क्रीन के किनारों पर स्नैप करती हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">271</div><div class="fact-body"><div class="fact-en">Win + Tab opens Task View showing all open windows and Virtual Desktops. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">Win+Tab टास्क व्यू व वर्चुअल डेस्कटॉप दिखाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">272</div><div class="fact-body"><div class="fact-en">File System organizes how data is named, stored, indexed, and retrieved on drives. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">फाइल सिस्टम तय करता है कि ड्राइव पर डेटा कैसे सहेजा व खोजा जाए।</div></div></div>
+<div class="fact-row"><div class="fact-num">273</div><div class="fact-body"><div class="fact-en">FAT16 supported max 2 GB–4 GB partitions; FAT32 max single file size is strictly 4 GB. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">FAT32 में किसी एक फाइल का अधिकतम आकार 4 GB होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">274</div><div class="fact-body"><div class="fact-en">exFAT (Extended FAT) removes the 4 GB limit and works seamlessly across Windows, macOS, and USB/SD cards. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">exFAT 4 GB की सीमा हटाता है और Windows/macOS/SD कार्ड सबमें चलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">275</div><div class="fact-body"><div class="fact-en">NTFS (New Technology File System) is Windows' standard: supports permissions (ACL), journaling, EFS &amp; huge files. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">NTFS विंडोज़ का मानक फाइल सिस्टम है जिसमें सुरक्षा, जर्नलिंग और बड़े फाइल सपोर्ट मिलते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">276</div><div class="fact-body"><div class="fact-en">Journaling File System (NTFS, ext4, APFS) logs pending changes to recover safely after sudden power cuts. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">जर्नलिंग फाइल सिस्टम बिजली जाने पर भी डेटा सुरक्षित रिकवर करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">277</div><div class="fact-body"><div class="fact-en">ext4 is the most common Linux file system; APFS (Apple File System) is used by macOS &amp; iOS. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">ext4 लिनक्स का और APFS macOS/iOS का मुख्य फाइल सिस्टम है।</div></div></div>
+<div class="fact-row"><div class="fact-num">278</div><div class="fact-body"><div class="fact-en">ReFS (Resilient File System) is Microsoft's modern server file system designed to resist data corruption. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">ReFS डेटा करप्शन रोकने हेतु माइक्रोसॉफ्ट का आधुनिक फाइल सिस्टम है।</div></div></div>
+<div class="fact-row"><div class="fact-num">279</div><div class="fact-body"><div class="fact-en">DOS command DIR lists files and folders in the current directory (/a shows hidden, /s includes subdirs). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">DOS में DIR कमांड फाइलों व फोल्डरों की सूची दिखाती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">280</div><div class="fact-body"><div class="fact-en">CLS clears the Command Prompt screen; VER displays the Windows/DOS version number. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">CLS स्क्रीन साफ करता है; VER OS का संस्करण दिखाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">281</div><div class="fact-body"><div class="fact-en">CD (Change Directory) navigates folders; 'CD..' goes one level up; 'CD\' jumps to drive root. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">CD फोल्डर बदलता है; CD.. एक स्तर ऊपर जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">282</div><div class="fact-body"><div class="fact-en">MD / MKDIR creates a new directory; RD / RMDIR removes an empty directory (/s deletes non-empty). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">MD नया फोल्डर बनाता है; RD खाली फोल्डर हटाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">283</div><div class="fact-body"><div class="fact-en">COPY copies files; XCOPY copies directory trees; ROBOCOPY handles robust resumable backups. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">COPY फाइल कॉपी करता है; XCOPY/ROBOCOPY फोल्डर ट्री कॉपी करते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">284</div><div class="fact-body"><div class="fact-en">DEL / ERASE deletes files; REN renames files; MOVE moves files/folders across paths. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">DEL फाइल हटाता है; REN नाम बदलता है; MOVE स्थान बदलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">285</div><div class="fact-body"><div class="fact-en">TYPE filename.txt displays the text contents of a file directly in Command Prompt. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">TYPE कमांड टेक्स्ट फाइल की सामग्री स्क्रीन पर दिखाती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">286</div><div class="fact-body"><div class="fact-en">TIME and DATE display or modify the system clock/date inside DOS/CMD. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">TIME और DATE कमांड सिस्टम समय व तारीख दिखाती/बदलती हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">287</div><div class="fact-body"><div class="fact-en">ATTRIB changes file attributes (+h hide, -h unhide, +r read-only, +s system). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">ATTRIB फाइल एट्रिब्यूट (+h, +r, +s) बदलती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">288</div><div class="fact-body"><div class="fact-en">CHKDSK scans and repairs disk file-system errors and bad sectors. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">CHKDSK डिस्क त्रुटियों व बैड सेक्टरों की जाँच/मरम्मत करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">289</div><div class="fact-body"><div class="fact-en">FORMAT formats a specified drive partition (external command — erases data!). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">FORMAT एक एक्सटर्नल कमांड है जो ड्राइव को फॉर्मेट करती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">290</div><div class="fact-body"><div class="fact-en">SFC /SCANNOW (System File Checker) scans and repairs corrupted Windows core system files. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">SFC /SCANNOW खराब विंडोज़ सिस्टम फाइलों को सुधारता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">291</div><div class="fact-body"><div class="fact-en">IPCONFIG displays local IP address, subnet mask, and default gateway (/all shows MAC &amp; DNS). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">IPCONFIG लोकल IP, सबनेट मास्क और गेटवे दिखाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">292</div><div class="fact-body"><div class="fact-en">PING tests network connectivity and latency to a host using ICMP Echo packets. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">PING नेटवर्क कनेक्टिविटी और लेटेंसी जाँचता है (ICMP)।</div></div></div>
+<div class="fact-row"><div class="fact-num">293</div><div class="fact-body"><div class="fact-en">TRACERT traces each router hop a packet crosses to reach a destination website/IP. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">TRACERT गंतव्य तक पैकेट के हर राउटर हॉप को दर्शाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">294</div><div class="fact-body"><div class="fact-en">NETSTAT shows active TCP/UDP network connections and listening ports. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">NETSTAT सक्रिय नेटवर्क कनेक्शन व पोर्ट्स दिखाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">295</div><div class="fact-body"><div class="fact-en">TASKLIST shows running processes; TASKKILL /F /PID terminates a frozen process by ID. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">TASKLIST प्रोसेस दिखाता है; TASKKILL प्रोसेस बंद करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">296</div><div class="fact-body"><div class="fact-en">EXIT closes Command Prompt; HELP displays list of available CMD commands. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">EXIT कमांड प्रॉम्प्ट बंद करता है; HELP कमांड सूची दिखाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">297</div><div class="fact-body"><div class="fact-en">PowerShell is Microsoft's modern object-oriented shell/scripting language using Verb-Noun cmdlets (e.g., Get-Process). <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">PowerShell आधुनिक ऑब्जेक्ट-ओरिएंटेड शेल है जो Get-Process जैसे cmdlets चलाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">298</div><div class="fact-body"><div class="fact-en">Batch file (.bat or .cmd) executes a sequence of DOS/CMD commands automatically. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">बैच फाइल (.bat) कमांड की श्रृंखला को स्वचालित चलाती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">299</div><div class="fact-body"><div class="fact-en">DiskPart is the powerful CLI utility to manage partitions, GPT/MBR conversion, and formatting.</div><div class="fact-hi">DiskPart CLI से पार्टीशन व GPT/MBR प्रबंधन करने का टूल है।</div></div></div>
+<div class="fact-row"><div class="fact-num">300</div><div class="fact-body"><div class="fact-en">Shutdown command 'shutdown /s /t 0' shuts down immediately; 'shutdown /r /t 0' restarts immediately. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">shutdown /s तुरंत बंद और /r तुरंत रीस्टार्ट करता है।</div></div></div>
+        </div>
+
+        <div class="ol-block-head" id="ol-301">
+            <h3>Part 7: Linux/UNIX, Mobile OS &amp; Modern Trends (2026+)</h3>
+            <span>Facts 301–350</span>
+        </div>
+        <div class="facts-list">
+<div class="fact-row"><div class="fact-num">301</div><div class="fact-body"><div class="fact-en">UNIX was created at Bell Labs (AT&amp;T) in 1969 by Ken Thompson, Dennis Ritchie, and team. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">UNIX को 1969 में बेल लैब्स में केन थॉम्पसन और डेनिस रिची ने बनाया था।</div></div></div>
+<div class="fact-row"><div class="fact-num">302</div><div class="fact-body"><div class="fact-en">UNIX was famously rewritten in the C language (1973), making it portable across hardware. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">UNIX को 1973 में C भाषा में लिखा गया जिससे यह पोर्टेबल बना।</div></div></div>
+<div class="fact-row"><div class="fact-num">303</div><div class="fact-body"><div class="fact-en">Linux kernel was released by Linus Torvalds in 1991 as free, open-source software (GPL license). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">लिनक्स कर्नेल को 1991 में लिनस टोरवाल्ड्स ने ओपन-सोर्स (GPL) रूप में जारी किया।</div></div></div>
+<div class="fact-row"><div class="fact-num">304</div><div class="fact-body"><div class="fact-en">GNU/Linux combines the Linux kernel with GNU user-space tools (created by Richard Stallman). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">GNU/Linux लिनक्स कर्नेल और GNU टूल्स का संयोजन है।</div></div></div>
+<div class="fact-row"><div class="fact-num">305</div><div class="fact-body"><div class="fact-en">Popular Linux distributions (distros): Ubuntu, Debian, Fedora, Red Hat (RHEL), Arch, Kali Linux, Mint. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Ubuntu, Debian, Fedora, RHEL, Arch और Kali प्रमुख लिनक्स डिस्ट्रो हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">306</div><div class="fact-body"><div class="fact-en">Everything in Linux/UNIX (regular files, folders, hard drives, keyboards, sockets) is treated as a file. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Linux/UNIX में सब कुछ (डिवाइस, ड्राइव, फोल्डर) एक फाइल माना जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">307</div><div class="fact-body"><div class="fact-en">Linux root directory is '/' (single forward slash); superuser (admin) is called 'root'. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">लिनक्स की रूट डायरेक्टरी '/' है और एडमिन यूजर 'root' कहलाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">308</div><div class="fact-body"><div class="fact-en">Key Linux directories: /bin (binaries), /etc (config), /home (users), /var (logs), /dev (devices), /tmp (temp). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">/bin, /etc, /home, /var, /dev और /tmp लिनक्स की मुख्य डायरेक्टरी हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">309</div><div class="fact-body"><div class="fact-en">Linux filenames and commands are strictly CASE-SENSITIVE (File.txt ≠ file.txt). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">लिनक्स फाइल नाम व कमांड पूरी तरह केस-सेंसिटिव होते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">310</div><div class="fact-body"><div class="fact-en">ls lists files (-l long format, -a hidden dotfiles); pwd prints current working directory. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">ls फाइलें दिखाता है; pwd वर्तमान डायरेक्टरी पथ बताता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">311</div><div class="fact-body"><div class="fact-en">cp copies, mv moves/renames, rm deletes (-r recursive, -f force), mkdir creates directories. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">cp कॉपी, mv मूव/रीनेम, rm डिलीट और mkdir फोल्डर बनाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">312</div><div class="fact-body"><div class="fact-en">cat displays file contents; head/tail show start/end lines; grep searches text patterns inside files. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">cat फाइल दिखाता है; grep टेक्स्ट पैटर्न खोजता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">313</div><div class="fact-body"><div class="fact-en">chmod changes permissions (r=4, w=2, x=1); chown changes file owner and group. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">chmod अनुमतियाँ (r=4, w=2, x=1) और chown मालिक बदलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">314</div><div class="fact-body"><div class="fact-en">sudo (Superuser Do) lets authorized users run a single command with root/admin privileges. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">sudo अधिकृत यूजर को एक कमांड root अधिकार से चलाने देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">315</div><div class="fact-body"><div class="fact-en">ps and top / htop monitor live Linux processes; kill terminates a process by PID. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">ps, top/htop प्रोसेस मॉनिटर करते हैं; kill प्रोसेस बंद करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">316</div><div class="fact-body"><div class="fact-en">Package managers: apt (Ubuntu/Debian), dnf/yum (Fedora/RHEL), pacman (Arch), snap/flatpak (universal). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">apt (Ubuntu/Debian), dnf (Fedora) और pacman (Arch) पैकेज मैनेजर हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">317</div><div class="fact-body"><div class="fact-en">SSH (Secure Shell, Port 22) provides encrypted remote terminal access to Linux servers. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">SSH (पोर्ट 22) एन्क्रिप्टेड रिमोट टर्मिनल एक्सेस देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">318</div><div class="fact-body"><div class="fact-en">Bash (Bourne Again Shell) is the default CLI shell on most Linux distributions; Zsh is default on macOS. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">Linux में Bash और macOS में Zsh डिफ़ॉल्ट शेल हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">319</div><div class="fact-body"><div class="fact-en">vi / vim and nano are popular terminal-based text editors in UNIX/Linux. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">vi/vim और nano लिनक्स के लोकप्रिय टर्मिनल टेक्स्ट एडिटर हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">320</div><div class="fact-body"><div class="fact-en">cron schedules recurring automated background jobs in Linux using crontab entries. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">cron लिनक्स में नियमित बैकग्राउंड कार्य शेड्यूल करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">321</div><div class="fact-body"><div class="fact-en">Hard Link points directly to the same Inode (survives original deletion); Soft/Symbolic Link points to the path. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">हार्ड लिंक सीधे Inode से जुड़ता है; सॉफ्ट लिंक पथ से जुड़ता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">322</div><div class="fact-body"><div class="fact-en">macOS (by Apple) is built on a certified UNIX foundation (Darwin/XNU kernel) with Aqua GUI. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">Apple का macOS प्रमाणित UNIX (Darwin/XNU) पर आधारित है।</div></div></div>
+<div class="fact-row"><div class="fact-num">323</div><div class="fact-body"><div class="fact-en">Android (developed by Google, Open Handset Alliance) runs on a modified Linux kernel + ART runtime. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Android गूगल का मोबाइल OS है जो संशोधित Linux कर्नेल पर चलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">324</div><div class="fact-body"><div class="fact-en">APK (Android Package Kit) and AAB (Android App Bundle) are Android app distribution formats. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">APK और AAB एंड्रॉयड ऐप के मुख्य पैकेज फॉर्मेट हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">325</div><div class="fact-body"><div class="fact-en">iOS (by Apple) runs exclusively on iPhone hardware using the Darwin/XNU kernel; apps use .ipa format. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">iOS Apple का मोबाइल OS है (iPhone हेतु); इसके ऐप .ipa फॉर्मेट में होते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">326</div><div class="fact-body"><div class="fact-en">ChromeOS (Google) is a lightweight Linux-based OS centered around Chrome browser &amp; cloud apps. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">ChromeOS क्रोम ब्राउज़र व क्लाउड ऐप पर आधारित हल्का लिनक्स OS है।</div></div></div>
+<div class="fact-row"><div class="fact-num">327</div><div class="fact-body"><div class="fact-en">Symbian, BlackBerry OS, and Windows Phone are notable discontinued mobile operating systems. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Symbian, BlackBerry OS और Windows Phone अब बंद हो चुके मोबाइल OS हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">328</div><div class="fact-body"><div class="fact-en">BOSS (Bharat Operating System Solutions) is an indigenous Indian Linux distribution developed by C-DAC. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">BOSS भारत का स्वदेशी Linux OS है जिसे C-DAC ने विकसित किया।</div></div></div>
+<div class="fact-row"><div class="fact-num">329</div><div class="fact-body"><div class="fact-en">Ubuntu (by Canonical) is based on Debian and named after a South African philosophy meaning 'humanity to others'. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">Ubuntu, Debian पर आधारित है और Canonical द्वारा जारी किया जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">330</div><div class="fact-body"><div class="fact-en">Kali Linux is a Debian-based distribution specialized for penetration testing &amp; cybersecurity auditing. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">Kali Linux साइबर सुरक्षा और पेनिट्रेशन टेस्टिंग हेतु विशेष डिस्ट्रो है।</div></div></div>
+<div class="fact-row"><div class="fact-num">331</div><div class="fact-body"><div class="fact-en">WSL2 (Windows Subsystem for Linux 2) runs a real Linux kernel natively inside Windows 10/11. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">WSL2 Windows 10/11 के भीतर असली Linux कर्नेल चलाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">332</div><div class="fact-body"><div class="fact-en">Containers (Docker, Podman) share the host OS kernel — much lighter &amp; faster to start than full VMs. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">कंटेनर (Docker) होस्ट कर्नेल साझा करते हैं इसलिए VM से हल्के व तेज़ हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">333</div><div class="fact-body"><div class="fact-en">Hyper-V is Microsoft's native Type-1 virtualization hypervisor built into Windows Pro/Server. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">Hyper-V विंडोज़ Pro/Server का इनबिल्ट टाइप-1 हाइपरवाइजर है।</div></div></div>
+<div class="fact-row"><div class="fact-num">334</div><div class="fact-body"><div class="fact-en">OS Hardening reduces attack surface by disabling unused ports/services, enforcing least privilege &amp; patching. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">OS हार्डनिंग अप्रयुक्त पोर्ट/सेवाएँ बंद कर और पैचिंग से सुरक्षा बढ़ाती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">335</div><div class="fact-body"><div class="fact-en">Sandboxing isolates apps in restricted environments so crashes or malware cannot affect the core OS. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">सैंडबॉक्सिंग ऐप को सीमित दायरे में रखकर मुख्य OS को सुरक्षित रखती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">336</div><div class="fact-body"><div class="fact-en">ASLR (Address Space Layout Randomization) randomizes memory addresses to defeat buffer-overflow exploits. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">ASLR मेमोरी पतों को रैंडम कर बफर-ओवरफ्लो हमलों से बचाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">337</div><div class="fact-body"><div class="fact-en">DEP (Data Execution Prevention) prevents executable code from running inside data-only memory pages. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">DEP डेटा मेमोरी पेजों में हानिकारक कोड चलने से रोकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">338</div><div class="fact-body"><div class="fact-en">Zero-Day OS vulnerability is a flaw unknown to the vendor with no security patch available yet. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">ज़ीरो-डे खामी वह दोष है जिसका पैच अभी विक्रेता के पास उपलब्ध न हो।</div></div></div>
+<div class="fact-row"><div class="fact-num">339</div><div class="fact-body"><div class="fact-en">SELinux and AppArmor add Mandatory Access Control (MAC) security policies inside Linux kernels. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">SELinux व AppArmor लिनक्स में अनिवार्य एक्सेस कंट्रोल (MAC) जोड़ते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">340</div><div class="fact-body"><div class="fact-en">Immutable OS (Fedora Silverblue, ChromeOS, SteamOS) mounts core OS read-only for rock-solid updates. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">इम्यूटेबल OS मुख्य सिस्टम को रीड-ओनली रखकर सुरक्षित अपडेट देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">341</div><div class="fact-body"><div class="fact-en">Android's open-source base project is AOSP (Android Open Source Project). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">एंड्रॉयड का ओपन-सोर्स आधार AOSP है।</div></div></div>
+<div class="fact-row"><div class="fact-num">342</div><div class="fact-body"><div class="fact-en">File permission '755' in Linux means Owner=rwx (7), Group=r-x (5), Others=r-x (5). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">Linux में 755 अनुमति का अर्थ है: Owner=rwx, Group/Others=r-x।</div></div></div>
+<div class="fact-row"><div class="fact-num">343</div><div class="fact-body"><div class="fact-en">File permission '644' in Linux is standard for regular files (Owner rw-, Group/Others r--). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">Linux में 644 साधारण फाइलों की मानक अनुमति है।</div></div></div>
+<div class="fact-row"><div class="fact-num">344</div><div class="fact-body"><div class="fact-en">Pipe + Redirection: '&gt;' overwrites output to file, '&gt;&gt;' appends, '|' pipes output to next command. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">'&gt;' ओवरराइट करता है, '&gt;&gt;' जोड़ता है, '|' अगले कमांड को इनपुट देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">345</div><div class="fact-body"><div class="fact-en">Ctrl + C terminates a running command in Linux/CMD terminal; Ctrl + Z suspends it. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">टर्मिनल में Ctrl+C कमांड रोकता है; Ctrl+Z उसे सस्पेंड करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">346</div><div class="fact-body"><div class="fact-en">Zombie cleanup requires fixing or killing the parent process so PID 1 reaps the terminated child.</div><div class="fact-hi">ज़ॉम्बी प्रोसेस हटाने हेतु पेरेंट को सिग्नल या समाप्त किया जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">347</div><div class="fact-body"><div class="fact-en">Kernel Live Patching (kpatch) applies critical Linux security fixes without rebooting servers. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">कर्नेल लाइव पैचिंग बिना रीबूट किए सुरक्षा पैच लागू करती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">348</div><div class="fact-body"><div class="fact-en">Edge OS (IoT/embedded Linux, Windows IoT) runs AI/telemetry processing locally near sensors. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">एज OS सेंसर के पास ही लोकल प्रोसेसिंग व AI चलाने हेतु बने हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">349</div><div class="fact-body"><div class="fact-en">Golden Check: MBR = 2 TB / 4 primary | GPT = >2 TB / 128 primary | FAT32 = 4 GB max single file. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">स्वर्ण नियम: MBR = 2 TB/4 | GPT = >2 TB/128 | FAT32 = अधिकतम 4 GB फाइल।</div></div></div>
+<div class="fact-row"><div class="fact-num">350</div><div class="fact-body"><div class="fact-en">Quick Check: Hard RTOS = strict deadline | Deadlock = 4 Coffman conditions | Banker's = Avoidance | Aging = stops Starvation. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">त्वरित रिवीज़न: हार्ड RTOS = सख्त समय | डेडलॉक = 4 शर्तें | बैंकर = अवॉयडेंस | एजिंग = स्टार्वेशन रोकथाम।</div></div></div>
+        </div>
+
+        <div class="next-nav-grid">
+            <a class="next-card" href="software-and-programming-languages.html">
+                <i class="fa-solid fa-arrow-left lead"></i>
+                <div><small>Previous Chapter</small><strong>Ch 03: Software &amp; Languages</strong></div>
+            </a>
+            <a class="next-card" href="./">
+                <i class="fa-solid fa-compass lead"></i>
+                <div><small>All 14 Chapters</small><strong>Computer Subject Hub</strong></div>
+            </a>
+            <a class="next-card" href="ms-word.html">
+                <i class="fa-solid fa-arrow-right lead"></i>
+                <div><small>Next Chapter</small><strong>Ch 05: MS Word</strong></div>
+            </a>
+        </div>
+
+    </div>
+</main>
+
+<div id="site-footer"></div>
+<script src="../../js/layout.js"></script>
+<script>
+(function(){
+    function bindHairpin(scroller, thumb, autoToggle) {
+        if (!scroller || !thumb) return;
+        function sync() {
+            var max = scroller.scrollWidth - scroller.clientWidth;
+            if (max <= 2) {
+                thumb.style.width = '100%';
+                thumb.style.transform = 'translate3d(0,0,0)';
+                if (autoToggle) thumb.parentNode.style.display = 'none';
+                return;
+            }
+            if (autoToggle) thumb.parentNode.style.display = '';
+            var ratio = scroller.clientWidth / scroller.scrollWidth;
+            var wPct = Math.max(14, Math.min(100, ratio * 100));
+            var xPct = (scroller.scrollLeft / max) * (100 - wPct);
+            thumb.style.width = wPct.toFixed(1) + '%';
+            thumb.style.transform = 'translate3d(' + (xPct * (100 / wPct)).toFixed(2) + '%,0,0)';
+        }
+        scroller.addEventListener('scroll', sync, { passive: true });
+        window.addEventListener('resize', sync, { passive: true });
+        sync();
+        setTimeout(sync, 250);
+    }
+
+    bindHairpin(document.querySelector('.chapter-rail'), document.querySelector('.chapter-rail-wrap .hairpin-thumb') || document.querySelector('.hairpin-thumb'), false);
+
+    var tableScrollers = document.querySelectorAll('.table-scroll');
+    for (var i = 0; i < tableScrollers.length; i++) {
+        var next = tableScrollers[i].nextElementSibling;
+        if (next && next.classList.contains('table-hairpin')) {
+            bindHairpin(tableScrollers[i], next.querySelector('.hairpin-thumb'), true);
+        }
+    }
+})();
+</script>
+</body>
+</html>
