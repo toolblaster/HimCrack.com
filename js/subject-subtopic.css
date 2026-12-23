@@ -217,7 +217,7 @@
 .cs-table strong { color: var(--text-main); }
 
 /* Balanced 2x2 Mini Grid inside Cheat-Sheet */
-.mini-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+.mini-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
 .mini-box {
     background: var(--input-bg); border: 1px solid var(--card-border);
     border-radius: 10px; padding: 10px 12px;
@@ -312,6 +312,7 @@
     .jump-pill { font-size: 0.66rem; padding: 5px 6px; }
 }
 @media (max-width: 900px) and (min-width: 641px) {
+    .mini-grid { grid-template-columns: repeat(2, 1fr); gap: 9px; }
     .quick-jump-wrap {
         flex-direction: column; align-items: stretch; gap: 8px;
         padding: 10px 12px; border-radius: 16px;
