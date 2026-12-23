@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Master Cyber Security for HPRCA JOA IT, HP Patwari, HRTC Conductor &amp; TCS iON exams. CIA Triad, Malware, Attacks, Cryptography (AES/RSA/SHA-256), Firewalls, IT Act 2000 &amp; DPDP Act 2023 cheat-sheets, 18 exam traps &amp; 300 bilingual one-liners.">
+    <meta name="keywords" content="Cyber Security One Liners, Virus vs Worm vs Trojan, AES vs RSA, IT Act 2000 Sections, CERT-In 1930, HPRCA JOA IT Computer Notes, HimCrack">
+    <title>Cyber Security | Cheat-Sheet, Malware, Laws &amp; 300 One-Liners | HimCrack</title>
+
+    <link rel="canonical" href="https://himcrack.com/subject-quiz/computer/cyber-security.html">
+
+    <meta property="og:title" content="Cyber Security | Cheat-Sheet, Malware, Laws &amp; 300 One-Liners | HimCrack">
+    <meta property="og:description" content="HPRCA JOA IT &amp; TCS iON textbook-replacement guide: CIA Triad, Malware, Cyber Attacks, Cryptography, Defense Controls &amp; IT Act 2000 cheat-sheets, 18 exam traps &amp; 300 bilingual one-liners.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://himcrack.com/subject-quiz/computer/cyber-security.html">
+    <meta property="og:image" content="https://himcrack.com/js/favicon/web-app-manifest-512x512.png">
+    <meta property="twitter:card" content="summary">
+    <meta property="twitter:title" content="Cyber Security | 300 Bilingual One-Liners | HimCrack">
+    <meta property="twitter:description" content="Complete HPRCA &amp; TCS iON cheat-sheet, 18 exam traps, and 300 bilingual one-liners on Cyber Security.">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "headline": "Cyber Security — Cheat-Sheet, 18 Traps & 300 Bilingual One-Liners",
+      "description": "Textbook-replacement bilingual study guide on Cyber Security aligned to HPRCA JOA IT, HP Patwari, HRTC Conductor, Panchayat Secretary, and TCS iON exams.",
+      "url": "https://himcrack.com/subject-quiz/computer/cyber-security.html",
+      "publisher": {
+        "@type": "Organization",
+        "name": "HimCrack",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://himcrack.com/js/favicon/android-chrome-192x192.png"
+        }
+      }
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://himcrack.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Computer", "item": "https://himcrack.com/subject-quiz/computer/" },
+        { "@type": "ListItem", "position": 3, "name": "Cyber Security", "item": "https://himcrack.com/subject-quiz/computer/cyber-security.html" }
+      ]
+    }
+    </script>
+
+    <link rel="apple-touch-icon" sizes="180x180" href="../../js/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="../../js/favicon/web-app-manifest-512x512.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="../../js/favicon/web-app-manifest-192x192.png">
+    <link rel="shortcut icon" href="../../js/favicon/favicon.ico">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Poppins:wght@600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="../../js/style.css">
+    <link rel="stylesheet" href="../../js/subject-subtopic.css">
+
+    <script>
+        document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') || 'light');
+        window.TOPIC_META = {
+            category: 'cyber-security',
+            title: 'Cyber Security',
+            subtitle: '300 One-Liners',
+            iconClass: 'fa-solid fa-shield-halved',
+            headerLink: './',
+            isQuizPage: false,
+            showPrint: false,
+            rootPath: '../..'
+        };
+    </script>
+    <script src="../../js/topic-page-engine.js"></script>
+</head>
+<body>
+
+<div id="site-header"></div>
+
+<main>
+    <div class="top-meta-bar">
+        <nav aria-label="breadcrumb" class="breadcrumb-nav">
+            <ol class="breadcrumb-list">
+                <li class="breadcrumb-item"><a href="../../"><i class="fa-solid fa-house"></i> Home</a></li>
+                <li class="breadcrumb-separator"><i class="fa-solid fa-chevron-right"></i></li>
+                <li class="breadcrumb-item"><a href="./">Computer</a></li>
+                <li class="breadcrumb-separator"><i class="fa-solid fa-chevron-right"></i></li>
+                <li class="breadcrumb-item active" aria-current="page">Cyber Security</li>
+            </ol>
+        </nav>
+    </div>
+
+    <div class="page-header-top">
+        <div class="hero-glass-section" data-ch="10">
+            <div class="chapter-meta-row" aria-label="Chapter metadata">
+                <span class="cm-badge cm-ch"><i class="fa-solid fa-book-open"></i> Chapter 10 of 14</span>
+                <span class="cm-badge cm-basic"><i class="fa-solid fa-layer-group"></i> Medium</span>
+                <span class="cm-badge cm-priority"><i class="fa-solid fa-fire"></i> High Priority</span>
+            </div>
+            <h1 class="hero-title">Cyber Security</h1>
+            <p class="hero-desc">
+                Complete competitive exam revision guide (JOA IT, Patwari, SSC, Banking, Railway &amp; State Exams) — CIA Triad, Malware, Attacks, Cryptography (AES/RSA/SHA-256), Firewalls, MFA, IT Act 2000 &amp; DPDP Act 2023 Cheat-Sheets, 18 exam traps &amp; 300 bilingual one-liners.
+                <span class="hi-desc">साइबर सुरक्षा — CIA ट्रायड, मैलवेयर, साइबर हमले, क्रिप्टोग्राफी (AES/RSA/SHA-256), फ़ायरवॉल, MFA, IT एक्ट 2000 व DPDP एक्ट 2023 चीट-शीट, 18 परीक्षा ट्रैप्स एवं 300 द्विभाषी वन-लाइनर।</span>
+            </p>
+
+            <div class="key-indicators-grid">
+                <div class="indicator-card">
+                    <div class="indicator-icon"><i class="fa-solid fa-bolt"></i></div>
+                    <div class="indicator-content">
+                        <div class="indicator-value">300 Facts</div>
+                        <div class="indicator-label">Bilingual EN+HI</div>
+                    </div>
+                </div>
+                <div class="indicator-card">
+                    <div class="indicator-icon"><i class="fa-solid fa-chart-line"></i></div>
+                    <div class="indicator-content">
+                        <div class="indicator-value">4–8 Qs</div>
+                        <div class="indicator-label">Exam Weightage</div>
+                    </div>
+                </div>
+                <div class="indicator-card">
+                    <div class="indicator-icon"><i class="fa-solid fa-bug"></i></div>
+                    <div class="indicator-content">
+                        <div class="indicator-value">Malware &amp; Attacks</div>
+                        <div class="indicator-label">Virus, Worm, DDoS</div>
+                    </div>
+                </div>
+                <div class="indicator-card">
+                    <div class="indicator-icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                    <div class="indicator-content">
+                        <div class="indicator-value">18 Traps</div>
+                        <div class="indicator-label">Avoid Mistakes</div>
+                    </div>
+                </div>
+                <div class="indicator-card">
+                    <div class="indicator-icon"><i class="fa-solid fa-lock"></i></div>
+                    <div class="indicator-content">
+                        <div class="indicator-value">Crypto &amp; Laws</div>
+                        <div class="indicator-label">AES, RSA, IT Act</div>
+                    </div>
+                </div>
+                <div class="indicator-card">
+                    <div class="indicator-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                    <div class="indicator-content">
+                        <div class="indicator-value">2026+ Trend</div>
+                        <div class="indicator-label">DPDP, AI, Zero Trust</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="page-layout">
+
+        <div class="quick-jump-wrap">
+            <span class="qj-label"><i class="fa-solid fa-bolt"></i> Quick Jump:</span>
+            <nav class="oneliner-parts-strip" aria-label="Section navigation">
+                <a class="jump-pill primary" href="#ol-1">1–50 Core</a>
+                <a class="jump-pill" href="#ol-51">51–100 Malware</a>
+                <a class="jump-pill" href="#ol-101">101–150 Attacks</a>
+                <a class="jump-pill" href="#ol-151">151–200 Crypto</a>
+                <a class="jump-pill" href="#ol-201">201–250 Defense</a>
+                <a class="jump-pill" href="#ol-251">251–300 Laws</a>
+            </nav>
+        </div>
+
+        <div class="chapter-roadmap-wrap" aria-label="Computer syllabus roadmap">
+            <div class="roadmap-head">
+                <span class="rh-left"><i class="fa-solid fa-layer-group"></i> Computer Syllabus (1–14)</span>
+                <a class="rh-next" href="digital-payments-and-e-governance.html">Next: Ch 11 E-Gov &amp; Payments <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+            <div class="chapter-rail-box">
+                <nav class="chapter-rail" aria-label="Jump to other Computer chapters">
+                <a class="ch-pill" href="computer-fundamentals-and-history.html"><span class="ch-no">01</span> Fundamentals <span class="ch-lvl-dot lvl-basic" title="Basic"></span></a>
+                <a class="ch-pill" href="computer-hardware-and-memory.html"><span class="ch-no">02</span> Hardware &amp; Memory <span class="ch-lvl-dot lvl-basic" title="Basic"></span></a>
+                <a class="ch-pill" href="software-and-programming-languages.html"><span class="ch-no">03</span> Software &amp; Languages <span class="ch-lvl-dot lvl-basic" title="Basic"></span></a>
+                <a class="ch-pill" href="operating-system-and-windows.html"><span class="ch-no">04</span> OS &amp; Windows <span class="ch-lvl-dot lvl-med" title="Medium"></span></a>
+                <a class="ch-pill" href="ms-word.html"><span class="ch-no">05</span> MS Word <span class="ch-lvl-dot lvl-med" title="Medium"></span></a>
+                <a class="ch-pill" href="ms-excel.html"><span class="ch-no">06</span> MS Excel <span class="ch-lvl-dot lvl-med" title="Medium"></span></a>
+                <a class="ch-pill" href="ms-powerpoint.html"><span class="ch-no">07</span> MS PowerPoint <span class="ch-lvl-dot lvl-med" title="Medium"></span></a>
+                <a class="ch-pill" href="computer-networks.html"><span class="ch-no">08</span> Networks <span class="ch-lvl-dot lvl-med" title="Medium"></span></a>
+                <a class="ch-pill" href="internet-browser-and-email.html"><span class="ch-no">09</span> Internet &amp; E-mail <span class="ch-lvl-dot lvl-basic" title="Basic"></span></a>
+                <a class="ch-pill active" aria-current="page" href="cyber-security.html"><span class="ch-no">10</span> Cyber Security <span class="ch-lvl-dot lvl-med" title="Medium"></span></a>
+                <a class="ch-pill" href="digital-payments-and-e-governance.html"><span class="ch-no">11</span> E-Gov &amp; Payments <span class="ch-lvl-dot lvl-basic" title="Basic"></span></a>
+                <a class="ch-pill" href="number-system-and-logic-gates.html"><span class="ch-no">12</span> Number &amp; Logic <span class="ch-lvl-dot lvl-adv" title="Advanced"></span></a>
+                <a class="ch-pill" href="dbms-and-sql.html"><span class="ch-no">13</span> DBMS &amp; SQL <span class="ch-lvl-dot lvl-adv" title="Advanced"></span></a>
+                <a class="ch-pill" href="web-technology.html"><span class="ch-no">14</span> Web Technology <span class="ch-lvl-dot lvl-adv" title="Advanced"></span></a>
+                </nav>
+                <div class="hairpin-track" aria-hidden="true"><div class="hairpin-thumb"></div></div>
+            </div>
+            <a class="roadmap-hub-btn" href="./"><i class="fa-solid fa-compass"></i> Computer Hub</a>
+        </div>
+
+        <div class="section-heading-divider">
+            <span class="divider-tag"><span class="divider-tag-lead"><i class="fa-solid fa-table-cells"></i> Master</span> <span>Cheat-Sheet &amp; Concept Core</span></span>
+        </div>
+
+        <div class="cheat-card">
+            <div class="cheat-card-head">
+                <h2><i class="fa-solid fa-bug"></i> Malware Comparison: Virus vs Worm vs Trojan vs Ransomware (Most-Asked Exam Table)</h2>
+                <span class="table-swipe-hint">Swipe <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+            <div class="cheat-card-body">
+                <div class="table-scroll">
+                    <table class="cs-table">
+                        <thead>
+                            <tr><th>Malware Type</th><th>Needs Host File?</th><th>Self-Replicates?</th><th>Primary Goal / Action</th><th>Famous Example</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td><strong>Virus</strong></td><td><strong>Yes</strong></td><td>Yes (user action)</td><td>Infects files &amp; damages data</td><td>Creeper, Brain</td></tr>
+                            <tr><td><strong>Worm</strong></td><td><strong>No</strong></td><td><strong>Yes (auto)</strong></td><td>Spreads across networks fast</td><td>Morris, Stuxnet</td></tr>
+                            <tr><td><strong>Trojan Horse</strong></td><td>No (disguised)</td><td><strong>No</strong></td><td>Fakes useful app to gain access</td><td>Emotet, Zeus</td></tr>
+                            <tr><td><strong>Ransomware</strong></td><td>No</td><td>Some (worm-like)</td><td>Encrypts files, demands ransom</td><td>WannaCry, Petya</td></tr>
+                            <tr><td><strong>Spyware / Keylogger</strong></td><td>No</td><td>No</td><td>Secretly logs keys &amp; activity</td><td>Pegasus</td></tr>
+                            <tr><td><strong>Rootkit</strong></td><td>OS kernel</td><td>No</td><td>Hides deep from antivirus scans</td><td>Stuxnet rootkit</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="hairpin-track table-hairpin" aria-hidden="true"><div class="hairpin-thumb"></div></div>
+            </div>
+        </div>
+
+        <div class="cheat-card">
+            <div class="cheat-card-head">
+                <h2><i class="fa-solid fa-key"></i> Cryptography &amp; India IT Act 2000 Key Sections (Direct Exam Qs)</h2>
+                <span class="table-swipe-hint">Swipe <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+            <div class="cheat-card-body">
+                <div class="table-scroll">
+                    <table class="cs-table">
+                        <thead>
+                            <tr><th>Algorithm / Section</th><th>Category</th><th>Key / Digest Size</th><th>Core Purpose</th><th>Exam Note</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td><strong>AES</strong></td><td>Symmetric Cipher</td><td>128 / 192 / 256-bit</td><td>Fast bulk encryption</td><td>1 shared key</td></tr>
+                            <tr><td><strong>RSA / ECC</strong></td><td>Asymmetric Cipher</td><td>2048+ / 256-bit</td><td>Key exchange &amp; signatures</td><td>Public + Private key</td></tr>
+                            <tr><td><strong>SHA-256</strong></td><td>Hash Function</td><td><strong>256-bit</strong> (fixed)</td><td>Integrity &amp; passwords</td><td>One-way (irreversible)</td></tr>
+                            <tr><td><strong>Sec 66A</strong></td><td>IT Act 2000</td><td>N/A</td><td>Offensive messages</td><td><strong>Struck down (2015)</strong></td></tr>
+                            <tr><td><strong>Sec 66C / 66D</strong></td><td>IT Act 2000</td><td>N/A</td><td>ID Theft / Impersonation</td><td>Fake profiles &amp; scams</td></tr>
+                            <tr><td><strong>Sec 66F</strong></td><td>IT Act 2000</td><td>N/A</td><td>Cyber Terrorism</td><td>Up to life term</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="hairpin-track table-hairpin" aria-hidden="true"><div class="hairpin-thumb"></div></div>
+            </div>
+        </div>
+
+        <div class="cheat-card">
+            <div class="cheat-card-head">
+                <h2><i class="fa-solid fa-diagram-project"></i> Cyber Security Core Concepts — Quick Snapshot</h2>
+            </div>
+            <div class="cheat-card-body">
+                <div class="mini-grid">
+                    <div class="mini-box">
+                        <h3><i class="fa-solid fa-cubes"></i> CIA Triad</h3>
+                        <ul>
+                            <li><strong>Confidentiality:</strong> Privacy (Encryption)</li>
+                            <li><strong>Integrity:</strong> Unaltered (Hashing)</li>
+                            <li><strong>Availability:</strong> Uptime (Anti-DDoS)</li>
+                            <li><strong>Non-Repudiation:</strong> Digital Signature</li>
+                        </ul>
+                    </div>
+                    <div class="mini-box">
+                        <h3><i class="fa-solid fa-user-secret"></i> Hacker Hats</h3>
+                        <ul>
+                            <li><strong>White Hat:</strong> Ethical, permitted</li>
+                            <li><strong>Black Hat:</strong> Malicious criminal</li>
+                            <li><strong>Grey Hat:</strong> Uninvited, mixed intent</li>
+                            <li><strong>Red / Blue:</strong> Attack vs Defense</li>
+                        </ul>
+                    </div>
+                    <div class="mini-box">
+                        <h3><i class="fa-solid fa-crosshairs"></i> Top Cyber Attacks</h3>
+                        <ul>
+                            <li><strong>Phishing / Vishing:</strong> Fake mail / call</li>
+                            <li><strong>DoS / DDoS:</strong> Traffic flood (Botnet)</li>
+                            <li><strong>SQLi / XSS:</strong> Web code injection</li>
+                            <li><strong>MitM:</strong> Secret interception</li>
+                        </ul>
+                    </div>
+                    <div class="mini-box">
+                        <h3><i class="fa-solid fa-shield-halved"></i> Defense Layers</h3>
+                        <ul>
+                            <li><strong>Firewall:</strong> Filters ports/IPs</li>
+                            <li><strong>IDS vs IPS:</strong> Alert vs Block</li>
+                            <li><strong>MFA / 2FA:</strong> Password + OTP/Key</li>
+                            <li><strong>3-2-1 Backup:</strong> Ransomware cure</li>
+                        </ul>
+                    </div>
+                    <div class="mini-box">
+                        <h3><i class="fa-solid fa-scale-balanced"></i> India Cyber Bodies</h3>
+                        <ul>
+                            <li><strong>IT Act 2000:</strong> Core cyber law</li>
+                            <li><strong>DPDP 2023:</strong> Data privacy law</li>
+                            <li><strong>CERT-In:</strong> 6-hr incident report</li>
+                            <li><strong>1930:</strong> National cyber helpline</li>
+                        </ul>
+                    </div>
+                    <div class="mini-box">
+                        <h3><i class="fa-solid fa-wand-magic-sparkles"></i> 2026+ Trends</h3>
+                        <ul>
+                            <li><strong>Zero Trust:</strong> Never trust, always verify</li>
+                            <li><strong>Passkeys:</strong> Phishing-proof FIDO2</li>
+                            <li><strong>Post-Quantum:</strong> Future-safe crypto</li>
+                            <li><strong>AI Threats:</strong> Deepfakes &amp; prompt inject</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-heading-divider">
+            <span class="divider-tag"><span class="divider-tag-lead"><i class="fa-solid fa-triangle-exclamation"></i> Top 18 Exam Traps</span> <span>&amp; Confusions</span></span>
+        </div>
+
+        <div class="traps-grid">
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 1: Virus vs Worm (BIGGEST TRAP)</div>
+                <p class="trap-desc"><strong>Virus</strong> attaches to a host file and needs <em>human action</em> to spread. <strong>Worm</strong> is standalone and <em>self-replicates</em> automatically across networks.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 2: Trojan Horse vs Virus</div>
+                <p class="trap-desc"><strong>Trojan Horse</strong> disguises itself as useful/legitimate software to trick you into installing it — it does <strong>NOT</strong> self-replicate!</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 3: DoS vs DDoS Attack</div>
+                <p class="trap-desc"><strong>DoS</strong> floods a target from a <em>single</em> machine. <strong>DDoS</strong> (Distributed DoS) attacks simultaneously from thousands of compromised computers (a <em>Botnet</em>).</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 4: Authentication vs Authorization</div>
+                <p class="trap-desc"><strong>Authentication</strong> verifies <em>WHO you are</em> (password, OTP, biometric). <strong>Authorization</strong> decides <em>WHAT you are allowed</em> to access.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 5: Symmetric vs Asymmetric Encryption</div>
+                <p class="trap-desc"><strong>Symmetric</strong> (AES, DES) uses <em>1 shared secret key</em> (fast). <strong>Asymmetric</strong> (RSA, ECC) uses <em>2 keys</em>: Public (encrypt) + Private (decrypt).</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 6: Encryption vs Hashing</div>
+                <p class="trap-desc"><strong>Encryption</strong> is <em>reversible</em> (two-way) with a key. <strong>Hashing</strong> (SHA-256) is <em>one-way irreversible</em> — used for password storage &amp; integrity.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 7: IDS vs IPS</div>
+                <p class="trap-desc"><strong>IDS</strong> (Detection) passively monitors and sends <em>alerts</em>. <strong>IPS</strong> (Prevention) sits inline and actively <em>blocks</em> attacks in real time.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 8: Phishing vs Vishing vs Smishing</div>
+                <p class="trap-desc"><strong>Phishing</strong> = email/web link scam. <strong>Vishing</strong> = voice/phone call scam. <strong>Smishing</strong> = SMS text message scam.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 9: White Hat vs Black Hat vs Grey Hat</div>
+                <p class="trap-desc"><strong>White Hat</strong> = ethical hacker (permitted). <strong>Black Hat</strong> = malicious criminal. <strong>Grey Hat</strong> = hacks without permission, sometimes reports flaws.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 10: Active Attack vs Passive Attack</div>
+                <p class="trap-desc"><strong>Passive</strong> (eavesdropping, sniffing) steals data <em>without altering</em> it. <strong>Active</strong> (modification, DoS, spoofing) alters or disrupts data/systems.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 11: CIA Triad vs Non-Repudiation</div>
+                <p class="trap-desc"><strong>Confidentiality</strong> (privacy), <strong>Integrity</strong> (unaltered), <strong>Availability</strong> (uptime). <strong>Non-Repudiation</strong> prevents a sender from denying they sent a message (Digital Signature).</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 12: Spyware vs Keylogger vs Adware</div>
+                <p class="trap-desc"><strong>Spyware</strong> secretly tracks user activity. <strong>Keylogger</strong> records every keystroke (passwords!). <strong>Adware</strong> forces unwanted pop-up ads.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 13: Ransomware vs Wiper Malware</div>
+                <p class="trap-desc"><strong>Ransomware</strong> encrypts your files and demands money for the key. <strong>Wiper</strong> permanently destroys data with no recovery intent.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 14: First Computer Virus Trap</div>
+                <p class="trap-desc">First virus overall (ARPANET, 1971): <strong>Creeper</strong>. First IBM-PC/boot-sector virus (1986): <strong>Brain</strong> (Pakistan). First antivirus: <strong>Reaper</strong>.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 15: IT Act 2000 Section 66A Trap</div>
+                <p class="trap-desc">Section <strong>66A</strong> (offensive online messages) was <strong>struck down</strong> as unconstitutional by the Supreme Court in <em>Shreya Singhal (2015)</em>. Section <strong>66D</strong> = cheating by impersonation.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 16: Firewall vs Antivirus</div>
+                <p class="trap-desc"><strong>Firewall</strong> filters incoming/outgoing <em>network traffic</em> by rules/ports. <strong>Antivirus</strong> scans <em>local files &amp; memory</em> for malware signatures.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 17: SSL/TLS vs SSH</div>
+                <p class="trap-desc"><strong>TLS/SSL</strong> secures web/HTTP traffic (<code>HTTPS</code>, port 443). <strong>SSH</strong> secures remote command-line login (port 22).</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 18: False Positive vs False Negative</div>
+                <p class="trap-desc"><strong>False Positive</strong> = safe file wrongly flagged as virus. <strong>False Negative</strong> = real malware <em>missed</em> as safe (much more dangerous!).</p>
+            </div>
+        </div>
+
+        <div class="section-heading-divider">
+            <span class="divider-tag"><span class="divider-tag-lead"><i class="fa-solid fa-bolt"></i> 300 Bilingual</span> <span>High-Yield One-Liners</span></span>
+        </div>
+
+        <div class="ol-block-head" id="ol-1">
+            <h3>Part 1: CIA Triad, Security Principles, Risk &amp; Threat Actors (Hackers)</h3>
+            <span>Facts 1–50</span>
+        </div>
+        <div class="facts-list">
+<div class="fact-row"><div class="fact-num">1</div><div class="fact-body"><div class="fact-en">Cyber Security protects computers, networks, servers, and data from unauthorized access, theft, and damage. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">साइबर सुरक्षा कंप्यूटर, नेटवर्क व डेटा को अनधिकृत पहुँच और हमले से बचाती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">2</div><div class="fact-body"><div class="fact-en">The CIA Triad stands for Confidentiality, Integrity, and Availability — the three pillars of information security. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">CIA ट्रायड के तीन स्तंभ: गोपनीयता (Confidentiality), अखंडता (Integrity) और उपलब्धता (Availability)।</div></div></div>
+<div class="fact-row"><div class="fact-num">3</div><div class="fact-body"><div class="fact-en">Confidentiality ensures sensitive data is readable ONLY by authorized individuals (achieved via Encryption). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">गोपनीयता सुनिश्चित करती है कि डेटा केवल अधिकृत व्यक्ति ही पढ़ सके (एन्क्रिप्शन द्वारा)।</div></div></div>
+<div class="fact-row"><div class="fact-num">4</div><div class="fact-body"><div class="fact-en">Integrity ensures data remains accurate, complete, and unaltered during storage or transit (verified via Hashing). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">अखंडता सुनिश्चित करती है कि डेटा में कोई अनधिकृत बदलाव न हो (हैशिंग द्वारा)।</div></div></div>
+<div class="fact-row"><div class="fact-num">5</div><div class="fact-body"><div class="fact-en">Availability ensures systems and data stay accessible to authorized users whenever needed (protected from DoS). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">उपलब्धता का अर्थ है कि सिस्टम जरूरत पड़ने पर हमेशा कार्यशील रहे।</div></div></div>
+<div class="fact-row"><div class="fact-num">6</div><div class="fact-body"><div class="fact-en">AAA framework stands for Authentication, Authorization, and Accounting. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">AAA का पूरा नाम प्रमाणीकरण, प्राधिकरण और लेखांकन (Accounting) है।</div></div></div>
+<div class="fact-row"><div class="fact-num">7</div><div class="fact-body"><div class="fact-en">Authentication verifies identity using 3 factors: Something you Know (password), Have (OTP/token), or Are (biometric). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">प्रमाणीकरण के 3 कारक: जो आप जानते हैं, जो आपके पास है, और जो आप हैं (बायोमेट्रिक)।</div></div></div>
+<div class="fact-row"><div class="fact-num">8</div><div class="fact-body"><div class="fact-en">Authorization grants specific permissions (read/write/admin) AFTER authentication succeeds. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">ऑथराइज़ेशन यह तय करता है कि लॉगिन के बाद यूजर क्या-क्या कर सकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">9</div><div class="fact-body"><div class="fact-en">Accounting (Auditing) records logs of who accessed what resource and when. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">अकाउंटिंग (ऑडिटिंग) सभी गतिविधियों का लॉग रिकॉर्ड रखती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">10</div><div class="fact-body"><div class="fact-en">Non-Repudiation proves a sender cannot falsely deny having sent or signed a message. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">नॉन-रेपुडिएशन सुनिश्चित करता है कि भेजने वाला बाद में संदेश भेजने से मुकर न सके।</div></div></div>
+<div class="fact-row"><div class="fact-num">11</div><div class="fact-body"><div class="fact-en">Principle of Least Privilege (PoLP) gives users ONLY the minimum permissions needed to perform their job. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">न्यूनतम विशेषाधिकार सिद्धांत यूजर को केवल आवश्यक न्यूनतम अधिकार देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">12</div><div class="fact-body"><div class="fact-en">Defense in Depth layers multiple security controls so if one fails, another still stops the attack. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">डिफेंस इन डेप्थ सुरक्षा की कई परतें एक साथ लगाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">13</div><div class="fact-body"><div class="fact-en">A Vulnerability is a weakness in software/hardware; a Threat is a potential danger; an Exploit uses that weakness. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">वल्नरेबिलिटी सिस्टम की कमजोरी है, जिसे एक्सप्लॉइट द्वारा निशाना बनाया जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">14</div><div class="fact-body"><div class="fact-en">Risk = Threat × Vulnerability × Asset Value (impact). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">जोखिम (Risk) किसी खतरे की संभावना और उसके प्रभाव का गुणनफल होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">15</div><div class="fact-body"><div class="fact-en">Attack Surface is the total sum of all entry points (ports, apps, APIs, humans) an attacker could target. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">अटैक सरफेस उन सभी कमजोर बिंदुओं का योग है जहाँ से हमला हो सकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">16</div><div class="fact-body"><div class="fact-en">Zero-Day Vulnerability is a software flaw unknown to the vendor with NO official patch available yet. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">ज़ीरो-डे खामी वह बग है जिसका पैच अभी तक कंपनी ने जारी नहीं किया।</div></div></div>
+<div class="fact-row"><div class="fact-num">17</div><div class="fact-body"><div class="fact-en">White Hat Hacker (Ethical Hacker) tests systems legally with written permission to fix weaknesses. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">व्हाइट हैट हैकर अनुमति लेकर सुरक्षा कमजोरियाँ खोजता व सुधारता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">18</div><div class="fact-body"><div class="fact-en">Black Hat Hacker (Cracker) breaks into systems illegally for theft, sabotage, or financial gain. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">ब्लैक हैट हैकर गैर-कानूनी रूप से सिस्टम हैक कर नुकसान पहुँचाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">19</div><div class="fact-body"><div class="fact-en">Grey Hat Hacker finds flaws without permission — may disclose them without malicious intent. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">ग्रे हैट हैकर बिना अनुमति के खामी ढूँढता है, पर उसका उद्देश्य हमेशा बुरा नहीं होता।</div></div></div>
+<div class="fact-row"><div class="fact-num">20</div><div class="fact-body"><div class="fact-en">Blue Team defends systems against attacks; Red Team simulates real-world attackers to test defenses. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">रेड टीम हमले का अभ्यास करती है और ब्लू टीम सिस्टम की रक्षा करती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">21</div><div class="fact-body"><div class="fact-en">Purple Team bridges Red and Blue teams to share findings and strengthen detection rapidly. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">पर्पल टीम रेड और ब्लू टीम के बीच समन्वय स्थापित करती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">22</div><div class="fact-body"><div class="fact-en">Script Kiddie is an unskilled attacker using pre-built hacking tools written by others. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">स्क्रिप्ट किडी दूसरों के बने टूल्स इस्तेमाल करने वाला नौसिखिया हैकर होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">23</div><div class="fact-body"><div class="fact-en">Hacktivist conducts cyber attacks to promote political, social, or ideological causes. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">हैक्टिविस्ट राजनीतिक या सामाजिक कारणों से साइबर हमले करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">24</div><div class="fact-body"><div class="fact-en">Insider Threat originates from a current or former employee, contractor, or trusted partner. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">इनसाइडर थ्रेट संगठन के किसी वर्तमान या पूर्व कर्मचारी से उत्पन्न खतरा है।</div></div></div>
+<div class="fact-row"><div class="fact-num">25</div><div class="fact-body"><div class="fact-en">APT (Advanced Persistent Threat) is a stealthy, prolonged attack often backed by nation-states. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">APT एक लंबी अवधि का गुप्त हमला है जो अक्सर राष्ट्र-राज्य द्वारा समर्थित होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">26</div><div class="fact-body"><div class="fact-en">Bug Bounty programs legally reward ethical hackers for discovering and reporting vulnerabilities. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">बग बाउंटी कार्यक्रम खामी बताने वाले एथिकल हैकर्स को इनाम देते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">27</div><div class="fact-body"><div class="fact-en">Penetration Testing (Pen Testing) is an authorized simulated cyberattack evaluating security posture. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">पेनेट्रेशन टेस्टिंग सिस्टम की मजबूती जाँचने हेतु किया गया अधिकृत हमला है।</div></div></div>
+<div class="fact-row"><div class="fact-num">28</div><div class="fact-body"><div class="fact-en">Vulnerability Assessment scans and lists known flaws; Pen Testing actively exploits them safely. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">वल्नरेबिलिटी असेसमेंट खामियाँ सूचीबद्ध करता है; पेन टेस्टिंग उन्हें सुरक्षित रूप से आजमाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">29</div><div class="fact-body"><div class="fact-en">Passive Attack intercepts or monitors traffic silently (e.g., eavesdropping, traffic analysis). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">पैसिव अटैक में डेटा बदले बिना चुपचाप निगरानी व चोरी की जाती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">30</div><div class="fact-body"><div class="fact-en">Active Attack modifies, fabricates, interrupts, or replays messages (e.g., DoS, spoofing). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">एक्टिव अटैक में डेटा को बदला, रोका या सिस्टम को बाधित किया जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">31</div><div class="fact-body"><div class="fact-en">Information Security protects ALL data (paper + digital); Cyber Security focuses on digital/networked assets. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">साइबर सुरक्षा डिजिटल सिस्टम और नेटवर्क की सुरक्षा पर केंद्रित होती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">32</div><div class="fact-body"><div class="fact-en">Security by Obscurity relies only on hiding system design — considered weak compared to open standards. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">सिर्फ डिज़ाइन छुपाना (सिक्योरिटी बाय ऑब्स्क्योरिटी) कमजोर सुरक्षा मानी जाती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">33</div><div class="fact-body"><div class="fact-en">Separation of Duties splits critical tasks among multiple people to prevent single-person fraud. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">सेपरेशन ऑफ ड्यूटीज़ धोखाधड़ी रोकने हेतु महत्वपूर्ण कार्य दो लोगों में बाँटता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">34</div><div class="fact-body"><div class="fact-en">Data at Rest = stored on disk/cloud; Data in Transit = moving across network; Data in Use = active in RAM. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">डेटा की तीन अवस्थाएँ: एट रेस्ट (स्टोर), इन ट्रांज़िट (नेटवर्क), इन यूज़ (RAM)।</div></div></div>
+<div class="fact-row"><div class="fact-num">35</div><div class="fact-body"><div class="fact-en">Air-Gapped Computer is physically disconnected from the Internet and unsecured networks for maximum isolation. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">एयर-गैप्ड कंप्यूटर अधिकतम सुरक्षा हेतु इंटरनेट से पूरी तरह कटा रहता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">36</div><div class="fact-body"><div class="fact-en">Honeypot is a decoy vulnerable server placed deliberately to lure, trap, and study attackers. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">हनीपॉट हमलावरों को फँसाने और उनका तरीका जानने हेतु बनाया गया नकली सर्वर है।</div></div></div>
+<div class="fact-row"><div class="fact-num">37</div><div class="fact-body"><div class="fact-en">Cyber Kill Chain (Lockheed Martin) breaks attacks into 7 stages: Recon to Actions on Objectives. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">साइबर किल चेन किसी हमले के 7 चरणों का विश्लेषण करने वाला मॉडल है।</div></div></div>
+<div class="fact-row"><div class="fact-num">38</div><div class="fact-body"><div class="fact-en">MITRE ATT&amp;CK is a global knowledge base of real-world adversary tactics and techniques. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">MITRE ATT&CK हैकर्स की रणनीतियों का वैश्विक डेटाबेस है।</div></div></div>
+<div class="fact-row"><div class="fact-num">39</div><div class="fact-body"><div class="fact-en">Digital Forensics collects, preserves, and analyzes electronic evidence legally after an incident. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">डिजिटल फोरेंसिक साइबर घटना के बाद कानूनी डिजिटल साक्ष्य जुटाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">40</div><div class="fact-body"><div class="fact-en">Chain of Custody documents every person who handled digital evidence to maintain court admissibility. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">चेन ऑफ कस्टडी कोर्ट में साक्ष्य की प्रामाणिकता बनाए रखने का रिकॉर्ड है।</div></div></div>
+<div class="fact-row"><div class="fact-num">41</div><div class="fact-body"><div class="fact-en">SIEM (Security Information and Event Management) aggregates logs across devices for real-time threat alerts. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">SIEM पूरे नेटवर्क के लॉग इकट्ठा कर रियल-टाइम चेतावनी देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">42</div><div class="fact-body"><div class="fact-en">SOC (Security Operations Center) is the 24×7 command hub monitoring and responding to cyber threats. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">SOC 24×7 साइबर सुरक्षा निगरानी और प्रतिक्रिया केंद्र होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">43</div><div class="fact-body"><div class="fact-en">Incident Response phases: Preparation &rarr; Detection &rarr; Containment &rarr; Eradication &rarr; Recovery &rarr; Lessons. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">इंसिडेंट रिस्पांस का पहला बड़ा कदम हमले की पहचान व रोकथाम (Containment) है।</div></div></div>
+<div class="fact-row"><div class="fact-num">44</div><div class="fact-body"><div class="fact-en">RTO (Recovery Time Objective) = max acceptable downtime; RPO (Recovery Point Objective) = max acceptable data loss. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">RTO अधिकतम स्वीकार्य डाउनटाइम और RPO अधिकतम स्वीकार्य डेटा हानि समय है।</div></div></div>
+<div class="fact-row"><div class="fact-num">45</div><div class="fact-body"><div class="fact-en">Disaster Recovery (DR) restores IT systems after cyberattacks, floods, fires, or power outages. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">डिज़ास्टर रिकवरी आपदा या हमले के बाद IT सिस्टम को पुनः चालू करती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">46</div><div class="fact-body"><div class="fact-en">Physical Security includes locks, CCTV, biometric entry, mantraps, and fire suppression inside server rooms. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">फिजिकल सिक्योरिटी सर्वर रूम की भौतिक सुरक्षा (लॉक, CCTV, बायोमेट्रिक) है।</div></div></div>
+<div class="fact-row"><div class="fact-num">47</div><div class="fact-body"><div class="fact-en">Cyber Hygiene refers to routine practices: updating software, strong passwords, backups, and checking links. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">साइबर हाइजीन नियमित सुरक्षित आदतों (अपडेट, बैकअप, मजबूत पासवर्ड) को कहते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">48</div><div class="fact-body"><div class="fact-en">Patch Management timely installs vendor security fixes to close newly discovered vulnerabilities. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">पैच मैनेजमेंट समय पर सुरक्षा अपडेट लगाकर कमजोरियों को बंद करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">49</div><div class="fact-body"><div class="fact-en">CVE (Common Vulnerabilities and Exposures) assigns unique public IDs to known security flaws. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">CVE ज्ञात सुरक्षा कमजोरियों को अद्वितीय पहचान संख्या देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">50</div><div class="fact-body"><div class="fact-en">CVSS scores vulnerability severity from 0.0 (none) to 10.0 (critical). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">CVSS सुरक्षा खामी की गंभीरता को 0 से 10 के पैमाने पर मापता है।</div></div></div>
+        </div>
+
+        <div class="ol-block-head" id="ol-51">
+            <h3>Part 2: Malware Types (Virus, Worm, Trojan, Ransomware) &amp; Antivirus</h3>
+            <span>Facts 51–100</span>
+        </div>
+        <div class="facts-list">
+<div class="fact-row"><div class="fact-num">51</div><div class="fact-body"><div class="fact-en">Malware (Malicious Software) is any software intentionally designed to harm, spy on, or hijack systems. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">मैलवेयर (Malicious Software) सिस्टम को नुकसान पहुँचाने या जासूसी करने वाला प्रोग्राम है।</div></div></div>
+<div class="fact-row"><div class="fact-num">52</div><div class="fact-body"><div class="fact-en">Computer Virus attaches itself to legitimate host files/programs and spreads when executed by humans. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">कंप्यूटर वायरस वैध फाइल से जुड़कर यूजर के चलाने पर फैलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">53</div><div class="fact-body"><div class="fact-en">Creeper (1971) on ARPANET is recognized as the world's first experimental computer virus ('I'm the creeper...'). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Creeper (1971) विश्व का पहला कंप्यूटर वायरस था (ARPANET पर)।</div></div></div>
+<div class="fact-row"><div class="fact-num">54</div><div class="fact-body"><div class="fact-en">Reaper (1972) was the world's first antivirus program created specifically to delete Creeper. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Reaper (1972) विश्व का पहला एंटीवायरस प्रोग्राम था।</div></div></div>
+<div class="fact-row"><div class="fact-num">55</div><div class="fact-body"><div class="fact-en">Brain (1986, Pakistan) was the first IBM PC boot-sector virus. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Brain (1986) पहला IBM-PC बूट सेक्टर वायरस था।</div></div></div>
+<div class="fact-row"><div class="fact-num">56</div><div class="fact-body"><div class="fact-en">Boot Sector Virus infects the Master Boot Record (MBR) / boot sector and activates when the PC boots. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">बूट सेक्टर वायरस हार्ड डिस्क के बूट सेक्टर (MBR) को संक्रमित करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">57</div><div class="fact-body"><div class="fact-en">Macro Virus hides inside Office document macros (Word/Excel .docm/.xlsm). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">मैक्रो वायरस Word/Excel दस्तावेज़ों के मैक्रोज़ में छिपा रहता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">58</div><div class="fact-body"><div class="fact-en">Polymorphic Virus constantly changes its encryption/signature every infection to evade antivirus scanners. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">पॉलीमॉर्फिक वायरस एंटीवायरस से बचने हेतु हर बार अपना रूप/कोड बदल लेता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">59</div><div class="fact-body"><div class="fact-en">Metamorphic Virus completely rewrites its internal code structure each time it propagates. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">मेटामॉर्फिक वायरस हर बार अपने पूरे कोड की संरचना बदल लेता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">60</div><div class="fact-body"><div class="fact-en">Fileless Malware executes directly in RAM (PowerShell/WMI) leaving almost no files on the hard drive. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">फाइललेस मैलवेयर हार्ड डिस्क के बजाय सीधे RAM में चलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">61</div><div class="fact-body"><div class="fact-en">Computer Worm is standalone malware that self-replicates automatically across networks WITHOUT a host file. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">वॉर्म बिना किसी होस्ट फाइल के नेटवर्क पर स्वतः फैलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">62</div><div class="fact-body"><div class="fact-en">Famous historic Worms: Morris Worm (1988), ILOVEYOU (2000), Conficker, and Stuxnet (targeted Iran centrifuges). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">प्रसिद्ध वॉर्म्स: मॉरिस वॉर्म (1988), Stuxnet, ILOVEYOU।</div></div></div>
+<div class="fact-row"><div class="fact-num">63</div><div class="fact-body"><div class="fact-en">Trojan Horse pretends to be harmless/useful software (cracked game, fake updater) to gain hidden entry. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">ट्रोजन हॉर्स उपयोगी सॉफ्टवेयर बनकर धोखे से सिस्टम में घुसता है (स्वतः नहीं फैलता)।</div></div></div>
+<div class="fact-row"><div class="fact-num">64</div><div class="fact-body"><div class="fact-en">Ransomware encrypts a victim's files/drives and demands cryptocurrency ransom for the decryption key. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">रैंसमवेयर फाइलों को एन्क्रिप्ट (लॉक) कर फिरौती की मांग करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">65</div><div class="fact-body"><div class="fact-en">Famous Ransomware attacks: WannaCry (2017, exploited EternalBlue SMB flaw) and Petya/NotPetya. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">WannaCry (2017) विश्व का सबसे चर्चित रैंसमवेयर हमला था।</div></div></div>
+<div class="fact-row"><div class="fact-num">66</div><div class="fact-body"><div class="fact-en">Double Extortion Ransomware steals sensitive data BEFORE encrypting it — threatening public leak too. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">डबल एक्सटॉर्शन रैंसमवेयर फाइल लॉक करने के साथ डेटा लीक करने की धमकी भी देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">67</div><div class="fact-body"><div class="fact-en">Spyware secretly monitors user habits, browsing history, and credentials without consent. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">स्पाइवेयर बिना अनुमति के उपयोगकर्ता की गतिविधियों की जासूसी करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">68</div><div class="fact-body"><div class="fact-en">Keylogger records every keystroke (usernames, passwords, card numbers) — hardware or software based. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">कीलॉगर कीबोर्ड पर दबाई गई हर कुंजी (पासवर्ड आदि) रिकॉर्ड करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">69</div><div class="fact-body"><div class="fact-en">Adware automatically displays or downloads unwanted pop-up ads and tracks ad clicks. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">एडवेयर अनचाहे विज्ञापन दिखाकर राजस्व कमाता या सिस्टम धीमा करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">70</div><div class="fact-body"><div class="fact-en">Rootkit hides itself deeply inside the OS kernel/firmware to stay invisible to standard antivirus scans. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">रूटकिट ऑपरेटिंग सिस्टम के अंदर छिपकर एंटीवायरस से बचता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">71</div><div class="fact-body"><div class="fact-en">Backdoor bypasses normal authentication so an attacker can secretly re-enter the system anytime. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">बैकडोर सामान्य लॉगिन को बायपास कर गुप्त प्रवेश द्वार बनाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">72</div><div class="fact-body"><div class="fact-en">Logic Bomb is dormant malicious code triggered ONLY by a specific date, time, or event. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">लॉजिक बॉम्ब किसी तय तारीख या घटना के होने पर सक्रिय होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">73</div><div class="fact-body"><div class="fact-en">Time Bomb is a type of Logic Bomb triggered specifically at a pre-programmed date/time. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">टाइम बॉम्ब निर्धारित तिथि या समय पर चलने वाला मैलवेयर है।</div></div></div>
+<div class="fact-row"><div class="fact-num">74</div><div class="fact-body"><div class="fact-en">Botnet is a massive army of hacked computers ('Zombies') controlled remotely by a C2 server. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">बॉटनेट हैक किए गए कंप्यूटरों (ज़ॉम्बीज़) का नेटवर्क है जिसे DDoS हेतु चलाते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">75</div><div class="fact-body"><div class="fact-en">Cryptojacking silently hijacks a victim's CPU/GPU to mine cryptocurrency without permission. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">क्रिप्टोजैकिंग बिना बताए कंप्यूटर प्रोसेसर से क्रिप्टोकरेंसी माइन करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">76</div><div class="fact-body"><div class="fact-en">Scareware tricks users with fake panic pop-ups ('Your PC has 142 viruses! Buy now!') to steal money. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">स्केयरवेयर नकली वायरस चेतावनी दिखाकर यूजर को डराता व ठगता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">77</div><div class="fact-body"><div class="fact-en">RAT (Remote Access Trojan) gives an attacker full silent control over a victim's screen, files, and webcam. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">RAT हमलावर को पीड़ित के कंप्यूटर का पूरा रिमोट नियंत्रण दे देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">78</div><div class="fact-body"><div class="fact-en">Stealth Virus hides modifications by intercepting OS read requests to show clean original file sizes. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">स्टील्थ वायरस फाइल के बदले हुए आकार को छुपाकर एंटीवायरस को चकमा देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">79</div><div class="fact-body"><div class="fact-en">Resident Virus loads itself into RAM and stays active infecting every newly opened file. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">रेसिडेंट वायरस RAM में बैठकर खुलने वाली हर फाइल को संक्रमित करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">80</div><div class="fact-body"><div class="fact-en">Direct Action (Non-Resident) Virus executes immediately on click and infects files in target folders only. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">डायरेक्ट एक्शन वायरस क्लिक करते ही संबंधित फ़ोल्डर की फाइलों को संक्रमित करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">81</div><div class="fact-body"><div class="fact-en">Multipartite Virus infects BOTH boot sectors AND executable program files simultaneously. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">मल्टीपार्टाइट वायरस बूट सेक्टर और प्रोग्राम फाइलों दोनों को संक्रमित करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">82</div><div class="fact-body"><div class="fact-en">Stalkerware secretly monitors a person's phone location, calls, and messages. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">स्टॉकरवेयर फोन की लोकेशन व संदेशों की गुप्त निगरानी करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">83</div><div class="fact-body"><div class="fact-en">Pegasus (NSO Group) is a notorious zero-click mobile spyware targeting journalists/officials. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">पेगासस (Pegasus) एक कुख्यात ज़ीरो-क्लिक मोबाइल स्पाइवेयर है।</div></div></div>
+<div class="fact-row"><div class="fact-num">84</div><div class="fact-body"><div class="fact-en">Wiper Malware permanently overwrites or erases hard-drive data beyond recovery. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">वाइपर मैलवेयर डेटा को स्थायी रूप से नष्ट कर देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">85</div><div class="fact-body"><div class="fact-en">Antivirus Software detects, quarantines, and removes known and suspicious malware. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">एंटीवायरस सॉफ्टवेयर मैलवेयर की पहचान कर उसे क्वारंटाइन व हटाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">86</div><div class="fact-body"><div class="fact-en">Signature-Based Detection compares file hashes/patterns against a database of known malware. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">सिग्नेचर-आधारित एंटीवायरस ज्ञात वायरस पैटर्न से मिलान करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">87</div><div class="fact-body"><div class="fact-en">Heuristic Detection analyzes suspicious code behavior to catch brand-new unknown viruses. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">ह्यूरिस्टिक डिटेक्शन संदिग्ध व्यवहार देखकर नए वायरसों को पकड़ता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">88</div><div class="fact-body"><div class="fact-en">Quarantine isolates an infected file safely inside an encrypted container so it cannot run or spread. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">क्वारंटाइन संक्रमित फाइल को अलग कैद कर सुरक्षित रखता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">89</div><div class="fact-body"><div class="fact-en">Windows Defender (Microsoft Defender) is the built-in free antivirus shipping with Windows 10/11. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Windows Defender विंडोज़ में पहले से मौजूद निःशुल्क एंटीवायरस है।</div></div></div>
+<div class="fact-row"><div class="fact-num">90</div><div class="fact-body"><div class="fact-en">Popular Antivirus tools: Bitdefender, Kaspersky, Norton, McAfee, ESET, Quick Heal, Malwarebytes. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">प्रमुख एंटीवायरस: Bitdefender, Norton, Kaspersky, Quick Heal, Malwarebytes।</div></div></div>
+<div class="fact-row"><div class="fact-num">91</div><div class="fact-body"><div class="fact-en">Virus Definition Updates must run regularly so antivirus recognizes the latest malware strains. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">नए वायरसों से बचने हेतु वायरस डेफिनिशन अपडेट रखना आवश्यक है।</div></div></div>
+<div class="fact-row"><div class="fact-num">92</div><div class="fact-body"><div class="fact-en">EDR (Endpoint Detection and Response) monitors laptops/servers continuously with AI threat hunting. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">EDR उपकरणों पर लगातार AI निगरानी कर खतरों को रोकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">93</div><div class="fact-body"><div class="fact-en">Sandbox Execution opens suspicious files inside an isolated virtual box before letting them touch the real OS. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">सैंडबॉक्सिंग संदिग्ध फाइल को अलग वर्चुअल वातावरण में सुरक्षित जाँचती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">94</div><div class="fact-body"><div class="fact-en">Bloatware is pre-installed unnecessary software slowing down new PCs and phones. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">ब्लोटवेयर नए फोन/PC में पहले से इंस्टॉल अनावश्यक ऐप्स होते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">95</div><div class="fact-body"><div class="fact-en">PUP (Potentially Unwanted Program) gets bundled silently during free software installation. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">PUP फ्री सॉफ्टवेयर के साथ चुपचाप इंस्टॉल होने वाले अवांछित प्रोग्राम हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">96</div><div class="fact-body"><div class="fact-en">Rabbit / Fork Bomb multiplies infinite processes until system RAM/CPU completely freezes. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">फ़ॉर्क बॉम्ब अनगिनत प्रोसेस बनाकर सिस्टम को हैंग कर देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">97</div><div class="fact-body"><div class="fact-en">Supply Chain Attack compromises a trusted software vendor update (e.g., SolarWinds) to hit thousands of clients. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">सप्लाई चेन अटैक किसी विश्वसनीय कंपनी के सॉफ्टवेयर अपडेट को संक्रमित कर देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">98</div><div class="fact-body"><div class="fact-en">Zero-Click Exploit infects a device through a malformed message/call with ZERO user tapping required. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">ज़ीरो-क्लिक हमले में बिना किसी क्लिक के डिवाइस संक्रमित हो सकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">99</div><div class="fact-body"><div class="fact-en">Disable USB AutoRun/AutoPlay to stop worms spreading through infected pen drives. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">पेन ड्राइव वायरस रोकने हेतु USB ऑटो-रन बंद रखें।</div></div></div>
+<div class="fact-row"><div class="fact-num">100</div><div class="fact-body"><div class="fact-en">Golden Anti-Ransomware Rule: never pay ransom automatically — restore from offline immutable backups! <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">रैंसमवेयर से सबसे बड़ा बचाव नियमित ऑफलाइन बैकअप है।</div></div></div>
+        </div>
+
+        <div class="ol-block-head" id="ol-101">
+            <h3>Part 3: Cyber Attacks (Phishing, DoS/DDoS, MitM, SQLi, XSS) &amp; Social Engineering</h3>
+            <span>Facts 101–150</span>
+        </div>
+        <div class="facts-list">
+<div class="fact-row"><div class="fact-num">101</div><div class="fact-body"><div class="fact-en">Social Engineering manipulates human psychology (fear, urgency, trust) to trick people into leaking secrets. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">सोशल इंजीनियरिंग मानवीय मनोविज्ञान का फायदा उठाकर गोपनीय जानकारी निकालती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">102</div><div class="fact-body"><div class="fact-en">Phishing sends deceptive emails or fake login pages mimicking banks, couriers, or government portals. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">फ़िशिंग नकली ईमेल/वेबपेज के माध्यम से पासवर्ड या OTP चुराता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">103</div><div class="fact-body"><div class="fact-en">Spear Phishing targets one specific person/role; Whaling targets top executives (CEO/CFO). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">स्पीयर फ़िशिंग किसी खास व्यक्ति को और व्हेलिंग उच्च अधिकारियों (CEO) को निशाना बनाती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">104</div><div class="fact-body"><div class="fact-en">Vishing (Voice Phishing) uses fraudulent phone calls impersonating bank staff or police ('Digital Arrest'). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">विशिंग नकली फोन कॉल के जरिये (जैसे डिजिटल अरेस्ट) ठगी करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">105</div><div class="fact-body"><div class="fact-en">Smishing (SMS Phishing) uses deceptive text messages containing malicious short links. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">स्मिशिंग नकली SMS लिंक भेजकर जानकारी चुराता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">106</div><div class="fact-body"><div class="fact-en">Quishing (QR Phishing) uses tampered QR codes redirecting victims to fake payment/login pages. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">क्विशिंग (QR फ़िशिंग) नकली QR कोड स्कैन करवाकर ठगी करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">107</div><div class="fact-body"><div class="fact-en">Baiting leaves an infected USB drive ('Salary List 2026') or lures victims with free pirated downloads. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">बेटिंग लालच देकर (जैसे संक्रमित USB या फ्री मूवी) हमला करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">108</div><div class="fact-body"><div class="fact-en">Tailgating (Piggybacking) occurs when an unauthorized person sneaks through a secure door behind an employee. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">टेलगेटिंग में हमलावर कर्मचारी के पीछे बिना कार्ड के सुरक्षित कमरे में घुस जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">109</div><div class="fact-body"><div class="fact-en">Shoulder Surfing steals PINs/passwords simply by looking over a victim's shoulder at ATMs or laptops. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">शोल्डर सर्फिंग कंधे के पीछे से झाँककर PIN/पासवर्ड देखने की तरकीब है।</div></div></div>
+<div class="fact-row"><div class="fact-num">110</div><div class="fact-body"><div class="fact-en">Dumpster Diving searches discarded office trash for printed passwords, invoices, or sensitive drafts. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">डंप्स्टर डाइविंग कूड़ेदान में फेंके गए संवेदनशील कागजात से जानकारी निकालता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">111</div><div class="fact-body"><div class="fact-en">Pretexting invents a believable fabricated scenario (e.g., IT support call) to extract confidential data. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">प्रीटेक्स्टिंग झूठी कहानी गढ़कर विश्वास जीतते हुए डेटा चुराता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">112</div><div class="fact-body"><div class="fact-en">DoS (Denial of Service) overwhelms a server with fake traffic so genuine users cannot access it. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">DoS हमला सर्वर को अत्यधिक ट्रैफ़िक भेजकर बंद कर देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">113</div><div class="fact-body"><div class="fact-en">DDoS (Distributed DoS) launches a DoS attack simultaneously from thousands of infected botnet devices. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">DDoS हमला हजारों संक्रमित कंप्यूटरों (बॉटनेट) से एक साथ किया जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">114</div><div class="fact-body"><div class="fact-en">SYN Flood exploits TCP's 3-way handshake by sending endless half-open SYN requests. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">SYN फ्लड TCP के 3-वे हैंडशेक का फायदा उठाकर सर्वर भर देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">115</div><div class="fact-body"><div class="fact-en">Ping of Death sends oversized malformed ICMP packets to crash older vulnerable systems. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">पिंग ऑफ डेथ बड़े खराब ICMP पैकेट से सिस्टम क्रैश करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">116</div><div class="fact-body"><div class="fact-en">Smurf Attack amplifies ICMP broadcasts to flood a target victim with reply packets. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">स्मर्फ अटैक ब्रॉडकास्ट पिंग के जरिये लक्ष्य को बाधित करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">117</div><div class="fact-body"><div class="fact-en">Man-in-the-Middle (MitM) secretly intercepts and potentially alters communication between two parties. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">मैन-इन-द-मिडिल (MitM) दो पक्षों के बीच चुपचाप डेटा सुनता या बदलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">118</div><div class="fact-body"><div class="fact-en">Eavesdropping / Packet Sniffing passively captures unencrypted network traffic using tools like Wireshark. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">पैकेट स्निफिंग बिना एन्क्रिप्शन वाले नेटवर्क डेटा को चुपचाप पकड़ता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">119</div><div class="fact-body"><div class="fact-en">ARP Spoofing sends fake ARP messages on a LAN to route victims' traffic through the attacker's PC. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">ARP स्पूफ़िंग स्थानीय नेटवर्क पर ट्रैफ़िक को हमलावर के कंप्यूटर से गुजारता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">120</div><div class="fact-body"><div class="fact-en">DNS Spoofing / Cache Poisoning redirects legitimate domain names to fraudulent IP addresses. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">DNS स्पूफ़िंग यूजर को असली के बजाय नकली वेबसाइट पर भेजता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">121</div><div class="fact-body"><div class="fact-en">IP Spoofing forges the source IP address inside packet headers to hide identity or impersonate a host. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">IP स्पूफ़िंग पैकेट में नकली स्रोत IP पता लिखकर पहचान छुपाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">122</div><div class="fact-body"><div class="fact-en">Email Spoofing fakes the 'From:' address to impersonate a bank, boss, or government agency. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">ईमेल स्पूफ़िंग नकली प्रेषक पते से विश्वास जीतने की कोशिश है।</div></div></div>
+<div class="fact-row"><div class="fact-num">123</div><div class="fact-body"><div class="fact-en">SQL Injection (SQLi) inserts malicious SQL commands into input fields to dump or delete databases. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">SQL इंजेक्शन इनपुट बॉक्स में खराब SQL कोड डालकर डेटाबेस हैक करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">124</div><div class="fact-body"><div class="fact-en">Prevention of SQLi: always use Parameterized Queries (Prepared Statements) and strict input validation. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">SQL इंजेक्शन रोकने का सर्वोत्तम उपाय पैरामीटराइज्ड क्वेरी (Prepared Statements) है।</div></div></div>
+<div class="fact-row"><div class="fact-num">125</div><div class="fact-body"><div class="fact-en">XSS (Cross-Site Scripting) injects malicious scripts into trusted web pages executed inside users' browsers. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">XSS भरोसेमंद वेबसाइट पर खतरनाक स्क्रिप्ट डालकर यूजर का डेटा चुराता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">126</div><div class="fact-body"><div class="fact-en">CSRF (Cross-Site Request Forgery) tricks a logged-in browser into submitting unwanted actions silently. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">CSRF यूजर के अनजाने में किसी लॉग-इन साइट पर अनचाहा काम करवाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">127</div><div class="fact-body"><div class="fact-en">Brute Force Attack systematically tries every possible password combination until it cracks the account. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">ब्रूट फोर्स अटैक हर संभावित पासवर्ड आजमाकर खाता खोलने की कोशिश करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">128</div><div class="fact-body"><div class="fact-en">Dictionary Attack tries common words, names, and leaked password lists instead of random characters. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">डिक्शनरी अटैक सामान्य शब्दों और प्रचलित पासवर्डों की सूची आजमाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">129</div><div class="fact-body"><div class="fact-en">Rainbow Table Attack uses precomputed hash lookup tables to crack unsalted password hashes quickly. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">रेनबो टेबल अटैक बिना सॉल्ट वाले हैश पासवर्ड को तेजी से तोड़ता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">130</div><div class="fact-body"><div class="fact-en">Credential Stuffing tests username/password pairs leaked from one site across dozens of other services. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">क्रेडेंशियल स्टफिंग लीक हुए पासवर्डों को अन्य वेबसाइटों पर आजमाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">131</div><div class="fact-body"><div class="fact-en">Password Spraying tries ONE common password (e.g., Welcome@123) across thousands of accounts to dodge lockouts. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">पासवर्ड स्प्रेइंग अकाउंट लॉक से बचने हेतु एक पासवर्ड कई खातों पर आजमाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">132</div><div class="fact-body"><div class="fact-en">Buffer Overflow writes more data into memory than allocated, crashing apps or executing attacker code. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">बफ़र ओवरफ्लो निर्धारित मेमोरी से ज्यादा डेटा लिखकर सिस्टम क्रैश/हैक करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">133</div><div class="fact-body"><div class="fact-en">Replay Attack captures a valid encrypted packet/session and resends it later to impersonate the user. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">रीप्ले अटैक पहले से पकड़े गए वैध डेटा को दोबारा भेजकर धोखा देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">134</div><div class="fact-body"><div class="fact-en">Session Hijacking steals an active session cookie/token to take over a logged-in account. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">सेशन हाईजैकिंग सक्रिय कुकी चुराकर खाते पर कब्जा कर लेता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">135</div><div class="fact-body"><div class="fact-en">Clickjacking places an invisible malicious button directly over a seemingly safe button. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">क्लिकजैकिंग छुपे हुए लिंक पर धोखे से क्लिक करवाती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">136</div><div class="fact-body"><div class="fact-en">Evil Twin creates a rogue fake Wi-Fi hotspot mimicking a real cafe/airport Wi-Fi name. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">ईविल ट्विन असली जैसा नकली फ्री वाई-फाई बनाकर डेटा चुराता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">137</div><div class="fact-body"><div class="fact-en">Bluejacking sends unsolicited messages via Bluetooth; Bluesnarfing steals contacts/files via Bluetooth. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">ब्लूस्नार्फिंग Bluetooth के जरिये निजी डेटा चुराता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">138</div><div class="fact-body"><div class="fact-en">SIM Swap Fraud convinces a telecom carrier to move a victim's mobile number onto an attacker's SIM for OTPs. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">सिम स्वैप ठगी से अपराधी आपका नंबर नए सिम पर लेकर OTP हासिल कर लेता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">139</div><div class="fact-body"><div class="fact-en">Juice Jacking steals data or installs malware through compromised public USB charging kiosks. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">जूस जैकिंग सार्वजनिक USB चार्जिंग पोर्ट से फोन का डेटा चुरा सकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">140</div><div class="fact-body"><div class="fact-en">BEC (Business Email Compromise) spoofs a CEO/vendor email urging urgent wire transfer to fake bank details. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">BEC हमले में नकली बॉस बनकर तुरंत पैसा ट्रांसफर करने को कहा जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">141</div><div class="fact-body"><div class="fact-en">Defacement replaces a website's visible homepage with hacker graffiti or political messages. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">वेबसाइट डिफेसमेंट किसी साइट के मुख्य पेज को बदलकर खराब कर देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">142</div><div class="fact-body"><div class="fact-en">Path Traversal (../) exploits weak file checks to read restricted server files like /etc/passwd. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">पाथ ट्रैवर्सल द्वारा सर्वर की निजी फाइलें पढ़ी जा सकती हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">143</div><div class="fact-body"><div class="fact-en">Salami Slicing steals tiny unnoticeable fractions (paise/cents) from thousands of accounts over time. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">सलामी स्लाइसिंग अनेक खातों से बहुत छोटी राशि चुपचाप चुराती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">144</div><div class="fact-body"><div class="fact-en">Data Diddling secretly alters raw input data right before or during computer processing. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">डेटा डिडलिंग प्रोसेसिंग से पहले ही मूल डेटा में हेरफेर कर देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">145</div><div class="fact-body"><div class="fact-en">Typosquatting buys misspelled brand URLs (e.g., yotube.com) to capture mistyped traffic. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">टाइपोस्क्वैटिंग गलत स्पेलिंग वाले नकली डोमेन का उपयोग करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">146</div><div class="fact-body"><div class="fact-en">Cyberbullying and Online Defamation involve repeated harassment or spreading falsehoods digitally. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">साइबरबुलिंग इंटरनेट पर लगातार परेशान या अपमानित करना है।</div></div></div>
+<div class="fact-row"><div class="fact-num">147</div><div class="fact-body"><div class="fact-en">Identity Theft uses another person's Aadhaar, PAN, or card details fraudulently. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">आइडेंटिटी थेफ्ट किसी दूसरे की पहचान (आधार/पैन) का गलत उपयोग है।</div></div></div>
+<div class="fact-row"><div class="fact-num">148</div><div class="fact-body"><div class="fact-en">Digital Arrest Scam impersonates CBI/Police on video calls intimidating victims to transfer money. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">डिजिटल अरेस्ट कॉल में नकली पुलिस बनकर लोगों से पैसे ऐंठे जाते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">149</div><div class="fact-body"><div class="fact-en">Deepfake Voice/Video Scams clone relatives' or bosses' voices using AI to demand emergency cash. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">डीपफेक AI से किसी की आवाज/चेहरे की नकल कर ठगी की जाती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">150</div><div class="fact-body"><div class="fact-en">Golden Check: Never act on urgent threats — hang up, verify via official numbers, and report to 1930! <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">किसी भी धमकी भरे कॉल पर घबराएँ नहीं; सीधे आधिकारिक नंबर पर जाँचें व 1930 पर रिपोर्ट करें।</div></div></div>
+        </div>
+
+        <div class="ol-block-head" id="ol-151">
+            <h3>Part 4: Cryptography (AES, RSA, Hashing, Digital Signatures &amp; PKI)</h3>
+            <span>Facts 151–200</span>
+        </div>
+        <div class="facts-list">
+<div class="fact-row"><div class="fact-num">151</div><div class="fact-body"><div class="fact-en">Cryptography is the science of securing information by transforming it into unreadable form using math. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">क्रिप्टोग्राफी डेटा को कोड में बदलकर सुरक्षित रखने का विज्ञान है।</div></div></div>
+<div class="fact-row"><div class="fact-num">152</div><div class="fact-body"><div class="fact-en">Plaintext is the original readable message; Ciphertext is the scrambled encrypted output. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">प्लेनटेक्स्ट मूल पठनीय संदेश है; साइफरटेक्स्ट एन्क्रिप्टेड रूप है।</div></div></div>
+<div class="fact-row"><div class="fact-num">153</div><div class="fact-body"><div class="fact-en">Encryption converts Plaintext &rarr; Ciphertext; Decryption converts Ciphertext &rarr; Plaintext. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">एन्क्रिप्शन मूल डेटा को कोड में और डिक्रिप्शन वापस मूल रूप में बदलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">154</div><div class="fact-body"><div class="fact-en">Cryptanalysis is the study of breaking ciphers/encryption without knowing the secret key. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">क्रिप्टएनालिसिस बिना कुंजी के एन्क्रिप्शन तोड़ने का अध्ययन है।</div></div></div>
+<div class="fact-row"><div class="fact-num">155</div><div class="fact-body"><div class="fact-en">Symmetric Key Encryption uses ONE identical secret key for both encryption and decryption. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">सिमेट्रिक एन्क्रिप्शन में लॉक और अनलॉक दोनों के लिए एक ही गुप्त कुंजी होती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">156</div><div class="fact-body"><div class="fact-en">AES (Advanced Encryption Standard) is the gold-standard symmetric cipher (128, 192, or 256-bit keys). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">AES (128/192/256-बिट) आज का सबसे सुरक्षित व मानक सिमेट्रिक एन्क्रिप्शन है।</div></div></div>
+<div class="fact-row"><div class="fact-num">157</div><div class="fact-body"><div class="fact-en">DES (Data Encryption Standard) uses only a weak 56-bit key — replaced by Triple DES (3DES) and AES. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">DES की 56-बिट कुंजी अब असुरक्षित है; इसका स्थान AES ने ले लिया।</div></div></div>
+<div class="fact-row"><div class="fact-num">158</div><div class="fact-body"><div class="fact-en">Blowfish, Twofish, and ChaCha20 are other fast modern symmetric encryption algorithms. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">ChaCha20 और Blowfish तेज सिमेट्रिक एन्क्रिप्शन एल्गोरिदम हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">159</div><div class="fact-body"><div class="fact-en">Main challenge of Symmetric Encryption: securely sharing the secret key with the recipient first. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">सिमेट्रिक एन्क्रिप्शन की मुख्य चुनौती कुंजी को सुरक्षित साझा करना है।</div></div></div>
+<div class="fact-row"><div class="fact-num">160</div><div class="fact-body"><div class="fact-en">Asymmetric (Public-Key) Encryption uses a mathematically linked key pair: Public Key + Private Key. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">असममित एन्क्रिप्शन में पब्लिक की और प्राइवेट की का जोड़ा होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">161</div><div class="fact-body"><div class="fact-en">In Asymmetric Confidentiality: sender encrypts with receiver's PUBLIC key; receiver decrypts with PRIVATE key. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">डेटा गोपनीयता हेतु प्राप्तकर्ता की पब्लिक की से लॉक और प्राइवेट की से अनलॉक करते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">162</div><div class="fact-body"><div class="fact-en">RSA (Rivest–Shamir–Adleman, 1977) is the classic asymmetric algorithm based on factoring large primes. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">RSA (1977) बड़ी अभाज्य संख्याओं पर आधारित प्रसिद्ध पब्लिक-की एल्गोरिदम है।</div></div></div>
+<div class="fact-row"><div class="fact-num">163</div><div class="fact-body"><div class="fact-en">ECC (Elliptic Curve Cryptography) gives RSA-level security with much smaller, faster keys. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">ECC छोटी कुंजी से ही RSA जैसी मजबूत सुरक्षा देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">164</div><div class="fact-body"><div class="fact-en">Diffie–Hellman Key Exchange allows two parties to agree on a shared secret key over an insecure channel. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">डिफी-हेलमैन असुरक्षित नेटवर्क पर साझा गुप्त कुंजी तय करने की विधि है।</div></div></div>
+<div class="fact-row"><div class="fact-num">165</div><div class="fact-body"><div class="fact-en">Hybrid Encryption (used by HTTPS/TLS) uses Asymmetric (RSA/ECDHE) to swap a key, then Symmetric (AES) for speed. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">HTTPS पहले असममित से कुंजी बदलता है, फिर तेज गति हेतु AES उपयोग करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">166</div><div class="fact-body"><div class="fact-en">Hashing transforms any data into a fixed-length irreversible digest (digital fingerprint). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">हैशिंग किसी भी डेटा का निश्चित लंबाई का अपरिवर्तनीय डिजिटल फिंगरप्रिंट बनाती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">167</div><div class="fact-body"><div class="fact-en">MD5 produces a 128-bit hash (now broken — collisions found); SHA-1 produces 160-bit (deprecated). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">MD5 (128-बिट) और SHA-1 (160-बिट) अब असुरक्षित माने जाते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">168</div><div class="fact-body"><div class="fact-en">SHA-256 (part of SHA-2) produces a secure 256-bit hash digest — widely used for integrity &amp; Blockchain. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">SHA-256 (256-बिट) पासवर्ड, फाइल जाँच और ब्लॉकचेन हेतु सुरक्षित हैश है।</div></div></div>
+<div class="fact-row"><div class="fact-num">169</div><div class="fact-body"><div class="fact-en">SHA-3 (Keccak) is the newest NIST hash standard complementing SHA-2. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">SHA-3 नवीनतम राष्ट्रीय मानक हैशिंग एल्गोरिदम है।</div></div></div>
+<div class="fact-row"><div class="fact-num">170</div><div class="fact-body"><div class="fact-en">Avalanche Effect: changing even ONE single bit in input completely alters the resulting hash output. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">एवलांच इफेक्ट: इनपुट का एक बिट बदलने पर पूरा हैश बदल जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">171</div><div class="fact-body"><div class="fact-en">Salting adds random unique data to each password before hashing to defeat Rainbow Table attacks. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">सॉल्टिंग पासवर्ड में रैंडम डेटा जोड़कर रेनबो टेबल हमले को रोकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">172</div><div class="fact-body"><div class="fact-en">Modern password hashing uses slow adaptive functions: bcrypt, scrypt, and Argon2. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">पासवर्ड सहेजने हेतु bcrypt और Argon2 सुरक्षित एल्गोरिदम हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">173</div><div class="fact-body"><div class="fact-en">Digital Signature proves BOTH Authenticity (who signed) AND Integrity (unaltered) + Non-Repudiation. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">डिजिटल सिग्नेचर प्रामाणिकता, अखंडता और नॉन-रेपुडिएशन सुनिश्चित करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">174</div><div class="fact-body"><div class="fact-en">How Digital Signature works: sender hashes the message, then encrypts that hash with sender's PRIVATE key. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">डिजिटल सिग्नेचर प्रेषक की प्राइवेट की से मैसेज के हैश को एन्क्रिप्ट करके बनता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">175</div><div class="fact-body"><div class="fact-en">Receiver verifies a Digital Signature using the sender's PUBLIC key. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">प्राप्तकर्ता प्रेषक की पब्लिक की से डिजिटल सिग्नेचर की जाँच करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">176</div><div class="fact-body"><div class="fact-en">PKI (Public Key Infrastructure) manages digital certificates, keys, and trust chains. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">PKI डिजिटल प्रमाणपत्र और पब्लिक की प्रणाली का प्रबंधन करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">177</div><div class="fact-body"><div class="fact-en">CA (Certificate Authority, e.g., DigiCert, Let's Encrypt, eMudhra) issues verified SSL/TLS certificates. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">CA (सर्टिफिकेट अथॉरिटी) वेबसाइटों को प्रमाणित SSL/TLS सर्टिफिकेट देती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">178</div><div class="fact-body"><div class="fact-en">X.509 is the global standard format for digital public-key certificates. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">X.509 डिजिटल सर्टिफिकेट का वैश्विक मानक प्रारूप है।</div></div></div>
+<div class="fact-row"><div class="fact-num">179</div><div class="fact-body"><div class="fact-en">Digital Certificate binds a website's identity/domain to its Public Key. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">डिजिटल सर्टिफिकेट वेबसाइट के डोमेन नाम को उसकी पब्लिक की से जोड़ता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">180</div><div class="fact-body"><div class="fact-en">Steganography hides secret messages INSIDE ordinary media files (images, audio, video) unseen. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">स्टेगनोग्राफी गुप्त संदेश को किसी फोटो/ऑडियो के अंदर छुपाने की कला है।</div></div></div>
+<div class="fact-row"><div class="fact-num">181</div><div class="fact-body"><div class="fact-en">Difference: Cryptography scrambles a message visibly; Steganography hides the message's very existence. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">क्रिप्टोग्राफी संदेश को अस्पष्ट करती है; स्टेगनोग्राफी उसके अस्तित्व को ही छुपा देती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">182</div><div class="fact-body"><div class="fact-en">Caesar Cipher is the oldest substitution cipher shifting letters by a fixed count (e.g., +3). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">सीज़र साइफर सबसे पुराना सिफर है जो अक्षरों को निश्चित संख्या में खिसकाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">183</div><div class="fact-body"><div class="fact-en">Transposition Cipher rearranges character positions without changing the actual letters. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">ट्रांसपोज़िशन सिफर अक्षरों को बदले बिना उनका क्रम बदलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">184</div><div class="fact-body"><div class="fact-en">One-Time Pad (OTP Cipher) is theoretically unbreakable if the random key is as long as the message and used once. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">वन-टाइम पैड सिद्धांततः अटूट सिफर है जब कुंजी एक ही बार प्रयुक्त हो।</div></div></div>
+<div class="fact-row"><div class="fact-num">185</div><div class="fact-body"><div class="fact-en">Block Cipher encrypts fixed-size blocks (AES = 128-bit blocks); Stream Cipher encrypts bit/byte at a time. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">ब्लॉक सिफर (AES) निश्चित ब्लॉक पर और स्ट्रीम सिफर बिट-बाय-बिट काम करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">186</div><div class="fact-body"><div class="fact-en">TLS 1.3 provides faster 1-RTT handshakes and removes legacy weak ciphers compared to TLS 1.2. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">TLS 1.3 तेज और अधिक सुरक्षित आधुनिक एन्क्रिप्शन प्रोटोकॉल है।</div></div></div>
+<div class="fact-row"><div class="fact-num">187</div><div class="fact-body"><div class="fact-en">E2EE (End-to-End Encryption, Signal/WhatsApp) ensures even the platform company cannot read messages. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">E2EE में व्हाट्सएप/सर्वर कंपनी भी आपके संदेश नहीं पढ़ सकती।</div></div></div>
+<div class="fact-row"><div class="fact-num">188</div><div class="fact-body"><div class="fact-en">PGP / GPG provides open-standard encryption and digital signing for emails and files. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">PGP/GPG ईमेल और फाइलों को एन्क्रिप्ट व साइन करने हेतु प्रयुक्त होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">189</div><div class="fact-body"><div class="fact-en">MAC (Message Authentication Code / HMAC) combines a secret key with a hash to verify message integrity. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">HMAC गुप्त कुंजी व हैश को मिलाकर डेटा अखंडता जाँचता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">190</div><div class="fact-body"><div class="fact-en">BitLocker (Windows Pro) and FileVault (macOS) provide Full-Disk Encryption protecting stolen laptops. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">BitLocker लैपटॉप चोरी होने पर पूरी हार्ड ड्राइव को एन्क्रिप्ट कर सुरक्षित रखता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">191</div><div class="fact-body"><div class="fact-en">HSM (Hardware Security Module) is a tamper-resistant physical chip protecting master cryptographic keys. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">HSM मास्टर एन्क्रिप्शन कुंजियों को सुरक्षित रखने वाला हार्डवेयर है।</div></div></div>
+<div class="fact-row"><div class="fact-num">192</div><div class="fact-body"><div class="fact-en">Kerckhoffs's Principle: a cryptosystem should stay secure even if everything except the KEY is public. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">कर्कहॉफ सिद्धांत: एल्गोरिदम सार्वजनिक होने पर भी कुंजी गुप्त रहने से सिस्टम सुरक्षित रहे।</div></div></div>
+<div class="fact-row"><div class="fact-num">193</div><div class="fact-body"><div class="fact-en">Base64 is ENCODING (easily reversible, NO key) — it is NOT encryption or security! <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">Base64 केवल एनकोडिंग है, एन्क्रिप्शन या सुरक्षा नहीं।</div></div></div>
+<div class="fact-row"><div class="fact-num">194</div><div class="fact-body"><div class="fact-en">ASCII / Unicode are character encoding schemes — NOT encryption. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">ASCII और यूनिकोड टेक्स्ट एनकोडिंग हैं, एन्क्रिप्शन नहीं।</div></div></div>
+<div class="fact-row"><div class="fact-num">195</div><div class="fact-body"><div class="fact-en">Checksum verifies accidental corruption during download; HMAC/Signature protects against intentional tampering. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">चेकसम सामान्य त्रुटि पकड़ता है; डिजिटल सिग्नेचर जानबूझकर छेड़छाड़ पकड़ता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">196</div><div class="fact-body"><div class="fact-en">Key Length Rule: longer encryption keys exponentially increase brute-force cracking time. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">कुंजी जितनी लंबी होती है, उसे तोड़ना उतना ही असंभव होता जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">197</div><div class="fact-body"><div class="fact-en">Perfect Forward Secrecy (PFS) ensures leaking a long-term key doesn't expose past recorded sessions. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">PFS पुराने रिकॉर्ड किए गए सत्रों को भविष्य के लीक से बचाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">198</div><div class="fact-body"><div class="fact-en">Post-Quantum Cryptography (PQC) develops math algorithms resistant to future quantum computers. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">पोस्ट-क्वांटम क्रिप्टोग्राफी क्वांटम कंप्यूटरों के खतरे से सुरक्षा हेतु विकसित की जा रही है।</div></div></div>
+<div class="fact-row"><div class="fact-num">199</div><div class="fact-body"><div class="fact-en">Zero-Knowledge Proof (ZKP) lets you prove a statement is true WITHOUT revealing the underlying secret. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">ज़ीरो-नॉलेज प्रूफ बिना राज़ बताए सत्य साबित करने की आधुनिक तकनीक है।</div></div></div>
+<div class="fact-row"><div class="fact-num">200</div><div class="fact-body"><div class="fact-en">CCA (Controller of Certifying Authorities) regulates Digital Signature CAs in India under IT Act 2000. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">भारत में CCA डिजिटल सिग्नेचर जारी करने वाली संस्थाओं को नियंत्रित करती है।</div></div></div>
+        </div>
+
+        <div class="ol-block-head" id="ol-201">
+            <h3>Part 5: Defense Controls (Firewalls, IDS/IPS, MFA, Backups &amp; Zero Trust)</h3>
+            <span>Facts 201–250</span>
+        </div>
+        <div class="facts-list">
+<div class="fact-row"><div class="fact-num">201</div><div class="fact-body"><div class="fact-en">Firewall is the first line of network defense filtering traffic according to predefined security rules. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">फ़ायरवॉल नियमों के अनुसार नेटवर्क ट्रैफ़िक को अनुमति देने या रोकने की पहली सुरक्षा दीवार है।</div></div></div>
+<div class="fact-row"><div class="fact-num">202</div><div class="fact-body"><div class="fact-en">Packet-Filtering Firewall inspects IP address, port, and protocol headers (fast, stateless). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">पैकेट-फ़िल्टरिंग फ़ायरवॉल केवल IP, पोर्ट व प्रोटोकॉल हेडर देखता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">203</div><div class="fact-body"><div class="fact-en">Stateful Inspection Firewall tracks active connection states (TCP handshakes) for smarter filtering. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">स्टेटफुल फ़ायरवॉल सक्रिय कनेक्शन की स्थिति याद रखकर फ़िल्टर करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">204</div><div class="fact-body"><div class="fact-en">NGFW (Next-Generation Firewall) adds Deep Packet Inspection (DPI), IPS, and app-level awareness. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">NGFW ऐप-लेवल जाँच और IPS की सुविधा के साथ आधुनिक सुरक्षा देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">205</div><div class="fact-body"><div class="fact-en">WAF (Web Application Firewall) specifically shields websites from SQL Injection, XSS, and bot scraping. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">WAF वेबसाइटों को SQL इंजेक्शन व XSS हमलों से बचाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">206</div><div class="fact-body"><div class="fact-en">DMZ (Demilitarized Zone) isolates public-facing servers (web, email) away from the private internal LAN. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">DMZ सार्वजनिक सर्वरों को आंतरिक निजी नेटवर्क से अलग रखता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">207</div><div class="fact-body"><div class="fact-en">IDS (Intrusion Detection System) monitors traffic passively and raises alerts on suspicious patterns. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">IDS नेटवर्क की निगरानी कर संदिग्ध गतिविधि की चेतावनी देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">208</div><div class="fact-body"><div class="fact-en">IPS (Intrusion Prevention System) actively blocks malicious packets inline in real time. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">IPS खतरनाक पैकेट्स को तुरंत रास्ते में ही रोक देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">209</div><div class="fact-body"><div class="fact-en">VPN (Virtual Private Network) encrypts traffic between your device and the VPN server over public Wi-Fi. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">VPN सार्वजनिक इंटरनेट पर एन्क्रिप्टेड सुरक्षित टनल बनाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">210</div><div class="fact-body"><div class="fact-en">MFA / 2FA (Multi-Factor Authentication) blocks ~99% of automated password-stuffing attacks. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">2FA/MFA पासवर्ड लीक होने के बाद भी खाते को अतिरिक्त सुरक्षा देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">211</div><div class="fact-body"><div class="fact-en">Strong Password Policy: 12+ chars mixing upper, lower, digits, symbols — unique for every site. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">मजबूत पासवर्ड कम से कम 12 अक्षर का और हर वेबसाइट के लिए अलग होना चाहिए।</div></div></div>
+<div class="fact-row"><div class="fact-num">212</div><div class="fact-body"><div class="fact-en">FIDO2 Hardware Security Keys (e.g., YubiKey) offer the strongest phishing-proof physical authentication. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">हार्डवेयर सिक्योरिटी की (YubiKey) सबसे मजबूत फ़िशिंग-रोधी सुरक्षा देती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">213</div><div class="fact-body"><div class="fact-en">Biometric types: Physiological (fingerprint, iris, face) and Behavioral (typing rhythm, voice, gait). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">बायोमेट्रिक के प्रकार: शारीरिक (फिंगरप्रिंट, आइरिस) और व्यवहारिक (टाइपिंग शैली)।</div></div></div>
+<div class="fact-row"><div class="fact-num">214</div><div class="fact-body"><div class="fact-en">FAR (False Acceptance Rate) = wrongly lets an imposter in; FRR (False Rejection Rate) = wrongly blocks valid user. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">FAR गलत व्यक्ति को प्रवेश दे देना है; FRR सही व्यक्ति को रोक देना है।</div></div></div>
+<div class="fact-row"><div class="fact-num">215</div><div class="fact-body"><div class="fact-en">3-2-1 Backup Rule: 3 total copies, 2 different media types, 1 stored off-site (or offline cloud). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">3-2-1 बैकअप नियम: 3 कॉपी, 2 अलग माध्यम, और 1 ऑफ-साइट/ऑफलाइन कॉपी।</div></div></div>
+<div class="fact-row"><div class="fact-num">216</div><div class="fact-body"><div class="fact-en">Full Backup copies everything; Incremental copies only changes since LAST backup; Differential since last FULL. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">इंक्रीमेंटल केवल आखिरी बैकअप के बाद के बदलाव; डिफरेंशियल आखिरी फुल बैकअप के बाद के बदलाव सहेजता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">217</div><div class="fact-body"><div class="fact-en">Immutable Backups (WORM — Write Once, Read Many) cannot be altered or deleted even by ransomware. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">इम्यूटेबल बैकअप रैंसमवेयर द्वारा भी मिटाए या बदले नहीं जा सकते।</div></div></div>
+<div class="fact-row"><div class="fact-num">218</div><div class="fact-body"><div class="fact-en">RBAC (Role-Based Access Control) assigns permissions based on job role (Admin, Clerk, Viewer). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">RBAC यूजर की भूमिका (Role) के आधार पर अधिकार देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">219</div><div class="fact-body"><div class="fact-en">MAC (Mandatory Access Control) uses strict central security labels (Top Secret, Classified) — military use. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">MAC सरकारी/सैन्य स्तर की सख्त गोपनीयता लेबल सुरक्षा है।</div></div></div>
+<div class="fact-row"><div class="fact-num">220</div><div class="fact-body"><div class="fact-en">DAC (Discretionary Access Control) lets the file owner decide who can read/edit their file. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">DAC में फाइल का मालिक खुद अनुमति तय करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">221</div><div class="fact-body"><div class="fact-en">PAM (Privileged Access Management) secures, rotates, and audits admin/root account credentials. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">PAM उच्चाधिकार (Admin) खातों की निगरानी और सुरक्षा करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">222</div><div class="fact-body"><div class="fact-en">Zero Trust Architecture assumes breach — verifies EVERY user, device, and request continuously. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">ज़ीरो ट्रस्ट सुरक्षा में किसी पर भी आँख मूंदकर भरोसा नहीं किया जाता।</div></div></div>
+<div class="fact-row"><div class="fact-num">223</div><div class="fact-body"><div class="fact-en">Network Segmentation divides a big LAN into isolated VLANs so malware cannot spread freely. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">नेटवर्क सेगमेंटेशन (VLAN) मैलवेयर को पूरे नेटवर्क में फैलने से रोकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">224</div><div class="fact-body"><div class="fact-en">Data Loss Prevention (DLP) blocks employees from accidentally emailing/USB-copying confidential files. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">DLP गोपनीय डेटा को बाहर लीक होने से रोकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">225</div><div class="fact-body"><div class="fact-en">App Whitelisting (Allowlisting) permits ONLY approved software to run — stricter than blacklisting. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">अलाउलिस्टिंग केवल प्रमाणित सॉफ्टवेयर को ही चलने की अनुमति देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">226</div><div class="fact-body"><div class="fact-en">Disable unused ports, default passwords, and legacy protocols (Telnet, FTP, SMBv1) — System Hardening. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">अप्रयुक्त पोर्ट और डिफ़ॉल्ट पासवर्ड बंद करना 'सिस्टम हार्डनिंग' कहलाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">227</div><div class="fact-body"><div class="fact-en">Account Lockout Policy temporarily freezes logins after N consecutive failed attempts to stop brute-force. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">गलत पासवर्ड के बाद खाता अस्थायी लॉक करना ब्रूट-फोर्स हमला रोकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">228</div><div class="fact-body"><div class="fact-en">CAPTCHA and Rate Limiting stop automated bots from flooding login and signup forms. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">CAPTCHA और रेट लिमिटिंग स्वचालित बॉट्स को फॉर्म भरने से रोकते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">229</div><div class="fact-body"><div class="fact-en">Clean Desk &amp; Clear Screen Policy: lock your PC (`Win + L`) whenever stepping away. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">कंप्यूटर से उठते समय हमेशा `Win + L` से स्क्रीन लॉक करें।</div></div></div>
+<div class="fact-row"><div class="fact-num">230</div><div class="fact-body"><div class="fact-en">Disk Sanitization (Overwriting / Degaussing / Shredding) destroys old drives permanently before disposal. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">पुराने हार्ड ड्राइव बेचने/फेंकने से पहले डेटा को स्थायी रूप से नष्ट (वाइप) करें।</div></div></div>
+<div class="fact-row"><div class="fact-num">231</div><div class="fact-body"><div class="fact-en">BIOS/UEFI Password and Secure Boot prevent unauthorized OS/rootkit tampering before startup. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">सिक्योर बूट सिस्टम स्टार्ट होते समय अनधिकृत रूटकिट लोड होने से रोकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">232</div><div class="fact-body"><div class="fact-en">BitLocker / TPM 2.0 chip protects encryption keys directly inside dedicated motherboard hardware. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">TPM 2.0 चिप हार्डवेयर स्तर पर एन्क्रिप्शन कुंजियों को सुरक्षित रखती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">233</div><div class="fact-body"><div class="fact-en">CASB (Cloud Access Security Broker) enforces security policies between users and cloud apps. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">CASB यूजर और क्लाउड ऐप्स के बीच सुरक्षा नियम लागू करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">234</div><div class="fact-body"><div class="fact-en">XDR (Extended Detection and Response) correlates alerts across endpoints, email, network, and cloud. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">XDR ईमेल, नेटवर्क, क्लाउड और डिवाइस के अलर्ट एक साथ जोड़ता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">235</div><div class="fact-body"><div class="fact-en">SOAR automates repetitive incident-response playbooks (blocking IPs, disabling compromised accounts). <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">SOAR सुरक्षा प्रतिक्रिया कार्यों को स्वतः (ऑटोमेट) पूरा करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">236</div><div class="fact-body"><div class="fact-en">Shadow IT means employees using unapproved personal apps/cloud drives for office data. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">शैडो IT बिना अनुमति ऑफिस डेटा को निजी ऐप्स में रखने का जोखिम है।</div></div></div>
+<div class="fact-row"><div class="fact-num">237</div><div class="fact-body"><div class="fact-en">Security Awareness Training is the #1 defense against human-targeted Phishing and BEC attacks. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">कर्मचारी जागरूकता फ़िशिंग हमलों के खिलाफ सबसे प्रभावी सुरक्षा है।</div></div></div>
+<div class="fact-row"><div class="fact-num">238</div><div class="fact-body"><div class="fact-en">Regular Phishing Simulations test employee readiness without real data risk. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">मॉक फ़िशिंग टेस्ट कर्मचारियों की सतर्कता बढ़ाते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">239</div><div class="fact-body"><div class="fact-en">Default-Deny Rule in Firewalls blocks ALL traffic unless explicitly permitted by a rule. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">फ़ायरवॉल का डिफ़ॉल्ट-डिनाई नियम केवल अनुमति प्राप्त ट्रैफ़िक को ही गुजरने देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">240</div><div class="fact-body"><div class="fact-en">Proxy Server hides client internal IPs, caches content, and filters banned malicious domains. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">प्रॉक्सी सर्वर असली IP छुपाकर सुरक्षित व नियंत्रित इंटरनेट देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">241</div><div class="fact-body"><div class="fact-en">Reverse Proxy protects backend web servers from direct public Internet exposure. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">रिवर्स प्रॉक्सी वेब सर्वर को सीधे इंटरनेट हमलों से बचाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">242</div><div class="fact-body"><div class="fact-en">Code Signing verifies software installers came genuinely from the developer without tampering. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">कोड साइनिंग सुनिश्चित करता है कि सॉफ्टवेयर असली निर्माता का है।</div></div></div>
+<div class="fact-row"><div class="fact-num">243</div><div class="fact-body"><div class="fact-en">Container Isolation (Docker) &amp; Micro-VMs limit blast radius if an app gets exploited. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">कंटेनर आइसोलेशन किसी एक ऐप के हैक होने पर बाकी सिस्टम को बचाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">244</div><div class="fact-body"><div class="fact-en">Backup Testing: an untested backup is NOT a backup — verify restores periodically! <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">बैकअप को समय-समय पर रीस्टोर कर जाँचना जरूरी है।</div></div></div>
+<div class="fact-row"><div class="fact-num">245</div><div class="fact-body"><div class="fact-en">Mobile Device Management (MDM) allows companies to remotely wipe lost/stolen work phones. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">MDM खोए हुए ऑफिस फोन का डेटा दूर से मिटाने की सुविधा देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">246</div><div class="fact-body"><div class="fact-en">Guest Wi-Fi isolation keeps visitors separate from internal office printers and servers. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">गेस्ट वाई-फाई मेहमानों को मुख्य ऑफिस नेटवर्क से अलग रखता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">247</div><div class="fact-body"><div class="fact-en">Hardware Write Blockers prevent forensic investigators from accidentally modifying seized evidence drives. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">राइट ब्लॉकर डिजिटल साक्ष्य ड्राइव में किसी भी बदलाव को रोकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">248</div><div class="fact-body"><div class="fact-en">Redundancy (RAID, Dual Power, Failover Servers) guarantees High Availability against faults. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">बैकअप सर्वर व RAID सिस्टम की निरंतर उपलब्धता बनाए रखते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">249</div><div class="fact-body"><div class="fact-en">Passwordless Login via Passkeys eliminates both weak passwords and phishing risks simultaneously. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">पासकी कमजोर पासवर्ड और फ़िशिंग दोनों समस्याओं को एक साथ खत्म करती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">250</div><div class="fact-body"><div class="fact-en">Golden Check: Patch + MFA + Least Privilege + 3-2-1 Offline Backup stops the vast majority of breaches. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">सुरक्षा सूत्र: अपडेट + MFA + न्यूनतम अधिकार + 3-2-1 ऑफलाइन बैकअप।</div></div></div>
+        </div>
+
+        <div class="ol-block-head" id="ol-251">
+            <h3>Part 6: Cyber Laws (IT Act 2000, DPDP 2023), CERT-In, 1930 &amp; 2026+ AI Security</h3>
+            <span>Facts 251–300</span>
+        </div>
+        <div class="facts-list">
+<div class="fact-row"><div class="fact-num">251</div><div class="fact-body"><div class="fact-en">Information Technology (IT) Act, 2000 is India's primary cyber law (amended significantly in 2008). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">IT एक्ट 2000 (2008 में संशोधित) भारत का मुख्य साइबर कानून है।</div></div></div>
+<div class="fact-row"><div class="fact-num">252</div><div class="fact-body"><div class="fact-en">IT Act 2000 grants legal validity to electronic records, e-commerce contracts, and Digital Signatures. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">IT एक्ट 2000 इलेक्ट्रॉनिक रिकॉर्ड और डिजिटल सिग्नेचर को कानूनी मान्यता देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">253</div><div class="fact-body"><div class="fact-en">Section 43 of IT Act covers civil compensation for unauthorized access, data damage, or viruses. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">धारा 43 अनधिकृत पहुँच या वायरस से नुकसान पर मुआवजे से संबंधित है।</div></div></div>
+<div class="fact-row"><div class="fact-num">254</div><div class="fact-body"><div class="fact-en">Section 66 covers computer-related offenses (hacking/data theft) done dishonestly or fraudulently. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">धारा 66 बेईमानी/धोखाधड़ी से किए गए कंप्यूटर अपराधों से जुड़ी है।</div></div></div>
+<div class="fact-row"><div class="fact-num">255</div><div class="fact-body"><div class="fact-en">Section 66A (punishing offensive online messages) was STRUCK DOWN in Shreya Singhal vs Union of India (2015). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">धारा 66A को सुप्रीम कोर्ट ने 2015 (श्रेया सिंघल केस) में रद्द कर दिया था।</div></div></div>
+<div class="fact-row"><div class="fact-num">256</div><div class="fact-body"><div class="fact-en">Section 66C deals with Identity Theft (fraudulent use of electronic signatures/passwords). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">धारा 66C पहचान की चोरी (आइडेंटिटी थेफ्ट) की सज़ा तय करती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">257</div><div class="fact-body"><div class="fact-en">Section 66D punishes cheating by personation using a computer resource (fake profiles/UPI scams). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">धारा 66D कंप्यूटर द्वारा पहचान बदलकर धोखाधड़ी से जुड़ी है।</div></div></div>
+<div class="fact-row"><div class="fact-num">258</div><div class="fact-body"><div class="fact-en">Section 66E penalizes violation of privacy (capturing/publishing private images without consent). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">धारा 66E निजता के उल्लंघन (बिना अनुमति निजी फोटो) पर सज़ा देती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">259</div><div class="fact-body"><div class="fact-en">Section 66F defines Cyber Terrorism — punishable up to life imprisonment. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">धारा 66F साइबर आतंकवाद से संबंधित है (उम्रकैद तक की सज़ा)।</div></div></div>
+<div class="fact-row"><div class="fact-num">260</div><div class="fact-body"><div class="fact-en">Section 67 covers publishing/transmitting obscene material in electronic form. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">धारा 67 इलेक्ट्रॉनिक रूप में अश्लील सामग्री प्रसारित करने से संबंधित है।</div></div></div>
+<div class="fact-row"><div class="fact-num">261</div><div class="fact-body"><div class="fact-en">Section 70 empowers the government to designate Critical Information Infrastructure (Protected Systems). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">धारा 70 महत्वपूर्ण सूचना ढाँचे (बैंक, पावर ग्रिड) को संरक्षित घोषित करती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">262</div><div class="fact-body"><div class="fact-en">Section 72 deals with breach of confidentiality and privacy by authorized officers. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">धारा 72 गोपनीयता और निजता भंग करने पर दंड से संबंधित है।</div></div></div>
+<div class="fact-row"><div class="fact-num">263</div><div class="fact-body"><div class="fact-en">DPDP Act 2023 (Digital Personal Data Protection Act) governs personal data privacy in India. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">DPDP एक्ट 2023 भारत का नया डिजिटल व्यक्तिगत डेटा सुरक्षा कानून है।</div></div></div>
+<div class="fact-row"><div class="fact-num">264</div><div class="fact-body"><div class="fact-en">DPDP Act defines 'Data Principal' (the individual citizen) and 'Data Fiduciary' (the company collecting data). <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">DPDP एक्ट में नागरिक 'डेटा प्रिंसिपल' और कंपनी 'डेटा फिड्यूशियरी' कहलाती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">265</div><div class="fact-body"><div class="fact-en">DPDP Act mandates informed consent, purpose limitation, and creates the Data Protection Board of India. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">DPDP एक्ट स्पष्ट सहमति अनिवार्य करता है और डेटा प्रोटेक्शन बोर्ड स्थापित करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">266</div><div class="fact-body"><div class="fact-en">CERT-In (Indian Computer Emergency Response Team, 2004) operates under MeitY as India's nodal cyber agency. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">CERT-In (2004) MeitY के अधीन भारत की राष्ट्रीय साइबर आपातकालीन एजेंसी है।</div></div></div>
+<div class="fact-row"><div class="fact-num">267</div><div class="fact-body"><div class="fact-en">CERT-In mandates organizations report qualifying cyber incidents within 6 HOURS of detection. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">CERT-In नियमों के अनुसार साइबर घटना की रिपोर्ट 6 घंटे में करना अनिवार्य है।</div></div></div>
+<div class="fact-row"><div class="fact-num">268</div><div class="fact-body"><div class="fact-en">NCIIPC (National Critical Information Infrastructure Protection Centre) guards India's power, telecom &amp; banking grids. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">NCIIPC भारत के महत्वपूर्ण ढाँचे (बिजली, बैंकिंग, रक्षा) की रक्षा करती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">269</div><div class="fact-body"><div class="fact-en">I4C (Indian Cyber Crime Coordination Centre, MHA) coordinates cybercrime action across all states. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">I4C गृह मंत्रालय के अधीन साइबर अपराध रोकने का राष्ट्रीय केंद्र है।</div></div></div>
+<div class="fact-row"><div class="fact-num">270</div><div class="fact-body"><div class="fact-en">National Cyber Crime Helpline Number in India is 1930; portal is cybercrime.gov.in. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">राष्ट्रीय साइबर अपराध हेल्पलाइन 1930 (cybercrime.gov.in) है।</div></div></div>
+<div class="fact-row"><div class="fact-num">271</div><div class="fact-body"><div class="fact-en">Cyber Swachhta Kendra (Botnet Cleaning &amp; Malware Analysis Centre) offers free removal tools to citizens. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">साइबर स्वच्छता केंद्र नागरिकों को निःशुल्क बॉटनेट/मैलवेयर हटाने के टूल देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">272</div><div class="fact-body"><div class="fact-en">Cyber Surakshit Bharat initiative builds cybersecurity awareness across government officials. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">साइबर सुरक्षित भारत सरकारी विभागों में साइबर जागरूकता बढ़ाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">273</div><div class="fact-body"><div class="fact-en">GDPR (General Data Protection Regulation, 2018) is the European Union's landmark data privacy law. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">GDPR (2018) यूरोपीय संघ का सख्त डेटा गोपनीयता कानून है।</div></div></div>
+<div class="fact-row"><div class="fact-num">274</div><div class="fact-body"><div class="fact-en">ISO/IEC 27001 is the global international standard for Information Security Management Systems (ISMS). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">ISO 27001 सूचना सुरक्षा प्रबंधन प्रणाली का अंतर्राष्ट्रीय मानक है।</div></div></div>
+<div class="fact-row"><div class="fact-num">275</div><div class="fact-body"><div class="fact-en">PCI-DSS (Payment Card Industry Data Security Standard) protects credit/debit cardholder data. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">PCI-DSS क्रेडिट/डेबिट कार्ड डेटा की सुरक्षा का वैश्विक मानक है।</div></div></div>
+<div class="fact-row"><div class="fact-num">276</div><div class="fact-body"><div class="fact-en">HIPAA regulates healthcare/medical patient data privacy in the United States. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">HIPAA अमेरिका में स्वास्थ्य/रोगी डेटा की सुरक्षा से जुड़ा कानून है।</div></div></div>
+<div class="fact-row"><div class="fact-num">277</div><div class="fact-body"><div class="fact-en">NIST Cybersecurity Framework (CSF 2.0) organizes 6 functions: Govern, Identify, Protect, Detect, Respond, Recover. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">NIST CSF 2.0 के 6 कार्य हैं: Govern, Identify, Protect, Detect, Respond, Recover।</div></div></div>
+<div class="fact-row"><div class="fact-num">278</div><div class="fact-body"><div class="fact-en">OWASP Top 10 lists the most critical web application security risks (Broken Access Control, Injection, etc.). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">OWASP Top 10 वेब सुरक्षा के शीर्ष 10 खतरों की मानक सूची है।</div></div></div>
+<div class="fact-row"><div class="fact-num">279</div><div class="fact-body"><div class="fact-en">Plagiarism copies someone else's creative work/text without credit; Copyright protects original expression. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">कॉपीराइट मौलिक रचना की रक्षा करता है; बिना श्रेय नकल प्लेजरिज़्म है।</div></div></div>
+<div class="fact-row"><div class="fact-num">280</div><div class="fact-body"><div class="fact-en">Software Piracy illegally copies, shares, or cracks licensed software. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">सॉफ्टवेयर पाइरेसी लाइसेंस वाले सॉफ्टवेयर की अवैध कॉपी/उपयोग है।</div></div></div>
+<div class="fact-row"><div class="fact-num">281</div><div class="fact-body"><div class="fact-en">EULA (End-User License Agreement) specifies legal terms under which software may be used. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">EULA सॉफ्टवेयर उपयोग की कानूनी शर्तें तय करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">282</div><div class="fact-body"><div class="fact-en">Creative Commons (CC) lets creators grant flexible free sharing licenses while retaining credit. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">क्रिएटिव कॉमन्स लाइसेंस रचनाकारों को शर्तों के साथ मुफ्त साझा करने देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">283</div><div class="fact-body"><div class="fact-en">Open-Source Licenses (MIT, GPL) allow viewing, modifying, and redistributing source code legally. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">ओपन-सोर्स लाइसेंस (MIT, GPL) कोड देखने व सुधारने की अनुमति देते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">284</div><div class="fact-body"><div class="fact-en">Golden Hour (Financial Fraud): report online money loss to 1930 immediately so banks freeze funds! <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">ऑनलाइन ठगी के तुरंत बाद 1930 पर रिपोर्ट करने से रकम फ्रीज़ हो सकती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">285</div><div class="fact-body"><div class="fact-en">Sanchar Saathi / Chakshu portal lets Indian citizens report suspected fraud calls, SMS &amp; lost phones. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">संचार साथी / चक्षु पोर्टल पर संदिग्ध फर्जी कॉल और खोए फोन रिपोर्ट होते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">286</div><div class="fact-body"><div class="fact-en">TAFCOP portal checks how many mobile SIM connections are currently issued in your name. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">TAFCOP पोर्टल से अपने नाम पर जारी सिम कार्ड की जाँच कर सकते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">287</div><div class="fact-body"><div class="fact-en">e-Shiksha / Cyber Jagrookta Diwas (1st Wednesday monthly) promotes student cyber safety. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">साइबर जागरूकता दिवस छात्रों को सुरक्षित इंटरनेट उपयोग सिखाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">288</div><div class="fact-body"><div class="fact-en">Ethical Hacking certifications: CEH (EC-Council), CompTIA Security+, CISSP, OSCP. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">प्रमुख सुरक्षा प्रमाणपत्र: CEH, Security+, CISSP, OSCP।</div></div></div>
+<div class="fact-row"><div class="fact-num">289</div><div class="fact-body"><div class="fact-en">AI-Powered Phishing drafts flawless personalized scam emails in seconds across any language. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">AI फ़िशिंग किसी भी भाषा में बेहद विश्वसनीय नकली ईमेल तुरंत बना सकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">290</div><div class="fact-body"><div class="fact-en">Prompt Injection attacks manipulate AI chatbots into ignoring safety rules or leaking data. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">प्रॉम्प्ट इंजेक्शन AI चैटबॉट को भ्रमित कर गुप्त डेटा निकलवाने की कोशिश है।</div></div></div>
+<div class="fact-row"><div class="fact-num">291</div><div class="fact-body"><div class="fact-en">Data Poisoning corrupts an AI model's training dataset so it behaves maliciously later. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">डेटा पॉइज़निंग AI ट्रेनिंग डेटा में गलत जानकारी मिलाकर मॉडल बिगाड़ता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">292</div><div class="fact-body"><div class="fact-en">Deepfake Detection tools analyze audio frequencies and micro-expressions to spot AI fakes. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">डीपफेक डिटेक्शन टूल AI द्वारा बने नकली वीडियो/ऑडियो की पहचान करते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">293</div><div class="fact-body"><div class="fact-en">Quantum Key Distribution (QKD) uses quantum physics to guarantee eavesdropping detection. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">QKD क्वांटम भौतिकी से डेटा चोरी होने पर तुरंत पकड़ लेता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">294</div><div class="fact-body"><div class="fact-en">Confidential Computing encrypts data even while actively processed inside CPU RAM. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">कॉन्फिडेंशियल कंप्यूटिंग डेटा को RAM में प्रोसेस होते समय भी एन्क्रिप्ट रखता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">295</div><div class="fact-body"><div class="fact-en">SBOM (Software Bill of Materials) lists every open-source library inside software to spot flaws fast. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">SBOM सॉफ्टवेयर में प्रयुक्त सभी घटकों की सूची है ताकि खामी तुरंत मिले।</div></div></div>
+<div class="fact-row"><div class="fact-num">296</div><div class="fact-body"><div class="fact-en">API Security enforces strict authentication, schemas, and rate limits on mobile/cloud endpoints. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">API सुरक्षा क्लाउड व मोबाइल ऐप डेटा इंटरफ़ेस की रक्षा करती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">297</div><div class="fact-body"><div class="fact-en">Bug disclosure timeline (Coordinated Vulnerability Disclosure) typically gives vendors 90 days to patch. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">जिम्मेदार डिस्क्लोज़र में कंपनी को पैच बनाने हेतु सामान्यतः 90 दिन मिलते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">298</div><div class="fact-body"><div class="fact-en">India's Cyber Resilience focuses on Indigenous cryptography, DPDP compliance &amp; 5G/IoT security. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">भारत की साइबर रणनीति स्वदेशी क्रिप्टोग्राफी और 5G/IoT सुरक्षा पर बल देती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">299</div><div class="fact-body"><div class="fact-en">Privacy by Design builds user data protection directly into apps from Day 1 — not as an afterthought. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">प्राइवेसी बाय डिज़ाइन पहले दिन से ही ऐप में गोपनीयता सुरक्षा शामिल करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">300</div><div class="fact-body"><div class="fact-en">Final Exam Rule: Virus needs host | Worm self-spreads | Trojan fakes | AES=Symmetric | RSA=Asymmetric | SHA-256=Hash! <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">परीक्षा नियम: वायरस=होस्ट | वॉर्म=स्वतः | ट्रोजन=धोखा | AES=सिमेट्रिक | RSA=असममित | SHA-256=हैश।</div></div></div>
+        </div>
+
+        <div class="next-nav-grid">
+            <a class="next-card" href="internet-browser-and-email.html">
+                <i class="fa-solid fa-arrow-left lead"></i>
+                <div><small>Previous Chapter</small><strong>Ch 09: Internet &amp; E-mail</strong></div>
+            </a>
+            <a class="next-card" href="./">
+                <i class="fa-solid fa-compass lead"></i>
+                <div><small>All 14 Chapters</small><strong>Computer Subject Hub</strong></div>
+            </a>
+            <a class="next-card" href="digital-payments-and-e-governance.html">
+                <i class="fa-solid fa-arrow-right lead"></i>
+                <div><small>Next Chapter</small><strong>Ch 11: E-Gov &amp; Payments</strong></div>
+            </a>
+        </div>
+
+    </div>
+</main>
+
+<div id="site-footer"></div>
+<script src="../../js/layout.js"></script>
+<script>
+(function(){
+    function bindHairpin(scroller, thumb, autoToggle) {
+        if (!scroller || !thumb) return;
+        function sync() {
+            var max = scroller.scrollWidth - scroller.clientWidth;
+            if (max <= 2) {
+                thumb.style.width = '100%';
+                thumb.style.transform = 'translate3d(0,0,0)';
+                if (autoToggle) thumb.parentNode.style.display = 'none';
+                return;
+            }
+            if (autoToggle) thumb.parentNode.style.display = '';
+            var ratio = scroller.clientWidth / scroller.scrollWidth;
+            var wPct = Math.max(14, Math.min(100, ratio * 100));
+            var xPct = (scroller.scrollLeft / max) * (100 - wPct);
+            thumb.style.width = wPct.toFixed(1) + '%';
+            thumb.style.transform = 'translate3d(' + xPct.toFixed(2) + '%, 0, 0)';
+        }
+        scroller.addEventListener('scroll', sync, { passive: true });
+        window.addEventListener('resize', sync);
+        sync();
+    }
+    bindHairpin(document.querySelector('.chapter-rail'), document.querySelector('.chapter-rail-box .hairpin-thumb'), false);
+    var tableScrollers = document.querySelectorAll('.table-scroll');
+    for (var i = 0; i < tableScrollers.length; i++) {
+        var next = tableScrollers[i].nextElementSibling;
+        if (next && next.classList.contains('table-hairpin')) {
+            bindHairpin(tableScrollers[i], next.querySelector('.hairpin-thumb'), true);
+        }
+    }
+})();
+</script>
+</body>
+</html>
