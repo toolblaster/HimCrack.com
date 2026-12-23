@@ -138,14 +138,35 @@
     content: ''; position: absolute; top: 50%; left: 0; right: 0; height: 1px;
     background: linear-gradient(90deg, transparent, var(--primary), transparent); opacity: 0.35; z-index: 1;
 }
-.divider-tag {
-    position: relative; z-index: 2; display: inline-flex; align-items: center; gap: 6px;
+.page-layout .section-heading-divider .divider-tag {
+    position: relative; z-index: 2; display: inline-block; max-width: 96%;
     background: var(--card-bg); border: 1px solid var(--card-border);
-    padding: 5px 14px; border-radius: 999px; font-size: 0.78rem; font-weight: 800;
-    color: var(--text-main); text-transform: uppercase; letter-spacing: 0.4px;
+    padding: 5px 15px; border-radius: 999px; font-size: 0.75rem; font-weight: 800;
+    color: var(--text-main); text-transform: uppercase; letter-spacing: 0.35px;
+    line-height: 1.3; text-align: center; text-wrap: balance;
     box-shadow: 0 3px 10px rgba(15, 23, 42, 0.06);
 }
-.divider-tag-lead { display: inline-flex; align-items: center; gap: 5px; color: var(--primary); }
+[data-theme="dark"] .page-layout .section-heading-divider .divider-tag {
+    color: #e2e8f0; background: #1e293b; border-color: #3b82f6;
+}
+.page-layout .section-heading-divider .divider-tag-lead {
+    display: inline; white-space: normal; color: var(--primary);
+}
+[data-theme="dark"] .page-layout .section-heading-divider .divider-tag-lead {
+    color: #60a5fa;
+}
+.page-layout .section-heading-divider .divider-tag-lead i {
+    margin-right: 5px; font-size: 0.7rem; vertical-align: -1px;
+}
+@media (max-width: 640px) {
+    .page-layout .section-heading-divider .divider-tag {
+        font-size: 0.65rem; padding: 4.5px 11px; letter-spacing: 0.2px;
+        line-height: 1.35; border-radius: 18px;
+    }
+    .page-layout .section-heading-divider .divider-tag-lead i {
+        margin-right: 4px; font-size: 0.64rem;
+    }
+}
 
 /* Dedicated Cheat-Sheet Cards & Tables (ONLY table font capped at max 12.4px) */
 .cheat-card {
@@ -172,7 +193,10 @@
 .table-scroll {
     width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch;
     border: 1px solid var(--card-border); border-radius: 9px;
+    scrollbar-width: none; -ms-overflow-style: none;
 }
+.table-scroll::-webkit-scrollbar { display: none; }
+.table-hairpin { display: none; margin-top: 6px; }
 .cs-table { width: 100%; border-collapse: collapse; font-size: 12.2px; min-width: 550px; }
 .cs-table th {
     text-align: left; padding: 8px 10px; font-size: 12px; font-weight: 800;
@@ -200,20 +224,21 @@
 .mini-box li:last-child { margin-bottom: 0; }
 
 /* Exam Traps Grid */
-.traps-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+.traps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
 .trap-card {
     background: var(--card-bg); border: 1px solid var(--card-border);
-    border-left: 4px solid #dc2626; border-radius: 12px; padding: 10px 12px;
+    border-left: 3.5px solid #dc2626; border-radius: 10px; padding: 8.5px 11px;
     transform: translateZ(0); backface-visibility: hidden;
 }
 [data-theme="dark"] .trap-card { border-left-color: #f87171; }
 .trap-title {
-    font-size: 0.82rem; font-weight: 800; color: #b91c1c;
-    margin: 0 0 4px 0; display: flex; align-items: flex-start; gap: 6px;
+    font-size: 0.76rem; font-weight: 800; color: #b91c1c;
+    margin: 0 0 3px 0; display: flex; align-items: flex-start; gap: 5px;
+    line-height: 1.32;
 }
-.trap-title i { margin-top: 2px; flex-shrink: 0; }
+.trap-title i { margin-top: 2px; flex-shrink: 0; font-size: 0.72rem; }
 [data-theme="dark"] .trap-title { color: #fca5a5; }
-.trap-desc { margin: 0; font-size: 0.77rem; color: var(--text-body); line-height: 1.45; }
+.trap-desc { margin: 0; font-size: 0.72rem; color: var(--text-body); line-height: 1.42; }
 .trap-desc strong { color: var(--text-main); }
 
 /* One-Liner Block Header & Dense Anti-Flicker Rows */
@@ -226,7 +251,7 @@
 .ol-block-head h3 { margin: 0; font-size: 0.9rem; font-weight: 800; color: var(--text-main); }
 .ol-block-head span { font-size: 0.72rem; font-weight: 700; color: var(--primary); }
 
-.facts-list { display: flex; flex-direction: column; gap: 6px; }
+.facts-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; align-items: stretch; }
 .fact-row {
     display: flex; align-items: flex-start; gap: 10px;
     background: var(--card-bg); border: 1px solid var(--card-border);
@@ -301,7 +326,10 @@
     .ch-pill { font-size: 0.7rem; padding: 5px 11px; }
     .roadmap-hub-btn { width: 100%; padding: 7px 12px; font-size: 0.72rem; }
 }
-@media (max-width: 720px) {
+@media (max-width: 960px) and (min-width: 641px) {
+    .traps-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 640px) {
     .traps-grid { grid-template-columns: 1fr; }
 }
 @media (max-width: 640px) {
@@ -325,4 +353,323 @@
     .fact-row { padding: 8px 9px; gap: 8px; }
     .fact-en { font-size: 0.8rem; }
     .fact-hi { font-size: 0.77rem; }
+}
+
+/* Compact Hero Indicator Cards Override (scoped higher specificity so it beats
+   topic-page-engine.js's injected style without !important or touching old HP GK pages) */
+.hero-glass-section .key-indicators-grid .indicator-card {
+    padding: 7px 9px; gap: 7px; border-radius: 10px;
+}
+.hero-glass-section .key-indicators-grid .indicator-icon {
+    width: 30px; height: 30px; font-size: 0.85rem; border-radius: 8px; flex-shrink: 0;
+}
+.hero-glass-section .key-indicators-grid .indicator-value {
+    font-size: 0.84rem; font-weight: 800; line-height: 1.15;
+}
+.hero-glass-section .key-indicators-grid .indicator-label {
+    font-size: 0.62rem; line-height: 1.15; margin-top: 1px;
+}
+@media (max-width: 640px) {
+    .hero-glass-section .key-indicators-grid .indicator-card {
+        padding: 5px 5px; gap: 4px;
+    }
+    .hero-glass-section .key-indicators-grid .indicator-icon {
+        width: 24px; height: 24px; font-size: 0.72rem;
+    }
+    .hero-glass-section .key-indicators-grid .indicator-value {
+        font-size: 0.68rem; letter-spacing: -0.25px;
+    }
+    .hero-glass-section .key-indicators-grid .indicator-label {
+        font-size: 0.52rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .facts-list { grid-template-columns: 1fr; gap: 6px; }
+}
+
+/* Ultra-subtle corner chapter watermark (set via data-ch="01" on .hero-glass-section) */
+.hero-glass-section[data-ch] { position: relative; overflow: hidden; }
+.hero-glass-section[data-ch]::before {
+    content: attr(data-ch);
+    position: absolute; top: 8px; left: 16px;
+    font-family: 'Poppins', 'Inter', sans-serif;
+    font-size: 3.4rem; font-weight: 800; line-height: 1;
+    color: var(--primary); opacity: 0.065;
+    pointer-events: none; user-select: none; letter-spacing: -2px;
+    z-index: 0;
+}
+[data-theme="dark"] .hero-glass-section[data-ch]::before { opacity: 0.09; color: #93c5fd; }
+.hero-glass-section[data-ch] > * { position: relative; z-index: 1; }
+@media (max-width: 640px) {
+    .hero-glass-section[data-ch]::before { font-size: 2.1rem; top: 6px; left: 10px; opacity: 0.055; }
+}
+
+/* Mobile: show 2px custom hairpin bar below horizontally scrollable tables */
+@media (max-width: 768px) {
+    .table-hairpin { display: block; }
+}
+@media (max-width: 640px) {
+    .trap-card { padding: 8px 10px; }
+    .trap-title { font-size: 0.73rem; }
+    .trap-desc { font-size: 0.69rem; line-height: 1.4; }
+}
+
+/* =====================================================================
+   CENTRAL PRINT LOCK (Sub-topic pages only)
+   - Print BLOCK karne ke liye: yeh block ACTIVE rakhein.
+   - Print ALLOW karne ke liye: is poore @media print { ... } ko comment kar dein.
+   ===================================================================== */
+@media print {
+    html, body {
+        background: #ffffff !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+    body > * {
+        display: none !important;
+    }
+    body::before {
+        content: "Printing & Save-as-PDF are disabled for HimCrack study notes. Please read online at himcrack.com.";
+        display: block !important;
+        text-align: center !important;
+        padding: 120px 24px !important;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+        font-size: 16px !important;
+        font-weight: 700 !important;
+        color: #1e293b !important;
+    }
+}
+
+/* =====================================================================
+   CENTRALIZED AUTO-RESUME + READING PROGRESS BAR (Sub-topic pages only)
+   Logic lives in js/layout.js (guarded on .fact-row presence).
+   ===================================================================== */
+.ol-progress-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: rgba(148, 163, 184, 0.18);
+    z-index: 9990;
+    pointer-events: none;
+}
+.ol-progress-fill {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, #2563eb 0%, #059669 100%);
+    transform-origin: left center;
+    transform: scaleX(0);
+    transition: transform 0.2s ease-out;
+    will-change: transform;
+}
+.ol-resume-pill {
+    position: fixed;
+    left: 50%;
+    bottom: 18px;
+    transform: translate3d(-50%, 20px, 0);
+    opacity: 0;
+    pointer-events: none;
+    z-index: 9991;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #0f172a;
+    color: #f8fafc;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 999px;
+    padding: 7px 8px 7px 14px;
+    box-shadow: 0 10px 28px rgba(15, 23, 42, 0.28);
+    font-size: 0.78rem;
+    font-weight: 700;
+    line-height: 1;
+    max-width: calc(100vw - 24px);
+    transition: opacity 0.25s ease, transform 0.25s ease;
+}
+.ol-resume-pill.is-visible {
+    opacity: 1;
+    transform: translate3d(-50%, 0, 0);
+    pointer-events: auto;
+}
+[data-theme="dark"] .ol-resume-pill {
+    background: #1e293b;
+    border-color: rgba(148, 163, 184, 0.35);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+}
+.ol-resume-go {
+    background: transparent;
+    border: none;
+    color: inherit;
+    font: inherit;
+    padding: 2px 2px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    white-space: nowrap;
+}
+.ol-resume-go .ol-resume-meta {
+    font-size: 0.68rem;
+    font-weight: 600;
+    color: #93c5fd;
+    background: rgba(59, 130, 246, 0.18);
+    padding: 3px 7px;
+    border-radius: 999px;
+}
+.ol-resume-close {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    border: none;
+    background: rgba(255, 255, 255, 0.12);
+    color: #cbd5e1;
+    font-size: 13px;
+    line-height: 1;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+.ol-resume-close:hover { background: rgba(255, 255, 255, 0.22); color: #fff; }
+.fact-row.ol-resume-focus {
+    outline: 2px solid #2563eb;
+    outline-offset: -1px;
+    background: rgba(37, 99, 235, 0.08) !important;
+    transition: background 0.6s ease, outline-color 0.6s ease;
+}
+[data-theme="dark"] .fact-row.ol-resume-focus {
+    outline-color: #60a5fa;
+    background: rgba(59, 130, 246, 0.16) !important;
+}
+@media print {
+    .ol-progress-bar, .ol-resume-pill { display: none !important; }
+}
+
+/* =====================================================================
+   TRIAL: SUB-TOPIC BOOKMARK STARS (1-block removable)
+   Remove this block + TRIAL block in layout.js to turn off completely.
+   ===================================================================== */
+.ol-star-btn {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+    margin-left: auto;
+    margin-top: 1px;
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: var(--text-muted, #64748b);
+    opacity: 0.34;
+    font-size: 13px;
+    line-height: 1;
+    cursor: pointer;
+    border-radius: 6px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 0.16s ease, color 0.16s ease, transform 0.14s ease, background 0.16s ease;
+}
+.ol-star-btn:hover {
+    opacity: 0.92;
+    color: #d97706;
+    background: rgba(217, 119, 6, 0.08);
+}
+.ol-star-btn.is-saved {
+    opacity: 1;
+    color: #d97706;
+}
+[data-theme="dark"] .ol-star-btn.is-saved {
+    color: #fbbf24;
+}
+.ol-star-btn:active { transform: scale(0.88); }
+
+.jump-pill.ol-saved-pill {
+    border-color: rgba(217, 119, 6, 0.45);
+    color: #b45309;
+    background: rgba(254, 243, 199, 0.65);
+    cursor: pointer;
+    font-family: inherit;
+    font-weight: 700;
+}
+[data-theme="dark"] .jump-pill.ol-saved-pill {
+    border-color: rgba(251, 191, 36, 0.45);
+    color: #fbbf24;
+    background: rgba(217, 119, 6, 0.16);
+}
+.jump-pill.ol-saved-pill.is-active {
+    background: #d97706;
+    border-color: #d97706;
+    color: #ffffff;
+}
+body.ol-filter-saved .fact-row:not(.is-bookmarked) {
+    display: none !important;
+}
+body.ol-filter-saved .oneliner-part-card:not(.has-saved) {
+    display: none !important;
+}
+@media print {
+    .ol-star-btn, .jump-pill.ol-saved-pill { display: none !important; }
+}
+
+/* Floating live Saved/Bookmark pill (bottom-right above Back-to-Top) */
+.ol-saved-fab {
+    position: fixed;
+    right: 18px;
+    bottom: 78px;
+    z-index: 9992;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 7px 12px;
+    border-radius: 999px;
+    border: 1px solid rgba(217, 119, 6, 0.55);
+    background: #fffbeb;
+    color: #92400e;
+    font-family: inherit;
+    font-size: 0.74rem;
+    font-weight: 800;
+    line-height: 1;
+    cursor: pointer;
+    box-shadow: 0 8px 22px rgba(15, 23, 42, 0.16);
+    opacity: 0;
+    pointer-events: none;
+    transform: translate3d(0, 14px, 0) scale(0.95);
+    transition: opacity 0.22s ease, transform 0.22s ease, background 0.18s ease, color 0.18s ease;
+}
+.ol-saved-fab.is-visible {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translate3d(0, 0, 0) scale(1);
+}
+.ol-saved-fab.is-active {
+    background: #d97706;
+    border-color: #d97706;
+    color: #ffffff;
+}
+.ol-saved-fab.is-pulse {
+    animation: olFabPulse 0.32s ease;
+}
+[data-theme="dark"] .ol-saved-fab {
+    background: #1e293b;
+    border-color: rgba(251, 191, 36, 0.55);
+    color: #fbbf24;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.42);
+}
+[data-theme="dark"] .ol-saved-fab.is-active {
+    background: #d97706;
+    border-color: #f59e0b;
+    color: #ffffff;
+}
+@keyframes olFabPulse {
+    0% { transform: translate3d(0, 0, 0) scale(1); }
+    45% { transform: translate3d(0, 0, 0) scale(1.1); }
+    100% { transform: translate3d(0, 0, 0) scale(1); }
+}
+@media (max-width: 640px) {
+    .ol-saved-fab { right: 14px; bottom: 74px; padding: 6.5px 11px; font-size: 0.72rem; }
+}
+@media print {
+    .ol-saved-fab { display: none !important; }
 }
