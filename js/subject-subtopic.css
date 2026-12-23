@@ -611,7 +611,9 @@
 body.ol-filter-saved .fact-row:not(.is-bookmarked) {
     display: none !important;
 }
-body.ol-filter-saved .oneliner-part-card:not(.has-saved) {
+body.ol-filter-saved .oneliner-part-card:not(.has-saved),
+body.ol-filter-saved .facts-list:not(.has-saved),
+body.ol-filter-saved .ol-block-head:not(.has-saved) {
     display: none !important;
 }
 @media print {
