@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Master Computer Networks for HPRCA JOA IT, HP Patwari, HRTC Conductor &amp; TCS iON exams. OSI 7 layers, TCP/IP, Topologies, Devices, IPv4/IPv6, Subnetting, Port Numbers cheat-sheets, 18 exam traps &amp; 350 bilingual one-liners.">
+    <meta name="keywords" content="Computer Networks One Liners, OSI Model 7 Layers, TCP vs UDP, Networking Port Numbers HPRCA, IPv4 vs IPv6 Subnetting, JOA IT Computer Notes, HimCrack">
+    <title>Computer Networks | Cheat-Sheet, OSI, Ports &amp; 350 One-Liners | HimCrack</title>
+
+    <link rel="canonical" href="https://himcrack.com/subject-quiz/computer/computer-networks.html">
+
+    <meta property="og:title" content="Computer Networks | Cheat-Sheet, OSI, Ports &amp; 350 One-Liners | HimCrack">
+    <meta property="og:description" content="HPRCA JOA IT &amp; TCS iON textbook-replacement guide: OSI Model, Network Topologies, Devices, IPv4/IPv6 &amp; Port Numbers cheat-sheets, 18 exam traps &amp; 350 bilingual one-liners.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://himcrack.com/subject-quiz/computer/computer-networks.html">
+    <meta property="og:image" content="https://himcrack.com/js/favicon/web-app-manifest-512x512.png">
+    <meta property="twitter:card" content="summary">
+    <meta property="twitter:title" content="Computer Networks | 350 Bilingual One-Liners | HimCrack">
+    <meta property="twitter:description" content="Complete HPRCA &amp; TCS iON cheat-sheet, 18 exam traps, and 350 bilingual one-liners on Computer Networks.">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "headline": "Computer Networks — Cheat-Sheet, 18 Traps & 350 Bilingual One-Liners",
+      "description": "Textbook-replacement bilingual study guide on Computer Networks aligned to HPRCA JOA IT, HP Patwari, HRTC Conductor, Panchayat Secretary, and TCS iON exams.",
+      "url": "https://himcrack.com/subject-quiz/computer/computer-networks.html",
+      "publisher": {
+        "@type": "Organization",
+        "name": "HimCrack",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://himcrack.com/js/favicon/android-chrome-192x192.png"
+        }
+      }
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://himcrack.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Computer", "item": "https://himcrack.com/subject-quiz/computer/" },
+        { "@type": "ListItem", "position": 3, "name": "Computer Networks", "item": "https://himcrack.com/subject-quiz/computer/computer-networks.html" }
+      ]
+    }
+    </script>
+
+    <link rel="apple-touch-icon" sizes="180x180" href="../../js/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="../../js/favicon/web-app-manifest-512x512.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="../../js/favicon/web-app-manifest-192x192.png">
+    <link rel="shortcut icon" href="../../js/favicon/favicon.ico">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Poppins:wght@600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="../../js/style.css">
+    <link rel="stylesheet" href="../../js/subject-subtopic.css">
+
+    <script>
+        document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') || 'light');
+        window.TOPIC_META = {
+            category: 'computer-networks',
+            title: 'Computer Networks',
+            subtitle: '350 One-Liners',
+            iconClass: 'fa-solid fa-network-wired',
+            headerLink: './',
+            isQuizPage: false,
+            showPrint: false,
+            rootPath: '../..'
+        };
+    </script>
+    <script src="../../js/topic-page-engine.js"></script>
+</head>
+<body>
+
+<div id="site-header"></div>
+
+<main>
+    <div class="top-meta-bar">
+        <nav aria-label="breadcrumb" class="breadcrumb-nav">
+            <ol class="breadcrumb-list">
+                <li class="breadcrumb-item"><a href="../../"><i class="fa-solid fa-house"></i> Home</a></li>
+                <li class="breadcrumb-separator"><i class="fa-solid fa-chevron-right"></i></li>
+                <li class="breadcrumb-item"><a href="./">Computer</a></li>
+                <li class="breadcrumb-separator"><i class="fa-solid fa-chevron-right"></i></li>
+                <li class="breadcrumb-item active" aria-current="page">Computer Networks</li>
+            </ol>
+        </nav>
+    </div>
+
+    <div class="page-header-top">
+        <div class="hero-glass-section" data-ch="08">
+            <div class="chapter-meta-row" aria-label="Chapter metadata">
+                <span class="cm-badge cm-ch"><i class="fa-solid fa-book-open"></i> Chapter 08 of 14</span>
+                <span class="cm-badge cm-basic"><i class="fa-solid fa-layer-group"></i> Medium</span>
+                <span class="cm-badge cm-priority"><i class="fa-solid fa-fire"></i> High Priority</span>
+            </div>
+            <h1 class="hero-title">Computer Networks</h1>
+            <p class="hero-desc">
+                Complete competitive exam revision guide (JOA IT, Patwari, SSC, Banking, Railway &amp; State Exams) — PAN/LAN/MAN/WAN, Topologies, Transmission Media, OSI 7-Layer Model, Devices, IPv4/IPv6 Subnetting &amp; Port Numbers Cheat-Sheets, 18 exam traps &amp; 350 bilingual one-liners.
+                <span class="hi-desc">कंप्यूटर नेटवर्क — नेटवर्क प्रकार, टोपोलॉजी, ट्रांसमिशन मीडिया, OSI 7 लेयर मॉडल, नेटवर्किंग डिवाइस, IPv4/IPv6 सबनेटिंग व पोर्ट नंबर चीट-शीट, 18 परीक्षा ट्रैप्स एवं 350 द्विभाषी वन-लाइनर।</span>
+            </p>
+
+            <div class="key-indicators-grid">
+                <div class="indicator-card">
+                    <div class="indicator-icon"><i class="fa-solid fa-bolt"></i></div>
+                    <div class="indicator-content">
+                        <div class="indicator-value">350 Facts</div>
+                        <div class="indicator-label">Bilingual EN+HI</div>
+                    </div>
+                </div>
+                <div class="indicator-card">
+                    <div class="indicator-icon"><i class="fa-solid fa-chart-line"></i></div>
+                    <div class="indicator-content">
+                        <div class="indicator-value">5–10 Qs</div>
+                        <div class="indicator-label">Exam Weightage</div>
+                    </div>
+                </div>
+                <div class="indicator-card">
+                    <div class="indicator-icon"><i class="fa-solid fa-network-wired"></i></div>
+                    <div class="indicator-content">
+                        <div class="indicator-value">OSI 7 Layers</div>
+                        <div class="indicator-label">TCP/IP + PDUs</div>
+                    </div>
+                </div>
+                <div class="indicator-card">
+                    <div class="indicator-icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                    <div class="indicator-content">
+                        <div class="indicator-value">18 Traps</div>
+                        <div class="indicator-label">Avoid Mistakes</div>
+                    </div>
+                </div>
+                <div class="indicator-card">
+                    <div class="indicator-icon"><i class="fa-solid fa-plug"></i></div>
+                    <div class="indicator-content">
+                        <div class="indicator-value">Ports &amp; IP</div>
+                        <div class="indicator-label">IPv4, IPv6, CIDR</div>
+                    </div>
+                </div>
+                <div class="indicator-card">
+                    <div class="indicator-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                    <div class="indicator-content">
+                        <div class="indicator-value">2026+ Trend</div>
+                        <div class="indicator-label">Wi-Fi 7, 5G, SDN</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="page-layout">
+
+        <div class="quick-jump-wrap">
+            <span class="qj-label"><i class="fa-solid fa-bolt"></i> Quick Jump:</span>
+            <nav class="oneliner-parts-strip" aria-label="Section navigation">
+                <a class="jump-pill primary" href="#ol-1">1–50 Basics</a>
+                <a class="jump-pill" href="#ol-51">51–100 Topology</a>
+                <a class="jump-pill" href="#ol-101">101–150 OSI</a>
+                <a class="jump-pill" href="#ol-151">151–200 Devices</a>
+                <a class="jump-pill" href="#ol-201">201–250 Addressing</a>
+                <a class="jump-pill" href="#ol-251">251–300 Protocols</a>
+                <a class="jump-pill" href="#ol-301">301–350 Modern</a>
+            </nav>
+        </div>
+
+        <div class="chapter-roadmap-wrap" aria-label="Computer syllabus roadmap">
+            <div class="roadmap-head">
+                <span class="rh-left"><i class="fa-solid fa-layer-group"></i> Computer Syllabus (1–14)</span>
+                <a class="rh-next" href="internet-browser-and-email.html">Next: Ch 09 Internet &amp; E-mail <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+            <div class="chapter-rail-box">
+                <nav class="chapter-rail" aria-label="Jump to other Computer chapters">
+                <a class="ch-pill" href="computer-fundamentals-and-history.html"><span class="ch-no">01</span> Fundamentals <span class="ch-lvl-dot lvl-basic" title="Basic"></span></a>
+                <a class="ch-pill" href="computer-hardware-and-memory.html"><span class="ch-no">02</span> Hardware &amp; Memory <span class="ch-lvl-dot lvl-basic" title="Basic"></span></a>
+                <a class="ch-pill" href="software-and-programming-languages.html"><span class="ch-no">03</span> Software &amp; Languages <span class="ch-lvl-dot lvl-basic" title="Basic"></span></a>
+                <a class="ch-pill" href="operating-system-and-windows.html"><span class="ch-no">04</span> OS &amp; Windows <span class="ch-lvl-dot lvl-med" title="Medium"></span></a>
+                <a class="ch-pill" href="ms-word.html"><span class="ch-no">05</span> MS Word <span class="ch-lvl-dot lvl-med" title="Medium"></span></a>
+                <a class="ch-pill" href="ms-excel.html"><span class="ch-no">06</span> MS Excel <span class="ch-lvl-dot lvl-med" title="Medium"></span></a>
+                <a class="ch-pill" href="ms-powerpoint.html"><span class="ch-no">07</span> MS PowerPoint <span class="ch-lvl-dot lvl-med" title="Medium"></span></a>
+                <a class="ch-pill active" aria-current="page" href="computer-networks.html"><span class="ch-no">08</span> Networks <span class="ch-lvl-dot lvl-med" title="Medium"></span></a>
+                <a class="ch-pill" href="internet-browser-and-email.html"><span class="ch-no">09</span> Internet &amp; E-mail <span class="ch-lvl-dot lvl-basic" title="Basic"></span></a>
+                <a class="ch-pill" href="cyber-security.html"><span class="ch-no">10</span> Cyber Security <span class="ch-lvl-dot lvl-med" title="Medium"></span></a>
+                <a class="ch-pill" href="digital-payments-and-e-governance.html"><span class="ch-no">11</span> E-Gov &amp; Payments <span class="ch-lvl-dot lvl-basic" title="Basic"></span></a>
+                <a class="ch-pill" href="number-system-and-logic-gates.html"><span class="ch-no">12</span> Number &amp; Logic <span class="ch-lvl-dot lvl-adv" title="Advanced"></span></a>
+                <a class="ch-pill" href="dbms-and-sql.html"><span class="ch-no">13</span> DBMS &amp; SQL <span class="ch-lvl-dot lvl-adv" title="Advanced"></span></a>
+                <a class="ch-pill" href="web-technology.html"><span class="ch-no">14</span> Web Technology <span class="ch-lvl-dot lvl-adv" title="Advanced"></span></a>
+                </nav>
+                <div class="hairpin-track" aria-hidden="true"><div class="hairpin-thumb"></div></div>
+            </div>
+            <a class="roadmap-hub-btn" href="./"><i class="fa-solid fa-compass"></i> Computer Hub</a>
+        </div>
+
+        <div class="section-heading-divider">
+            <span class="divider-tag"><span class="divider-tag-lead"><i class="fa-solid fa-table-cells"></i> Master</span> <span>Cheat-Sheet &amp; Concept Core</span></span>
+        </div>
+
+        <div class="cheat-card">
+            <div class="cheat-card-head">
+                <h2><i class="fa-solid fa-layer-group"></i> Complete 7-Layer OSI Model vs TCP/IP &amp; Devices (Most-Asked Exam Table)</h2>
+                <span class="table-swipe-hint">Swipe <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+            <div class="cheat-card-body">
+                <div class="table-scroll">
+                    <table class="cs-table">
+                        <thead>
+                            <tr><th>OSI Layer</th><th>Name</th><th>PDU</th><th>TCP/IP Layer</th><th>Key Devices / Protocols</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td><strong>L7</strong></td><td>Application</td><td>Data</td><td>Application</td><td>HTTP, HTTPS, FTP, DNS, SMTP</td></tr>
+                            <tr><td><strong>L6</strong></td><td>Presentation</td><td>Data</td><td>Application</td><td>TLS/SSL, JPEG, Encryption</td></tr>
+                            <tr><td><strong>L5</strong></td><td>Session</td><td>Data</td><td>Application</td><td>NetBIOS, RPC, Checkpoints</td></tr>
+                            <tr><td><strong>L4</strong></td><td>Transport</td><td><strong>Segment / Datagram</strong></td><td>Transport</td><td>TCP, UDP, Port Numbers</td></tr>
+                            <tr><td><strong>L3</strong></td><td>Network</td><td><strong>Packet</strong></td><td>Internet</td><td>Router, L3 Switch, IP, ICMP</td></tr>
+                            <tr><td><strong>L2</strong></td><td>Data Link</td><td><strong>Frame</strong></td><td>Network Access</td><td>Switch, Bridge, NIC, MAC, ARP</td></tr>
+                            <tr><td><strong>L1</strong></td><td>Physical</td><td><strong>Bits</strong></td><td>Network Access</td><td>Hub, Repeater, Modem, Cables</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="hairpin-track table-hairpin" aria-hidden="true"><div class="hairpin-thumb"></div></div>
+            </div>
+        </div>
+
+        <div class="cheat-card">
+            <div class="cheat-card-head">
+                <h2><i class="fa-solid fa-plug"></i> High-Frequency Protocols, Transport &amp; Exact Port Numbers (Direct Exam Qs)</h2>
+                <span class="table-swipe-hint">Swipe <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+            <div class="cheat-card-body">
+                <div class="table-scroll">
+                    <table class="cs-table">
+                        <thead>
+                            <tr><th>Protocol</th><th>Full Form / Purpose</th><th>Port</th><th>Transport</th><th>Exam Note</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td><strong>FTP</strong></td><td>File Transfer Protocol</td><td><strong>20 / 21</strong></td><td>TCP</td><td>20 = Data, 21 = Control</td></tr>
+                            <tr><td><strong>SSH / SFTP</strong></td><td>Secure Shell / File Transfer</td><td><strong>22</strong></td><td>TCP</td><td>Encrypted remote CLI</td></tr>
+                            <tr><td><strong>Telnet</strong></td><td>Remote Terminal Login</td><td><strong>23</strong></td><td>TCP</td><td>Plaintext (insecure)</td></tr>
+                            <tr><td><strong>SMTP</strong></td><td>Simple Mail Transfer (Send)</td><td><strong>25 / 587</strong></td><td>TCP</td><td>Outbound email</td></tr>
+                            <tr><td><strong>DNS</strong></td><td>Domain Name System</td><td><strong>53</strong></td><td>UDP / TCP</td><td>Name &rarr; IP lookup</td></tr>
+                            <tr><td><strong>DHCP</strong></td><td>Dynamic Host Config</td><td><strong>67 / 68</strong></td><td>UDP</td><td>DORA auto IP lease</td></tr>
+                            <tr><td><strong>HTTP / HTTPS</strong></td><td>Web Page Transfer</td><td><strong>80 / 443</strong></td><td>TCP</td><td>443 uses TLS/SSL</td></tr>
+                            <tr><td><strong>POP3 / IMAP</strong></td><td>Email Retrieval / Sync</td><td><strong>110 / 143</strong></td><td>TCP</td><td>SSL: 995 / 993</td></tr>
+                            <tr><td><strong>SNMP / RDP</strong></td><td>Monitor / Remote Desktop</td><td><strong>161 / 3389</strong></td><td>UDP / TCP</td><td>SNMP Traps = 162</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="hairpin-track table-hairpin" aria-hidden="true"><div class="hairpin-thumb"></div></div>
+            </div>
+        </div>
+
+        <div class="cheat-card">
+            <div class="cheat-card-head">
+                <h2><i class="fa-solid fa-diagram-project"></i> Computer Networks Core Concepts — Quick Snapshot</h2>
+            </div>
+            <div class="cheat-card-body">
+                <div class="mini-grid">
+                    <div class="mini-box">
+                        <h3><i class="fa-solid fa-globe"></i> Network Types</h3>
+                        <ul>
+                            <li><strong>PAN:</strong> 1–10 m (Bluetooth, USB)</li>
+                            <li><strong>LAN:</strong> Room/building (~1–2 km)</li>
+                            <li><strong>MAN:</strong> City-wide (5–50 km)</li>
+                            <li><strong>WAN:</strong> Countries (Internet)</li>
+                        </ul>
+                    </div>
+                    <div class="mini-box">
+                        <h3><i class="fa-solid fa-sitemap"></i> Topologies &amp; Links</h3>
+                        <ul>
+                            <li><strong>Bus:</strong> Backbone + 2 terminators</li>
+                            <li><strong>Star:</strong> Central Switch/Hub</li>
+                            <li><strong>Ring:</strong> Token passing loop</li>
+                            <li><strong>Mesh:</strong> <code>n(n-1)/2</code> links</li>
+                        </ul>
+                    </div>
+                    <div class="mini-box">
+                        <h3><i class="fa-solid fa-wave-square"></i> Transmission Media</h3>
+                        <ul>
+                            <li><strong>UTP/STP:</strong> RJ-45, max 100 m</li>
+                            <li><strong>Coaxial:</strong> Cable TV, BNC plug</li>
+                            <li><strong>Fiber:</strong> Light (TIR), zero EMI</li>
+                            <li><strong>Wireless:</strong> Radio, Micro, IR</li>
+                        </ul>
+                    </div>
+                    <div class="mini-box">
+                        <h3><i class="fa-solid fa-address-card"></i> IPv4 Classes (A–E)</h3>
+                        <ul>
+                            <li><strong>A (1–126):</strong> /8 &bull; <strong>B (128–191):</strong> /16</li>
+                            <li><strong>C (192–223):</strong> /24 (254 hosts)</li>
+                            <li><strong>D (224–239):</strong> Multicast</li>
+                            <li><strong>E (240–255):</strong> Experimental</li>
+                        </ul>
+                    </div>
+                    <div class="mini-box">
+                        <h3><i class="fa-solid fa-terminal"></i> CLI Diagnostic Tools</h3>
+                        <ul>
+                            <li><strong><code>ping</code>:</strong> ICMP reachability / RTT</li>
+                            <li><strong><code>tracert</code>:</strong> Router hop path</li>
+                            <li><strong><code>ipconfig</code>:</strong> IP, Mask, Gateway</li>
+                            <li><strong><code>nslookup</code>:</strong> DNS record query</li>
+                        </ul>
+                    </div>
+                    <div class="mini-box">
+                        <h3><i class="fa-solid fa-wifi"></i> IEEE 802 Standards</h3>
+                        <ul>
+                            <li><strong>802.3:</strong> Ethernet (CSMA/CD)</li>
+                            <li><strong>802.11:</strong> Wi-Fi (CSMA/CA)</li>
+                            <li><strong>802.15.1:</strong> Bluetooth WPAN</li>
+                            <li><strong>802.16:</strong> WiMAX broadband</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-heading-divider">
+            <span class="divider-tag"><span class="divider-tag-lead"><i class="fa-solid fa-triangle-exclamation"></i> Top 18 Exam Traps</span> <span>&amp; Confusions</span></span>
+        </div>
+
+        <div class="traps-grid">
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 1: Hub vs Switch vs Router</div>
+                <p class="trap-desc"><strong>Hub</strong> = Layer 1 (broadcasts to ALL ports). <strong>Switch</strong> = Layer 2 (forwards by MAC). <strong>Router</strong> = Layer 3 (routes by IP across networks).</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 2: IPv4 vs IPv6 vs MAC Bit Size</div>
+                <p class="trap-desc"><strong>IPv4</strong> = <strong>32-bit</strong> (dotted decimal). <strong>MAC</strong> = <strong>48-bit</strong> (hexadecimal). <strong>IPv6</strong> = <strong>128-bit</strong> (8 hex groups).</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 3: TCP vs UDP (BIGGEST TRAP)</div>
+                <p class="trap-desc"><strong>TCP</strong> = connection-oriented, reliable, ordered (HTTP, FTP, SMTP). <strong>UDP</strong> = connectionless, fast, no ACK (DNS, DHCP, TFTP, VoIP).</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 4: Half-Duplex vs Full-Duplex</div>
+                <p class="trap-desc"><strong>Half-Duplex</strong> = both ways, one at a time (<em>Walkie-Talkie</em>). <strong>Full-Duplex</strong> = both ways simultaneously (<em>Telephone</em>).</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 5: Star vs Mesh Topology Reliability</div>
+                <p class="trap-desc"><strong>Star</strong> has a central switch/hub (single point of failure). <strong>Mesh</strong> needs <strong>n(n−1)/2</strong> links and offers highest fault tolerance.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 6: 127.0.0.1 vs 0.0.0.0 vs 255.255.255.255</div>
+                <p class="trap-desc"><strong>127.0.0.1</strong> = Loopback (self-test). <strong>0.0.0.0</strong> = unspecified/default route. <strong>255.255.255.255</strong> = limited broadcast.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 7: Class A/B/C First Octet Trap</div>
+                <p class="trap-desc"><strong>Class A:</strong> 1–126 (127 reserved). <strong>Class B:</strong> 128–191. <strong>Class C:</strong> 192–223. <strong>D:</strong> 224–239 (Multicast). <strong>E:</strong> 240–255.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 8: FTP Port 20 vs Port 21</div>
+                <p class="trap-desc"><strong>Port 20</strong> carries FTP <em>Data</em> transfer. <strong>Port 21</strong> carries FTP <em>Control</em> commands (login, directory listing).</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 9: HTTP (80) vs HTTPS (443)</div>
+                <p class="trap-desc"><strong>HTTP</strong> = Port <strong>80</strong> (plaintext). <strong>HTTPS</strong> = Port <strong>443</strong> (encrypted via TLS/SSL).</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 10: Telnet (23) vs SSH (22)</div>
+                <p class="trap-desc"><strong>Telnet</strong> = Port <strong>23</strong> (insecure plaintext). <strong>SSH</strong> = Port <strong>22</strong> (encrypted secure remote shell).</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 11: DNS vs DHCP vs ARP</div>
+                <p class="trap-desc"><strong>DNS</strong> = Domain name &rarr; IP. <strong>DHCP</strong> = auto-assigns IP config. <strong>ARP</strong> = IP &rarr; MAC address (<code>RARP</code> = reverse).</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 12: SMTP vs POP3 vs IMAP</div>
+                <p class="trap-desc"><strong>SMTP</strong> = <em>Sending</em> mail (25/587). <strong>POP3</strong> = downloads &amp; deletes (110). <strong>IMAP</strong> = syncs mail on server (143).</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 13: OSI PDU Names by Layer</div>
+                <p class="trap-desc">L4 = <strong>Segment</strong> (TCP) / Datagram (UDP), L3 = <strong>Packet</strong>, L2 = <strong>Frame</strong>, L1 = <strong>Bits</strong>.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 14: Bridge vs Switch vs Repeater</div>
+                <p class="trap-desc"><strong>Repeater</strong> regenerates weak signals (L1). <strong>Bridge</strong> connects 2 LAN segments (L2). <strong>Switch</strong> is a multi-port bridge (L2).</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 15: Private IP Ranges (RFC 1918)</div>
+                <p class="trap-desc"><strong>10.0.0.0/8</strong>, <strong>172.16.0.0–172.31.255.255</strong>, and <strong>192.168.0.0/16</strong> — never routed on the public Internet!</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 16: CSMA/CD vs CSMA/CA</div>
+                <p class="trap-desc"><strong>CSMA/CD</strong> (Collision <em>Detection</em>) = wired <strong>Ethernet</strong> (802.3). <strong>CSMA/CA</strong> (Collision <em>Avoidance</em>) = wireless <strong>Wi-Fi</strong> (802.11).</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 17: Coaxial vs Twisted Pair vs Fiber</div>
+                <p class="trap-desc"><strong>Optical Fiber</strong> transmits <em>light pulses</em> via total internal reflection — completely immune to EMI &amp; fastest over long distances.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 18: Cross-Over vs Straight-Through Cable</div>
+                <p class="trap-desc"><strong>Straight-Through</strong> connects <em>different</em> devices (PC–Switch). <strong>Cross-Over</strong> connects <em>similar</em> devices (PC–PC, Switch–Switch).</p>
+            </div>
+        </div>
+
+        <div class="section-heading-divider">
+            <span class="divider-tag"><span class="divider-tag-lead"><i class="fa-solid fa-bolt"></i> 350 Bilingual</span> <span>High-Yield One-Liners</span></span>
+        </div>
+
+        <div class="ol-block-head" id="ol-1">
+            <h3>Part 1: Network Basics, Types (PAN/LAN/MAN/WAN), Transmission Modes &amp; Switching</h3>
+            <span>Facts 1–50</span>
+        </div>
+        <div class="facts-list">
+<div class="fact-row"><div class="fact-num">1</div><div class="fact-body"><div class="fact-en">A computer network is an interconnection of two or more autonomous computing devices sharing data and resources. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">कंप्यूटर नेटवर्क डेटा व संसाधन साझा करने हेतु आपस में जुड़े कंप्यूटरों का समूह है।</div></div></div>
+<div class="fact-row"><div class="fact-num">2</div><div class="fact-body"><div class="fact-en">ARPANET (1969) was the world's first operational packet-switching network and the precursor to the Internet. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">ARPANET (1969) विश्व का पहला पैकेट-स्विचिंग नेटवर्क और इंटरनेट का पूर्वज था।</div></div></div>
+<div class="fact-row"><div class="fact-num">3</div><div class="fact-body"><div class="fact-en">PAN (Personal Area Network) spans roughly 1 to 10 metres around an individual (e.g., Bluetooth, USB, NFC). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">PAN किसी व्यक्ति के लगभग 1 से 10 मीटर दायरे में काम करता है (जैसे Bluetooth)।</div></div></div>
+<div class="fact-row"><div class="fact-num">4</div><div class="fact-body"><div class="fact-en">LAN (Local Area Network) connects devices within a single room, office, school, or building (up to ~1–2 km). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">LAN एक कमरे, कार्यालय या भवन के भीतर उपकरणों को जोड़ता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">5</div><div class="fact-body"><div class="fact-en">MAN (Metropolitan Area Network) covers a city or large town (roughly 5 to 50 km), e.g., cable TV networks. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">MAN एक शहर या बड़े कस्बे के क्षेत्र को कवर करता है (जैसे केबल टीवी नेटवर्क)।</div></div></div>
+<div class="fact-row"><div class="fact-num">6</div><div class="fact-body"><div class="fact-en">WAN (Wide Area Network) spans countries or continents; the Internet is the largest WAN in the world. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">WAN देशों या महाद्वीपों तक फैला होता है; इंटरनेट विश्व का सबसे बड़ा WAN है।</div></div></div>
+<div class="fact-row"><div class="fact-num">7</div><div class="fact-body"><div class="fact-en">CAN (Campus Area Network) interconnects multiple LANs across a university campus or corporate park. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">CAN एक विश्वविद्यालय परिसर या कॉर्पोरेट पार्क के कई LAN को जोड़ता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">8</div><div class="fact-body"><div class="fact-en">SAN (Storage Area Network) is a dedicated high-speed network providing block-level access to storage arrays. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">SAN स्टोरेज डिवाइस को ब्लॉक-लेवल हाई-स्पीड एक्सेस देने वाला नेटवर्क है।</div></div></div>
+<div class="fact-row"><div class="fact-num">9</div><div class="fact-body"><div class="fact-en">VPN (Virtual Private Network) creates an encrypted secure tunnel over a public network like the Internet. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">VPN सार्वजनिक इंटरनेट पर एन्क्रिप्टेड सुरक्षित टनल बनाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">10</div><div class="fact-body"><div class="fact-en">Intranet is a private internal network restricted to an organization's authorized employees. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">इंट्रानेट किसी संगठन के अधिकृत कर्मचारियों तक सीमित निजी नेटवर्क है।</div></div></div>
+<div class="fact-row"><div class="fact-num">11</div><div class="fact-body"><div class="fact-en">Extranet extends controlled Intranet access to authorized external partners, vendors, or customers. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">एक्स्ट्रानेट बाहरी साझेदारों या ग्राहकों को नियंत्रित इंट्रानेट पहुँच देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">12</div><div class="fact-body"><div class="fact-en">In Simplex mode, communication is strictly unidirectional (one-way), e.g., TV, Radio, Keyboard to CPU. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">सिम्प्लेक्स मोड में संचार केवल एक दिशा में होता है (जैसे रेडियो, टीवी, कीबोर्ड)।</div></div></div>
+<div class="fact-row"><div class="fact-num">13</div><div class="fact-body"><div class="fact-en">In Half-Duplex mode, both devices can transmit and receive, but NOT simultaneously (e.g., Walkie-Talkie). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">हाफ-डुप्लेक्स में दोनों तरफ संचार होता है, पर एक समय में एक ही (जैसे वॉकी-टॉकी)।</div></div></div>
+<div class="fact-row"><div class="fact-num">14</div><div class="fact-body"><div class="fact-en">In Full-Duplex mode, both devices transmit and receive simultaneously (e.g., Telephone call). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">फुल-डुप्लेक्स में दोनों तरफ एक साथ डेटा भेजना व प्राप्त करना संभव है (जैसे टेलीफोन)।</div></div></div>
+<div class="fact-row"><div class="fact-num">15</div><div class="fact-body"><div class="fact-en">Bandwidth is the maximum data-transfer capacity of a channel, measured in bits per second (bps, Mbps, Gbps). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">बैंडविड्थ किसी चैनल की अधिकतम डेटा क्षमता है, जिसे bps/Mbps/Gbps में मापते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">16</div><div class="fact-body"><div class="fact-en">Throughput is the actual rate of successful data delivery achieved over a channel (always &le; bandwidth). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">थ्रूपुट वास्तव में सफलतापूर्वक स्थानांतरित डेटा की दर है (हमेशा बैंडविड्थ से कम/बराबर)।</div></div></div>
+<div class="fact-row"><div class="fact-num">17</div><div class="fact-body"><div class="fact-en">Latency (Delay) is the time taken for a data packet to travel from source to destination (measured in ms). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">लेटेंसी डेटा पैकेट को स्रोत से गंतव्य तक पहुँचने में लगा समय (ms) है।</div></div></div>
+<div class="fact-row"><div class="fact-num">18</div><div class="fact-body"><div class="fact-en">Jitter is the variation in packet arrival times, critical for real-time VoIP and video calls. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">जिटर पैकेट पहुँचने के समय में उतार-चढ़ाव है, जो VoIP/वीडियो कॉल को प्रभावित करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">19</div><div class="fact-body"><div class="fact-en">Attenuation is the loss of signal strength as it travels longer distances through a medium. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">अटेन्यूएशन दूरी बढ़ने के साथ सिग्नल की शक्ति में होने वाली कमी है।</div></div></div>
+<div class="fact-row"><div class="fact-num">20</div><div class="fact-body"><div class="fact-en">Crosstalk is unwanted electrical interference caused by signals in adjacent copper wires. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">क्रॉसस्टॉक पास के तांबे के तारों के सिग्नल से उत्पन्न अवांछित हस्तक्षेप है।</div></div></div>
+<div class="fact-row"><div class="fact-num">21</div><div class="fact-body"><div class="fact-en">Client-Server architecture uses dedicated centralized servers that fulfill requests from client devices. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">क्लाइंट-सर्वर आर्किटेक्चर में केंद्रीय सर्वर क्लाइंट के अनुरोधों को पूरा करते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">22</div><div class="fact-body"><div class="fact-en">Peer-to-Peer (P2P) network has no dedicated server; every computer acts as both client and server. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">पीयर-टू-पीयर (P2P) में कोई अलग सर्वर नहीं होता; हर कंप्यूटर समान भूमिका निभाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">23</div><div class="fact-body"><div class="fact-en">Circuit Switching establishes a dedicated physical path before data transfer (used in traditional PSTN telephony). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">सर्किट स्विचिंग में डेटा भेजने से पहले समर्पित भौतिक पथ बनता है (जैसे पारंपरिक टेलीफोन)।</div></div></div>
+<div class="fact-row"><div class="fact-num">24</div><div class="fact-body"><div class="fact-en">Packet Switching splits messages into independent packets routed dynamically (used by the Internet). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">पैकेट स्विचिंग डेटा को छोटे पैकेटों में बाँटकर स्वतंत्र रूप से भेजती है (जैसे इंटरनेट)।</div></div></div>
+<div class="fact-row"><div class="fact-num">25</div><div class="fact-body"><div class="fact-en">Message Switching stores and forwards entire messages at each intermediate node (no dedicated path). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">मैसेज स्विचिंग पूरे संदेश को हर नोड पर स्टोर कर आगे भेजती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">26</div><div class="fact-body"><div class="fact-en">Unicast sends data from one single sender to one specific receiver (1-to-1). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">यूनिकास्ट एक प्रेषक से केवल एक निश्चित प्राप्तकर्ता को डेटा भेजता है (1-to-1)।</div></div></div>
+<div class="fact-row"><div class="fact-num">27</div><div class="fact-body"><div class="fact-en">Broadcast sends data from one sender to ALL nodes on the local network segment (1-to-all). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">ब्रॉडकास्ट एक प्रेषक से नेटवर्क के सभी नोड्स को डेटा भेजता है (1-to-all)।</div></div></div>
+<div class="fact-row"><div class="fact-num">28</div><div class="fact-body"><div class="fact-en">Multicast sends data from one sender to a subscribed group of receivers (1-to-many). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">मल्टीकास्ट एक प्रेषक से चुनिंदा समूह के प्राप्तकर्ताओं को डेटा भेजता है (1-to-many)।</div></div></div>
+<div class="fact-row"><div class="fact-num">29</div><div class="fact-body"><div class="fact-en">Anycast delivers a packet to the nearest or topologically closest node sharing the same IP address. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">एनीकास्ट पैकेट को समान IP वाले सबसे नजदीकी नोड तक पहुँचाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">30</div><div class="fact-body"><div class="fact-en">Baseband transmission sends digital signals using the entire bandwidth for a single channel (e.g., Ethernet). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">बेसबैंड एक समय में एक ही डिजिटल सिग्नल के लिए पूरी बैंडविड्थ उपयोग करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">31</div><div class="fact-body"><div class="fact-en">Broadband transmission sends multiple analog/modulated signals simultaneously over different frequencies. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">ब्रॉडबैंड अलग-अलग फ्रीक्वेंसी पर एक साथ कई सिग्नल भेजता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">32</div><div class="fact-body"><div class="fact-en">Serial transmission sends data 1 bit at a time over a single channel; used for long distances. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">सीरियल ट्रांसमिशन एक तार पर एक बार में 1 बिट भेजता है; लंबी दूरी हेतु उपयुक्त।</div></div></div>
+<div class="fact-row"><div class="fact-num">33</div><div class="fact-body"><div class="fact-en">Parallel transmission sends multiple bits simultaneously over separate wires; prone to skew over long distances. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">पैरेलल ट्रांसमिशन कई तारों पर एक साथ कई बिट भेजता है; छोटी दूरी हेतु उपयुक्त।</div></div></div>
+<div class="fact-row"><div class="fact-num">34</div><div class="fact-body"><div class="fact-en">Synchronous transmission sends continuous bit blocks synchronized by a shared clock signal. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">सिंक्रोनस ट्रांसमिशन साझा क्लॉक सिग्नल के साथ लगातार डेटा ब्लॉक भेजता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">35</div><div class="fact-body"><div class="fact-en">Asynchronous transmission sends 1 byte at a time framed by Start and Stop bits. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">एसिंक्रोनस ट्रांसमिशन स्टार्ट और स्टॉप बिट के साथ एक-एक बाइट भेजता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">36</div><div class="fact-body"><div class="fact-en">FDM (Frequency Division Multiplexing) divides channel bandwidth into non-overlapping frequency bands (analog). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">FDM चैनल को अलग-अलग फ्रीक्वेंसी बैंड में बाँटता है (एनालॉग)।</div></div></div>
+<div class="fact-row"><div class="fact-num">37</div><div class="fact-body"><div class="fact-en">TDM (Time Division Multiplexing) assigns fixed repeating time slots to each signal on a digital link. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">TDM हर सिग्नल को निश्चित समय स्लॉट आवंटित करता है (डिजिटल)।</div></div></div>
+<div class="fact-row"><div class="fact-num">38</div><div class="fact-body"><div class="fact-en">WDM (Wavelength Division Multiplexing) combines multiple light wavelengths over a single optical fiber. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">WDM एक ऑप्टिकल फाइबर में कई प्रकाश तरंगदैर्ध्य भेजने की तकनीक है।</div></div></div>
+<div class="fact-row"><div class="fact-num">39</div><div class="fact-body"><div class="fact-en">Node refers to any addressable device (PC, printer, router, switch) connected to a network. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">नोड नेटवर्क से जुड़ा कोई भी उपकरण (PC, प्रिंटर, राउटर) होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">40</div><div class="fact-body"><div class="fact-en">NIC (Network Interface Card) provides the physical hardware interface to connect a device to a network. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">NIC कंप्यूटर को नेटवर्क से जोड़ने वाला हार्डवेयर इंटरफ़ेस कार्ड है।</div></div></div>
+<div class="fact-row"><div class="fact-num">41</div><div class="fact-body"><div class="fact-en">Protocol is a standardized set of rules governing format, timing, and error handling of data exchange. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">प्रोटोकॉल डेटा संचार को नियंत्रित करने वाले नियमों का मानक समूह है।</div></div></div>
+<div class="fact-row"><div class="fact-num">42</div><div class="fact-body"><div class="fact-en">The three key elements of a protocol are Syntax (structure), Semantics (meaning), and Timing (when/how fast). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">प्रोटोकॉल के तीन मुख्य तत्व सिंटैक्स, सिमेंटिक्स और टाइमिंग हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">43</div><div class="fact-body"><div class="fact-en">ISP (Internet Service Provider) provides end-users with access to the Internet (e.g., Jio, Airtel, BSNL). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">ISP उपयोगकर्ताओं को इंटरनेट सेवा प्रदान करने वाली कंपनी है।</div></div></div>
+<div class="fact-row"><div class="fact-num">44</div><div class="fact-body"><div class="fact-en">SOHO stands for Small Office/Home Office network. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">SOHO का पूरा नाम Small Office/Home Office नेटवर्क है।</div></div></div>
+<div class="fact-row"><div class="fact-num">45</div><div class="fact-body"><div class="fact-en">Backbone network is the high-capacity core link interconnecting smaller regional LANs and WANs. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">बैकबोन नेटवर्क छोटे LAN/WAN को जोड़ने वाला उच्च-क्षमता मुख्य लिंक है।</div></div></div>
+<div class="fact-row"><div class="fact-num">46</div><div class="fact-body"><div class="fact-en">MTU (Maximum Transmission Unit) for standard Ethernet frames is 1500 bytes. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">मानक ईथरनेट के लिए MTU (अधिकतम पैकेट आकार) 1500 बाइट्स है।</div></div></div>
+<div class="fact-row"><div class="fact-num">47</div><div class="fact-body"><div class="fact-en">RTT (Round-Trip Time) is the duration for a signal to go to a destination and return an acknowledgment. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">RTT सिग्नल के जाने और वापस प्रतिक्रिया आने का कुल समय है।</div></div></div>
+<div class="fact-row"><div class="fact-num">48</div><div class="fact-body"><div class="fact-en">Quality of Service (QoS) prioritizes time-sensitive traffic like voice and video over bulk downloads. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">QoS भारी डाउनलोड की तुलना में वॉइस और वीडियो ट्रैफ़िक को प्राथमिकता देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">49</div><div class="fact-body"><div class="fact-en">Zero-rating or Net Neutrality requires ISPs to treat all Internet data equally without throttling specific apps. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">नेट न्यूट्रैलिटी के तहत ISP को सभी इंटरनेट डेटा के साथ समान व्यवहार करना होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">50</div><div class="fact-body"><div class="fact-en">Dark Fiber refers to unused optical fiber cables already laid underground awaiting future lease/activation. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">डार्क फाइबर पहले से बिछाई गई अप्रयुक्त ऑप्टिकल फाइबर केबल को कहते हैं।</div></div></div>
+        </div>
+
+        <div class="ol-block-head" id="ol-51">
+            <h3>Part 2: Network Topologies, Transmission Media &amp; IEEE 802 Standards</h3>
+            <span>Facts 51–100</span>
+        </div>
+        <div class="facts-list">
+<div class="fact-row"><div class="fact-num">51</div><div class="fact-body"><div class="fact-en">Network Topology defines the geometric arrangement (physical or logical) of nodes and links. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">नेटवर्क टोपोलॉजी नोड्स और केबलों की ज्यामितीय व्यवस्था को दर्शाती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">52</div><div class="fact-body"><div class="fact-en">In Bus topology, all nodes share a single central backbone cable terminated at both ends to stop reflections. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">बस टोपोलॉजी में सभी कंप्यूटर एक ही मुख्य केबल (बैकबोन) से जुड़े होते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">53</div><div class="fact-body"><div class="fact-en">A Terminator at both ends of a Bus cable absorbs stray signals and prevents signal bounce. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">बस टोपोलॉजी के दोनों सिरों पर टर्मिनेटर सिग्नल रिफ्लेक्शन रोकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">54</div><div class="fact-body"><div class="fact-en">In Star topology, every node connects individually to a central Hub or Switch. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">स्टार टोपोलॉजी में प्रत्येक नोड सीधे केंद्रीय हब या स्विच से जुड़ा होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">55</div><div class="fact-body"><div class="fact-en">Major disadvantage of Star topology: if the central Hub/Switch fails, the entire network goes down. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">स्टार टोपोलॉजी में केंद्रीय हब/स्विच खराब होने पर पूरा नेटवर्क बंद हो जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">56</div><div class="fact-body"><div class="fact-en">In Ring topology, each device connects to two neighbors forming a closed circular loop. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">रिंग टोपोलॉजी में प्रत्येक डिवाइस दो पड़ोसियों से जुड़कर बंद गोला बनाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">57</div><div class="fact-body"><div class="fact-en">In Ring topology, a 'Token' circulates to grant permission to transmit (Token Passing prevents collisions). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">रिंग टोपोलॉजी में डेटा भेजने की अनुमति 'टोकन' द्वारा दी जाती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">58</div><div class="fact-body"><div class="fact-en">In Full Mesh topology, every node has a dedicated point-to-point link to every other node. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">फुल मेश में हर नोड का हर दूसरे नोड से सीधा लिंक होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">59</div><div class="fact-body"><div class="fact-en">Number of links needed in a Full Mesh of n devices = n(n − 1) / 2. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">n उपकरणों वाले फुल मेश नेटवर्क में आवश्यक लिंक = n(n − 1) / 2।</div></div></div>
+<div class="fact-row"><div class="fact-num">60</div><div class="fact-body"><div class="fact-en">Each node in a Full Mesh of n devices requires (n − 1) I/O ports. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">फुल मेश के प्रत्येक नोड में (n − 1) पोर्ट की आवश्यकता होती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">61</div><div class="fact-body"><div class="fact-en">Mesh topology offers the highest reliability, privacy, and fault tolerance — but is the most expensive to cable. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">मेश टोपोलॉजी सर्वाधिक विश्वसनीय है, पर सबसे महंगी होती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">62</div><div class="fact-body"><div class="fact-en">Tree topology is a hierarchical combination of Star networks connected to a Bus backbone. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">ट्री टोपोलॉजी बस बैकबोन से जुड़े स्टार नेटवर्कों का पदानुक्रमित रूप है।</div></div></div>
+<div class="fact-row"><div class="fact-num">63</div><div class="fact-body"><div class="fact-en">Hybrid topology combines two or more distinct topologies (e.g., Star + Ring or Star + Bus). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">हाइब्रिड टोपोलॉजी दो या अधिक टोपोलॉजी का संयोजन है।</div></div></div>
+<div class="fact-row"><div class="fact-num">64</div><div class="fact-body"><div class="fact-en">Point-to-Point topology links exactly two nodes directly with a dedicated channel. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">पॉइंट-टू-पॉइंट टोपोलॉजी सीधे दो नोड्स को एक समर्पित लिंक से जोड़ती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">65</div><div class="fact-body"><div class="fact-en">Transmission media are classified into Guided (Wired/Bounded) and Unguided (Wireless/Unbounded). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">ट्रांसमिशन मीडिया दो प्रकार के होते हैं: गाइडेड (वायर्ड) और अनगाइडेड (वायरलेस)।</div></div></div>
+<div class="fact-row"><div class="fact-num">66</div><div class="fact-body"><div class="fact-en">Twisted Pair cable twists copper wire pairs together to cancel out electromagnetic interference (EMI) and crosstalk. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">ट्विस्टेड पेयर केबल में तारों को EMI और क्रॉसस्टॉक कम करने हेतु लपेटा जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">67</div><div class="fact-body"><div class="fact-en">UTP (Unshielded Twisted Pair) is the cheapest and most common cable used in office LANs. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">UTP सबसे सस्ती और सामान्य LAN केबल है।</div></div></div>
+<div class="fact-row"><div class="fact-num">68</div><div class="fact-body"><div class="fact-en">STP (Shielded Twisted Pair) adds metallic foil shielding to reduce external interference further. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">STP में बाहरी हस्तक्षेप रोकने हेतु धातु की परत (शील्ड) होती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">69</div><div class="fact-body"><div class="fact-en">RJ-45 (8-pin) connector is used with Ethernet Twisted Pair cables; RJ-11 (4-pin) is used for telephone lines. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">ईथरनेट में RJ-45 और टेलीफोन लाइन में RJ-11 कनेक्टर का उपयोग होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">70</div><div class="fact-body"><div class="fact-en">Cat 5e supports up to 1 Gbps; Cat 6 supports up to 10 Gbps (short runs ~55 m); Cat 6a supports 10 Gbps to 100 m. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">Cat 5e (1 Gbps), Cat 6 (10 Gbps छोटी दूरी) और Cat 6a (10 Gbps 100m तक) देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">71</div><div class="fact-body"><div class="fact-en">Maximum recommended cable length for standard Ethernet UTP (100BASE-TX / 1000BASE-T) is 100 metres. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">मानक ईथरनेट UTP केबल की अधिकतम लंबाई 100 मीटर होती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">72</div><div class="fact-body"><div class="fact-en">Straight-Through Ethernet cable connects unlike devices (e.g., PC to Switch, Switch to Router). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">स्ट्रेट-थ्रू केबल अलग-अलग डिवाइस (जैसे PC–Switch) जोड़ती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">73</div><div class="fact-body"><div class="fact-en">Cross-Over Ethernet cable connects similar devices (e.g., PC to PC, Switch to Switch). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">क्रॉस-ओवर केबल समान डिवाइस (जैसे PC–PC) जोड़ती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">74</div><div class="fact-body"><div class="fact-en">Coaxial cable has a central copper core, insulator, braided metal shield, and outer plastic jacket. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">कोएक्सियल केबल में केंद्रीय कॉपर कोर, इंसुलेटर, मेटल शील्ड और बाहरी जैकेट होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">75</div><div class="fact-body"><div class="fact-en">BNC (Bayonet Neill–Concelman) connector is commonly used with Thinnet coaxial cable. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">कोएक्सियल केबल में BNC कनेक्टर का उपयोग किया जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">76</div><div class="fact-body"><div class="fact-en">Optical Fiber cable transmits data as pulses of light using the principle of Total Internal Reflection (TIR). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">ऑप्टिकल फाइबर पूर्ण आंतरिक परावर्तन (TIR) द्वारा प्रकाश के रूप में डेटा भेजती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">77</div><div class="fact-body"><div class="fact-en">Structure of Optical Fiber: inner high-refractive-index Core surrounded by lower-index Cladding and protective Jacket. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">ऑप्टिकल फाइबर के अंदर कोर, उसके ऊपर क्लैडिंग और बाहर जैकेट होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">78</div><div class="fact-body"><div class="fact-en">Single-Mode Fiber (SMF) uses laser light for very long distances (tens of km); Multi-Mode Fiber (MMF) uses LEDs for shorter spans. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">SMF (लेज़र) लंबी दूरी हेतु और MMF (LED) छोटी दूरी हेतु प्रयुक्त होती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">79</div><div class="fact-body"><div class="fact-en">Optical Fiber is completely immune to electromagnetic interference (EMI) and offers the highest bandwidth. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">ऑप्टिकल फाइबर EMI से पूरी तरह सुरक्षित और सर्वाधिक बैंडविड्थ वाली केबल है।</div></div></div>
+<div class="fact-row"><div class="fact-num">80</div><div class="fact-body"><div class="fact-en">Radio Waves (3 kHz–1 GHz) are omnidirectional and penetrate walls — ideal for Wi-Fi, FM radio, and Bluetooth. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">रेडियो तरंगें सर्वदिशात्मक होती हैं और दीवारों के पार जा सकती हैं (Wi-Fi, रेडियो)।</div></div></div>
+<div class="fact-row"><div class="fact-num">81</div><div class="fact-body"><div class="fact-en">Microwaves (1 GHz–300 GHz) are unidirectional and require Line-of-Sight (LOS) transmission. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">माइक्रोवेव एकदिशात्मक होती हैं और इन्हें सीधी दृष्टि रेखा (LOS) चाहिए।</div></div></div>
+<div class="fact-row"><div class="fact-num">82</div><div class="fact-body"><div class="fact-en">Infrared (IR) waves have short range, cannot penetrate solid walls, and are used in TV remotes. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">इन्फ्रारेड तरंगें दीवार के पार नहीं जा सकतीं; इनका उपयोग टीवी रिमोट में होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">83</div><div class="fact-body"><div class="fact-en">Geostationary satellites orbit at ~35,786 km above the equator, appearing fixed relative to Earth. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">भू-स्थैतिक उपग्रह पृथ्वी से लगभग 35,786 किमी की ऊँचाई पर परिक्रमा करते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">84</div><div class="fact-body"><div class="fact-en">LEO (Low Earth Orbit) satellites (e.g., Starlink) orbit at ~500–2,000 km for much lower latency. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">LEO उपग्रह (जैसे Starlink) 500–2,000 किमी पर घूमते हैं जिससे लेटेंसी कम होती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">85</div><div class="fact-body"><div class="fact-en">IEEE 802.3 is the standard for wired Ethernet LANs (uses CSMA/CD). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">IEEE 802.3 वायर्ड ईथरनेट का मानक है (CSMA/CD का उपयोग)।</div></div></div>
+<div class="fact-row"><div class="fact-num">86</div><div class="fact-body"><div class="fact-en">IEEE 802.5 is the standard for Token Ring LANs. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">IEEE 802.5 टोकन रिंग नेटवर्क का मानक है।</div></div></div>
+<div class="fact-row"><div class="fact-num">87</div><div class="fact-body"><div class="fact-en">IEEE 802.11 is the standard family for Wireless LAN (Wi-Fi) — uses CSMA/CA. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">IEEE 802.11 वाई-फाई (WLAN) का मानक है (CSMA/CA का उपयोग)।</div></div></div>
+<div class="fact-row"><div class="fact-num">88</div><div class="fact-body"><div class="fact-en">IEEE 802.15.1 is the standard for Bluetooth (WPAN); IEEE 802.15.4 is used for Zigbee (IoT). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">802.15.1 ब्लूटूथ और 802.15.4 ज़िगबी (IoT) का मानक है।</div></div></div>
+<div class="fact-row"><div class="fact-num">89</div><div class="fact-body"><div class="fact-en">IEEE 802.16 is the standard for WiMAX (wireless metropolitan broadband). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">IEEE 802.16 वाईमैक्स (WiMAX) का मानक है।</div></div></div>
+<div class="fact-row"><div class="fact-num">90</div><div class="fact-body"><div class="fact-en">IEEE 802.11n = Wi-Fi 4; 802.11ac = Wi-Fi 5; 802.11ax = Wi-Fi 6/6E; 802.11be = Wi-Fi 7. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">802.11n=Wi-Fi 4, ac=Wi-Fi 5, ax=Wi-Fi 6 और be=Wi-Fi 7 है।</div></div></div>
+<div class="fact-row"><div class="fact-num">91</div><div class="fact-body"><div class="fact-en">Wi-Fi traditionally operates in the unlicensed 2.4 GHz (longer range) and 5 GHz (faster speed) bands; 6E/7 add 6 GHz. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">Wi-Fi 2.4 GHz (लंबी रेंज), 5 GHz (तेज गति) और 6E/7 में 6 GHz बैंड उपयोग करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">92</div><div class="fact-body"><div class="fact-en">Bluetooth operates in the 2.4 GHz ISM band using Frequency Hopping Spread Spectrum (FHSS). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">ब्लूटूथ 2.4 GHz बैंड में FHSS तकनीक के साथ काम करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">93</div><div class="fact-body"><div class="fact-en">NFC (Near Field Communication) operates at 13.56 MHz over a range of ~4 cm or less (tap-to-pay). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">NFC 13.56 MHz पर ~4 सेमी तक काम करता है (टैप-टू-पे)।</div></div></div>
+<div class="fact-row"><div class="fact-num">94</div><div class="fact-body"><div class="fact-en">RFID (Radio Frequency Identification) uses tags and readers for automated tracking (e.g., FASTag on highways). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">RFID टैग व रीडर से ट्रैकिंग करता है (जैसे हाइवे पर FASTag)।</div></div></div>
+<div class="fact-row"><div class="fact-num">95</div><div class="fact-body"><div class="fact-en">Li-Fi (Light Fidelity) transmits high-speed data using visible LED light fluctuations. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">Li-Fi दृश्यमान LED प्रकाश द्वारा हाई-स्पीड डेटा भेजने की तकनीक है।</div></div></div>
+<div class="fact-row"><div class="fact-num">96</div><div class="fact-body"><div class="fact-en">T568A and T568B are the two standard pinout wiring orders for terminating RJ-45 Ethernet cables. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">RJ-45 केबल बनाने के लिए T568A और T568B मानक वायरिंग क्रम हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">97</div><div class="fact-body"><div class="fact-en">10BASE-T = 10 Mbps; 100BASE-TX (Fast Ethernet) = 100 Mbps; 1000BASE-T (Gigabit) = 1 Gbps. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">10BASE-T (10 Mbps), 100BASE-TX (100 Mbps), 1000BASE-T (1 Gbps)।</div></div></div>
+<div class="fact-row"><div class="fact-num">98</div><div class="fact-body"><div class="fact-en">PoE (Power over Ethernet, IEEE 802.3af/at) delivers both data and DC electrical power over one Ethernet cable. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">PoE एक ही ईथरनेट केबल से डेटा और बिजली दोनों देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">99</div><div class="fact-body"><div class="fact-en">SSID (Service Set Identifier) is the human-readable name of a Wi-Fi network. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">SSID किसी वाई-फाई नेटवर्क का दिखाई देने वाला नाम होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">100</div><div class="fact-body"><div class="fact-en">CSMA/CD (Ethernet) detects collisions after they happen; CSMA/CA (Wi-Fi) avoids them beforehand. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">CSMA/CD टकराव होने पर पहचानता है; CSMA/CA पहले से टकराव रोकता है।</div></div></div>
+        </div>
+
+        <div class="ol-block-head" id="ol-101">
+            <h3>Part 3: OSI 7-Layer Model, TCP/IP Suite, PDUs &amp; Encapsulation</h3>
+            <span>Facts 101–150</span>
+        </div>
+        <div class="facts-list">
+<div class="fact-row"><div class="fact-num">101</div><div class="fact-body"><div class="fact-en">OSI stands for Open Systems Interconnection — a 7-layer conceptual reference model developed by ISO (1984). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">OSI का पूरा नाम Open Systems Interconnection है (ISO द्वारा 1984 में विकसित)।</div></div></div>
+<div class="fact-row"><div class="fact-num">102</div><div class="fact-body"><div class="fact-en">Mnemonic for OSI Layers (Bottom to Top, L1 to L7): 'Please Do Not Throw Sausage Pizza Away'. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">OSI लेयर याद रखने की ट्रिक (नीचे से ऊपर): Physical, Data Link, Network, Transport, Session, Presentation, Application।</div></div></div>
+<div class="fact-row"><div class="fact-num">103</div><div class="fact-body"><div class="fact-en">Layer 1 — Physical Layer transmits raw bitstreams (0s and 1s) as electrical, optical, or radio signals. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">लेयर 1 (Physical) कच्चे बिट्स (0 व 1) को सिग्नल के रूप में भेजती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">104</div><div class="fact-body"><div class="fact-en">Layer 1 PDU is 'Bit'; devices include Hub, Repeater, Modem, Cables, and Connectors. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">लेयर 1 की इकाई (PDU) 'बिट' है; उपकरण: हब, रिपीटर, मोडेम।</div></div></div>
+<div class="fact-row"><div class="fact-num">105</div><div class="fact-body"><div class="fact-en">Layer 2 — Data Link Layer provides node-to-node delivery, MAC framing, error detection (CRC), and flow control. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">लेयर 2 (Data Link) MAC एड्रेसिंग, फ्रेमिंग और एरर डिटेक्शन (CRC) संभालती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">106</div><div class="fact-body"><div class="fact-en">Layer 2 PDU is 'Frame'; devices include Switch, Bridge, and NIC. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">लेयर 2 की इकाई 'फ्रेम' है; उपकरण: स्विच, ब्रिज, NIC।</div></div></div>
+<div class="fact-row"><div class="fact-num">107</div><div class="fact-body"><div class="fact-en">Data Link Layer has two sublayers: LLC (Logical Link Control) and MAC (Media Access Control). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">डेटा लिंक लेयर की दो उप-परतें हैं: LLC और MAC।</div></div></div>
+<div class="fact-row"><div class="fact-num">108</div><div class="fact-body"><div class="fact-en">Layer 3 — Network Layer handles logical addressing (IP) and routing packets across different networks. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">लेयर 3 (Network) लॉजिकल एड्रेसिंग (IP) और राउटिंग का काम करती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">109</div><div class="fact-body"><div class="fact-en">Layer 3 PDU is 'Packet'; key device is Router (and L3 Switch). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">लेयर 3 की इकाई 'पैकेट' है; मुख्य उपकरण राउटर है।</div></div></div>
+<div class="fact-row"><div class="fact-num">110</div><div class="fact-body"><div class="fact-en">Layer 4 — Transport Layer ensures end-to-end process delivery, segmentation, error recovery, and port addressing. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">लेयर 4 (Transport) एंड-टू-एंड डिलीवरी, पोर्ट नंबर और विश्वसनीयता (TCP/UDP) देखती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">111</div><div class="fact-body"><div class="fact-en">Layer 4 PDU is 'Segment' (for TCP) and 'Datagram' (for UDP). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">लेयर 4 की इकाई TCP हेतु 'सेगमेंट' और UDP हेतु 'डेटाग्राम' है।</div></div></div>
+<div class="fact-row"><div class="fact-num">112</div><div class="fact-body"><div class="fact-en">Layer 5 — Session Layer establishes, manages, synchronizes (checkpoints), and terminates communication sessions. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">लेयर 5 (Session) संचार सत्र (Session) को शुरू, प्रबंधित और समाप्त करती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">113</div><div class="fact-body"><div class="fact-en">Layer 6 — Presentation Layer handles data translation, encryption/decryption (TLS/SSL), and compression. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">लेयर 6 (Presentation) डेटा ट्रांसलेशन, एन्क्रिप्शन और कम्प्रेशन करती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">114</div><div class="fact-body"><div class="fact-en">Layer 7 — Application Layer provides network services directly to end-user software (HTTP, FTP, SMTP, DNS). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">लेयर 7 (Application) सीधे यूजर ऐप को सेवाएँ देती है (HTTP, FTP, SMTP, DNS)।</div></div></div>
+<div class="fact-row"><div class="fact-num">115</div><div class="fact-body"><div class="fact-en">PDU for OSI Upper Layers (L5, L6, L7) is simply called 'Data'. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">ऊपरी तीन परतों (L5–L7) की डेटा इकाई 'डेटा' कहलाती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">116</div><div class="fact-body"><div class="fact-en">Encapsulation wraps data with headers/trailers moving DOWN from Layer 7 to Layer 1 at the sender. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">प्रेषक पर डेटा L7 से L1 तक नीचे जाते समय हेडर जुड़ने की प्रक्रिया एनकैप्सुलेशन है।</div></div></div>
+<div class="fact-row"><div class="fact-num">117</div><div class="fact-body"><div class="fact-en">Decapsulation strips headers/trailers moving UP from Layer 1 to Layer 7 at the receiver. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">प्राप्तकर्ता पर L1 से L7 तक हेडर हटाने की प्रक्रिया डीकैप्सुलेशन है।</div></div></div>
+<div class="fact-row"><div class="fact-num">118</div><div class="fact-body"><div class="fact-en">Data Link Layer (L2) is the ONLY OSI layer that adds BOTH a header AND a trailer (FCS/CRC). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">डेटा लिंक लेयर एकमात्र परत है जो हेडर और ट्रेलर दोनों जोड़ती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">119</div><div class="fact-body"><div class="fact-en">The TCP/IP (DoD) model has 4 layers: Network Access (Link), Internet, Transport, and Application. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">TCP/IP मॉडल में 4 परतें हैं: लिंक, इंटरनेट, ट्रांसपोर्ट और एप्लिकेशन।</div></div></div>
+<div class="fact-row"><div class="fact-num">120</div><div class="fact-body"><div class="fact-en">TCP/IP Application Layer merges OSI Layers 5, 6, and 7 (Session, Presentation, Application). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">TCP/IP की एप्लिकेशन लेयर OSI की L5, L6 और L7 को मिला देती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">121</div><div class="fact-body"><div class="fact-en">TCP/IP Network Access Layer merges OSI Layers 1 and 2 (Physical + Data Link). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">TCP/IP की नेटवर्क एक्सेस लेयर OSI की L1 और L2 को मिलाती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">122</div><div class="fact-body"><div class="fact-en">TCP/IP Internet Layer directly corresponds to OSI Layer 3 (Network Layer). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">TCP/IP की इंटरनेट लेयर OSI की लेयर 3 (नेटवर्क) के समान है।</div></div></div>
+<div class="fact-row"><div class="fact-num">123</div><div class="fact-body"><div class="fact-en">TCP/IP was developed by DARPA in the 1970s (Vint Cerf &amp; Bob Kahn are called Fathers of the Internet). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">विंट सर्फ और बॉब काह्न को TCP/IP और इंटरनेट का जनक कहा जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">124</div><div class="fact-body"><div class="fact-en">OSI Layers 1–3 are often called Media/Network Support Layers; Layers 5–7 are Host/User Support Layers. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">L1–L3 मीडिया सपोर्ट और L5–L7 यूजर सपोर्ट परतें कहलाती हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">125</div><div class="fact-body"><div class="fact-en">Transport Layer (L4) acts as the bridge/heart between lower network layers and upper host layers. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">ट्रांसपोर्ट लेयर निचली और ऊपरी परतों के बीच सेतु का काम करती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">126</div><div class="fact-body"><div class="fact-en">Process-to-Process delivery is achieved using Port Numbers at the Transport Layer (L4). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">पोर्ट नंबर का उपयोग ट्रांसपोर्ट लेयर पर प्रोसेस-टू-प्रोसेस डिलीवरी हेतु होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">127</div><div class="fact-body"><div class="fact-en">Hop-to-Hop (Node-to-Node) delivery uses MAC Addresses at the Data Link Layer (L2). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">नोड-टू-नोड डिलीवरी डेटा लिंक लेयर पर MAC एड्रेस से होती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">128</div><div class="fact-body"><div class="fact-en">Host-to-Host delivery across multiple networks uses IP Addresses at the Network Layer (L3). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">होस्ट-टू-होस्ट डिलीवरी नेटवर्क लेयर पर IP एड्रेस से होती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">129</div><div class="fact-body"><div class="fact-en">Flow Control prevents a fast sender from overwhelming a slow receiver (e.g., Sliding Window). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">फ्लो कंट्रोल तेज प्रेषक को धीमे प्राप्तकर्ता पर डेटा भरने से रोकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">130</div><div class="fact-body"><div class="fact-en">Stop-and-Wait ARQ sends 1 frame and waits for ACK before sending the next frame. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">स्टॉप-एंड-वेट में एक फ्रेम भेजकर ACK की प्रतीक्षा की जाती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">131</div><div class="fact-body"><div class="fact-en">ICMP (Internet Control Message Protocol) operates at Layer 3 for error reporting and diagnostics (ping). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">ICMP लेयर 3 पर एरर रिपोर्टिंग और पिंग डायग्नोस्टिक्स का काम करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">132</div><div class="fact-body"><div class="fact-en">IGMP (Internet Group Management Protocol) manages IPv4 multicast group memberships at Layer 3. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">IGMP मल्टीकास्ट समूह सदस्यता को प्रबंधित करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">133</div><div class="fact-body"><div class="fact-en">RIP (Routing Information Protocol) uses Hop Count as its metric (max 15 hops; 16 = unreachable). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">RIP राउटिंग प्रोटोकॉल 'हॉप काउंट' उपयोग करता है (अधिकतम 15 हॉप्स)।</div></div></div>
+<div class="fact-row"><div class="fact-num">134</div><div class="fact-body"><div class="fact-en">OSPF (Open Shortest Path First) is a link-state routing protocol using Dijkstra's algorithm. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">OSPF लिंक-स्टेट प्रोटोकॉल है जो डाइज्क्स्ट्रा एल्गोरिदम उपयोग करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">135</div><div class="fact-body"><div class="fact-en">BGP (Border Gateway Protocol) is the core routing protocol connecting Autonomous Systems (AS) across the Internet. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">BGP पूरे इंटरनेट पर स्वायत्त नेटवर्कों (AS) को जोड़ने वाला मुख्य प्रोटोकॉल है।</div></div></div>
+<div class="fact-row"><div class="fact-num">136</div><div class="fact-body"><div class="fact-en">Static Routing requires manual table updates by an admin; Dynamic Routing updates routes automatically. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">स्टैटिक राउटिंग मैन्युअल होती है; डायनामिक राउटिंग स्वतः अपडेट होती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">137</div><div class="fact-body"><div class="fact-en">ARP (Address Resolution Protocol) maps a known IPv4 address to its corresponding MAC address. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">ARP ज्ञात IP एड्रेस से MAC एड्रेस खोजने का काम करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">138</div><div class="fact-body"><div class="fact-en">RARP (Reverse ARP) finds an IP address when only the MAC address is known (replaced by BOOTP/DHCP). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">RARP ज्ञात MAC एड्रेस से IP एड्रेस खोजता था (अब DHCP प्रयुक्त)।</div></div></div>
+<div class="fact-row"><div class="fact-num">139</div><div class="fact-body"><div class="fact-en">IPv4 header minimum size is 20 bytes (maximum 60 bytes with options). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">IPv4 हेडर का न्यूनतम आकार 20 बाइट्स होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">140</div><div class="fact-body"><div class="fact-en">TCP header minimum size is 20 bytes; UDP header is a fixed 8 bytes. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">TCP हेडर न्यूनतम 20 बाइट्स और UDP हेडर निश्चित 8 बाइट्स का होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">141</div><div class="fact-body"><div class="fact-en">TTL (Time To Live) field in an IPv4 packet decrements by 1 at each router to prevent infinite routing loops. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">TTL हर राउटर पर 1 घटता है ताकि पैकेट अनंत लूप में न फँसे।</div></div></div>
+<div class="fact-row"><div class="fact-num">142</div><div class="fact-body"><div class="fact-en">Three-Way Handshake establishes a TCP connection: SYN &rarr; SYN-ACK &rarr; ACK. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">TCP कनेक्शन 3-वे हैंडशेक (SYN → SYN-ACK → ACK) से स्थापित होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">143</div><div class="fact-body"><div class="fact-en">TCP connection termination normally uses a 4-way FIN/ACK exchange. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">TCP कनेक्शन समाप्त करने में सामान्यतः 4-वे FIN/ACK होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">144</div><div class="fact-body"><div class="fact-en">Socket Address = IP Address + Port Number (e.g., 192.168.1.10:443). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">सॉकेट एड्रेस = IP एड्रेस + पोर्ट नंबर।</div></div></div>
+<div class="fact-row"><div class="fact-num">145</div><div class="fact-body"><div class="fact-en">IP fragmentation splits a large packet when it exceeds the next link's MTU. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">जब पैकेट MTU से बड़ा हो तो उसे छोटे भागों में बाँटना फ्रेग्मेंटेशन है।</div></div></div>
+<div class="fact-row"><div class="fact-num">146</div><div class="fact-body"><div class="fact-en">Frame Check Sequence (FCS) sits in the Ethernet trailer and holds the 32-bit CRC checksum. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">ईथरनेट ट्रेलर में मौजूद FCS में 32-बिट CRC होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">147</div><div class="fact-body"><div class="fact-en">VLAN (Virtual LAN, IEEE 802.1Q) logically segments a physical switch into separate broadcast domains. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">VLAN (802.1Q) एक स्विच को तार्किक रूप से कई ब्रॉडकास्ट डोमेन में बाँटता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">148</div><div class="fact-body"><div class="fact-en">NAT (Network Address Translation) converts private internal LAN IPs into a shared public IP address. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">NAT निजी LAN IP को सार्वजनिक इंटरनेट IP में बदलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">149</div><div class="fact-body"><div class="fact-en">PAT (Port Address Translation) allows thousands of private devices to share a single public IP via unique ports. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">PAT पोर्ट नंबर के जरिये कई निजी डिवाइस को एक ही सार्वजनिक IP साझा करने देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">150</div><div class="fact-body"><div class="fact-en">STP (Spanning Tree Protocol, IEEE 802.1D) prevents Layer 2 switching loops in redundant switch topologies. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">STP नेटवर्क में लेयर-2 स्विचिंग लूप बनने से रोकता है।</div></div></div>
+        </div>
+
+        <div class="ol-block-head" id="ol-151">
+            <h3>Part 4: Networking Devices (Repeater, Hub, Bridge, Switch, Router, Gateway)</h3>
+            <span>Facts 151–200</span>
+        </div>
+        <div class="facts-list">
+<div class="fact-row"><div class="fact-num">151</div><div class="fact-body"><div class="fact-en">Repeater operates at Layer 1 (Physical); it amplifies/regenerates weak signals to extend cable distance. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">रिपीटर लेयर 1 पर कमजोर सिग्नल को पुनः मजबूत करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">152</div><div class="fact-body"><div class="fact-en">A Repeater does NOT filter traffic, read MAC/IP addresses, or connect different protocols. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">रिपीटर डेटा फ़िल्टर नहीं करता और न ही एड्रेस पढ़ता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">153</div><div class="fact-body"><div class="fact-en">Hub (Multiport Repeater) operates at Layer 1; it blindly broadcasts incoming data to ALL connected ports. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">हब लेयर 1 उपकरण है जो डेटा को सभी पोर्ट पर ब्रॉडकास्ट करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">154</div><div class="fact-body"><div class="fact-en">All ports on a Hub share ONE single collision domain and ONE broadcast domain. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">हब के सभी पोर्ट एक ही कोलिजन डोमेन साझा करते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">155</div><div class="fact-body"><div class="fact-en">Active Hub regenerates/amplifies signals using external power; Passive Hub only splits/passes signals. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">एक्टिव हब सिग्नल को बढ़ाता है; पैसिव हब केवल आगे भेजता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">156</div><div class="fact-body"><div class="fact-en">Bridge operates at Layer 2 (Data Link); it connects two LAN segments and filters frames using MAC addresses. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">ब्रिज लेयर 2 पर दो LAN सेगमेंट जोड़ता है और MAC एड्रेस से फ़िल्टर करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">157</div><div class="fact-body"><div class="fact-en">Switch (Multiport Bridge) operates at Layer 2; it forwards frames ONLY to the destination port using its MAC table. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">स्विच लेयर 2 पर MAC टेबल देखकर केवल लक्षित पोर्ट पर डेटा भेजता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">158</div><div class="fact-body"><div class="fact-en">Every port on a Switch is its OWN separate collision domain, reducing collisions drastically. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">स्विच का प्रत्येक पोर्ट अपना अलग कोलिजन डोमेन होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">159</div><div class="fact-body"><div class="fact-en">A Switch runs in Full-Duplex mode by default and maintains a CAM (Content Addressable Memory) / MAC table. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">स्विच CAM/MAC टेबल रखता है और फुल-डुप्लेक्स पर काम करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">160</div><div class="fact-body"><div class="fact-en">Layer 3 (Multilayer) Switch combines hardware-speed L2 switching with basic L3 IP routing. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">लेयर-3 स्विच स्विचिंग के साथ बेसिक IP राउटिंग भी करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">161</div><div class="fact-body"><div class="fact-en">Router operates at Layer 3 (Network); it connects DIFFERENT networks and chooses the best path using IP addresses. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">राउटर लेयर 3 पर अलग-अलग नेटवर्कों को जोड़कर सर्वश्रेष्ठ मार्ग चुनता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">162</div><div class="fact-body"><div class="fact-en">Every interface/port on a Router separates BOTH collision domains AND broadcast domains. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">राउटर का हर पोर्ट ब्रॉडकास्ट डोमेन को अलग करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">163</div><div class="fact-body"><div class="fact-en">Router forwards packets based on its Routing Table (Longest Prefix Match). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">राउटर अपनी राउटिंग टेबल के आधार पर पैकेट आगे भेजता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">164</div><div class="fact-body"><div class="fact-en">Default Gateway is the IP address of the local router interface used to reach external networks. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">डिफ़ॉल्ट गेटवे बाहरी नेटवर्क तक पहुँचने हेतु स्थानीय राउटर का IP होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">165</div><div class="fact-body"><div class="fact-en">Gateway operates across ALL layers (L1–L7) as a protocol converter linking completely dissimilar network architectures. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">गेटवे अलग-अलग प्रोटोकॉल वाले नेटवर्कों को जोड़ने वाला अनुवादक उपकरण है।</div></div></div>
+<div class="fact-row"><div class="fact-num">166</div><div class="fact-body"><div class="fact-en">Modem (MOdulator–DEModulator) converts digital signals to analog for transmission and analog back to digital. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">मोडेम डिजिटल सिग्नल को एनालॉग और एनालॉग को डिजिटल में बदलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">167</div><div class="fact-body"><div class="fact-en">Modem operates at Layer 1 (Physical) / Layer 2 depending on DSL/Cable integration. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">मोडेम मुख्यतः लेयर 1 पर कार्य करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">168</div><div class="fact-body"><div class="fact-en">NIC (Network Interface Card) contains a factory-burned 48-bit MAC address. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">NIC कार्ड पर कंपनी द्वारा 48-बिट का स्थायी MAC एड्रेस अंकित होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">169</div><div class="fact-body"><div class="fact-en">WAP (Wireless Access Point) bridges wireless Wi-Fi clients onto a wired Ethernet LAN. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">वायरलेस एक्सेस पॉइंट (WAP) Wi-Fi डिवाइस को वायर्ड LAN से जोड़ता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">170</div><div class="fact-body"><div class="fact-en">BroUTER (Bridge + Router) combines Layer 2 bridging and Layer 3 routing in a single box. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">ब्राउटर (BroUTER) ब्रिज और राउटर दोनों के कार्य करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">171</div><div class="fact-body"><div class="fact-en">Firewall filters incoming and outgoing traffic based on security rules (IP, port, protocol, or application). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">फ़ायरवॉल सुरक्षा नियमों के आधार पर ट्रैफ़िक को अनुमति देता या रोकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">172</div><div class="fact-body"><div class="fact-en">Proxy Server acts as an intermediary between users and the Internet for caching, privacy, and content filtering. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">प्रॉक्सी सर्वर यूजर और इंटरनेट के बीच मध्यस्थ का काम करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">173</div><div class="fact-body"><div class="fact-en">Load Balancer distributes incoming client requests evenly across multiple backend servers. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">लोड बैलेंसर ट्रैफ़िक को कई सर्वरों में समान रूप से बाँटता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">174</div><div class="fact-body"><div class="fact-en">Media Converter links copper Ethernet (RJ-45) to optical fiber cables (e.g., SFP modules). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">मीडिया कन्वर्टर कॉपर ईथरनेट और ऑप्टिकल फाइबर को आपस में जोड़ता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">175</div><div class="fact-body"><div class="fact-en">ONT (Optical Network Terminal) terminates FTTH fiber broadband inside a home/office (e.g., JioFiber/Airtel Xstream). <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">ONT घर में फाइबर ब्रॉडबैंड सिग्नल को ईथरनेट/Wi-Fi में बदलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">176</div><div class="fact-body"><div class="fact-en">IDS (Intrusion Detection System) monitors traffic passively and alerts on attacks; IPS blocks them inline. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">IDS हमले की चेतावनी देता है; IPS हमले को सीधे रोकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">177</div><div class="fact-body"><div class="fact-en">Mesh Wi-Fi nodes automatically relay wireless signals across large homes to eliminate dead zones. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">मेश वाई-फाई पूरे बड़े घर में बिना डेड-जोन के कवरेज देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">178</div><div class="fact-body"><div class="fact-en">Managed Switch supports VLANs, SNMP, and QoS; Unmanaged Switch is plug-and-play with zero config. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">मैनेज्ड स्विच में VLAN/QoS की सुविधा होती है; अनमैनेज्ड प्लग-एंड-प्ले होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">179</div><div class="fact-body"><div class="fact-en">Cut-Through switching forwards a frame immediately after reading the destination MAC (low latency). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">कट-थ्रू स्विचिंग केवल गंतव्य MAC पढ़ते ही तुरंत फ्रेम आगे भेज देती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">180</div><div class="fact-body"><div class="fact-en">Store-and-Forward switching buffers the entire frame and checks CRC before forwarding (error-free). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">स्टोर-एंड-फॉरवर्ड पूरा फ्रेम जाँचने (CRC) के बाद ही आगे भेजता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">181</div><div class="fact-body"><div class="fact-en">A Wi-Fi Extender/Repeater boosts wireless coverage but typically halves effective throughput. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">वाई-फाई रिपीटर रेंज बढ़ाता है पर प्रभावी गति लगभग आधी हो सकती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">182</div><div class="fact-body"><div class="fact-en">Patch Panel organizes structured Ethernet cable terminations inside a server rack. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">पैच पैनल सर्वर रैक में ईथरनेट केबलों को व्यवस्थित रखता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">183</div><div class="fact-body"><div class="fact-en">Console cable (Rollover cable) connects a laptop to a router/switch's console port for initial CLI config. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">रोलओवर (कंसोल) केबल राउटर की प्रारंभिक CLI सेटिंग हेतु प्रयुक्त होती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">184</div><div class="fact-body"><div class="fact-en">Packet Sniffer (e.g., Wireshark) captures and inspects live packets traversing a network. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">वायरशार्क (Wireshark) नेटवर्क पैकेट्स को कैप्चर व विश्लेषित करने का टूल है।</div></div></div>
+<div class="fact-row"><div class="fact-num">185</div><div class="fact-body"><div class="fact-en">DHCP Relay Agent forwards DHCP requests across routers to a centralized DHCP server. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">DHCP रिले एजेंट राउटर के पार DHCP अनुरोध को केंद्रीय सर्वर तक पहुँचाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">186</div><div class="fact-body"><div class="fact-en">Transceiver (SFP/SFP+) is a hot-pluggable optical/electrical module slotted into enterprise switches. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">SFP ट्रांसीवर स्विच में लगने वाला हॉट-प्लगेबल ऑप्टिकल मॉड्यूल है।</div></div></div>
+<div class="fact-row"><div class="fact-num">187</div><div class="fact-body"><div class="fact-en">Collision Domain = segment where two simultaneous transmissions can collide and corrupt data. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">कोलिजन डोमेन वह क्षेत्र है जहाँ दो सिग्नल एक साथ टकरा सकते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">188</div><div class="fact-body"><div class="fact-en">Broadcast Domain = segment where a Layer 2 broadcast frame reaches every device. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">ब्रॉडकास्ट डोमेन वह क्षेत्र है जहाँ ब्रॉडकास्ट फ्रेम हर डिवाइस तक पहुँचता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">189</div><div class="fact-body"><div class="fact-en">A Switch does NOT break a Broadcast Domain (unless VLANs are configured). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">स्विच ब्रॉडकास्ट डोमेन को अलग नहीं करता (जब तक VLAN न बने)।</div></div></div>
+<div class="fact-row"><div class="fact-num">190</div><div class="fact-body"><div class="fact-en">A Router breaks BOTH Collision Domains and Broadcast Domains. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">राउटर कोलिजन और ब्रॉडकास्ट दोनों डोमेन को विभाजित करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">191</div><div class="fact-body"><div class="fact-en">B-RAS / BNG aggregates subscriber PPPoE/IP sessions inside broadband ISP networks. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">BNG/BRAS ब्रॉडबैंड ISP नेटवर्क में ग्राहकों के सेशन प्रबंधित करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">192</div><div class="fact-body"><div class="fact-en">Home Wi-Fi Router is usually an all-in-one device combining Router + Switch + Wireless AP + Firewall + DHCP. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">घरेलू वाई-फाई राउटर में राउटर, स्विच, AP, फ़ायरवॉल और DHCP एक साथ होते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">193</div><div class="fact-body"><div class="fact-en">Transmitter converts raw data into transmittable signals; Receiver reconstructs it. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">ट्रांसमीटर डेटा को सिग्नल में बदलता है और रिसीवर वापस डेटा बनाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">194</div><div class="fact-body"><div class="fact-en">Ethernet Hub operates using CSMA/CD; modern Full-Duplex Switch eliminates collisions completely. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">आधुनिक फुल-डुप्लेक्स स्विच में कोलिजन पूरी तरह समाप्त हो जाते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">195</div><div class="fact-body"><div class="fact-en">MAC Flooding attacks overflow a switch's CAM table, forcing it to behave like a Hub. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">MAC फ्लडिंग हमले में स्विच की टेबल भरने पर वह हब की तरह ब्रॉडकास्ट करने लगता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">196</div><div class="fact-body"><div class="fact-en">Port Mirroring (SPAN) copies traffic from one switch port to a monitoring port for analysis. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">पोर्ट मिररिंग से निगरानी हेतु किसी पोर्ट का ट्रैफ़िक कॉपी किया जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">197</div><div class="fact-body"><div class="fact-en">Captive Portal forces guest Wi-Fi users to log in or accept terms via a web page (airports, hotels). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">कैप्टिव पोर्टल पब्लिक वाई-फाई में लॉगिन वेबपेज दिखाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">198</div><div class="fact-body"><div class="fact-en">Hotspot turns a smartphone's cellular data into a local portable Wi-Fi access point (tethering). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">हॉटस्पॉट मोबाइल डेटा को पोर्टेबल वाई-फाई नेटवर्क में बदलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">199</div><div class="fact-body"><div class="fact-en">KVM Switch lets one Keyboard, Video monitor, and Mouse control multiple servers. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">KVM स्विच से एक कीबोर्ड, मॉनिटर और माउस द्वारा कई सर्वर नियंत्रित होते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">200</div><div class="fact-body"><div class="fact-en">Edge Router sits at the boundary of an organization's LAN connecting directly to the ISP. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">एज राउटर संगठन के LAN और ISP की सीमा पर स्थित होता है।</div></div></div>
+        </div>
+
+        <div class="ol-block-head" id="ol-201">
+            <h3>Part 5: IPv4 Classes, Subnetting, Private IPs, CIDR, IPv6 &amp; MAC</h3>
+            <span>Facts 201–250</span>
+        </div>
+        <div class="facts-list">
+<div class="fact-row"><div class="fact-num">201</div><div class="fact-body"><div class="fact-en">IPv4 address is 32 bits (4 bytes) long, written as 4 decimal octets separated by dots (e.g., 192.168.1.1). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">IPv4 एड्रेस 32-बिट (4 बाइट) का होता है और दशमलव ऑक्टेट में लिखा जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">202</div><div class="fact-body"><div class="fact-en">Each octet in an IPv4 address ranges from 0 to 255 (2^8 = 256 possible values). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">IPv4 के प्रत्येक ऑक्टेट का मान 0 से 255 तक हो सकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">203</div><div class="fact-body"><div class="fact-en">IPv4 provides approximately 4.3 billion (2^32 = 4,294,967,296) total unique addresses. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">IPv4 लगभग 4.3 अरब (2^32) कुल पते प्रदान करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">204</div><div class="fact-body"><div class="fact-en">Class A IPv4: first octet 1–126, default subnet mask 255.0.0.0 (/8), leading bit '0' (huge networks). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">क्लास A: 1–126, डिफ़ॉल्ट मास्क 255.0.0.0 (/8)।</div></div></div>
+<div class="fact-row"><div class="fact-num">205</div><div class="fact-body"><div class="fact-en">Class B IPv4: first octet 128–191, default subnet mask 255.255.0.0 (/16), leading bits '10'. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">क्लास B: 128–191, डिफ़ॉल्ट मास्क 255.255.0.0 (/16)।</div></div></div>
+<div class="fact-row"><div class="fact-num">206</div><div class="fact-body"><div class="fact-en">Class C IPv4: first octet 192–223, default subnet mask 255.255.255.0 (/24), leading bits '110'. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">क्लास C: 192–223, डिफ़ॉल्ट मास्क 255.255.255.0 (/24)।</div></div></div>
+<div class="fact-row"><div class="fact-num">207</div><div class="fact-body"><div class="fact-en">Class D IPv4: first octet 224–239, reserved exclusively for Multicast groups (no subnet mask). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">क्लास D (224–239) मल्टीकास्ट समूहों के लिए आरक्षित है।</div></div></div>
+<div class="fact-row"><div class="fact-num">208</div><div class="fact-body"><div class="fact-en">Class E IPv4: first octet 240–255, reserved for Experimental / Research use. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">क्लास E (240–255) प्रयोग एवं अनुसंधान हेतु आरक्षित है।</div></div></div>
+<div class="fact-row"><div class="fact-num">209</div><div class="fact-body"><div class="fact-en">127.0.0.0/8 (especially 127.0.0.1) is the Loopback address used for local host self-testing (localhost). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">127.0.0.1 लूपबैक एड्रेस (localhost) है, जो खुद के नेटवर्क स्टैक की जाँच करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">210</div><div class="fact-body"><div class="fact-en">Private IPv4 ranges (RFC 1918): 10.0.0.0/8, 172.16.0.0–172.31.255.255, and 192.168.0.0/16. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">निजी IP रेंज: 10.x.x.x, 172.16–31.x.x, और 192.168.x.x।</div></div></div>
+<div class="fact-row"><div class="fact-num">211</div><div class="fact-body"><div class="fact-en">APIPA (Automatic Private IP Addressing): Windows assigns 169.254.x.x when DHCP server is unreachable. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">DHCP न मिलने पर Windows स्वतः 169.254.x.x (APIPA) एड्रेस देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">212</div><div class="fact-body"><div class="fact-en">Usable host count in a subnet with h host bits = 2^h − 2 (subtract Network ID and Broadcast ID). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">किसी सबनेट में उपयोग योग्य होस्ट = 2^h − 2।</div></div></div>
+<div class="fact-row"><div class="fact-num">213</div><div class="fact-body"><div class="fact-en">A /24 subnet (255.255.255.0) has 256 total addresses and 254 usable hosts. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">/24 सबनेट (255.255.255.0) में 254 उपयोग योग्य होस्ट होते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">214</div><div class="fact-body"><div class="fact-en">A /25 subnet (255.255.255.128) has 126 usable hosts; /26 (255.255.255.192) has 62 usable hosts. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">/25 में 126 और /26 में 62 उपयोग योग्य होस्ट होते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">215</div><div class="fact-body"><div class="fact-en">A /30 subnet (255.255.255.252) provides exactly 2 usable hosts — standard for point-to-point router links. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">/30 सबनेट में केवल 2 होस्ट मिलते हैं (पॉइंट-टू-पॉइंट लिंक हेतु)।</div></div></div>
+<div class="fact-row"><div class="fact-num">216</div><div class="fact-body"><div class="fact-en">CIDR (Classless Inter-Domain Routing) replaces rigid A/B/C classes using flexible slash notation (e.g., /22). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">CIDR फिक्स्ड क्लास हटाकर स्लैश नोटेशन (/22 आदि) से कुशल IP वितरण करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">217</div><div class="fact-body"><div class="fact-en">VLSM (Variable Length Subnet Mask) allows subnets of different sizes within the same network. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">VLSM एक ही नेटवर्क में अलग-अलग आकार के सबनेट बनाने की सुविधा देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">218</div><div class="fact-body"><div class="fact-en">All host bits = 0 represents the Network Address; all host bits = 1 represents the Directed Broadcast Address. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">सभी होस्ट बिट 0 = नेटवर्क ID; सभी होस्ट बिट 1 = ब्रॉडकास्ट ID।</div></div></div>
+<div class="fact-row"><div class="fact-num">219</div><div class="fact-body"><div class="fact-en">255.255.255.255 is the Limited Broadcast address targeting only the local subnet. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">255.255.255.255 सीमित ब्रॉडकास्ट एड्रेस है।</div></div></div>
+<div class="fact-row"><div class="fact-num">220</div><div class="fact-body"><div class="fact-en">Performing bitwise AND between an IPv4 address and its Subnet Mask yields the Network ID. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">IP एड्रेस और सबनेट मास्क का बिटवाइज़ AND करने से नेटवर्क ID मिलती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">221</div><div class="fact-body"><div class="fact-en">IPv6 address is 128 bits (16 bytes) long, written as 8 colon-separated hexadecimal groups. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">IPv6 एड्रेस 128-बिट (16 बाइट) का हेक्साडेसिमल एड्रेस है।</div></div></div>
+<div class="fact-row"><div class="fact-num">222</div><div class="fact-body"><div class="fact-en">IPv6 provides 2^128 (~3.4 × 10^38) addresses — virtually inexhaustible. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">IPv6 में लगभग 3.4 × 10^38 अद्वितीय पते उपलब्ध हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">223</div><div class="fact-body"><div class="fact-en">In IPv6, leading zeros inside a group can be omitted, and one consecutive block of zeros can be shortened to '::'. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">IPv6 में लगातार शून्य के एक समूह को '::' से संक्षिप्त कर सकते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">224</div><div class="fact-body"><div class="fact-en">IPv6 loopback address is ::1 (equivalent to IPv4 127.0.0.1). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">IPv6 का लूपबैक एड्रेस ::1 है।</div></div></div>
+<div class="fact-row"><div class="fact-num">225</div><div class="fact-body"><div class="fact-en">IPv6 completely eliminates Broadcast addresses (replaces them with Multicast) and eliminates NAT. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">IPv6 में ब्रॉडकास्ट नहीं होता; इसकी जगह मल्टीकास्ट प्रयुक्त होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">226</div><div class="fact-body"><div class="fact-en">IPv6 link-local addresses always start with fe80::/10. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">IPv6 लिंक-लोकल एड्रेस हमेशा fe80:: से शुरू होते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">227</div><div class="fact-body"><div class="fact-en">MAC (Media Access Control) address is a 48-bit (6-byte) physical address written in 12 hex digits. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">MAC एड्रेस 48-बिट (6 बाइट) का भौतिक एड्रेस है।</div></div></div>
+<div class="fact-row"><div class="fact-num">228</div><div class="fact-body"><div class="fact-en">First 24 bits (3 bytes) of a MAC address = OUI (manufacturer ID); last 24 bits = device serial ID. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">MAC के पहले 24 बिट निर्माता (OUI) और अंतिम 24 बिट डिवाइस ID दर्शाते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">229</div><div class="fact-body"><div class="fact-en">FF:FF:FF:FF:FF:FF is the Layer 2 Ethernet broadcast MAC address. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">FF:FF:FF:FF:FF:FF लेयर-2 ईथरनेट ब्रॉडकास्ट MAC है।</div></div></div>
+<div class="fact-row"><div class="fact-num">230</div><div class="fact-body"><div class="fact-en">IP address is logical and changeable; MAC address is burned into the NIC (permanent physical ID). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">IP लॉजिकल व परिवर्तनशील होता है; MAC हार्डवेयर का स्थायी पता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">231</div><div class="fact-body"><div class="fact-en">Static IP is manually configured (used for servers/printers); Dynamic IP is leased automatically by DHCP. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">स्टैटिक IP मैन्युअल व स्थायी होता है; डायनामिक IP DHCP से स्वतः मिलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">232</div><div class="fact-body"><div class="fact-en">DHCP lease follows the 4-step DORA process: Discover &rarr; Offer &rarr; Request &rarr; Acknowledge. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">DHCP की 4-चरणीय प्रक्रिया DORA (Discover, Offer, Request, Acknowledge) है।</div></div></div>
+<div class="fact-row"><div class="fact-num">233</div><div class="fact-body"><div class="fact-en">Subnetting borrows bits from the Host portion to create additional sub-networks. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">सबनेटिंग में होस्ट भाग से बिट उधार लेकर छोटे नेटवर्क बनाए जाते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">234</div><div class="fact-body"><div class="fact-en">Supernetting (Route Aggregation) combines multiple smaller networks into a larger prefix. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">सुपरनेटिंग कई छोटे नेटवर्कों को मिलाकर एक बड़ा रूट बनाती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">235</div><div class="fact-body"><div class="fact-en">Wildcard mask is simply the inverse of a subnet mask (used in router ACLs and OSPF). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">वाइल्डकार्ड मास्क सबनेट मास्क का उल्टा (इन्वर्स) होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">236</div><div class="fact-body"><div class="fact-en">Dual-Stack runs both IPv4 and IPv6 simultaneously on routers and hosts during migration. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">ड्यूल-स्टैक में एक साथ IPv4 और IPv6 दोनों चलते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">237</div><div class="fact-body"><div class="fact-en">6to4 and Teredo are tunneling mechanisms that carry IPv6 packets across IPv4-only networks. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">टनलिंग तकनीक IPv4 नेटवर्क के ऊपर IPv6 पैकेट ले जाती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">238</div><div class="fact-body"><div class="fact-en">IPv4 header Checksum validates header integrity only; IPv6 removed the header checksum for speed. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">IPv6 ने प्रोसेसिंग तेज करने हेतु हेडर चेकसम हटा दिया।</div></div></div>
+<div class="fact-row"><div class="fact-num">239</div><div class="fact-body"><div class="fact-en">DNS A record maps a hostname to an IPv4 address; AAAA record maps a hostname to an IPv6 address. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">DNS A रिकॉर्ड IPv4 से और AAAA रिकॉर्ड IPv6 से जोड़ता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">240</div><div class="fact-body"><div class="fact-en">DNS CNAME creates an alias pointing one domain name to another; MX record directs email servers. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">CNAME उपनाम बनाता है और MX रिकॉर्ड ईमेल सर्वर बताता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">241</div><div class="fact-body"><div class="fact-en">DNS PTR record performs Reverse DNS lookup (IP address &rarr; domain name). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">PTR रिकॉर्ड रिवर्स DNS लुकअप (IP से डोमेन) करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">242</div><div class="fact-body"><div class="fact-en">Any valid host IP inside 192.168.10.0/24 lies between 192.168.10.1 and 192.168.10.254. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">192.168.10.0/24 में वैध होस्ट IP 192.168.10.1 से .254 तक हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">243</div><div class="fact-body"><div class="fact-en">Broadcast address of 192.168.10.0/24 is 192.168.10.255. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">192.168.10.0/24 का ब्रॉडकास्ट पता 192.168.10.255 है।</div></div></div>
+<div class="fact-row"><div class="fact-num">244</div><div class="fact-body"><div class="fact-en">Class A supports up to 16,777,214 hosts per network; Class C supports 254 hosts per network. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">क्लास A में ~1.67 करोड़ होस्ट और क्लास C में 254 होस्ट होते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">245</div><div class="fact-body"><div class="fact-en">IANA (Internet Assigned Numbers Authority) globally coordinates IP address pools and root DNS zones. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">IANA वैश्विक स्तर पर IP एड्रेस और पोर्ट नंबर का प्रबंधन करती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">246</div><div class="fact-body"><div class="fact-en">APNIC allocates IP addresses across the Asia-Pacific region (including India via IRINN). <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">APNIC एशिया-प्रशांत क्षेत्र (भारत सहित) में IP आवंटित करती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">247</div><div class="fact-body"><div class="fact-en">Public IPv4 addresses are globally unique and routable on the open Internet. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">सार्वजनिक IP वैश्विक स्तर पर अद्वितीय और इंटरनेट पर राउटेबल होते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">248</div><div class="fact-body"><div class="fact-en">Default subnet mask written as CIDR: Class A = /8, Class B = /16, Class C = /24. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">डिफ़ॉल्ट CIDR मास्क: क्लास A=/8, B=/16, C=/24।</div></div></div>
+<div class="fact-row"><div class="fact-num">249</div><div class="fact-body"><div class="fact-en">EUI-64 converts a 48-bit MAC address into a 64-bit IPv6 interface ID by inserting 'FFFE' in the middle. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">EUI-64 तकनीक MAC के बीच 'FFFE' जोड़कर IPv6 इंटरफ़ेस ID बनाती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">250</div><div class="fact-body"><div class="fact-en">CGNAT (Carrier-Grade NAT) lets ISPs share public IPv4 addresses among thousands of home broadband customers. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">CGNAT की मदद से ISP हजारों ग्राहकों को एक ही सार्वजनिक IPv4 साझा कराते हैं।</div></div></div>
+        </div>
+
+        <div class="ol-block-head" id="ol-251">
+            <h3>Part 6: TCP vs UDP, Core Protocols &amp; Exact Port Numbers</h3>
+            <span>Facts 251–300</span>
+        </div>
+        <div class="facts-list">
+<div class="fact-row"><div class="fact-num">251</div><div class="fact-body"><div class="fact-en">Port numbers are 16-bit integers ranging from 0 to 65,535 (65,536 total ports). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">पोर्ट नंबर 16-बिट होते हैं और 0 से 65,535 तक होते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">252</div><div class="fact-body"><div class="fact-en">Well-Known Ports: 0–1023; Registered Ports: 1024–49151; Dynamic/Ephemeral Ports: 49152–65535. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">वेल-नोन पोर्ट: 0–1023; रजिस्टर्ड: 1024–49151; डायनामिक: 49152–65535।</div></div></div>
+<div class="fact-row"><div class="fact-num">253</div><div class="fact-body"><div class="fact-en">HTTP (Hypertext Transfer Protocol) uses TCP Port 80 — transfers web pages in plaintext. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">HTTP (पोर्ट 80) वेब पेज बिना एन्क्रिप्शन के स्थानांतरित करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">254</div><div class="fact-body"><div class="fact-en">HTTPS (HTTP Secure) uses TCP Port 443 — secures web traffic with TLS/SSL encryption. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">HTTPS (पोर्ट 443) TLS/SSL एन्क्रिप्शन के साथ सुरक्षित वेब संचार करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">255</div><div class="fact-body"><div class="fact-en">FTP uses TWO ports: TCP Port 20 (Data transfer) and TCP Port 21 (Control commands). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">FTP दो पोर्ट उपयोग करता है: 20 (डेटा) और 21 (कंट्रोल)।</div></div></div>
+<div class="fact-row"><div class="fact-num">256</div><div class="fact-body"><div class="fact-en">SFTP (SSH File Transfer Protocol) runs encrypted over TCP Port 22. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">SFTP सुरक्षित फ़ाइल ट्रांसफर हेतु TCP पोर्ट 22 उपयोग करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">257</div><div class="fact-body"><div class="fact-en">TFTP (Trivial FTP) runs lightweight without authentication over UDP Port 69. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">TFTP बिना ऑथेंटिकेशन के हल्का ट्रांसफर UDP पोर्ट 69 पर करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">258</div><div class="fact-body"><div class="fact-en">SSH (Secure Shell) uses TCP Port 22 for encrypted remote command-line login. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">SSH (पोर्ट 22) सुरक्षित रिमोट लॉगिन देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">259</div><div class="fact-body"><div class="fact-en">Telnet uses TCP Port 23 for UNENCRYPTED remote terminal login (replaced by SSH). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Telnet (पोर्ट 23) बिना एन्क्रिप्शन रिमोट लॉगिन करता है (असुरक्षित)।</div></div></div>
+<div class="fact-row"><div class="fact-num">260</div><div class="fact-body"><div class="fact-en">SMTP (Simple Mail Transfer Protocol) sends emails across servers using TCP Port 25 (or 587/465 encrypted). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">SMTP ईमेल भेजने हेतु TCP पोर्ट 25 (सुरक्षित 587/465) उपयोग करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">261</div><div class="fact-body"><div class="fact-en">POP3 (Post Office Protocol v3) retrieves email via TCP Port 110 (995 with SSL) — usually deletes from server. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">POP3 (पोर्ट 110) ईमेल डाउनलोड कर सामान्यतः सर्वर से हटा देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">262</div><div class="fact-body"><div class="fact-en">IMAP (Internet Message Access Protocol) syncs email across devices via TCP Port 143 (993 with SSL). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">IMAP (पोर्ट 143) सभी डिवाइसों पर ईमेल को सर्वर के साथ सिंक रखता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">263</div><div class="fact-body"><div class="fact-en">DNS (Domain Name System) uses UDP Port 53 for fast queries (TCP 53 for zone transfers/large responses). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">DNS डोमेन नाम को IP में बदलने हेतु पोर्ट 53 (UDP/TCP) उपयोग करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">264</div><div class="fact-body"><div class="fact-en">DHCP uses UDP Ports 67 (Server) and 68 (Client). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">DHCP सर्वर पोर्ट 67 और क्लाइंट पोर्ट 68 (UDP) उपयोग करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">265</div><div class="fact-body"><div class="fact-en">SNMP (Simple Network Management Protocol) monitors network devices on UDP Port 161 (Traps on 162). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">SNMP नेटवर्क उपकरणों की निगरानी हेतु UDP पोर्ट 161/162 उपयोग करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">266</div><div class="fact-body"><div class="fact-en">NTP (Network Time Protocol) synchronizes system clocks accurately via UDP Port 123. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">NTP सिस्टम घड़ियों को सिंक करने हेतु UDP पोर्ट 123 उपयोग करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">267</div><div class="fact-body"><div class="fact-en">RDP (Remote Desktop Protocol by Microsoft) runs on TCP/UDP Port 3389. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">RDP (रिमोट डेस्कटॉप) पोर्ट 3389 उपयोग करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">268</div><div class="fact-body"><div class="fact-en">SMB (Server Message Block) shares files &amp; printers on Windows networks via TCP Port 445. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">SMB Windows फ़ाइल/प्रिंटर शेयरिंग हेतु TCP पोर्ट 445 उपयोग करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">269</div><div class="fact-body"><div class="fact-en">LDAP (Lightweight Directory Access Protocol) runs on TCP Port 389 (LDAPS on 636). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">LDAP पोर्ट 389 (सुरक्षित LDAPS पोर्ट 636) पर चलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">270</div><div class="fact-body"><div class="fact-en">MySQL database default port is TCP 3306; PostgreSQL is 5432; MongoDB is 27017. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">MySQL=3306, PostgreSQL=5432 और MongoDB=27017 पोर्ट उपयोग करते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">271</div><div class="fact-body"><div class="fact-en">Syslog sends centralized device logs on UDP Port 514. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">Syslog लॉग्स भेजने हेतु UDP पोर्ट 514 उपयोग करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">272</div><div class="fact-body"><div class="fact-en">TCP guarantees reliable delivery via Sequence Numbers, Acknowledgments (ACK), Checksums, and Retransmission. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">TCP सीक्वेंस नंबर, ACK और री-ट्रांसमिशन से विश्वसनीय डिलीवरी सुनिश्चित करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">273</div><div class="fact-body"><div class="fact-en">UDP has minimal overhead and no handshaking — ideal for live streaming, online gaming, VoIP, and DNS. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">UDP बिना हैंडशेक के तेज है — VoIP, गेमिंग, स्ट्रीमिंग व DNS हेतु आदर्श।</div></div></div>
+<div class="fact-row"><div class="fact-num">274</div><div class="fact-body"><div class="fact-en">HTTP is a Stateless protocol — Cookies and Sessions are used to remember logged-in users. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">HTTP स्टेटलेस प्रोटोकॉल है; लॉगिन याद रखने हेतु कुकीज़/सेशन लगते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">275</div><div class="fact-body"><div class="fact-en">HTTP Status Codes: 200 OK, 301 Permanent Redirect, 400 Bad Request, 403 Forbidden, 404 Not Found, 500 Server Error. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">HTTP कोड: 200 OK, 301 रीडायरेक्ट, 403 मनाही, 404 नहीं मिला, 500 सर्वर त्रुटि।</div></div></div>
+<div class="fact-row"><div class="fact-num">276</div><div class="fact-body"><div class="fact-en">MIME (Multipurpose Internet Mail Extensions) allows emails to carry images, audio, PDFs, and non-ASCII text. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">MIME ईमेल में फोटो, ऑडियो, PDF अटैच करने की सुविधा देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">277</div><div class="fact-body"><div class="fact-en">HTTP/2 introduced multiplexing over one TCP connection; HTTP/3 runs over QUIC (UDP) for lower latency. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">HTTP/3 कम लेटेंसी हेतु UDP आधारित QUIC प्रोटोकॉल पर चलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">278</div><div class="fact-body"><div class="fact-en">Kerberos (UDP/TCP Port 88) provides ticket-based secure network authentication in enterprise domains. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">Kerberos (पोर्ट 88) टिकट-आधारित सुरक्षित प्रमाणीकरण करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">279</div><div class="fact-body"><div class="fact-en">IPsec secures IP-layer communications (used widely in site-to-site VPNs) via AH and ESP protocols. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">IPsec (AH/ESP) VPN में लेयर-3 डेटा सुरक्षा प्रदान करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">280</div><div class="fact-body"><div class="fact-en">SIP (Session Initiation Protocol, Port 5060) sets up and ends VoIP voice/video calls. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">SIP (पोर्ट 5060) VoIP कॉल शुरू व समाप्त करने का प्रोटोकॉल है।</div></div></div>
+<div class="fact-row"><div class="fact-num">281</div><div class="fact-body"><div class="fact-en">RTP (Real-time Transport Protocol) carries the actual audio/video media stream over UDP. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">RTP UDP पर वास्तविक ऑडियो/वीडियो स्ट्रीम ले जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">282</div><div class="fact-body"><div class="fact-en">TLS 1.3 (Transport Layer Security) replaced older SSL 3.0 and TLS 1.0/1.1 for modern HTTPS encryption. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">आधुनिक HTTPS सुरक्षा में पुराने SSL की जगह TLS 1.3 प्रयुक्त होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">283</div><div class="fact-body"><div class="fact-en">URL structure: Scheme (https://) + Domain/Host + Port + Path + Query (?k=v) + Fragment (#id). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">URL के भाग: प्रोटोकॉल, डोमेन, पोर्ट, पाथ, क्वेरी और फ्रैगमेंट।</div></div></div>
+<div class="fact-row"><div class="fact-num">284</div><div class="fact-body"><div class="fact-en">WebSocket (ws:// / wss://) enables full-duplex real-time two-way browser-server communication. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">WebSocket ब्राउज़र व सर्वर के बीच रियल-टाइम दोतरफा संचार करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">285</div><div class="fact-body"><div class="fact-en">BGP uses TCP Port 179 to exchange routing information between Autonomous Systems. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">BGP राउटिंग डेटा बदलने हेतु TCP पोर्ट 179 उपयोग करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">286</div><div class="fact-body"><div class="fact-en">VNC (Virtual Network Computing) remote desktop typically runs on TCP Port 5900. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">VNC रिमोट डेस्कटॉप सामान्यतः पोर्ट 5900 उपयोग करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">287</div><div class="fact-body"><div class="fact-en">MQTT is a lightweight publish-subscribe protocol widely used in IoT sensors (Port 1883 / 8883 TLS). <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">MQTT IoT उपकरणों हेतु हल्का प्रोटोकॉल है (पोर्ट 1883/8883)।</div></div></div>
+<div class="fact-row"><div class="fact-num">288</div><div class="fact-body"><div class="fact-en">Active FTP opens data from server port 20; Passive FTP lets the client initiate the data connection (firewall-friendly). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">पैसिव FTP फ़ायरवॉल-फ्रेंडली है क्योंकि क्लाइंट डेटा कनेक्शन शुरू करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">289</div><div class="fact-body"><div class="fact-en">DNS Hierarchy from top down: Root (.) &rarr; TLD (.com, .in, .gov.in) &rarr; Second-Level &rarr; Subdomain. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">DNS पदानुक्रम: रूट (.) → TLD (.com/.in) → डोमेन → सबडोमेन।</div></div></div>
+<div class="fact-row"><div class="fact-num">290</div><div class="fact-body"><div class="fact-en">A fully qualified domain name ending with the root dot is called an FQDN (e.g., www.himcrack.com.). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">रूट सहित पूर्ण डोमेन नाम FQDN कहलाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">291</div><div class="fact-body"><div class="fact-en">Socks5 proxy handles arbitrary TCP/UDP traffic including DNS lookups without modifying headers. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">SOCKS5 प्रॉक्सी किसी भी TCP/UDP ट्रैफ़िक को सीधे आगे भेज सकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">292</div><div class="fact-body"><div class="fact-en">TCP Congestion Control adjusts sending rate using Slow Start and AIMD (Additive Increase, Multiplicative Decrease). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">TCP कंजेशन कंट्रोल स्लो स्टार्ट व AIMD से ट्रैफ़िक नियंत्रित करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">293</div><div class="fact-body"><div class="fact-en">Window Size in TCP determines how many unacknowledged bytes a sender may keep in flight. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">TCP विंडो साइज बताता है कि ACK के बिना कितने बाइट्स भेजे जा सकते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">294</div><div class="fact-body"><div class="fact-en">HTTP Cookie is stored on the client browser; Session data is stored on the web server. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">कुकी ब्राउज़र में और सेशन डेटा सर्वर पर सुरक्षित रहता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">295</div><div class="fact-body"><div class="fact-en">REST APIs commonly exchange structured data as JSON over HTTP/HTTPS methods (GET, POST, PUT, DELETE). <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">REST API HTTP पर JSON डेटा का आदान-प्रदान करती हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">296</div><div class="fact-body"><div class="fact-en">SNTP is a simplified version of NTP for devices needing less stringent clock accuracy. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">SNTP कम सटीक घड़ी सिंक वाले उपकरणों हेतु सरल NTP है।</div></div></div>
+<div class="fact-row"><div class="fact-num">297</div><div class="fact-body"><div class="fact-en">RADIUS (UDP 1812/1813) handles AAA — Authentication, Authorization, and Accounting. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">RADIUS नेटवर्क में AAA (प्रमाणीकरण, अधिकार, लेखांकन) करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">298</div><div class="fact-body"><div class="fact-en">ARP operates directly between Layer 2 and Layer 3 (no TCP/UDP port number). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">ARP बिना पोर्ट नंबर के सीधे L2 और L3 के बीच कार्य करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">299</div><div class="fact-body"><div class="fact-en">DNS over HTTPS (DoH, Port 443) encrypts DNS lookups to prevent ISP snooping. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">DoH (पोर्ट 443) आपकी DNS क्वेरी को एन्क्रिप्ट कर गोपनीय रखता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">300</div><div class="fact-body"><div class="fact-en">S/MIME digitally signs and encrypts email messages end-to-end. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">S/MIME ईमेल को डिजिटल रूप से साइन व एन्क्रिप्ट करता है।</div></div></div>
+        </div>
+
+        <div class="ol-block-head" id="ol-301">
+            <h3>Part 7: Wi-Fi 6/7, Error Control, CLI Tools (ping/tracert) &amp; 2026+ Trends</h3>
+            <span>Facts 301–350</span>
+        </div>
+        <div class="facts-list">
+<div class="fact-row"><div class="fact-num">301</div><div class="fact-body"><div class="fact-en">Parity Bit is the simplest error-detection method (adds 1 bit to make total 1s Even or Odd). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">पैरिटी बिट सबसे सरल एरर डिटेक्शन विधि है (कुल 1 को सम या विषम बनाती है)।</div></div></div>
+<div class="fact-row"><div class="fact-num">302</div><div class="fact-body"><div class="fact-en">CRC (Cyclic Redundancy Check) uses polynomial division and catches burst errors reliably (used in Ethernet). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">CRC बहुपद विभाजन द्वारा बर्स्ट एरर को सटीक पकड़ता है (ईथरनेट में प्रयुक्त)।</div></div></div>
+<div class="fact-row"><div class="fact-num">303</div><div class="fact-body"><div class="fact-en">Checksum sums data words (1's complement) to detect errors in IPv4, TCP, and UDP headers. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">चेकसम IPv4/TCP/UDP हेडर में त्रुटि पहचानने हेतु प्रयुक्त होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">304</div><div class="fact-body"><div class="fact-en">Hamming Code can BOTH detect AND automatically correct single-bit errors (Forward Error Correction). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">हैमिंग कोड सिंगल-बिट त्रुटि को पहचानने के साथ स्वतः ठीक भी करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">305</div><div class="fact-body"><div class="fact-en">ping uses ICMP Echo Request/Reply to test reachability and measure Round-Trip Time (RTT). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">ping कमांड ICMP से नेटवर्क कनेक्टिविटी और लेटेंसी जाँचती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">306</div><div class="fact-body"><div class="fact-en">tracert (Windows) / traceroute (Linux/Mac) lists every router hop along the path to a destination. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">tracert / traceroute गंतव्य तक के सभी राउटर हॉप्स दिखाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">307</div><div class="fact-body"><div class="fact-en">ipconfig (Windows) displays IP, Subnet Mask, and Default Gateway; ipconfig /all also shows MAC &amp; DNS. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">ipconfig /all से IP, सबनेट मास्क, गेटवे, MAC व DNS दिखते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">308</div><div class="fact-body"><div class="fact-en">ipconfig /release drops a DHCP IP; ipconfig /renew requests a fresh IP; ipconfig /flushdns clears DNS cache. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">/flushdns DNS कैश साफ़ करता है; /renew नया IP लेता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">309</div><div class="fact-body"><div class="fact-en">nslookup (and dig on Linux) queries DNS servers to inspect domain-to-IP records. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">nslookup कमांड DNS रिकॉर्ड और डोमेन-से-IP जाँचती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">310</div><div class="fact-body"><div class="fact-en">netstat displays active TCP/UDP connections, listening ports, and routing statistics. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">netstat सक्रिय कनेक्शन और खुले पोर्ट दिखाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">311</div><div class="fact-body"><div class="fact-en">arp -a displays the local IP-to-MAC cache table. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">arp -a कमांड स्थानीय IP-से-MAC कैश दिखाती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">312</div><div class="fact-body"><div class="fact-en">hostname prints the computer's network name; whoami displays the current logged-in user. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">hostname कंप्यूटर का नाम और whoami वर्तमान यूजर बताता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">313</div><div class="fact-body"><div class="fact-en">pathping (Windows) combines ping + tracert to identify exact router hops causing packet loss. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">pathping हर राउटर पर पैकेट लॉस की सटीक पहचान करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">314</div><div class="fact-body"><div class="fact-en">WEP (broken) &rarr; WPA &rarr; WPA2 (AES) &rarr; WPA3 (SAE): evolution of Wi-Fi security protocols. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Wi-Fi सुरक्षा विकास: WEP → WPA → WPA2 (AES) → WPA3।</div></div></div>
+<div class="fact-row"><div class="fact-num">315</div><div class="fact-body"><div class="fact-en">WPA3 uses SAE (Simultaneous Authentication of Equals) to block offline dictionary/brute-force attacks. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">WPA3 में SAE तकनीक पासवर्ड अनुमान लगाने वाले हमलों को रोकती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">316</div><div class="fact-body"><div class="fact-en">Wi-Fi 6 (802.11ax) introduced OFDMA and Target Wake Time (TWT) for higher efficiency and IoT battery life. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">Wi-Fi 6 (802.11ax) ने OFDMA व बैटरी बचाने हेतु TWT पेश किया।</div></div></div>
+<div class="fact-row"><div class="fact-num">317</div><div class="fact-body"><div class="fact-en">Wi-Fi 7 (802.11be) adds 320 MHz channels and Multi-Link Operation (MLO) for multi-gigabit low-latency links. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">Wi-Fi 7 (802.11be) 320 MHz चैनल और MLO के साथ मल्टी-गीगाबिट गति देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">318</div><div class="fact-body"><div class="fact-en">5G cellular brings three pillars: eMBB (ultra-fast data), URLLC (ultra-low latency), and mMTC (massive IoT). <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">5G के 3 स्तंभ: eMBB (तेज डेटा), URLLC (कम लेटेंसी), mMTC (विशाल IoT)।</div></div></div>
+<div class="fact-row"><div class="fact-num">319</div><div class="fact-body"><div class="fact-en">VoLTE carries voice calls natively over 4G LTE data packets; VoNR carries voice natively over 5G. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">VoLTE 4G पर और VoNR 5G पर हाई-क्वालिटी वॉइस कॉल चलाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">320</div><div class="fact-body"><div class="fact-en">SDN (Software-Defined Networking) separates the Control Plane (routing logic) from the Data Plane (forwarding). <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">SDN कंट्रोल प्लेन और डेटा प्लेन को अलग कर सॉफ्टवेयर से नेटवर्क चलाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">321</div><div class="fact-body"><div class="fact-en">NFV (Network Functions Virtualization) replaces dedicated hardware firewalls/routers with virtual software. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">NFV भौतिक राउटर/फ़ायरवॉल की जगह वर्चुअल सॉफ्टवेयर का उपयोग करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">322</div><div class="fact-body"><div class="fact-en">CDN (Content Delivery Network, e.g., Cloudflare) caches web assets on global edge servers for faster loading. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">CDN वेबसाइट डेटा को नजदीकी सर्वर पर कैश कर गति बढ़ाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">323</div><div class="fact-body"><div class="fact-en">Anycast DNS lets global CDN/DNS servers share one IP and answer from the closest data center. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">एनीकास्ट DNS सबसे नजदीकी सर्वर से तुरंत उत्तर देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">324</div><div class="fact-body"><div class="fact-en">Zero Trust Network Access (ZTNA) follows 'Never Trust, Always Verify' for every user, device, and request. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">ज़ीरो ट्रस्ट सुरक्षा में हर यूजर व अनुरोध की निरंतर जाँच होती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">325</div><div class="fact-body"><div class="fact-en">SASE (Secure Access Service Edge) merges SD-WAN networking with cloud-native security services. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">SASE नेटवर्किंग और क्लाउड सुरक्षा को एक प्लेटफ़ॉर्म में जोड़ता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">326</div><div class="fact-body"><div class="fact-en">BharatNet connects Gram Panchayats across India with high-speed optical fiber broadband. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">भारतनेट देश की ग्राम पंचायतों को ऑप्टिकल फाइबर ब्रॉडबैंड से जोड़ता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">327</div><div class="fact-body"><div class="fact-en">NICNET (National Informatics Centre Network) powers India's nationwide e-Governance backbone. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">NICNET भारत के ई-गवर्नेंस नेटवर्क की रीढ़ है।</div></div></div>
+<div class="fact-row"><div class="fact-num">328</div><div class="fact-body"><div class="fact-en">SWAN (State Wide Area Network) links state headquarters to districts and blocks (e.g., HIMSWAN in HP). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">SWAN राज्य मुख्यालय को जिलों/ब्लॉकों से जोड़ता है (HP में HIMSWAN)।</div></div></div>
+<div class="fact-row"><div class="fact-num">329</div><div class="fact-body"><div class="fact-en">NKN (National Knowledge Network) connects Indian universities and research labs at multi-Gbps speeds. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">NKN भारतीय विश्वविद्यालयों व शोध संस्थानों को तेज नेटवर्क से जोड़ता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">330</div><div class="fact-body"><div class="fact-en">Bluetooth 5.x increases range, doubles speed, and supports LE Audio (Auracast broadcast audio). <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">Bluetooth 5.x बेहतर रेंज, दोगुनी गति व LE Audio देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">331</div><div class="fact-body"><div class="fact-en">eSIM is an embedded programmable SIM chip that allows switching mobile carriers without a physical card. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">eSIM एक अंतर्निहित चिप है जिसमें बिना भौतिक कार्ड के नेटवर्क बदला जा सकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">332</div><div class="fact-body"><div class="fact-en">MAC Filtering allows only whitelisted MAC addresses onto a Wi-Fi network (easily spoofed alone). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">MAC फ़िल्टरिंग केवल सूचीबद्ध डिवाइसों को जोड़ती है, पर स्पूफ़ की जा सकती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">333</div><div class="fact-body"><div class="fact-en">NIC Teaming / Link Aggregation (LACP, IEEE 802.3ad) bonds multiple physical cables for speed + redundancy. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">लिंक एग्रिगेशन (LACP) गति व बैकअप हेतु कई केबलों को जोड़ता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">334</div><div class="fact-body"><div class="fact-en">MTU Jumbo Frames carry up to 9,000 bytes of payload inside data-center SAN/LAN links. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">जंबो फ्रेम्स डेटा सेंटर में 9,000 बाइट्स तक का पेलोड ले जाते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">335</div><div class="fact-body"><div class="fact-en">Submarine Fiber Cables carry over 95% of intercontinental Internet traffic beneath the oceans. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">समुद्र के नीचे बिछी फाइबर केबल 95% से अधिक वैश्विक इंटरनेट डेटा ले जाती हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">336</div><div class="fact-body"><div class="fact-en">Packet Loss occurs when packets fail to reach their destination due to congestion or bad links. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">कंजेशन या खराब केबल के कारण पैकेट का गुम होना पैकेट लॉस कहलाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">337</div><div class="fact-body"><div class="fact-en">Bit Rate is bits per second; Baud Rate is signal/symbol changes per second. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">बिट रेट (बिट्स/सेकंड) और बॉड रेट (सिग्नल परिवर्तन/सेकंड) में अंतर है।</div></div></div>
+<div class="fact-row"><div class="fact-num">338</div><div class="fact-body"><div class="fact-en">Nyquist Theorem computes max noiseless bit rate; Shannon-Hartley Theorem includes real-world noise (SNR). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">शैनन-हार्टले प्रमेय शोर (SNR) वाले चैनल की अधिकतम क्षमता बताता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">339</div><div class="fact-body"><div class="fact-en">SNR (Signal-to-Noise Ratio) measures desired signal power relative to background noise (in dB). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">SNR (dB) सिग्नल शक्ति और शोर के अनुपात को दर्शाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">340</div><div class="fact-body"><div class="fact-en">Echo Cancelation removes reflected audio loops in full-duplex VoIP and telephone networks. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">इको कैंसिलेशन VoIP कॉल में गूँज (Echo) को हटाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">341</div><div class="fact-body"><div class="fact-en">Forward Error Correction (FEC) sends redundant bits so the receiver fixes errors without retransmission. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">FEC अतिरिक्त बिट भेजता है जिससे प्राप्तकर्ता स्वतः त्रुटि ठीक कर सके।</div></div></div>
+<div class="fact-row"><div class="fact-num">342</div><div class="fact-body"><div class="fact-en">ALOHA was the earliest random-access wireless protocol developed at the University of Hawaii (1970). <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">ALOHA सबसे पुराना रैंडम-एक्सेस वायरलेस प्रोटोकॉल है।</div></div></div>
+<div class="fact-row"><div class="fact-num">343</div><div class="fact-body"><div class="fact-en">Piggybacking attaches an acknowledgment (ACK) onto an outgoing data frame to save bandwidth. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">पिगीबैकिंग बैंडविड्थ बचाने हेतु ACK को डेटा फ्रेम के साथ भेजती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">344</div><div class="fact-body"><div class="fact-en">Leaky Bucket and Token Bucket are classic traffic-shaping algorithms to control network congestion. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">लीकी बकेट और टोकन बकेट कंजेशन नियंत्रण की एल्गोरिदम हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">345</div><div class="fact-body"><div class="fact-en">DNS Caching stores resolved IP records locally (respecting TTL) to speed up repeat website visits. <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">DNS कैशिंग वेबसाइटों को दोबारा तेजी से खोलने में मदद करती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">346</div><div class="fact-body"><div class="fact-en">Private 5G lets factories, ports, and hospitals operate dedicated ultra-reliable on-site wireless networks. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">प्राइवेट 5G उद्योगों व अस्पतालों को अपना सुरक्षित वायरलेस नेटवर्क देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">347</div><div class="fact-body"><div class="fact-en">Edge Computing processes IoT/AI data near the source instead of distant cloud servers to cut latency. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">एज कंप्यूटिंग लेटेंसी घटाने हेतु डेटा को स्रोत के पास ही प्रोसेस करती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">348</div><div class="fact-body"><div class="fact-en">WireGuard is a modern, lightweight, ultra-fast open-source VPN protocol outperforming legacy OpenVPN. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">WireGuard एक आधुनिक, हल्का और तेज ओपन-सोर्स VPN प्रोटोकॉल है।</div></div></div>
+<div class="fact-row"><div class="fact-num">349</div><div class="fact-body"><div class="fact-en">6G research (targeting ~2030) aims for terahertz spectrum, sub-millisecond latency, and AI-native air interfaces. <span class="ol-tag ol-tag-trend">2026+ TREND</span></div><div class="fact-hi">6G शोध टेराहर्ट्ज़ स्पेक्ट्रम व सब-मिलीसेकंड लेटेंसी पर केंद्रित है।</div></div></div>
+<div class="fact-row"><div class="fact-num">350</div><div class="fact-body"><div class="fact-en">Final Exam Rule: Always verify OSI layer, exact port number, bit size (IPv4=32, MAC=48, IPv6=128), and TCP vs UDP first! <span class="ol-tag ol-tag-hot">HIGH YIELD</span></div><div class="fact-hi">परीक्षा नियम: हमेशा OSI लेयर, पोर्ट नंबर, बिट साइज और TCP/UDP का अंतर पहले पक्का करें।</div></div></div>
+        </div>
+
+        <div class="next-nav-grid">
+            <a class="next-card" href="ms-powerpoint.html">
+                <i class="fa-solid fa-arrow-left lead"></i>
+                <div><small>Previous Chapter</small><strong>Ch 07: MS PowerPoint</strong></div>
+            </a>
+            <a class="next-card" href="./">
+                <i class="fa-solid fa-compass lead"></i>
+                <div><small>All 14 Chapters</small><strong>Computer Subject Hub</strong></div>
+            </a>
+            <a class="next-card" href="internet-browser-and-email.html">
+                <i class="fa-solid fa-arrow-right lead"></i>
+                <div><small>Next Chapter</small><strong>Ch 09: Internet &amp; E-mail</strong></div>
+            </a>
+        </div>
+
+    </div>
+</main>
+
+<div id="site-footer"></div>
+<script src="../../js/layout.js"></script>
+<script>
+(function(){
+    function bindHairpin(scroller, thumb, autoToggle) {
+        if (!scroller || !thumb) return;
+        function sync() {
+            var max = scroller.scrollWidth - scroller.clientWidth;
+            if (max <= 2) {
+                thumb.style.width = '100%';
+                thumb.style.transform = 'translate3d(0,0,0)';
+                if (autoToggle) thumb.parentNode.style.display = 'none';
+                return;
+            }
+            if (autoToggle) thumb.parentNode.style.display = '';
+            var ratio = scroller.clientWidth / scroller.scrollWidth;
+            var wPct = Math.max(14, Math.min(100, ratio * 100));
+            var xPct = (scroller.scrollLeft / max) * (100 - wPct);
+            thumb.style.width = wPct.toFixed(1) + '%';
+            thumb.style.transform = 'translate3d(' + xPct.toFixed(2) + '%, 0, 0)';
+        }
+        scroller.addEventListener('scroll', sync, { passive: true });
+        window.addEventListener('resize', sync);
+        sync();
+    }
+    bindHairpin(document.querySelector('.chapter-rail'), document.querySelector('.chapter-rail-box .hairpin-thumb'), false);
+    var tableScrollers = document.querySelectorAll('.table-scroll');
+    for (var i = 0; i < tableScrollers.length; i++) {
+        var next = tableScrollers[i].nextElementSibling;
+        if (next && next.classList.contains('table-hairpin')) {
+            bindHairpin(tableScrollers[i], next.querySelector('.hairpin-thumb'), true);
+        }
+    }
+})();
+</script>
+</body>
+</html>
