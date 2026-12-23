@@ -520,7 +520,7 @@ function renderHeader(options = {}) {
 
     const displayTitleHTML = (title === SiteConfig.brandName)
         ? `<span class="brand-title-inline">${SiteConfig.brandName}<span class="brand-tld">.com</span></span>`
-        : `<span class="brand-title-inline">${title}</span>`;
+        : `<span class="brand-title-inline is-page-title">${title}</span>`;
 
     let cleanLink = String(rawLink || SiteConfig.root)
         .replace(/\/index\.html$/, '/')
@@ -655,6 +655,12 @@ function renderHeader(options = {}) {
                 white-space: nowrap;
                 color: inherit;
             }
+            .brand-title-inline.is-page-title {
+                font-size: 17px;
+                font-weight: 800;
+                letter-spacing: -0.3px;
+                line-height: 1.15;
+            }
             .brand-tld {
                 font-size: 0.78em;
                 font-weight: 700;
@@ -677,6 +683,7 @@ function renderHeader(options = {}) {
 
                 .brand { gap: 5px !important; }
                 .brand-name { font-size: 0.88rem !important; line-height: 1.1 !important; }
+                .brand-title-inline.is-page-title { font-size: 0.88rem; }
                 .brand-sub { font-size: 0.62rem !important; display: block; }
                 .brand-icon { font-size: 1.05rem !important; margin: 0 !important; }
                 .header-content { padding: 10px 12px !important; }
