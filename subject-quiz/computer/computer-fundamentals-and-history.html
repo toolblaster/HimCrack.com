@@ -12,13 +12,13 @@
 
     <!-- Open Graph -->
     <meta property="og:title" content="Computer Fundamentals &amp; History | Cheat-Sheet &amp; 350 One-Liners | HimCrack">
-    <meta property="og:description" content="HPRCA JOA IT &amp; HP Exam textbook-replacement guide: timeline, 5 generations, architecture cheat-sheets, 12 exam traps &amp; 350 bilingual one-liners.">
+    <meta property="og:description" content="HPRCA JOA IT &amp; HP Exam textbook-replacement guide: timeline, 5 generations, architecture cheat-sheets, 18 exam traps &amp; 350 bilingual one-liners.">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://himcrack.com/subject-quiz/computer/computer-fundamentals-and-history.html">
     <meta property="og:image" content="https://himcrack.com/js/favicon/web-app-manifest-512x512.png">
     <meta property="twitter:card" content="summary">
     <meta property="twitter:title" content="Computer Fundamentals &amp; History | 350 Bilingual One-Liners | HimCrack">
-    <meta property="twitter:description" content="Complete HPRCA-level cheat-sheet, 12 exam traps, and 350 bilingual one-liners on Computer Fundamentals &amp; History.">
+    <meta property="twitter:description" content="Complete HPRCA-level cheat-sheet, 18 exam traps, and 350 bilingual one-liners on Computer Fundamentals &amp; History.">
 
     <!-- WebPage Schema -->
     <script type="application/ld+json">
@@ -65,6 +65,7 @@
 
     <!-- Global CSS -->
     <link rel="stylesheet" href="../../js/style.css">
+    <link rel="stylesheet" href="../../js/subject-subtopic.css">
 
     <script>
         document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') || 'light');
@@ -81,346 +82,6 @@
     </script>
     <script src="../../js/topic-page-engine.js"></script>
 
-    <style>
-        .page-layout { width: 100%; max-width: var(--site-width); margin: 0 auto; padding: 0 15px 28px 15px; box-sizing: border-box; }
-        @media (max-width: 480px) { .page-layout { padding: 0 10px 24px 10px !important; } }
-
-        /* Clean anchor scroll offset below sticky header */
-        #cheat-sheet, #exam-traps, [id^="ol-"] { scroll-margin-top: 80px; }
-
-        /* Dedicated Quick-Jump Strip (Sleek single-row rounded-full bar on desktop, clean wrap on mobile) */
-        .quick-jump-wrap {
-            display: flex; align-items: center; gap: 10px;
-            margin: 14px 0 6px 0; padding: 8px 12px; border-radius: 999px;
-            background: var(--card-bg); border: 1px solid var(--card-border);
-            box-shadow: 0 3px 14px rgba(15, 23, 42, 0.055);
-        }
-        .qj-label {
-            display: inline-flex; align-items: center; gap: 5px; flex-shrink: 0;
-            font-size: 0.74rem; font-weight: 800; color: var(--text-main); white-space: nowrap;
-        }
-        .qj-label i { color: var(--primary); font-size: 0.8rem; }
-        .oneliner-parts-strip {
-            display: flex; flex-wrap: nowrap; gap: 5px; justify-content: space-between;
-            align-items: center; margin: 0; padding: 0; flex: 1; min-width: 0;
-        }
-        .jump-pill {
-            display: inline-flex; align-items: center; justify-content: center; gap: 4px; flex: 1 1 auto;
-            padding: 5.5px 9px; border-radius: 999px; font-size: 0.71rem; font-weight: 700;
-            line-height: 1.2; white-space: nowrap; text-align: center;
-            text-decoration: none; color: var(--text-main); background: var(--input-bg);
-            border: 1px solid var(--card-border); transition: background 0.16s, color 0.16s, border-color 0.16s, box-shadow 0.16s;
-        }
-        .jump-pill i { font-size: 0.66rem; opacity: 0.88; }
-        .jump-pill:hover { border-color: var(--primary); color: var(--primary); }
-        .jump-pill.primary {
-            background: #2563eb; color: #fff; border-color: #2563eb;
-            box-shadow: 0 3px 10px rgba(37, 99, 235, 0.25);
-        }
-        .jump-pill.primary i { opacity: 1; color: #fff; }
-
-        /* Section Divider Pill */
-        .section-heading-divider {
-            display: flex; align-items: center; justify-content: center;
-            margin: 26px 0 14px 0; position: relative; text-align: center; width: 100%;
-        }
-        .section-heading-divider::before {
-            content: ''; position: absolute; top: 50%; left: 0; right: 0; height: 1px;
-            background: linear-gradient(90deg, transparent, var(--primary), transparent); opacity: 0.35; z-index: 1;
-        }
-        .divider-tag {
-            position: relative; z-index: 2; display: inline-flex; align-items: center; gap: 6px;
-            background: var(--card-bg); border: 1px solid var(--card-border);
-            padding: 5px 14px; border-radius: 999px; font-size: 0.78rem; font-weight: 800;
-            color: var(--text-main); text-transform: uppercase; letter-spacing: 0.4px;
-            box-shadow: 0 3px 10px rgba(15, 23, 42, 0.06);
-        }
-        .divider-tag-lead { display: inline-flex; align-items: center; gap: 5px; color: var(--primary); }
-
-        /* Dedicated Cheat-Sheet Cards & Tables (ONLY table font capped at max 12.4px) */
-        .cheat-card {
-            background: var(--card-bg); border: 1px solid var(--card-border);
-            border-radius: 14px; padding: 0; margin-bottom: 14px; overflow: hidden;
-            box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
-            transform: translateZ(0); backface-visibility: hidden;
-        }
-        .cheat-card-head {
-            display: flex; align-items: center; justify-content: space-between; gap: 8px;
-            padding: 10px 14px; background: var(--primary-light);
-            border-bottom: 1px solid var(--card-border);
-        }
-        .cheat-card-head h2 {
-            margin: 0; font-size: 0.96rem; font-weight: 800; line-height: 1.3;
-            color: var(--text-main); display: flex; align-items: center; gap: 8px;
-        }
-        .cheat-card-head h2 i { color: var(--primary); flex-shrink: 0; }
-        .table-swipe-hint {
-            display: none; font-size: 10.5px; font-weight: 700; color: var(--primary);
-            white-space: nowrap; opacity: 0.9; flex-shrink: 0;
-        }
-        .cheat-card-body { padding: 12px 14px; }
-        .table-scroll {
-            width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch;
-            border: 1px solid var(--card-border); border-radius: 9px;
-        }
-        .cs-table { width: 100%; border-collapse: collapse; font-size: 12.2px; min-width: 550px; }
-        .cs-table th {
-            text-align: left; padding: 8px 10px; font-size: 12px; font-weight: 800;
-            background: var(--input-bg); color: var(--primary);
-            border-bottom: 2px solid var(--primary); white-space: nowrap;
-        }
-        .cs-table td {
-            padding: 7px 10px; font-size: 12.2px; border-bottom: 1px solid var(--card-border);
-            color: var(--text-body); vertical-align: top; line-height: 1.42;
-        }
-        .cs-table tbody tr:nth-child(even) td { background: rgba(37, 99, 235, 0.028); }
-        [data-theme="dark"] .cs-table tbody tr:nth-child(even) td { background: rgba(255, 255, 255, 0.025); }
-        .cs-table tr:last-child td { border-bottom: none; }
-        .cs-table strong { color: var(--text-main); }
-
-        /* Balanced 2x2 Mini Grid inside Cheat-Sheet */
-        .mini-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
-        .mini-box {
-            background: var(--input-bg); border: 1px solid var(--card-border);
-            border-radius: 10px; padding: 10px 12px;
-        }
-        .mini-box h3 { margin: 0 0 5px 0; font-size: 0.84rem; font-weight: 800; color: var(--primary); }
-        .mini-box ul { margin: 0; padding-left: 16px; font-size: 0.78rem; color: var(--text-body); line-height: 1.5; }
-        .mini-box li { margin-bottom: 2px; }
-        .mini-box li:last-child { margin-bottom: 0; }
-
-        /* Exam Traps Grid */
-        .traps-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
-        .trap-card {
-            background: var(--card-bg); border: 1px solid var(--card-border);
-            border-left: 4px solid #dc2626; border-radius: 12px; padding: 10px 12px;
-            transform: translateZ(0); backface-visibility: hidden;
-        }
-        [data-theme="dark"] .trap-card { border-left-color: #f87171; }
-        .trap-title {
-            font-size: 0.82rem; font-weight: 800; color: #b91c1c;
-            margin: 0 0 4px 0; display: flex; align-items: flex-start; gap: 6px;
-        }
-        .trap-title i { margin-top: 2px; flex-shrink: 0; }
-        [data-theme="dark"] .trap-title { color: #fca5a5; }
-        .trap-desc { margin: 0; font-size: 0.77rem; color: var(--text-body); line-height: 1.45; }
-        .trap-desc strong { color: var(--text-main); }
-
-        /* One-Liner Block Header & Dense Anti-Flicker Rows (no backdrop-filter!) */
-        .ol-block-head {
-            display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px;
-            background: var(--primary-light); border: 1px solid var(--card-border);
-            border-left: 4px solid var(--primary); border-radius: 10px;
-            padding: 8px 12px; margin: 18px 0 8px 0;
-        }
-        .ol-block-head h3 { margin: 0; font-size: 0.9rem; font-weight: 800; color: var(--text-main); }
-        .ol-block-head span { font-size: 0.72rem; font-weight: 700; color: var(--primary); }
-
-        .facts-list { display: flex; flex-direction: column; gap: 6px; }
-        .fact-row {
-            display: flex; align-items: flex-start; gap: 10px;
-            background: var(--card-bg); border: 1px solid var(--card-border);
-            border-radius: 10px; padding: 9px 11px;
-            transform: translateZ(0); -webkit-transform: translateZ(0); backface-visibility: hidden;
-        }
-        .fact-num {
-            min-width: 28px; height: 24px; border-radius: 6px;
-            background: var(--primary-light); color: var(--primary);
-            font-size: 0.72rem; font-weight: 800;
-            display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 1px;
-        }
-        .fact-body { flex: 1; min-width: 0; }
-        .fact-en { font-size: 0.84rem; font-weight: 600; color: var(--text-main); line-height: 1.42; }
-        .fact-hi { font-family: 'Noto Sans Devanagari', 'Inter', sans-serif; font-size: 0.81rem; color: var(--text-sec); line-height: 1.45; margin-top: 3px; }
-
-        .ol-tag {
-            display: inline-block; vertical-align: middle; margin-left: 5px;
-            padding: 1px 6px; border-radius: 4px; font-size: 0.58rem; font-weight: 800;
-            letter-spacing: 0.3px; text-transform: uppercase;
-        }
-        .ol-tag-pyq { background: rgba(21, 128, 61, 0.12); color: #15803d; }
-        .ol-tag-hot { background: rgba(180, 83, 9, 0.13); color: #b45309; }
-        .ol-tag-trend { background: rgba(109, 40, 217, 0.12); color: #6d28d9; }
-        [data-theme="dark"] .ol-tag-pyq { background: rgba(34, 197, 94, 0.18); color: #4ade80; }
-        [data-theme="dark"] .ol-tag-hot { background: rgba(251, 191, 36, 0.18); color: #fbbf24; }
-        [data-theme="dark"] .ol-tag-trend { background: rgba(167, 139, 250, 0.2); color: #c4b5fd; }
-
-        /* Bottom Action Strip */
-        .next-nav-grid {
-            display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 10px; margin-top: 22px;
-        }
-        .next-card {
-            display: flex; align-items: center; gap: 10px; padding: 12px 14px;
-            background: var(--card-bg); border: 1px solid var(--card-border);
-            border-radius: 12px; text-decoration: none; color: var(--text-main);
-            transition: border-color 0.2s, box-shadow 0.2s;
-        }
-        .next-card:hover { border-color: var(--primary); box-shadow: 0 6px 16px rgba(37, 99, 235, 0.1); }
-        .next-card i.lead {
-            width: 34px; height: 34px; border-radius: 8px;
-            background: var(--primary-light); color: var(--primary);
-            display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
-        }
-        .next-card div { display: flex; flex-direction: column; gap: 1px; }
-        .next-card small { font-size: 0.66rem; font-weight: 700; color: var(--text-sec); text-transform: uppercase; }
-        .next-card strong { font-size: 0.84rem; font-weight: 800; color: var(--text-main); }
-
-        @media (max-width: 720px) {
-            .traps-grid { grid-template-columns: 1fr; }
-        }
-        /* Compact 13"–14" laptop scaling (901px–1120px): stays 1 crisp line without wrapping */
-        @media (max-width: 1120px) and (min-width: 901px) {
-            .quick-jump-wrap { gap: 8px; padding: 7px 10px; }
-            .qj-label { font-size: 0.7rem; }
-            .jump-pill { font-size: 0.66rem; padding: 5px 6px; }
-        }
-        /* Tablet (641px–900px): balanced stacked card with full-width rows */
-        @media (max-width: 900px) and (min-width: 641px) {
-            .quick-jump-wrap {
-                flex-direction: column; align-items: stretch; gap: 8px;
-                padding: 10px 12px; border-radius: 16px;
-            }
-            .oneliner-parts-strip {
-                display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px;
-            }
-            .jump-pill { font-size: 0.7rem; padding: 6px 8px; }
-            .jump-pill:last-child { grid-column: span 2; }
-        }
-        /* Mobile (<= 640px): exact symmetric 2-column grid + full-width 7th pill (ZERO ragged edge) */
-        @media (max-width: 640px) {
-            .quick-jump-wrap {
-                flex-direction: column; align-items: stretch; gap: 8px;
-                padding: 10px 11px; border-radius: 16px;
-            }
-            .oneliner-parts-strip {
-                display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px;
-            }
-            .jump-pill {
-                width: 100%; box-sizing: border-box;
-                font-size: 0.7rem; padding: 6.5px 8px;
-            }
-            .jump-pill:last-child { grid-column: 1 / -1; }
-        }
-        @media (max-width: 640px) {
-            .table-swipe-hint { display: inline-flex; align-items: center; gap: 3px; }
-            .cheat-card-head { padding: 9px 11px; }
-            .cheat-card-head h2 { font-size: 0.86rem; }
-            .cheat-card-body { padding: 9px 10px; }
-            .cs-table { font-size: 11.4px; min-width: 500px; }
-            .cs-table th { font-size: 11px; padding: 6px 8px; }
-            .cs-table td { font-size: 11.4px; padding: 6px 8px; }
-            .mini-grid { grid-template-columns: 1fr; gap: 8px; }
-            .fact-row { padding: 8px 9px; gap: 8px; }
-            .fact-en { font-size: 0.8rem; }
-            .fact-hi { font-size: 0.77rem; }
-        }
-
-        /* Hero Chapter Identity Badges (Clear Start Here / Level / Priority) */
-        .chapter-meta-row {
-            display: flex; flex-wrap: nowrap; align-items: center; justify-content: center;
-            gap: 5px; margin-bottom: 8px;
-        }
-        .cm-badge {
-            display: inline-flex; align-items: center; gap: 4px; white-space: nowrap;
-            padding: 2.5px 8.5px; border-radius: 999px; font-size: 0.62rem; font-weight: 800;
-            letter-spacing: 0.25px; text-transform: uppercase; line-height: 1.25;
-        }
-        .cm-badge i { font-size: 0.58rem; }
-        .cm-ch { background: var(--primary); color: #fff; }
-        .cm-basic { background: rgba(21, 128, 61, 0.12); color: #15803d; border: 1px solid rgba(21, 128, 61, 0.25); }
-        .cm-priority { background: rgba(180, 83, 9, 0.12); color: #b45309; border: 1px solid rgba(180, 83, 9, 0.25); }
-        [data-theme="dark"] .cm-basic { background: rgba(34, 197, 94, 0.16); color: #4ade80; border-color: rgba(74, 222, 128, 0.3); }
-        [data-theme="dark"] .cm-priority { background: rgba(251, 191, 36, 0.16); color: #fbbf24; border-color: rgba(251, 191, 36, 0.3); }
-
-        /* Signature HimCrack 3-Zone Chapter Switcher Bar (matches HP GK Topics page style) */
-        .chapter-roadmap-wrap {
-            display: flex; align-items: center; gap: 14px;
-            margin: 10px 0 8px 0; padding: 9px 14px; border-radius: 999px;
-            background: var(--card-bg); border: 1px solid var(--card-border);
-            box-shadow: 0 3px 14px rgba(15, 23, 42, 0.055);
-        }
-        .roadmap-head {
-            display: flex; flex-direction: column; justify-content: center; gap: 1px;
-            flex-shrink: 0; white-space: nowrap;
-        }
-        .roadmap-head .rh-left {
-            display: inline-flex; align-items: center; gap: 7px;
-            font-size: 0.78rem; font-weight: 800; color: var(--text-main);
-        }
-        .roadmap-head .rh-left i { color: var(--primary); font-size: 0.85rem; }
-        .roadmap-head .rh-next {
-            display: inline-flex; align-items: center; gap: 4px;
-            font-size: 0.68rem; font-weight: 700; color: var(--primary);
-            text-decoration: none; padding-left: 20px;
-        }
-        .roadmap-head .rh-next:hover { text-decoration: underline; }
-        .chapter-rail {
-            display: flex; flex-wrap: nowrap; align-items: center; gap: 6px;
-            flex: 1; min-width: 0; overflow-x: auto;
-            -webkit-overflow-scrolling: touch;
-            scrollbar-width: thin;
-            scrollbar-color: rgba(37, 99, 235, 0.35) rgba(148, 163, 184, 0.14);
-            scroll-snap-type: x proximity; padding: 2px 0 6px 0;
-        }
-        .chapter-rail::-webkit-scrollbar { height: 3px; }
-        .chapter-rail::-webkit-scrollbar-track { background: rgba(148, 163, 184, 0.14); border-radius: 99px; }
-        .chapter-rail::-webkit-scrollbar-thumb { background: rgba(37, 99, 235, 0.38); border-radius: 99px; }
-        .chapter-rail::-webkit-scrollbar-thumb:hover { background: rgba(37, 99, 235, 0.65); }
-        [data-theme="dark"] .chapter-rail {
-            scrollbar-color: rgba(96, 165, 250, 0.45) rgba(255, 255, 255, 0.08);
-        }
-        [data-theme="dark"] .chapter-rail::-webkit-scrollbar-track { background: rgba(255, 255, 255, 0.08); }
-        [data-theme="dark"] .chapter-rail::-webkit-scrollbar-thumb { background: rgba(96, 165, 250, 0.45); }
-        .ch-pill {
-            display: inline-flex; align-items: center; gap: 5px; flex-shrink: 0;
-            padding: 6px 13px; border-radius: 999px; font-size: 0.74rem; font-weight: 700;
-            text-decoration: none; color: var(--text-main); background: var(--card-bg);
-            border: 1px solid var(--card-border); white-space: nowrap; scroll-snap-align: start;
-            transition: border-color 0.16s, background 0.16s, color 0.16s, box-shadow 0.16s;
-        }
-        .ch-pill .ch-no {
-            font-size: 0.66rem; font-weight: 800; opacity: 0.75;
-        }
-        .ch-pill:hover { border-color: var(--primary); color: var(--primary); }
-        .ch-pill.active {
-            background: #2563eb; color: #fff; border-color: #2563eb;
-            box-shadow: 0 3px 10px rgba(37, 99, 235, 0.28);
-        }
-        .ch-pill.active .ch-no { opacity: 0.92; color: #fff; }
-        .ch-lvl-dot {
-            width: 6px; height: 6px; border-radius: 50%; flex-shrink: 0;
-        }
-        .lvl-basic { background: #16a34a; }
-        .lvl-med { background: #d97706; }
-        .lvl-adv { background: #dc2626; }
-        .ch-pill.active .ch-lvl-dot { background: #fff; }
-        .roadmap-hub-btn {
-            display: inline-flex; align-items: center; justify-content: center; gap: 6px;
-            flex-shrink: 0; padding: 7px 15px; border-radius: 999px;
-            background: #047857; color: #fff; font-size: 0.74rem; font-weight: 800;
-            text-decoration: none; white-space: nowrap;
-            box-shadow: 0 3px 10px rgba(4, 120, 87, 0.25);
-            transition: background 0.16s, transform 0.14s;
-        }
-        .roadmap-hub-btn:hover { background: #065f46; }
-        @media (max-width: 760px) {
-            .chapter-roadmap-wrap {
-                flex-direction: column; align-items: stretch; gap: 8px;
-                padding: 10px 11px; border-radius: 16px;
-            }
-            .roadmap-head {
-                flex-direction: column; align-items: flex-start; gap: 3px;
-                white-space: normal;
-            }
-            .roadmap-head .rh-next { padding-left: 0; }
-            .chapter-rail { padding: 1px 0 2px 0; }
-            .ch-pill { font-size: 0.7rem; padding: 5px 11px; }
-            .roadmap-hub-btn { width: 100%; padding: 7px 12px; font-size: 0.72rem; }
-            .cm-badge { font-size: 0.58rem; padding: 2px 7px; gap: 3px; }
-            .cm-badge i { font-size: 0.54rem; }
-        }
-    </style>
 </head>
 <body>
 
@@ -442,7 +103,7 @@
 
         <!-- Glass Hero (Exact HimCrack topic-page-engine.js Structure) -->
         <div class="page-header-top">
-            <div class="hero-glass-section">
+            <div class="hero-glass-section" data-ch="01">
                 <div class="chapter-meta-row" aria-label="Chapter metadata">
                     <span class="cm-badge cm-ch"><i class="fa-solid fa-book-open"></i> Chapter 01 of 14</span>
                     <span class="cm-badge cm-basic"><i class="fa-solid fa-seedling"></i> Basic</span>
@@ -450,7 +111,7 @@
                 </div>
                 <h1 class="hero-title">Computer Fundamentals &amp; History</h1>
                 <p class="hero-desc">
-                    Complete HPRCA JOA IT, Patwari, HRTC Conductor &amp; Panchayat Secretary revision guide — Cheat-Sheet tables, 12 exam traps &amp; 350 bilingual one-liners.
+                    Complete competitive exam revision guide (JOA IT, Patwari, SSC, Banking, Railway &amp; State Exams) — Cheat-Sheet tables, 18 exam traps &amp; 350 bilingual one-liners.
                     <span class="hi-desc">कंप्यूटर की मूल बातें एवं इतिहास — त्वरित चीट-शीट, परीक्षा ट्रैप्स एवं 350 द्विभाषी वन-लाइनर।</span>
                 </p>
 
@@ -467,7 +128,7 @@
                         <div class="indicator-icon"><i class="fa-solid fa-chart-line"></i></div>
                         <div class="indicator-content">
                             <div class="indicator-value">6–10 Qs</div>
-                            <div class="indicator-label">HPRCA Weightage</div>
+                            <div class="indicator-label">Exam Weightage</div>
                         </div>
                     </div>
                     <div class="indicator-card">
@@ -480,7 +141,7 @@
                     <div class="indicator-card">
                         <div class="indicator-icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
                         <div class="indicator-content">
-                            <div class="indicator-value">12 Traps</div>
+                            <div class="indicator-value">18 Traps</div>
                             <div class="indicator-label">Avoid Mistakes</div>
                         </div>
                     </div>
@@ -524,7 +185,8 @@
                 <span class="rh-left"><i class="fa-solid fa-layer-group"></i> Computer Syllabus (1–14)</span>
                 <a class="rh-next" href="computer-hardware-and-memory.html">Next: Ch 02 Hardware <i class="fa-solid fa-arrow-right"></i></a>
             </div>
-            <nav class="chapter-rail" aria-label="Jump to other Computer chapters">
+            <div class="chapter-rail-box">
+                <nav class="chapter-rail" aria-label="Jump to other Computer chapters">
                 <a class="ch-pill active" href="computer-fundamentals-and-history.html" aria-current="page"><span class="ch-no">01</span> Fundamentals <span class="ch-lvl-dot lvl-basic" title="Basic"></span></a>
                 <a class="ch-pill" href="computer-hardware-and-memory.html"><span class="ch-no">02</span> Hardware &amp; Memory <span class="ch-lvl-dot lvl-basic" title="Basic"></span></a>
                 <a class="ch-pill" href="software-and-programming-languages.html"><span class="ch-no">03</span> Software &amp; Languages <span class="ch-lvl-dot lvl-basic" title="Basic"></span></a>
@@ -540,6 +202,8 @@
                 <a class="ch-pill" href="dbms-and-sql.html"><span class="ch-no">13</span> DBMS &amp; SQL <span class="ch-lvl-dot lvl-adv" title="Advanced"></span></a>
                 <a class="ch-pill" href="web-technology.html"><span class="ch-no">14</span> Web Technology <span class="ch-lvl-dot lvl-adv" title="Advanced"></span></a>
             </nav>
+                <div class="hairpin-track" aria-hidden="true"><div class="hairpin-thumb"></div></div>
+            </div>
             <a class="roadmap-hub-btn" href="./"><i class="fa-solid fa-compass"></i> Computer Hub</a>
         </div>
 
@@ -550,7 +214,7 @@
 
         <div class="cheat-card">
             <div class="cheat-card-head">
-                <h2><i class="fa-solid fa-layer-group"></i> Five Generations of Computers (HPRCA Most-Asked)</h2>
+                <h2><i class="fa-solid fa-layer-group"></i> Five Generations of Computers (Most-Asked Exam Table)</h2>
                 <span class="table-swipe-hint">Swipe <i class="fa-solid fa-arrow-right"></i></span>
             </div>
             <div class="cheat-card-body">
@@ -604,6 +268,7 @@
                     </tbody>
                 </table>
             </div>
+        <div class="hairpin-track table-hairpin" aria-hidden="true"><div class="hairpin-thumb"></div></div>
             </div>
         </div>
 
@@ -644,6 +309,7 @@
                     </tbody>
                 </table>
             </div>
+        <div class="hairpin-track table-hairpin" aria-hidden="true"><div class="hairpin-thumb"></div></div>
             </div>
         </div>
 
@@ -695,7 +361,7 @@
 
         <!-- BLOCK 2: 12 EXAM TRAPS -->
         <div class="section-heading-divider" id="exam-traps">
-            <span class="divider-tag"><span class="divider-tag-lead"><i class="fa-solid fa-triangle-exclamation"></i> Top 12</span> HPRCA Exam Traps</span>
+            <span class="divider-tag"><span class="divider-tag-lead"><i class="fa-solid fa-triangle-exclamation"></i> Top 18</span> Exam Traps &amp; Confusions</span>
         </div>
 
         <div class="traps-grid">
@@ -746,6 +412,31 @@
             <div class="trap-card">
                 <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 12: 4th Gen (VLSI) vs 5th Gen (ULSI)</div>
                 <p class="trap-desc">Do not mix Microprocessor (<strong>VLSI — 4th Gen</strong>) with AI &amp; Quantum Computing (<strong>ULSI — 5th Gen</strong>).</p>
+    
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 13: Analytical Engine vs Difference Engine</div>
+                <p class="trap-desc"><strong>Difference Engine (1822)</strong> = polynomial tables only. <strong>Analytical Engine (1837)</strong> = first general-purpose design (Mill, Store, Punch Cards).</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 14: Decimal (1000) vs Binary (1024) TB</div>
+                <p class="trap-desc">HDD makers sell <strong>1 TB = 1000 GB</strong> (decimal SI), while Windows displays <strong>~931 GiB</strong> (binary 1024-based) — classic TCS iON "why space looks less" Q.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 15: Analog vs Digital vs Hybrid</div>
+                <p class="trap-desc">ECG / Thermometer / Speedometer = <strong>Analog</strong>. Laptop / Calculator = <strong>Digital</strong>. ICU Monitor / Petrol Pump = <strong>Hybrid</strong> (both).</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 16: First Electronic vs First Mechanical</div>
+                <p class="trap-desc">First mechanical calculator = <strong>Pascaline (1642)</strong>. First automatic electronic digital = <strong>ABC</strong>. First general-purpose electronic = <strong>ENIAC</strong>.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 17: Bit vs Byte vs Nibble Order</div>
+                <p class="trap-desc"><strong>1 Bit</strong> (0/1) &lt; <strong>1 Nibble</strong> (4 bits) &lt; <strong>1 Byte</strong> (8 bits) &lt; <strong>1 Word</strong> (CPU-dependent, 32 or 64 bits). Small 'b' = bit, Capital 'B' = Byte.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 18: "NOT True" Statement — Compiler vs IC</div>
+                <p class="trap-desc"><strong>Vacuum Tubes</strong> = 1st Gen | <strong>Transistors</strong> = 2nd | <strong>IC (Kilby &amp; Noyce)</strong> = 3rd | <strong>Microprocessor</strong> = 4th | <strong>ULSI/AI/Qubit</strong> = 5th. Never swap IC &amp; Transistor!</p>
             </div>
         </div>
 
@@ -1174,5 +865,41 @@
 
 <div id="site-footer"></div>
 <script src="../../js/layout.js"></script>
+<script>
+(function(){
+    function bindHairpin(scroller, thumb, autoToggle) {
+        if (!scroller || !thumb) return;
+        function sync() {
+            var max = scroller.scrollWidth - scroller.clientWidth;
+            if (max <= 2) {
+                thumb.style.width = '100%';
+                thumb.style.transform = 'translate3d(0,0,0)';
+                if (autoToggle) thumb.parentNode.style.display = 'none';
+                return;
+            }
+            if (autoToggle) thumb.parentNode.style.display = '';
+            var ratio = scroller.clientWidth / scroller.scrollWidth;
+            var wPct = Math.max(14, Math.min(100, ratio * 100));
+            var xPct = (scroller.scrollLeft / max) * (100 - wPct);
+            thumb.style.width = wPct.toFixed(1) + '%';
+            thumb.style.transform = 'translate3d(' + (xPct * (100 / wPct)).toFixed(2) + '%,0,0)';
+        }
+        scroller.addEventListener('scroll', sync, { passive: true });
+        window.addEventListener('resize', sync, { passive: true });
+        sync();
+        setTimeout(sync, 250);
+    }
+
+    bindHairpin(document.querySelector('.chapter-rail'), document.querySelector('.chapter-rail-wrap .hairpin-thumb') || document.querySelector('.hairpin-thumb'), false);
+
+    var tableScrollers = document.querySelectorAll('.table-scroll');
+    for (var i = 0; i < tableScrollers.length; i++) {
+        var next = tableScrollers[i].nextElementSibling;
+        if (next && next.classList.contains('table-hairpin')) {
+            bindHairpin(tableScrollers[i], next.querySelector('.hairpin-thumb'), true);
+        }
+    }
+})();
+</script>
 </body>
 </html>
