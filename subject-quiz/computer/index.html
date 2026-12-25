@@ -211,12 +211,22 @@
             box-shadow: 0 6px 18px rgba(37, 99, 235, 0.09);
         }
         .comp-card.is-hidden { display: none; }
+        .comp-card[data-level="basic"] { border-top: 2.5px solid #16a34a; }
+        .comp-card[data-level="medium"] { border-top: 2.5px solid #f59e0b; }
+        .comp-card[data-level="advanced"] { border-top: 2.5px solid #e11d48; }
+        .comp-card[data-level="basic"]:hover { border-color: rgba(22, 163, 74, 0.72); box-shadow: 0 6px 18px rgba(22, 163, 74, 0.12); }
+        .comp-card[data-level="medium"]:hover { border-color: rgba(245, 158, 11, 0.78); box-shadow: 0 6px 18px rgba(245, 158, 11, 0.13); }
+        .comp-card[data-level="advanced"]:hover { border-color: rgba(225, 29, 72, 0.75); box-shadow: 0 6px 18px rgba(225, 29, 72, 0.12); }
+        [data-theme="dark"] .comp-card[data-level="basic"] { border-top-color: #22c55e; }
+        [data-theme="dark"] .comp-card[data-level="medium"] { border-top-color: #fbbf24; }
+        [data-theme="dark"] .comp-card[data-level="advanced"] { border-top-color: #fb7185; }
         .cc-head { display: flex; align-items: flex-start; gap: 10px; }
         .cc-head-text { flex: 1; min-width: 0; }
         .cc-no {
-            display: inline-block; font-size: 0.64rem; font-weight: 800; letter-spacing: 0.03em;
+            display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+            font-size: 0.63rem; font-weight: 800; letter-spacing: 0.03em;
             color: var(--primary); background: var(--primary-light);
-            padding: 1.5px 6px; border-radius: 5px; margin-right: 6px; vertical-align: 1px;
+            padding: 2px 6.5px; border-radius: 5px;
         }
         .cc-lvl {
             display: inline-flex; align-items: center; gap: 5px; flex-shrink: 0;
@@ -245,7 +255,7 @@
             padding-top: 9px; margin-top: auto;
             border-top: 1px dashed var(--card-border); font-size: 0.71rem; font-weight: 700; color: var(--text-sec);
         }
-        .cc-meta > span:not(.cc-lvl):not(.cc-go) {
+        .cc-meta > span:not(.cc-lvl):not(.cc-go):not(.cc-no) {
             display: inline-flex; align-items: center; gap: 4.5px; white-space: nowrap;
         }
         .cc-meta i { color: var(--primary); font-size: 0.67rem; }
@@ -421,12 +431,13 @@
                 <div class="cc-head">
                     <span class="cc-icon"><i class="fa-solid fa-computer"></i></span>
                     <div class="cc-head-text">
-                        <h3 class="cc-title"><span class="cc-no">01</span>Computer Fundamentals & History</h3>
+                        <h3 class="cc-title">Computer Fundamentals & History</h3>
                         <p class="cc-hi">कंप्यूटर मूल बातें एवं इतिहास</p>
                     </div>
                 </div>
                 <p class="cc-desc">Generations, CPU, Architecture, Types & Pioneers</p>
                 <div class="cc-meta">
+                    <span class="cc-no">01</span>
                     <span><i class="fa-solid fa-bolt"></i> 350</span>
                     <span><i class="fa-solid fa-triangle-exclamation"></i> 18</span>
                     <span class="cc-lvl lvl-basic-badge"><span class="ch-lvl-dot lvl-basic"></span> Basic</span>
@@ -437,12 +448,13 @@
                 <div class="cc-head">
                     <span class="cc-icon"><i class="fa-solid fa-microchip"></i></span>
                     <div class="cc-head-text">
-                        <h3 class="cc-title"><span class="cc-no">02</span>Computer Hardware & Memory</h3>
+                        <h3 class="cc-title">Computer Hardware & Memory</h3>
                         <p class="cc-hi">हार्डवेयर एवं मेमोरी पदानुक्रम</p>
                     </div>
                 </div>
                 <p class="cc-desc">Input/Output, RAM/ROM, Cache, Registers, SSD/HDD</p>
                 <div class="cc-meta">
+                    <span class="cc-no">02</span>
                     <span><i class="fa-solid fa-bolt"></i> 350</span>
                     <span><i class="fa-solid fa-triangle-exclamation"></i> 18</span>
                     <span class="cc-lvl lvl-basic-badge"><span class="ch-lvl-dot lvl-basic"></span> Basic</span>
@@ -453,12 +465,13 @@
                 <div class="cc-head">
                     <span class="cc-icon"><i class="fa-solid fa-code"></i></span>
                     <div class="cc-head-text">
-                        <h3 class="cc-title"><span class="cc-no">03</span>Software & Programming Languages</h3>
+                        <h3 class="cc-title">Software & Programming Languages</h3>
                         <p class="cc-hi">सॉफ्टवेयर एवं प्रोग्रामिंग भाषाएँ</p>
                     </div>
                 </div>
                 <p class="cc-desc">System/App Software, Compilers, C/C++/Python/Java</p>
                 <div class="cc-meta">
+                    <span class="cc-no">03</span>
                     <span><i class="fa-solid fa-bolt"></i> 350</span>
                     <span><i class="fa-solid fa-triangle-exclamation"></i> 18</span>
                     <span class="cc-lvl lvl-basic-badge"><span class="ch-lvl-dot lvl-basic"></span> Basic</span>
@@ -469,12 +482,13 @@
                 <div class="cc-head">
                     <span class="cc-icon"><i class="fa-brands fa-windows"></i></span>
                     <div class="cc-head-text">
-                        <h3 class="cc-title"><span class="cc-no">04</span>Operating System & Windows</h3>
+                        <h3 class="cc-title">Operating System & Windows</h3>
                         <p class="cc-hi">ऑपरेटिंग सिस्टम एवं विंडोज़</p>
                     </div>
                 </div>
                 <p class="cc-desc">Scheduling, Deadlock, Paging, Linux & Shortcuts</p>
                 <div class="cc-meta">
+                    <span class="cc-no">04</span>
                     <span><i class="fa-solid fa-bolt"></i> 350</span>
                     <span><i class="fa-solid fa-triangle-exclamation"></i> 18</span>
                     <span class="cc-lvl lvl-med-badge"><span class="ch-lvl-dot lvl-med"></span> Medium</span>
@@ -485,12 +499,13 @@
                 <div class="cc-head">
                     <span class="cc-icon"><i class="fa-solid fa-file-word"></i></span>
                     <div class="cc-head-text">
-                        <h3 class="cc-title"><span class="cc-no">05</span>MS Word</h3>
+                        <h3 class="cc-title">MS Word</h3>
                         <p class="cc-hi">एमएस वर्ड (Word Processing)</p>
                     </div>
                 </div>
                 <p class="cc-desc">Tabs, Mail Merge, Formatting & 100+ Shortcuts</p>
                 <div class="cc-meta">
+                    <span class="cc-no">05</span>
                     <span><i class="fa-solid fa-bolt"></i> 300</span>
                     <span><i class="fa-solid fa-triangle-exclamation"></i> 18</span>
                     <span class="cc-lvl lvl-med-badge"><span class="ch-lvl-dot lvl-med"></span> Medium</span>
@@ -501,12 +516,13 @@
                 <div class="cc-head">
                     <span class="cc-icon"><i class="fa-solid fa-file-excel"></i></span>
                     <div class="cc-head-text">
-                        <h3 class="cc-title"><span class="cc-no">06</span>MS Excel</h3>
+                        <h3 class="cc-title">MS Excel</h3>
                         <p class="cc-hi">एमएस एक्सेल (Spreadsheets)</p>
                     </div>
                 </div>
                 <p class="cc-desc">Formulas, VLOOKUP/XLOOKUP, Pivot & Cell Refs</p>
                 <div class="cc-meta">
+                    <span class="cc-no">06</span>
                     <span><i class="fa-solid fa-bolt"></i> 350</span>
                     <span><i class="fa-solid fa-triangle-exclamation"></i> 18</span>
                     <span class="cc-lvl lvl-med-badge"><span class="ch-lvl-dot lvl-med"></span> Medium</span>
@@ -517,12 +533,13 @@
                 <div class="cc-head">
                     <span class="cc-icon"><i class="fa-solid fa-file-powerpoint"></i></span>
                     <div class="cc-head-text">
-                        <h3 class="cc-title"><span class="cc-no">07</span>MS PowerPoint</h3>
+                        <h3 class="cc-title">MS PowerPoint</h3>
                         <p class="cc-hi">एमएस पावरपॉइंट (Presentations)</p>
                     </div>
                 </div>
                 <p class="cc-desc">Views, Transitions, Animations & Master Slides</p>
                 <div class="cc-meta">
+                    <span class="cc-no">07</span>
                     <span><i class="fa-solid fa-bolt"></i> 250</span>
                     <span><i class="fa-solid fa-triangle-exclamation"></i> 18</span>
                     <span class="cc-lvl lvl-med-badge"><span class="ch-lvl-dot lvl-med"></span> Medium</span>
@@ -533,12 +550,13 @@
                 <div class="cc-head">
                     <span class="cc-icon"><i class="fa-solid fa-network-wired"></i></span>
                     <div class="cc-head-text">
-                        <h3 class="cc-title"><span class="cc-no">08</span>Computer Networks</h3>
+                        <h3 class="cc-title">Computer Networks</h3>
                         <p class="cc-hi">कंप्यूटर नेटवर्क्स एवं OSI</p>
                     </div>
                 </div>
                 <p class="cc-desc">OSI 7-Layer, TCP/IP, Topologies, Devices & Ports</p>
                 <div class="cc-meta">
+                    <span class="cc-no">08</span>
                     <span><i class="fa-solid fa-bolt"></i> 350</span>
                     <span><i class="fa-solid fa-triangle-exclamation"></i> 18</span>
                     <span class="cc-lvl lvl-med-badge"><span class="ch-lvl-dot lvl-med"></span> Medium</span>
@@ -549,12 +567,13 @@
                 <div class="cc-head">
                     <span class="cc-icon"><i class="fa-solid fa-globe"></i></span>
                     <div class="cc-head-text">
-                        <h3 class="cc-title"><span class="cc-no">09</span>Internet, Browser & E-mail</h3>
+                        <h3 class="cc-title">Internet, Browser & E-mail</h3>
                         <p class="cc-hi">इंटरनेट, ब्राउज़र एवं ई-मेल</p>
                     </div>
                 </div>
                 <p class="cc-desc">URL, Search Engines, SMTP/IMAP/POP3 & Netiquette</p>
                 <div class="cc-meta">
+                    <span class="cc-no">09</span>
                     <span><i class="fa-solid fa-bolt"></i> 300</span>
                     <span><i class="fa-solid fa-triangle-exclamation"></i> 18</span>
                     <span class="cc-lvl lvl-basic-badge"><span class="ch-lvl-dot lvl-basic"></span> Basic</span>
@@ -565,12 +584,13 @@
                 <div class="cc-head">
                     <span class="cc-icon"><i class="fa-solid fa-shield-halved"></i></span>
                     <div class="cc-head-text">
-                        <h3 class="cc-title"><span class="cc-no">10</span>Cyber Security</h3>
+                        <h3 class="cc-title">Cyber Security</h3>
                         <p class="cc-hi">साइबर सुरक्षा एवं मैलवेयर</p>
                     </div>
                 </div>
                 <p class="cc-desc">Malware, Phishing, Encryption, Firewall & IT Act</p>
                 <div class="cc-meta">
+                    <span class="cc-no">10</span>
                     <span><i class="fa-solid fa-bolt"></i> 300</span>
                     <span><i class="fa-solid fa-triangle-exclamation"></i> 18</span>
                     <span class="cc-lvl lvl-med-badge"><span class="ch-lvl-dot lvl-med"></span> Medium</span>
@@ -581,12 +601,13 @@
                 <div class="cc-head">
                     <span class="cc-icon"><i class="fa-solid fa-building-columns"></i></span>
                     <div class="cc-head-text">
-                        <h3 class="cc-title"><span class="cc-no">11</span>Digital Payments & E-Governance</h3>
+                        <h3 class="cc-title">Digital Payments & E-Governance</h3>
                         <p class="cc-hi">डिजिटल भुगतान एवं ई-गवर्नेंस</p>
                     </div>
                 </div>
                 <p class="cc-desc">UPI, BHIM, AePS, DigiLocker, UMANG & HimSeva</p>
                 <div class="cc-meta">
+                    <span class="cc-no">11</span>
                     <span><i class="fa-solid fa-bolt"></i> 250</span>
                     <span><i class="fa-solid fa-triangle-exclamation"></i> 18</span>
                     <span class="cc-lvl lvl-basic-badge"><span class="ch-lvl-dot lvl-basic"></span> Basic</span>
@@ -597,12 +618,13 @@
                 <div class="cc-head">
                     <span class="cc-icon"><i class="fa-solid fa-calculator"></i></span>
                     <div class="cc-head-text">
-                        <h3 class="cc-title"><span class="cc-no">12</span>Number System & Logic Gates</h3>
+                        <h3 class="cc-title">Number System & Logic Gates</h3>
                         <p class="cc-hi">नंबर सिस्टम एवं लॉजिक गेट्स</p>
                     </div>
                 </div>
                 <p class="cc-desc">0–15 Bases, Complements, BCD/Gray & 7 Logic Gates</p>
                 <div class="cc-meta">
+                    <span class="cc-no">12</span>
                     <span><i class="fa-solid fa-bolt"></i> 200</span>
                     <span><i class="fa-solid fa-triangle-exclamation"></i> 18</span>
                     <span class="cc-lvl lvl-adv-badge"><span class="ch-lvl-dot lvl-adv"></span> Advanced</span>
@@ -613,12 +635,13 @@
                 <div class="cc-head">
                     <span class="cc-icon"><i class="fa-solid fa-database"></i></span>
                     <div class="cc-head-text">
-                        <h3 class="cc-title"><span class="cc-no">13</span>DBMS & SQL</h3>
+                        <h3 class="cc-title">DBMS & SQL</h3>
                         <p class="cc-hi">डीबीएमएस एवं एसक्यूएल</p>
                     </div>
                 </div>
                 <p class="cc-desc">ER Model, 1NF–5NF, DDL/DML, Joins, ACID & B+ Tree</p>
                 <div class="cc-meta">
+                    <span class="cc-no">13</span>
                     <span><i class="fa-solid fa-bolt"></i> 350</span>
                     <span><i class="fa-solid fa-triangle-exclamation"></i> 18</span>
                     <span class="cc-lvl lvl-adv-badge"><span class="ch-lvl-dot lvl-adv"></span> Advanced</span>
@@ -629,12 +652,13 @@
                 <div class="cc-head">
                     <span class="cc-icon"><i class="fa-solid fa-code"></i></span>
                     <div class="cc-head-text">
-                        <h3 class="cc-title"><span class="cc-no">14</span>Web Technology</h3>
+                        <h3 class="cc-title">Web Technology</h3>
                         <p class="cc-hi">वेब टेक्नोलॉजी (HTML/CSS/JS)</p>
                     </div>
                 </div>
                 <p class="cc-desc">HTML5, CSS3, JS ES6+, HTTP, REST, XSS/CSRF & Git</p>
                 <div class="cc-meta">
+                    <span class="cc-no">14</span>
                     <span><i class="fa-solid fa-bolt"></i> 350</span>
                     <span><i class="fa-solid fa-triangle-exclamation"></i> 18</span>
                     <span class="cc-lvl lvl-adv-badge"><span class="ch-lvl-dot lvl-adv"></span> Advanced</span>
