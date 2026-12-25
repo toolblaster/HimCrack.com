@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Master Matter, Mixtures &amp; Separation with bilingual cheat-sheets, 18 exam traps &amp; 250 one-liners. Covers 5 States of Matter (Plasma, BEC), Sublimation, Latent Heat, Evaporation, Solutions vs Colloids vs Suspensions, Tyndall Effect, Brownian Motion &amp; Distillation/Chromatography.">
+    <meta name="keywords" content="Matter Mixtures Separation Notes, States of Matter Plasma BEC, Solution Colloid Suspension, Tyndall Effect Brownian Motion, Fractional Distillation, Chromatography, Sublimation, General Science One Liners, HimCrack">
+    <title>Matter, Mixtures &amp; Separation | Cheat-Sheet &amp; 250 One-Liners | HimCrack</title>
+
+    <link rel="canonical" href="https://himcrack.com/subject-quiz/science/matter-mixtures-and-separation.html">
+
+    <meta property="og:title" content="Matter, Mixtures &amp; Separation | Cheat-Sheet &amp; 250 One-Liners | HimCrack">
+    <meta property="og:description" content="Complete bilingual General Science guide: States of Matter, Solution vs Colloid vs Suspension, Separation Techniques cheat-sheets, 18 traps &amp; 250 one-liners.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://himcrack.com/subject-quiz/science/matter-mixtures-and-separation.html">
+    <meta property="og:image" content="https://himcrack.com/js/favicon/web-app-manifest-512x512.png">
+    <meta property="twitter:card" content="summary">
+    <meta property="twitter:title" content="Matter, Mixtures &amp; Separation | 250 Bilingual One-Liners | HimCrack">
+    <meta property="twitter:description" content="Complete cheat-sheet, 18 exam traps, and 250 bilingual one-liners on Matter, Mixtures &amp; Separation.">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "headline": "Matter, Mixtures & Separation — Cheat-Sheet, 18 Traps & 250 Bilingual One-Liners",
+      "description": "Comprehensive bilingual General Science study guide covering States of Matter, Phase Changes, Latent Heat, Pure Substances vs Mixtures, Colloids, Tyndall Effect, Brownian Motion, and All Separation Techniques.",
+      "url": "https://himcrack.com/subject-quiz/science/matter-mixtures-and-separation.html",
+      "publisher": {
+        "@type": "Organization",
+        "name": "HimCrack",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://himcrack.com/js/favicon/android-chrome-192x192.png"
+        }
+      }
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://himcrack.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Science", "item": "https://himcrack.com/subject-quiz/science/" },
+        { "@type": "ListItem", "position": 3, "name": "Matter, Mixtures & Separation", "item": "https://himcrack.com/subject-quiz/science/matter-mixtures-and-separation.html" }
+      ]
+    }
+    </script>
+
+    <link rel="apple-touch-icon" sizes="180x180" href="../../js/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="../../js/favicon/web-app-manifest-512x512.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="../../js/favicon/web-app-manifest-192x192.png">
+    <link rel="shortcut icon" href="../../js/favicon/favicon.ico">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Poppins:wght@600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="../../js/style.css">
+    <link rel="stylesheet" href="../../js/subject-subtopic.css">
+
+    <script>
+        document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') || 'light');
+        window.TOPIC_META = {
+            category: 'matter-mixtures-and-separation',
+            title: 'Matter & Separation',
+            subtitle: '250 One-Liners',
+            iconClass: 'fa-solid fa-filter',
+            headerLink: './',
+            isQuizPage: false,
+            showPrint: false,
+            rootPath: '../..'
+        };
+    </script>
+    <script src="../../js/topic-page-engine.js"></script>
+</head>
+<body>
+
+<div id="site-header"></div>
+
+<main>
+    <div class="top-meta-bar">
+        <nav aria-label="breadcrumb" class="breadcrumb-nav">
+            <ol class="breadcrumb-list">
+                <li class="breadcrumb-item"><a href="../../"><i class="fa-solid fa-house"></i> Home</a></li>
+                <li class="breadcrumb-separator"><i class="fa-solid fa-chevron-right"></i></li>
+                <li class="breadcrumb-item"><a href="./">Science</a></li>
+                <li class="breadcrumb-separator"><i class="fa-solid fa-chevron-right"></i></li>
+                <li class="breadcrumb-item active" aria-current="page">Matter &amp; Separation</li>
+            </ol>
+        </nav>
+    </div>
+
+    <div class="page-header-top">
+        <div class="hero-glass-section" data-ch="12">
+            <div class="chapter-meta-row" aria-label="Chapter metadata">
+                <span class="cm-badge cm-ch"><i class="fa-solid fa-book-open"></i> Chapter 12 of 23</span>
+                <span class="cm-badge cm-basic"><i class="fa-solid fa-layer-group"></i> Basic</span>
+                <span class="cm-badge cm-priority"><i class="fa-solid fa-fire"></i> Core Foundations</span>
+            </div>
+            <h1 class="hero-title">Matter, Mixtures &amp; Separation</h1>
+            <p class="hero-desc">
+                Complete bilingual General Science guide — 5 States of Matter (Plasma &amp; BEC), Phase Changes, Evaporation, Sublimation, Latent Heat, True Solution vs Colloid vs Suspension, Tyndall Effect, Brownian Motion &amp; All Separation Techniques Cheat-Sheets, 18 traps &amp; 250 bilingual one-liners.
+                <span class="hi-desc">पदार्थ, मिश्रण एवं पृथक्करण संपूर्ण द्विभाषी मार्गदर्शिका — पदार्थ की 5 अवस्थाएँ (प्लाज़्मा व BEC), अवस्था परिवर्तन, वाष्पीकरण, ऊर्ध्वपातन, गुप्त ऊष्मा, विलयन-कोलाइड-निलंबन, टिंडल प्रभाव, ब्राउनियन गति व प्रमुख पृथक्करण विधियाँ चीट-शीट, 18 परीक्षा ट्रैप्स एवं 250 द्विभाषी वन-लाइनर्स।</span>
+            </p>
+
+            <div class="key-indicators-grid">
+                <div class="indicator-card">
+                    <div class="indicator-icon"><i class="fa-solid fa-bolt"></i></div>
+                    <div class="indicator-content">
+                        <div class="indicator-value">250 One-Liners</div>
+                        <div class="indicator-label">Bilingual EN+HI</div>
+                    </div>
+                </div>
+                <div class="indicator-card">
+                    <div class="indicator-icon"><i class="fa-solid fa-chart-line"></i></div>
+                    <div class="indicator-content">
+                        <div class="indicator-value">2–4 Qs</div>
+                        <div class="indicator-label">Exam Weightage</div>
+                    </div>
+                </div>
+                <div class="indicator-card">
+                    <div class="indicator-icon"><i class="fa-solid fa-filter"></i></div>
+                    <div class="indicator-content">
+                        <div class="indicator-value">5 States</div>
+                        <div class="indicator-label">Colloids · Separation</div>
+                    </div>
+                </div>
+                <div class="indicator-card">
+                    <div class="indicator-icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                    <div class="indicator-content">
+                        <div class="indicator-value">18 Traps</div>
+                        <div class="indicator-label">Avoid Mistakes</div>
+                    </div>
+                </div>
+                <div class="indicator-card">
+                    <div class="indicator-icon"><i class="fa-solid fa-table-cells"></i></div>
+                    <div class="indicator-content">
+                        <div class="indicator-value">2 Matrices</div>
+                        <div class="indicator-label">Colloids + Methods</div>
+                    </div>
+                </div>
+                <div class="indicator-card">
+                    <div class="indicator-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <div class="indicator-content">
+                        <div class="indicator-value">212 PYQ</div>
+                        <div class="indicator-label">27 HOT · 11 TR</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="page-layout">
+
+        <div class="quick-jump-wrap">
+            <span class="qj-label"><i class="fa-solid fa-bolt"></i> Quick Jump:</span>
+            <nav class="oneliner-parts-strip" aria-label="Section navigation">
+                <a class="jump-pill primary" href="#ol-1">1–50 States</a>
+                <a class="jump-pill" href="#ol-51">51–100 Colloids</a>
+                <a class="jump-pill" href="#ol-101">101–150 Methods A</a>
+                <a class="jump-pill" href="#ol-151">151–200 Methods B</a>
+                <a class="jump-pill" href="#ol-201">201–250 Q&amp;A</a>
+            </nav>
+        </div>
+
+        <div class="chapter-roadmap-wrap" aria-label="General Science syllabus roadmap">
+            <div class="roadmap-head">
+                <span class="rh-left"><i class="fa-solid fa-layer-group"></i> Science Syllabus (1–23)</span>
+                <a class="rh-next" href="organic-chemistry-fuels-and-combustion.html">Next: Ch 13 Organic &amp; Fuels <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+            <div class="chapter-rail-box">
+                <nav class="chapter-rail" aria-label="Jump to other General Science chapters">
+                <a class="ch-pill" href="cell-biology-and-tissues.html"><span class="ch-no">01</span> Cell Biology <span class="ch-lvl-dot lvl-med" title="Medium"></span></a>
+                <a class="ch-pill" href="genetics-heredity-and-reproduction.html"><span class="ch-no">02</span> Genetics &amp; Heredity <span class="ch-lvl-dot lvl-adv" title="Advanced"></span></a>
+                <a class="ch-pill" href="human-anatomy-and-physiology.html"><span class="ch-no">03</span> Human Anatomy <span class="ch-lvl-dot lvl-med" title="Medium"></span></a>
+                <a class="ch-pill" href="biomolecules-nutrition-and-metabolism.html"><span class="ch-no">04</span> Nutrition &amp; Biomolecules <span class="ch-lvl-dot lvl-basic" title="Basic"></span></a>
+                <a class="ch-pill" href="plant-physiology-and-botany.html"><span class="ch-no">05</span> Plant Physiology <span class="ch-lvl-dot lvl-med" title="Medium"></span></a>
+                <a class="ch-pill" href="microorganisms-and-health.html"><span class="ch-no">06</span> Microorganisms &amp; Health <span class="ch-lvl-dot lvl-basic" title="Basic"></span></a>
+                <a class="ch-pill" href="animals-and-adaptation.html"><span class="ch-no">07</span> Animals &amp; Adaptation <span class="ch-lvl-dot lvl-basic" title="Basic"></span></a>
+                <a class="ch-pill" href="acids-bases-salts-and-indicators.html"><span class="ch-no">08</span> Acids, Bases &amp; Salts <span class="ch-lvl-dot lvl-basic" title="Basic"></span></a>
+                <a class="ch-pill" href="atomic-structure-and-periodic-classification.html"><span class="ch-no">09</span> Atoms &amp; Periodic Table <span class="ch-lvl-dot lvl-adv" title="Advanced"></span></a>
+                <a class="ch-pill" href="chemical-reactions-and-stoichiometry.html"><span class="ch-no">10</span> Chemical Reactions <span class="ch-lvl-dot lvl-med" title="Medium"></span></a>
+                <a class="ch-pill" href="metals-non-metals-and-materials.html"><span class="ch-no">11</span> Metals &amp; Non-Metals <span class="ch-lvl-dot lvl-med" title="Medium"></span></a>
+                <a class="ch-pill active" aria-current="page" href="matter-mixtures-and-separation.html"><span class="ch-no">12</span> Matter &amp; Separation <span class="ch-lvl-dot lvl-basic" title="Basic"></span></a>
+                <a class="ch-pill" href="organic-chemistry-fuels-and-combustion.html"><span class="ch-no">13</span> Organic &amp; Fuels <span class="ch-lvl-dot lvl-adv" title="Advanced"></span></a>
+                <a class="ch-pill" href="electricity-and-magnetism.html"><span class="ch-no">14</span> Electricity &amp; Magnetism <span class="ch-lvl-dot lvl-adv" title="Advanced"></span></a>
+                <a class="ch-pill" href="light-optics-and-vision.html"><span class="ch-no">15</span> Light &amp; Optics <span class="ch-lvl-dot lvl-med" title="Medium"></span></a>
+                <a class="ch-pill" href="sound-and-waves.html"><span class="ch-no">16</span> Sound &amp; Waves <span class="ch-lvl-dot lvl-med" title="Medium"></span></a>
+                <a class="ch-pill" href="motion-force-and-gravitation.html"><span class="ch-no">17</span> Motion &amp; Gravitation <span class="ch-lvl-dot lvl-med" title="Medium"></span></a>
+                <a class="ch-pill" href="heat-temperature-and-thermodynamics.html"><span class="ch-no">18</span> Heat &amp; Thermodynamics <span class="ch-lvl-dot lvl-med" title="Medium"></span></a>
+                <a class="ch-pill" href="energy-work-and-power.html"><span class="ch-no">19</span> Energy, Work &amp; Power <span class="ch-lvl-dot lvl-basic" title="Basic"></span></a>
+                <a class="ch-pill" href="ecology-biodiversity-and-conservation.html"><span class="ch-no">20</span> Ecology &amp; Biodiversity <span class="ch-lvl-dot lvl-basic" title="Basic"></span></a>
+                <a class="ch-pill" href="earth-science-atmosphere-and-climate.html"><span class="ch-no">21</span> Earth &amp; Atmosphere <span class="ch-lvl-dot lvl-basic" title="Basic"></span></a>
+                <a class="ch-pill" href="crops-farming-and-resources.html"><span class="ch-no">22</span> Crops &amp; Resources <span class="ch-lvl-dot lvl-basic" title="Basic"></span></a>
+                <a class="ch-pill" href="measurement-and-general-science.html"><span class="ch-no">23</span> Measurement &amp; Units <span class="ch-lvl-dot lvl-basic" title="Basic"></span></a>
+                </nav>
+                <div class="hairpin-track" aria-hidden="true"><div class="hairpin-thumb"></div></div>
+            </div>
+            <a class="roadmap-hub-btn" href="./"><i class="fa-solid fa-compass"></i> Science Hub</a>
+        </div>
+
+        <div class="section-heading-divider">
+            <span class="divider-tag"><span class="divider-tag-lead"><i class="fa-solid fa-table-cells"></i> Master</span> <span>Cheat-Sheet &amp; Concept Core</span></span>
+        </div>
+
+        <div class="cheat-card">
+            <div class="cheat-card-head">
+                <h2><i class="fa-solid fa-droplet"></i> True Solution vs Colloid vs Suspension Matrix</h2>
+                <span class="table-swipe-hint">Swipe <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+            <div class="cheat-card-body">
+                <div class="table-scroll">
+                    <table class="cs-table">
+                        <thead>
+                            <tr><th>Property</th><th>True Solution</th><th>Colloid</th><th>Suspension</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td><strong>Nature</strong></td><td>Homogeneous</td><td><strong>Heterogeneous</strong> (looks homo.)</td><td>Heterogeneous</td></tr>
+                            <tr><td><strong>Particle Size</strong></td><td>&lt; 1 nm</td><td>1 nm – 1000 nm</td><td>&gt; 1000 nm</td></tr>
+                            <tr><td><strong>Visibility</strong></td><td>Invisible</td><td>Ultramicroscope only</td><td>Visible to naked eye</td></tr>
+                            <tr><td><strong>Tyndall Effect</strong></td><td><strong>NO</strong></td><td><strong>YES</strong></td><td>Yes (when suspended)</td></tr>
+                            <tr><td><strong>Settles on Standing</strong></td><td>No (stable)</td><td>No (Brownian motion)</td><td><strong>Yes</strong> (unstable)</td></tr>
+                            <tr><td><strong>Filter Paper Test</strong></td><td>Passes through</td><td>Passes through</td><td><strong>Separated</strong></td></tr>
+                            <tr><td><strong>Examples</strong></td><td>Salt water, sugar, air</td><td>Milk, fog, blood, smoke</td><td>Muddy water, chalk+water</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="hairpin-track table-hairpin"><div class="hairpin-thumb"></div></div>
+            </div>
+        </div>
+
+        <div class="cheat-card">
+            <div class="cheat-card-head">
+                <h2><i class="fa-solid fa-filter"></i> Master Separation Techniques &amp; Exam Examples Matrix</h2>
+                <span class="table-swipe-hint">Swipe <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+            <div class="cheat-card-body">
+                <div class="table-scroll">
+                    <table class="cs-table">
+                        <thead>
+                            <tr><th>Method</th><th>Mixture Type</th><th>Principle Used</th><th>Classic Exam Example</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td><strong>Sublimation</strong></td><td>Sublimable + non-sublimable</td><td>Solid → Gas directly</td><td>Camphor / NH₄Cl + Salt</td></tr>
+                            <tr><td><strong>Centrifugation</strong></td><td>Colloidal liquid</td><td>Density under rapid spin</td><td>Cream from milk · Blood tests</td></tr>
+                            <tr><td><strong>Separating Funnel</strong></td><td>2 immiscible liquids</td><td>Density layers</td><td>Oil + Water · Kerosene + Water</td></tr>
+                            <tr><td><strong>Simple Distillation</strong></td><td>Miscible (BP gap &gt;25°C)</td><td>Boiling &amp; condensation</td><td>Acetone + Water · Distilled water</td></tr>
+                            <tr><td><strong>Fractional Distill.</strong></td><td>Miscible (BP gap &lt;25°C)</td><td>Repeated condensation</td><td>Crude oil · Liquid air (N₂, Ar, O₂)</td></tr>
+                            <tr><td><strong>Chromatography</strong></td><td>Dissolved dyes/solutes</td><td>Differential solubility</td><td>Ink colors · Plant pigments · Doping</td></tr>
+                            <tr><td><strong>Crystallization</strong></td><td>Impure soluble solid</td><td>Pure crystal cooling</td><td>Pure CuSO₄ · Alum · Table salt</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="hairpin-track table-hairpin"><div class="hairpin-thumb"></div></div>
+            </div>
+        </div>
+
+        <div class="cheat-card">
+            <div class="cheat-card-head">
+                <h2><i class="fa-solid fa-bolt"></i> Rapid Revision Snapshot (6 High-Yield Anchors)</h2>
+            </div>
+            <div class="cheat-card-body">
+                <div class="mini-grid">
+                    <div class="mini-box">
+                        <h3><i class="fa-solid fa-cubes"></i> 5 States of Matter</h3>
+                        <ul>
+                            <li><strong>Solid / Liquid / Gas:</strong> 3 classic states</li>
+                            <li><strong>4th State (Plasma):</strong> Stars, Sun, neon</li>
+                            <li><strong>5th State (BEC):</strong> Near 0 K (Bose-Einstein)</li>
+                            <li><strong>Absolute Zero:</strong> 0 K = −273.15°C</li>
+                        </ul>
+                    </div>
+                    <div class="mini-box">
+                        <h3><i class="fa-solid fa-temperature-half"></i> Latent Heat &amp; Water</h3>
+                        <ul>
+                            <li><strong>Ice Fusion:</strong> 80 cal/g (0°C)</li>
+                            <li><strong>Water Vaporization:</strong> 540 cal/g (100°C)</li>
+                            <li><strong>Max Water Density:</strong> 4°C (ice floats)</li>
+                            <li><strong>Kelvin Formula:</strong> K = °C + 273.15</li>
+                        </ul>
+                    </div>
+                    <div class="mini-box">
+                        <h3><i class="fa-solid fa-cloud"></i> Colloid Types</h3>
+                        <ul>
+                            <li><strong>Aerosol:</strong> Fog (L/G), Smoke (S/G)</li>
+                            <li><strong>Emulsion:</strong> Milk (O/W), Butter (W/O)</li>
+                            <li><strong>Gel / Foam:</strong> Jelly / Shaving cream</li>
+                            <li><strong>Sol:</strong> Paint, Ink, Milk of magnesia</li>
+                        </ul>
+                    </div>
+                    <div class="mini-box">
+                        <h3><i class="fa-solid fa-wind"></i> Evaporation Cooling</h3>
+                        <ul>
+                            <li><strong>Boosters:</strong> Area ↑, Temp ↑, Wind ↑</li>
+                            <li><strong>Slows With:</strong> Humidity ↑</li>
+                            <li><strong>Examples:</strong> Matka, sweat, cotton</li>
+                            <li><strong>Sublimables:</strong> Camphor, NH₄Cl, I₂, CO₂</li>
+                        </ul>
+                    </div>
+                    <div class="mini-box">
+                        <h3><i class="fa-solid fa-water"></i> Water Purification</h3>
+                        <ul>
+                            <li><strong>Step 1–2:</strong> Sedimentation → Alum load</li>
+                            <li><strong>Step 3:</strong> Sand/charcoal filtration</li>
+                            <li><strong>Step 4:</strong> Chlorination / UV / O₃</li>
+                            <li><strong>Desalination:</strong> Reverse Osmosis (RO)</li>
+                        </ul>
+                    </div>
+                    <div class="mini-box">
+                        <h3><i class="fa-solid fa-vial"></i> Special Methods</h3>
+                        <ul>
+                            <li><strong>Essential Oils:</strong> Steam distillation</li>
+                            <li><strong>Glycerol:</strong> Vacuum distillation</li>
+                            <li><strong>Vaccines/Coffee:</strong> Freeze-drying</li>
+                            <li><strong>River Deltas:</strong> Coagulation by salt</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-heading-divider">
+            <span class="divider-tag"><span class="divider-tag-lead"><i class="fa-solid fa-triangle-exclamation"></i> Top 18</span> <span>Exam Traps &amp; Confusions</span></span>
+        </div>
+
+        <div class="traps-grid">
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 1: Steam vs Boiling Water at 100°C</div>
+                <p class="trap-desc">STEAM burns far more severely than boiling water at 100°C because steam holds extra LATENT HEAT of vaporization (540 cal/g)!</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 2: Colloid Appearance Trap</div>
+                <p class="trap-desc">A colloid (like milk or fog) LOOKS homogeneous — yet it is actually a HETEROGENEOUS mixture!</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 3: Tyndall Effect Scope</div>
+                <p class="trap-desc">True solutions (salt/sugar water) do NOT show Tyndall Effect. Colloids and suspensions DO!</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 4: Evaporation vs Boiling</div>
+                <p class="trap-desc">EVAPORATION = surface phenomenon, ANY temp below BP, causes cooling. BOILING = bulk, fixed BP.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 5: Simple vs Fractional Distillation</div>
+                <p class="trap-desc">Boiling point gap &gt; 25°C = SIMPLE distillation. Gap &lt; 25°C = FRACTIONAL distillation (petrol/diesel, liquid air)!</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 6: Air Is a Mixture, NOT Compound</div>
+                <p class="trap-desc">Air (78% N₂, 21% O₂, Ar, CO₂) is a HOMOGENEOUS MIXTURE — no fixed chemical bond or ratio!</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 7: Crystallization vs Evaporation</div>
+                <p class="trap-desc">CRYSTALLIZATION is BETTER than evaporation for purifying salts (no charring, removes soluble impurities).</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 8: Mass % Denominator Trap</div>
+                <p class="trap-desc">Mass % = (Solute / SOLUTION) × 100 — divide by solute + solvent, NOT solvent alone!</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 9: Dry Ice Reality</div>
+                <p class="trap-desc">Dry ice is SOLID Carbon Dioxide (CO₂) — sublimates directly at −78.5°C with zero liquid water.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 10: Gas Solubility vs Temperature</div>
+                <p class="trap-desc">Solids dissolve MORE in hot water. GASES dissolve LESS in hot water (cold soda stays fizzy longer)!</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 11: Filter Paper Limit</div>
+                <p class="trap-desc">Ordinary filter paper separates SUSPENSIONS — it CANNOT separate colloids (milk) or true solutions!</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 12: Separating Funnel Layer</div>
+                <p class="trap-desc">In oil + water, denser WATER forms the BOTTOM layer and drains out first.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 13: Liquid Air Boiling Order</div>
+                <p class="trap-desc">In fractional distillation of liquid air, NITROGEN (−196°C) boils FIRST, Argon (−186°C) second, Oxygen (−183°C) last!</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 14: Kelvin Has NO Degree Symbol</div>
+                <p class="trap-desc">Write 298 K — NEVER 298°K. (K = °C + 273.15).</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 15: Water Maximum Density</div>
+                <p class="trap-desc">Water has MAXIMUM density at 4°C (NOT 0°C!) — why ice floats and lakes freeze from top down.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 16: Fog vs Smoke Aerosol</div>
+                <p class="trap-desc">FOG = liquid droplets in gas. SMOKE = solid carbon/ash particles in gas.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 17: Milk vs Butter Emulsion</div>
+                <p class="trap-desc">MILK = oil-in-water (O/W). BUTTER = water-in-oil (W/O).</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 18: Salt on Icy Roads</div>
+                <p class="trap-desc">Salt LOWERS the freezing point of water/ice (causes melting) — does NOT heat the road!</p>
+            </div>
+        </div>
+
+        <div class="section-heading-divider">
+            <span class="divider-tag"><span class="divider-tag-lead"><i class="fa-solid fa-bolt"></i> 250</span> <span>Bilingual High-Yield One-Liners</span></span>
+        </div>
+
+        <div class="ol-block-head" id="ol-1">
+            <h3>Part 1: 5 States of Matter, Phase Changes, Evaporation &amp; Latent Heat</h3>
+            <span>Facts 1–50</span>
+        </div>
+        <div class="facts-list">
+<div class="fact-row"><div class="fact-num">1</div><div class="fact-body"><div class="fact-en">Matter is anything that occupies space (has volume) and possesses mass; composed of tiny moving particles. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">पदार्थ वह सब कुछ है जिसमें द्रव्यमान होता है और जो स्थान घेरता है; यह सूक्ष्म गतिशील कणों से बना है।</div></div></div>
+<div class="fact-row"><div class="fact-num">2</div><div class="fact-body"><div class="fact-en">Particles of matter have spaces between them, move continuously (kinetic energy), and attract each other. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">पदार्थ के कणों के बीच रिक्त स्थान होता है, वे निरंतर गतिमान रहते हैं और एक-दूसरे को आकर्षित करते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">3</div><div class="fact-body"><div class="fact-en">Diffusion is the spontaneous intermixing of particles on their own — FASTEST in gases, slower in liquids, slowest in solids. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">विसरण (Diffusion) कणों का स्वतः आपस में मिलना है — गैसों में सर्वाधिक तेज़ और ठोस में सबसे धीमा।</div></div></div>
+<div class="fact-row"><div class="fact-num">4</div><div class="fact-body"><div class="fact-en">The rate of diffusion INCREASES with temperature because higher heat raises particle kinetic energy. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">तापमान बढ़ने पर कणों की गतिज ऊर्जा बढ़ने से विसरण की दर बढ़ जाती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">5</div><div class="fact-body"><div class="fact-en">Three classical states of matter: SOLID (fixed shape & volume), LIQUID (fixed volume, variable shape), GAS (neither fixed). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">पदार्थ की तीन मुख्य अवस्थाएँ: ठोस (निश्चित आकार/आयतन), द्रव (निश्चित आयतन), गैस (दोनों अनिश्चित)।</div></div></div>
+<div class="fact-row"><div class="fact-num">6</div><div class="fact-body"><div class="fact-en">Plasma (4th state of matter) consists of super-energetic ionized gas — found in stars, Sun, lightning, and neon signs. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">प्लाज़्मा पदार्थ की चौथी अवस्था है — यह सूर्य, तारों, बिजली और नियॉन साइनबोर्ड में पाई जाती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">7</div><div class="fact-body"><div class="fact-en">Bose-Einstein Condensate (BEC, 5th state) forms when ultra-low-density gas is cooled near absolute zero (0 K). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">बोस-आइंस्टीन कंडेनसेट (BEC) पदार्थ की पाँचवीं अवस्था है जो परम शून्य के निकट अत्यंत कम ताप पर बनती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">8</div><div class="fact-body"><div class="fact-en">Bose-Einstein Condensate was predicted by Satyendra Nath Bose & Albert Einstein (1924) and created in 1995 (Cornell, Wieman, Ketterle). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">सत्येंद्रनाथ बोस और आइंस्टीन की भविष्यवाणी (1924) पर आधारित BEC पहली बार 1995 में बनाया गया।</div></div></div>
+<div class="fact-row"><div class="fact-num">9</div><div class="fact-body"><div class="fact-en">Gases are highly compressible (LPG, CNG cylinders); liquids and solids are virtually incompressible. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">गैसें अत्यधिक संपीड़ित (Compressible) होती हैं (जैसे LPG, CNG सिलेंडर), जबकि ठोस व द्रव लगभग असंपीड़ित हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">10</div><div class="fact-body"><div class="fact-en">Melting (Fusion) converts solid → liquid at the melting point; Ice melts at 0°C (273.15 K) under 1 atm. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">गलन (Fusion) ठोस को द्रव में बदलता है — बर्फ का गलनांक 0°C (273 K) है।</div></div></div>
+<div class="fact-row"><div class="fact-num">11</div><div class="fact-body"><div class="fact-en">Boiling (Vaporization) is a BULK phenomenon converting liquid → gas at a fixed boiling point (water = 100°C / 373 K). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">क्वथन (Boiling) एक स्थूल प्रक्रिया है जो निश्चित ताप (जल के लिए 100°C) पर पूरे द्रव में होती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">12</div><div class="fact-body"><div class="fact-en">EVAPORATION is a SURFACE phenomenon converting liquid → vapor at ANY temperature below the boiling point. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">वाष्पीकरण (Evaporation) एक सतही प्रक्रिया है जो क्वथनांक से नीचे किसी भी तापमान पर होती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">13</div><div class="fact-body"><div class="fact-en">Four factors that INCREASE evaporation: higher surface area, higher temperature, higher wind speed, LOWER humidity. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">वाष्पीकरण बढ़ाने वाले कारक: अधिक सतह क्षेत्र, अधिक ताप, तेज़ हवा और कम आर्द्रता।</div></div></div>
+<div class="fact-row"><div class="fact-num">14</div><div class="fact-body"><div class="fact-en">Evaporation ALWAYS causes COOLING because escaping high-energy molecules absorb latent heat from the surroundings. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">वाष्पीकरण सदैव ठंडक उत्पन्न करता है (जैसे मटके का पानी ठंडा रहना, पसीना सूखना)।</div></div></div>
+<div class="fact-row"><div class="fact-num">15</div><div class="fact-body"><div class="fact-en">Earthen pots (matkas) cool water because tiny pores allow continuous slow evaporation absorbing latent heat. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">मटके के सूक्ष्म छिद्रों से धीरे-धीरे वाष्पीकरण के कारण अंदर का पानी ठंडा हो जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">16</div><div class="fact-body"><div class="fact-en">Cotton clothes keep us cool in summer because cotton absorbs sweat and exposes it to air for rapid evaporation. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">सूती कपड़े पसीना सोखकर उसके वाष्पीकरण द्वारा शरीर को ठंडक देते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">17</div><div class="fact-body"><div class="fact-en">Desert coolers work best on HOT, DRY days (low humidity speeds evaporation) and poorly in humid monsoon weather. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">डेज़र्ट कूलर गर्म व शुष्क दिनों में सबसे अच्छा काम करते हैं (कम आर्द्रता के कारण)।</div></div></div>
+<div class="fact-row"><div class="fact-num">18</div><div class="fact-body"><div class="fact-en">SUBLIMATION converts a SOLID directly into GAS on heating without passing through the liquid state. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">ऊर्ध्वपातन (Sublimation) में ठोस गर्म करने पर बिना द्रव बने सीधे गैस में बदल जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">19</div><div class="fact-body"><div class="fact-en">Classic sublimable substances: Camphor (कपूर), Naphthalene balls, Ammonium chloride (NH₄Cl), Iodine (I₂), Dry Ice (CO₂). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">प्रमुख ऊर्ध्वपातज पदार्थ: कपूर, नेफ्थलीन, नौसादर (NH₄Cl), आयोडीन (I₂), और शुष्क बर्फ (CO₂)।</div></div></div>
+<div class="fact-row"><div class="fact-num">20</div><div class="fact-body"><div class="fact-en">DEPOSITION (desublimation) is the reverse of sublimation — gas turning directly into solid (e.g., frost forming on leaves). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">निक्षेपण (Deposition) में गैस बिना द्रव बने सीधे ठोस में बदल जाती है (जैसे पाला पड़ना)।</div></div></div>
+<div class="fact-row"><div class="fact-num">21</div><div class="fact-body"><div class="fact-en">Dry Ice is SOLID Carbon Dioxide (CO₂), stored under high pressure — sublimates cleanly at −78.5°C. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">शुष्क बर्फ ठोस कार्बन डाइऑक्साइड (CO₂) होती है जो बिना पिघले सीधे गैस बन जाती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">22</div><div class="fact-body"><div class="fact-en">Condensation converts gas → liquid (e.g., water droplets forming on the outside of an ice-cold glass). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">संघनन (Condensation) में गैस ठंडी होकर द्रव में बदलती है (जैसे ओस की बूँदें बनना)।</div></div></div>
+<div class="fact-row"><div class="fact-num">23</div><div class="fact-body"><div class="fact-en">LATENT HEAT is the 'hidden' heat absorbed/released during a state change at CONSTANT temperature. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">गुप्त ऊष्मा (Latent heat) स्थिर तापमान पर अवस्था परिवर्तन में अवशोषित या मुक्त ऊष्मा है।</div></div></div>
+<div class="fact-row"><div class="fact-num">24</div><div class="fact-body"><div class="fact-en">Latent heat of fusion of ice = 3.34 × 10⁵ J/kg (80 cal/g); latent heat of vaporization of water = 22.6 × 10⁵ J/kg (540 cal/g). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">बर्फ की गलन गुप्त ऊष्मा = 80 cal/g; जल की वाष्पन गुप्त ऊष्मा = 540 cal/g।</div></div></div>
+<div class="fact-row"><div class="fact-num">25</div><div class="fact-body"><div class="fact-en">Steam at 100°C causes MORE severe burns than boiling water at 100°C because steam carries extra latent heat of vaporization! <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">100°C पर भाप में अतिरिक्त गुप्त ऊष्मा होती है, इसलिए यह 100°C के उबलते पानी से अधिक गंभीर जलन देती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">26</div><div class="fact-body"><div class="fact-en">Ice at 0°C feels COLDER than water at 0°C because ice absorbs latent heat of fusion from your skin to melt. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">0°C पर बर्फ पानी की अपेक्षा अधिक ठंडी लगती है क्योंकि वह पिघलने हेतु गुप्त ऊष्मा सोखती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">27</div><div class="fact-body"><div class="fact-en">Decreasing temperature and increasing pressure can liquefy gases (e.g., LPG = liquefied butane/propane). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">तापमान घटाकर व दाब बढ़ाकर गैसों को द्रवित किया जा सकता है (जैसे LPG, CNG)।</div></div></div>
+<div class="fact-row"><div class="fact-num">28</div><div class="fact-body"><div class="fact-en">At HIGH altitudes (like Shimla/Ladakh), atmospheric pressure is lower, so water boils BELOW 100°C — food cooks slower! <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">ऊँचे पहाड़ों पर कम वायुदाब के कारण पानी 100°C से कम ताप पर ही उबल जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">29</div><div class="fact-body"><div class="fact-en">Pressure cookers cook food faster because trapped steam raises pressure, raising water's boiling point ABOVE 100°C. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">प्रेशर कुकर में दाब बढ़ने से जल का क्वथनांक 100°C से ऊपर चला जाता है, जिससे भोजन जल्दी पकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">30</div><div class="fact-body"><div class="fact-en">Adding non-volatile solute (like salt) to water RAISES its boiling point and LOWERS its freezing point. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">पानी में नमक मिलाने से उसका क्वथनांक बढ़ जाता है और हिमांक (freezing point) घट जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">31</div><div class="fact-body"><div class="fact-en">Salt is sprinkled on icy mountain roads in winter to LOWER the freezing point of ice so it melts faster. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">सर्दियों में सड़कों की बर्फ पिघलाने के लिए नमक छिड़का जाता है (हिमांक घटने के कारण)।</div></div></div>
+<div class="fact-row"><div class="fact-num">32</div><div class="fact-body"><div class="fact-en">Temperature conversion: K = °C + 273.15; 0°C = 273 K, 25°C = 298 K, 100°C = 373 K. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">तापमान रूपांतरण: केल्विन (K) = °C + 273.15।</div></div></div>
+<div class="fact-row"><div class="fact-num">33</div><div class="fact-body"><div class="fact-en">Kelvin (K) is the SI unit of temperature — note that Kelvin NEVER uses a degree (°) symbol. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">तापमान का SI मात्रक केल्विन (K) है; इसके साथ डिग्री (°) चिह्न नहीं लगाया जाता।</div></div></div>
+<div class="fact-row"><div class="fact-num">34</div><div class="fact-body"><div class="fact-en">Absolute zero (0 K = −273.15°C) is the lowest theoretically possible temperature where molecular motion nearly stops. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">परम शून्य (0 K = −273.15°C) सैद्धांतिक रूप से सबसे कम संभव तापमान है।</div></div></div>
+<div class="fact-row"><div class="fact-num">35</div><div class="fact-body"><div class="fact-en">A pure solid has a SHARP, fixed melting point; impurities always lower and broaden the melting range. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">शुद्ध ठोस का गलनांक निश्चित व तीक्ष्ण होता है; अशुद्धियाँ गलनांक को घटा देती हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">36</div><div class="fact-body"><div class="fact-en">Intermolecular forces of attraction order: SOLID &gt; LIQUID &gt; GAS (kinetic energy is exact opposite!). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">अंतर-आणविक आकर्षण बल: ठोस &gt; द्रव &gt; गैस; गतिज ऊर्जा: गैस &gt; द्रव &gt; ठोस।</div></div></div>
+<div class="fact-row"><div class="fact-num">37</div><div class="fact-body"><div class="fact-en">Fluidity (ability to flow) is shown by both LIQUIDS and GASES — collectively called FLUIDS. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">द्रव और गैस दोनों में बहने का गुण होता है, इसलिए इन्हें तरल (Fluids) कहते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">38</div><div class="fact-body"><div class="fact-en">Rigidity (keeping shape under force) is characteristic of SOLIDS; rubber band stretches yet remains solid. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">दृढ़ता (Rigidity) ठोस पदार्थों का गुण है।</div></div></div>
+<div class="fact-row"><div class="fact-num">39</div><div class="fact-body"><div class="fact-en">Regelation: ice melts under high pressure and refreezes instantly when pressure is removed (skating/snowballs). <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">दाब बढ़ाने पर बर्फ का पिघलना व दाब हटने पर पुनः जमना पुनर्हिमायन (Regelation) कहलाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">40</div><div class="fact-body"><div class="fact-en">Surface tension pulls liquid surfaces into spheres (raindrops are spherical to minimize surface area!). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">पृष्ठ तनाव (Surface tension) के कारण वर्षा की बूँदें गोलाकार होती हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">41</div><div class="fact-body"><div class="fact-en">Capillary action lifts water inside blotting paper, lamp wicks, and narrow glass tubes. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">केशिकत्व (Capillary action) से दीपक की बत्ती में तेल ऊपर चढ़ता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">42</div><div class="fact-body"><div class="fact-en">Viscosity is internal friction resisting flow in liquids (honey has higher viscosity than water). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">श्यानता (Viscosity) द्रव के बहने का आंतरिक प्रतिरोध है (शहद &gt; जल)।</div></div></div>
+<div class="fact-row"><div class="fact-num">43</div><div class="fact-body"><div class="fact-en">Water exhibits anomalous expansion between 0°C and 4°C — reaching MAXIMUM density at 4°C! <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">जल का घनत्व 4°C पर अधिकतम होता है (असामान्य प्रसार: 0°C से 4°C)।</div></div></div>
+<div class="fact-row"><div class="fact-num">44</div><div class="fact-body"><div class="fact-en">Because ice is less dense than liquid water at 4°C, lakes freeze from the TOP down — saving aquatic life below! <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">बर्फ का घनत्व कम होने से झीलें ऊपर से जमती हैं और नीचे मछलियाँ जीवित रहती हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">45</div><div class="fact-body"><div class="fact-en">Sublimation occurs when a solid's vapor pressure reaches atmospheric pressure before reaching its melting point. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">जब ठोस का वाष्प दाब गलनांक से पहले ही वायुदाब के बराबर हो जाए, तब ऊर्ध्वपातन होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">46</div><div class="fact-body"><div class="fact-en">Compressibility of gases explains why perfumes spread rapidly across a room by diffusion. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">गैसों के उच्च विसरण से इत्र की खुशबू पूरे कमरे में तुरंत फैल जाती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">47</div><div class="fact-body"><div class="fact-en">Crystalline solids (NaCl, diamond, quartz) have orderly geometric lattices; amorphous solids (glass, rubber, plastic) do NOT. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">क्रिस्टलीय ठोस (नमक, हीरा) में निश्चित ज्यामिति होती है; अक्रिस्टलीय (काँच, रबर) में नहीं।</div></div></div>
+<div class="fact-row"><div class="fact-num">48</div><div class="fact-body"><div class="fact-en">Critical temperature is the temperature above which a gas CANNOT be liquefied no matter how high the pressure. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">क्रांतिक ताप से ऊपर किसी गैस को दाब बढ़ाकर भी द्रवित नहीं किया जा सकता।</div></div></div>
+<div class="fact-row"><div class="fact-num">49</div><div class="fact-body"><div class="fact-en">Saturated vapor exerts maximum possible vapor pressure at a given temperature. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">संतृप्त वाष्प किसी निश्चित ताप पर अधिकतम संभव दाब डालती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">50</div><div class="fact-body"><div class="fact-en">Matter can be classified chemically into PURE SUBSTANCES (Elements & Compounds) and MIXTURES. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">रासायनिक दृष्टि से पदार्थ को शुद्ध पदार्थ (तत्व व यौगिक) तथा मिश्रण में बाँटा गया है।</div></div></div>
+        </div>
+
+        <div class="ol-block-head" id="ol-51">
+            <h3>Part 2: Elements, Compounds, Mixtures, Solutions &amp; Colloids</h3>
+            <span>Facts 51–100</span>
+        </div>
+        <div class="facts-list">
+<div class="fact-row"><div class="fact-num">51</div><div class="fact-body"><div class="fact-en">An ELEMENT is a pure substance made of only ONE type of atom; cannot be broken down chemically (e.g., O₂, Au, Fe). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">तत्व (Element) एक ही प्रकार के परमाणुओं से बना शुद्ध पदार्थ है।</div></div></div>
+<div class="fact-row"><div class="fact-num">52</div><div class="fact-body"><div class="fact-en">A COMPOUND is a pure substance of two or more elements chemically combined in a FIXED mass ratio (e.g., H₂O, NaCl, CO₂). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">यौगिक (Compound) दो या अधिक तत्वों के निश्चित अनुपात में रासायनिक संयोग से बनता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">53</div><div class="fact-body"><div class="fact-en">A compound's properties are COMPLETELY different from its constituent elements (e.g., H₂ & O₂ are gases, H₂O is liquid!). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">यौगिक के गुण उसके घटकों से बिल्कुल भिन्न होते हैं (जैसे H₂, O₂ गैसें लेकिन H₂O द्रव)।</div></div></div>
+<div class="fact-row"><div class="fact-num">54</div><div class="fact-body"><div class="fact-en">A MIXTURE contains two or more substances physically blended in ANY ratio with NO chemical reaction (e.g., air, seawater). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">मिश्रण दो या अधिक पदार्थों को किसी भी अनुपात में भौतिक रूप से मिलाने से बनता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">55</div><div class="fact-body"><div class="fact-en">Components of a mixture RETAIN their original properties and can be separated by PHYSICAL methods. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">मिश्रण के घटक अपने मूल गुण बनाए रखते हैं और भौतिक विधियों से अलग किए जा सकते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">56</div><div class="fact-body"><div class="fact-en">HOMOGENEOUS mixtures (solutions, alloys, air) have uniform composition throughout with NO visible boundaries. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">समांगी मिश्रण (विलयन, मिश्रधातु, वायु) की संरचना सर्वत्र एकसमान होती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">57</div><div class="fact-body"><div class="fact-en">HETEROGENEOUS mixtures (sand+water, oil+water, chalk+water) have non-uniform composition with distinct visible boundaries. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">विषमांगी मिश्रण (रेत+जल, तेल+जल) में अलग-अलग स्पष्ट सीमाएँ दिखाई देती हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">58</div><div class="fact-body"><div class="fact-en">Air is a HOMOGENEOUS MIXTURE of gases (N₂ 78%, O₂ 21%, Ar 0.93%, CO₂ 0.04%), NOT a compound! <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">वायु एक समांगी मिश्रण है, यौगिक नहीं।</div></div></div>
+<div class="fact-row"><div class="fact-num">59</div><div class="fact-body"><div class="fact-en">Alloys (brass, bronze, steel) are homogeneous solid-in-solid mixtures (cannot be separated physically by simple sieving). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">मिश्रधातुएँ (पीतल, काँसा) ठोस-में-ठोस समांगी मिश्रण हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">60</div><div class="fact-body"><div class="fact-en">A TRUE SOLUTION is a homogeneous mixture where solute particles are &lt; 1 nm (invisible, stable, do NOT scatter light). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">वास्तविक विलयन में विलेय के कण &lt; 1 nm होते हैं और प्रकाश को प्रकीर्णित नहीं करते।</div></div></div>
+<div class="fact-row"><div class="fact-num">61</div><div class="fact-body"><div class="fact-en">Solution = SOLUTE (smaller quantity, dissolved) + SOLVENT (larger quantity, dissolves solute — water is 'universal solvent'). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">विलयन = विलेय (कम मात्रा) + विलायक (अधिक मात्रा)। जल 'सार्वभौमिक विलायक' है।</div></div></div>
+<div class="fact-row"><div class="fact-num">62</div><div class="fact-body"><div class="fact-en">True solution particles pass straight through normal filter paper and never settle down on standing. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">वास्तविक विलयन के कण फिल्टर पेपर से निकल जाते हैं और नीचे नहीं बैठते।</div></div></div>
+<div class="fact-row"><div class="fact-num">63</div><div class="fact-body"><div class="fact-en">A SUSPENSION is a heterogeneous mixture with large visible particles (&gt; 1000 nm) that SETTLE down on standing. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">निलंबन (Suspension) एक विषमांगी मिश्रण है जिसके कण (&gt; 1000 nm) कुछ समय बाद नीचे बैठ जाते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">64</div><div class="fact-body"><div class="fact-en">Muddy water, chalk powder in water, and flour in water are classic examples of suspensions. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">कीचड़ वाला पानी व पानी में चॉक पाउडर निलंबन के उदाहरण हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">65</div><div class="fact-body"><div class="fact-en">A COLLOID (colloidal solution) appears homogeneous visually but is actually HETEROGENEOUS microscopically. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">कोलाइड देखने में समांगी लगता है, परंतु वास्तव में यह एक विषमांगी मिश्रण होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">66</div><div class="fact-body"><div class="fact-en">Colloidal particle size lies between 1 nm and 1000 nm — passes through ordinary filter paper, does NOT settle. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">कोलाइड के कणों का आकार 1 nm से 1000 nm के बीच होता है; ये नीचे नहीं बैठते।</div></div></div>
+<div class="fact-row"><div class="fact-num">67</div><div class="fact-body"><div class="fact-en">TYNDALL EFFECT is the scattering of a beam of light by colloidal (or suspension) particles, making the path visible. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">कोलाइडी कणों द्वारा प्रकाश की किरण का प्रकीर्णन टिंडल प्रभाव (Tyndall effect) कहलाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">68</div><div class="fact-body"><div class="fact-en">Sunlight shining through a dusty room or misty dense forest canopy displays the classic Tyndall Effect. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">घने जंगल में पेड़ों से छनकर आती धूप की किरणें टिंडल प्रभाव दर्शाती हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">69</div><div class="fact-body"><div class="fact-en">True solutions (like salt water or sugar water) do NOT show the Tyndall Effect because particles are too tiny. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">नमक या चीनी का वास्तविक विलयन टिंडल प्रभाव नहीं दर्शाता।</div></div></div>
+<div class="fact-row"><div class="fact-num">70</div><div class="fact-body"><div class="fact-en">BROWNIAN MOTION is the continuous, random zig-zag movement of colloidal particles hit by solvent molecules. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">कोलाइडी कणों की अनियमित टेढ़ी-मेढ़ी (Zig-zag) गति ब्राउनियन गति कहलाती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">71</div><div class="fact-body"><div class="fact-en">Brownian motion prevents colloidal particles from settling under gravity, keeping colloids stable. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">ब्राउनियन गति कोलाइड को स्थिर बनाए रखती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">72</div><div class="fact-body"><div class="fact-en">In a colloid, the solute-like component is called DISPERSED PHASE; the solvent-like medium is DISPERSION MEDIUM. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">कोलाइड में परिक्षिप्त प्रावस्था (विलेय जैसा) और परिक्षेपण माध्यम (विलायक जैसा) होते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">73</div><div class="fact-body"><div class="fact-en">AEROSOL (liquid/solid in gas): fog, mist, clouds (liquid in gas); smoke, dust (solid in gas). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">एरोसोल: कोहरा, बादल (गैस में द्रव) और धुआँ (गैस में ठोस)।</div></div></div>
+<div class="fact-row"><div class="fact-num">74</div><div class="fact-body"><div class="fact-en">EMULSION (liquid in liquid): milk, butter-cream, mayonnaise, face cream, oil-in-water. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">इमल्शन (पायस): दूध, फेस क्रीम, मेयोनेज़ (द्रव में द्रव)।</div></div></div>
+<div class="fact-row"><div class="fact-num">75</div><div class="fact-body"><div class="fact-en">SOL (solid in liquid): milk of magnesia, muddy water, paint, gold sol, ink. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">सोल (Sol): मिल्क ऑफ मैग्नीशिया, पेंट, स्याही (द्रव में ठोस)।</div></div></div>
+<div class="fact-row"><div class="fact-num">76</div><div class="fact-body"><div class="fact-en">GEL (liquid in solid): jelly, cheese, butter, gelatin, hair gel. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">जेल (Gel): जेली, पनीर, मक्खन (ठोस में द्रव)।</div></div></div>
+<div class="fact-row"><div class="fact-num">77</div><div class="fact-body"><div class="fact-en">FOAM (gas in liquid): shaving cream, soap lather, whipped cream; SOLID FOAM (gas in solid): sponge, pumice stone, rubber. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">फोम: शेविंग क्रीम, झाग; ठोस फोम: स्पंज, प्यूमिस पत्थर।</div></div></div>
+<div class="fact-row"><div class="fact-num">78</div><div class="fact-body"><div class="fact-en">SOLID SOL (solid in solid): colored gemstone glass, milky glass. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">ठोस सोल: रंगीन काँच।</div></div></div>
+<div class="fact-row"><div class="fact-num">79</div><div class="fact-body"><div class="fact-en">An EMULSIFIER (like soap or egg yolk lecithin) stabilizes oil-water emulsions preventing separation. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">इमल्सीकारक (जैसे साबुन) तेल व पानी के इमल्शन को स्थिर रखते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">80</div><div class="fact-body"><div class="fact-en">Butter is a water-in-oil (W/O) emulsion; Milk is an oil-in-water (O/W) emulsion. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">दूध 'तेल-में-जल' (O/W) इमल्शन है और मक्खन 'जल-में-तेल' (W/O) इमल्शन है।</div></div></div>
+<div class="fact-row"><div class="fact-num">81</div><div class="fact-body"><div class="fact-en">Coagulation (flocculation) precipitates colloidal particles by neutralizing their electric charge (e.g., alum in muddy water). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">स्कंदन (Coagulation) में फिटकरी द्वारा कोलाइडी अशुद्धियों को नीचे बैठाया जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">82</div><div class="fact-body"><div class="fact-en">River deltas form where negatively charged muddy river colloid meets positively charged sea salt ions (coagulation!). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">नदी का डेल्टा समुद्री लवणों द्वारा नदी की मिट्टी के स्कंदन (Coagulation) से बनता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">83</div><div class="fact-body"><div class="fact-en">Alum (K₂SO₄·Al₂(SO₄)₃·24H₂O) stops minor bleeding by coagulating negatively charged blood colloid. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">फिटकरी रक्त का स्कंदन कर छोटे घाव से खून बहना रोकती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">84</div><div class="fact-body"><div class="fact-en">A SATURATED solution cannot dissolve any more solute at that specific temperature. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">संतृप्त विलयन उस ताप पर और अधिक विलेय नहीं घोल सकता।</div></div></div>
+<div class="fact-row"><div class="fact-num">85</div><div class="fact-body"><div class="fact-en">An UNSATURATED solution can still dissolve additional solute at the same temperature. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">असंतृप्त विलयन में उसी ताप पर और विलेय घोला जा सकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">86</div><div class="fact-body"><div class="fact-en">A SUPERSATURATED solution holds more dissolved solute than normally possible at that temperature (unstable). <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">अतिसंतृप्त विलयन में सामान्य सीमा से अधिक विलेय घुला होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">87</div><div class="fact-body"><div class="fact-en">For most SOLIDS in water, solubility INCREASES as temperature rises (e.g., sugar in hot tea). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">अधिकांश ठोस पदार्थों की जल में घुलनशीलता तापमान बढ़ने पर बढ़ती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">88</div><div class="fact-body"><div class="fact-en">For GASES in liquids, solubility DECREASES as temperature rises and INCREASES as pressure rises (Henry's Law!). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">गैसों की द्रव में घुलनशीलता ताप बढ़ने पर घटती है और दाब बढ़ने पर बढ़ती है (हेनरी नियम)।</div></div></div>
+<div class="fact-row"><div class="fact-num">89</div><div class="fact-body"><div class="fact-en">Cold soda stays fizzy longer than warm soda because CO₂ is more soluble in cold liquid under pressure. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">ठंडे सोडा में CO₂ अधिक घुलनशील रहती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">90</div><div class="fact-body"><div class="fact-en">Mass by mass % = (Mass of solute / Mass of solution) × 100%. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">द्रव्यमान प्रतिशत = (विलेय का द्रव्यमान / विलयन का द्रव्यमान) × 100%।</div></div></div>
+<div class="fact-row"><div class="fact-num">91</div><div class="fact-body"><div class="fact-en">Mass of solution = Mass of solute + Mass of solvent (common exam trap: do NOT divide by solvent mass alone!). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">विलयन का द्रव्यमान = विलेय + विलायक का द्रव्यमान।</div></div></div>
+<div class="fact-row"><div class="fact-num">92</div><div class="fact-body"><div class="fact-en">Aqueous solution has WATER as solvent; non-aqueous solution uses alcohol, acetone, CS₂, or benzene (e.g., tincture of iodine). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">जलीय विलयन में जल विलायक होता है; टिंचर आयोडीन में अल्कोहल विलायक है।</div></div></div>
+<div class="fact-row"><div class="fact-num">93</div><div class="fact-body"><div class="fact-en">Osmosis is the movement of solvent (water) molecules from high water concentration to low through a semipermeable membrane. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">परासरण (Osmosis) में अर्धपारगम्य झिल्ली से जल अधिक सांद्रता से कम सांद्रता की ओर बहता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">94</div><div class="fact-body"><div class="fact-en">REVERSE OSMOSIS (RO) forces water against osmotic pressure through a semipermeable membrane to purify drinking water. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">रिवर्स ऑस्मोसिस (RO) उच्च दाब से खारे जल को शुद्ध पेयजल में बदलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">95</div><div class="fact-body"><div class="fact-en">Dialysis purifies blood in kidney failure patients by filtering small toxic wastes through a semipermeable membrane. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">डायलिसिस कोलाइडी कणों से छोटे अपशिष्ट अणुओं को अलग करने की प्रक्रिया है।</div></div></div>
+<div class="fact-row"><div class="fact-num">96</div><div class="fact-body"><div class="fact-en">Electrophoresis separates charged colloidal particles (or DNA/proteins) under an electric field. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">इलेक्ट्रोफोरेसिस विद्युत क्षेत्र में आवेशित कोलाइडी कणों को अलग करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">97</div><div class="fact-body"><div class="fact-en">Tarnished silver, smoke, clouds, milk, cheese, and blood are all familiar colloids. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">दूध, रक्त, कोहरा, बादल, धुआँ व पनीर सभी दैनिक जीवन के कोलाइड हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">98</div><div class="fact-body"><div class="fact-en">A solute can be gas, liquid, or solid — e.g., aerated drinks (gas in liquid), vinegar (liquid in liquid), salt water (solid in liquid). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">विलेय व विलायक दोनों ठोस, द्रव या गैस हो सकते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">99</div><div class="fact-body"><div class="fact-en">Iron + Sulfur powder mixed together is a MIXTURE (magnet pulls out iron); heated together forms FeS, a COMPOUND. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">लोहा व गंधक का सामान्य मिश्रण चुंबक से अलग हो सकता है; गर्म करने पर वे यौगिक (FeS) बनाते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">100</div><div class="fact-body"><div class="fact-en">Hydrogen sulfide smell appears only when acid hits the compound FeS — not the raw iron + sulfur mixture. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">FeS यौगिक पर अम्ल डालने से ही H₂S की गंध आती है।</div></div></div>
+        </div>
+
+        <div class="ol-block-head" id="ol-101">
+            <h3>Part 3: Osmosis, Coagulation &amp; Core Separation Techniques</h3>
+            <span>Facts 101–150</span>
+        </div>
+        <div class="facts-list">
+<div class="fact-row"><div class="fact-num">101</div><div class="fact-body"><div class="fact-en">Cottrell precipitator uses high-voltage electrostatic plates to remove charged smoke particles from factory chimneys. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">कॉट्रेल अवक्षेपक फैक्ट्री की चिमनी के धुएँ से कार्बन कण हटाने में प्रयुक्त होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">102</div><div class="fact-body"><div class="fact-en">Azeotropes are liquid mixtures that boil at a constant temperature and cannot be separated by simple fractional distillation. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">एज़ियोट्रॉप मिश्रण स्थिर ताप पर उबलते हैं और सरल प्रभाजी आसवन से अलग नहीं होते।</div></div></div>
+<div class="fact-row"><div class="fact-num">103</div><div class="fact-body"><div class="fact-en">Solubility of common salt (NaCl) changes very slightly with temperature compared to KNO₃. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">NaCl की घुलनशीलता तापमान बदलने पर बहुत कम बदलती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">104</div><div class="fact-body"><div class="fact-en">Isotonic solutions have equal osmotic pressure; hypotonic swells cells; hypertonic shrinks cells. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">समान परासरण दाब वाले विलयन आइसोटोनिक कहलाते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">105</div><div class="fact-body"><div class="fact-en">Gold sol and Prussian blue are classic examples of hydrophobic (lyophobic) colloids. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">गोल्ड सोल द्रव-विरोधी कोलाइड का उदाहरण है।</div></div></div>
+<div class="fact-row"><div class="fact-num">106</div><div class="fact-body"><div class="fact-en">Starch, gelatin, and gum arabic form stable hydrophilic (lyophilic) colloids easily in water. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">स्टार्च व जिलेटिन द्रव-स्नेही कोलाइड बनाते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">107</div><div class="fact-body"><div class="fact-en">Peptization converts a freshly formed precipitate into a colloidal sol by adding a small electrolyte. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">पेप्टिकरण ताजे अवक्षेप को कोलाइडी विलयन में बदलने की प्रक्रिया है।</div></div></div>
+<div class="fact-row"><div class="fact-num">108</div><div class="fact-body"><div class="fact-en">Smoke screens in military operations use dispersed solid aerosols like titanium dioxide or white phosphorus. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">सैन्य स्मोक स्क्रीन ठोस एरोसोल का उदाहरण है।</div></div></div>
+<div class="fact-row"><div class="fact-num">109</div><div class="fact-body"><div class="fact-en">Foam extinguishers spray CO₂ gas trapped inside soapy liquid foam to smother fuel fires. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">फोम अग्निशामक गैस-इन-द्रव कोलाइड का उपयोग करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">110</div><div class="fact-body"><div class="fact-en">Blue color of the clear sky is caused by Rayleigh scattering of short blue wavelengths by tiny air molecules. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">आकाश का नीला रंग वायु के अणुओं द्वारा नीले प्रकाश के प्रकीर्णन (Rayleigh scattering) से होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">111</div><div class="fact-body"><div class="fact-en">When a gas dissolves in water to form fizzy soda, the resulting drink is a homogeneous solution. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">सोडा वाटर एक समांगी विलयन (गैस-द्रव) है।</div></div></div>
+<div class="fact-row"><div class="fact-num">112</div><div class="fact-body"><div class="fact-en">Suspensions can be separated easily by simple filtration through filter paper. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">निलंबन को साधारण फिल्टर पेपर से छानकर अलग किया जा सकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">113</div><div class="fact-body"><div class="fact-en">Colloids CANNOT be separated by ordinary filter paper — they require centrifugation or ultrafiltration. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">कोलाइड साधारण फिल्टर से नहीं छनते; इन्हें अपकेंद्रण (Centrifugation) से अलग किया जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">114</div><div class="fact-body"><div class="fact-en">Gelatin sets into jelly because protein strands trap liquid water inside a 3D network. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">जेली एक ठोस में द्रव (Gel) कोलाइड है।</div></div></div>
+<div class="fact-row"><div class="fact-num">115</div><div class="fact-body"><div class="fact-en">Fog consists of tiny liquid water droplets dispersed in air (liquid-in-gas aerosol). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">कोहरा (Fog) वायु में तैरती पानी की सूक्ष्म बूँदों का एरोसोल है।</div></div></div>
+<div class="fact-row"><div class="fact-num">116</div><div class="fact-body"><div class="fact-en">Smoke consists of tiny solid carbon/ash particles dispersed in air (solid-in-gas aerosol). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">धुआँ (Smoke) वायु में फैले ठोस कणों का एरोसोल है।</div></div></div>
+<div class="fact-row"><div class="fact-num">117</div><div class="fact-body"><div class="fact-en">Blood is a colloidal suspension containing red/white cells and platelets in plasma. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">रक्त प्लाज़्मा में निलंबित कोशिकाओं का जटिल कोलाइडी तंत्र है।</div></div></div>
+<div class="fact-row"><div class="fact-num">118</div><div class="fact-body"><div class="fact-en">Dissolving sugar in water changes neither chemical identity nor mass — it is a physical homogeneous solution. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">जल में चीनी घुलना एक भौतिक समांगी परिवर्तन है।</div></div></div>
+<div class="fact-row"><div class="fact-num">119</div><div class="fact-body"><div class="fact-en">Pure water boils at 100°C and freezes at 0°C at 1 atm sea-level pressure. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">1 atm दाब पर शुद्ध जल 100°C पर उबलता है और 0°C पर जमता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">120</div><div class="fact-body"><div class="fact-en">Boiling point elevation and freezing point depression are colligative properties (depend on solute particle count). <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">क्वथनांक उन्नयन और हिमांक अवनमन अणुसंख्य गुणधर्म (Colligative properties) हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">121</div><div class="fact-body"><div class="fact-en">Thermal motion of molecules completely stops only at theoretical absolute zero (0 K). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">अणुओं की ऊष्मीय गति सैद्धांतिक रूप से 0 K पर रुक जाती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">122</div><div class="fact-body"><div class="fact-en">Mixing alcohol and water decreases total volume slightly due to hydrogen bonding packing molecules tighter. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">अल्कोहल और जल को मिलाने पर हाइड्रोजन बंध के कारण कुल आयतन थोड़ा घट जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">123</div><div class="fact-body"><div class="fact-en">Oil and water are IMMISCIBLE liquids; ethanol and water are MISCIBLE liquids. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">तेल और जल अमिश्रणीय (Immiscible) हैं; अल्कोहल और जल मिश्रणीय (Miscible) हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">124</div><div class="fact-body"><div class="fact-en">Solid carbon dioxide, naphthalene, and camphor all lack a liquid phase at normal 1 atm atmospheric pressure. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">सामान्य दाब पर कपूर, नेफ्थलीन और ठोस CO₂ बिना द्रव बने सीधे वाष्पित होते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">125</div><div class="fact-body"><div class="fact-en">The purity of a solid compound can be checked quickly by verifying its sharp melting point. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">शुद्ध ठोस यौगिक की पहचान उसके सटीक व तीक्ष्ण गलनांक से की जाती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">126</div><div class="fact-body"><div class="fact-en">HANDPICKING removes large visible impurities like stones or husk from rice and pulses. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">हाथ से चुनना (Handpicking) दाल व चावल से कंकड़ हटाने की सरल विधि है।</div></div></div>
+<div class="fact-row"><div class="fact-num">127</div><div class="fact-body"><div class="fact-en">THRESHING separates grain seeds from harvested stalks by beating or machines; WINNOWING separates light chaff using wind. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">थ्रेशिंग से दाने डंडियों से अलग होते हैं; ओसाई (Winnowing) में हवा से हल्का भूसा उड़ जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">128</div><div class="fact-body"><div class="fact-en">SIEVING separates particles of different SIZES (e.g., bran from flour, pebbles from sand). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">छानना (Sieving) भिन्न आकार के ठोस कणों को अलग करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">129</div><div class="fact-body"><div class="fact-en">MAGNETIC SEPARATION pulls magnetic solids (iron filings) away from non-magnetic solids (sand/sulfur). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">चुंबकीय पृथक्करण लोहे की छीलन को रेत या गंधक से अलग करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">130</div><div class="fact-body"><div class="fact-en">SEDIMENTATION allows heavier insoluble solids (sand/mud) to settle at the bottom under gravity; DECANTATION pours off clear liquid. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">अवसादन (Sedimentation) में भारी कण नीचे बैठते हैं; निस्तारण (Decantation) से साफ जल ऊपर से उड़ेला जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">131</div><div class="fact-body"><div class="fact-en">LOADING (using alum) speeds up sedimentation by making fine suspended clay particles heavier so they settle fast. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">भारण (Loading) में फिटकरी डालकर सूक्ष्म मिट्टी कणों को भारी कर जल्दी बैठाया जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">132</div><div class="fact-body"><div class="fact-en">FILTRATION separates insoluble solid particles from a liquid using filter paper or fine mesh (e.g., chalk + water, tea leaves). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">निस्पंदन (Filtration) फिल्टर पेपर द्वारा अघुलनशील ठोस को द्रव से अलग करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">133</div><div class="fact-body"><div class="fact-en">EVAPORATION recovers a dissolved non-volatile solid (salt) from a liquid (seawater) by boiling off the liquid. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">वाष्पीकरण द्वारा समुद्री जल से साधारण नमक (NaCl) प्राप्त किया जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">134</div><div class="fact-body"><div class="fact-en">CRYSTALLIZATION recovers PURE solid crystals from a hot saturated solution — SUPERIOR to evaporation (no charring/decomposing!). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">क्रिस्टलीकरण द्वारा शुद्ध क्रिस्टल प्राप्त होते हैं; यह वाष्पीकरण से श्रेष्ठ है क्योंकि इसमें पदार्थ जलता/टूटता नहीं।</div></div></div>
+<div class="fact-row"><div class="fact-num">135</div><div class="fact-body"><div class="fact-en">Crystallization purifies crude common salt, alum (phitkari), and copper sulfate (CuSO₄·5H₂O). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">क्रिस्टलीकरण से शुद्ध फिटकरी, नीला थोथा और नमक प्राप्त किए जाते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">136</div><div class="fact-body"><div class="fact-en">CENTRIFUGATION spins mixtures rapidly so denser particles are forced to the bottom while lighter ones stay on top. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">अपकेंद्रण (Centrifugation) में तेज़ घुमाने पर भारी कण नीचे और हल्के कण ऊपर अलग हो जाते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">137</div><div class="fact-body"><div class="fact-en">Applications of centrifugation: separating CREAM/butter from milk, diagnostic blood/urine tests, spin-dryers in washing machines. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">अपकेंद्रण के उपयोग: दूध से क्रीम निकालना, रक्त/मूत्र जाँच, और वॉशिंग मशीन ड्रायर।</div></div></div>
+<div class="fact-row"><div class="fact-num">138</div><div class="fact-body"><div class="fact-en">SEPARATING FUNNEL separates two IMMISCIBLE liquids of different densities (e.g., oil and water, kerosene and water). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">पृथक्कारी कीप (Separating funnel) से दो अमिश्रणीय द्रवों (तेल व जल) को अलग किया जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">139</div><div class="fact-body"><div class="fact-en">In a separating funnel, the DENSER liquid (water) forms the LOWER layer and drains out first. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">पृथक्कारी कीप में अधिक घनत्व वाला द्रव (जल) निचली परत बनाकर पहले बाहर निकलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">140</div><div class="fact-body"><div class="fact-en">SUBLIMATION separates a sublimable solid (camphor, NH₄Cl, naphthalene, iodine) from a non-sublimable solid (salt/sand). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">ऊर्ध्वपातन विधि से कपूर, नौसादर या आयोडीन को नमक/रेत से अलग किया जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">141</div><div class="fact-body"><div class="fact-en">SIMPLE DISTILLATION separates a liquid from dissolved solids, or two MISCIBLE liquids whose boiling points differ by &gt; 25°C. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">साधारण आसवन से घुले ठोस या 25°C से अधिक क्वथनांक अंतर वाले मिश्रणीय द्रव अलग किए जाते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">142</div><div class="fact-body"><div class="fact-en">Distillation combines EVAPORATION followed by CONDENSATION (producing pure distilled water for labs & batteries). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">आसवन (वाष्पीकरण + संघनन) से शुद्ध आसुत जल (Distilled water) प्राप्त होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">143</div><div class="fact-body"><div class="fact-en">FRACTIONAL DISTILLATION separates two or more MISCIBLE liquids whose boiling points differ by LESS than 25°C. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">प्रभाजी आसवन (Fractional distillation) से 25°C से कम क्वथनांक अंतर वाले मिश्रणीय द्रव अलग किए जाते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">144</div><div class="fact-body"><div class="fact-en">Classic uses of Fractional Distillation: separating CRUDE OIL (petroleum) into petrol/diesel/kerosene, and acetone from water. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">कच्चे तेल से पेट्रोल, डीजल व केरोसिन तथा वायु की गैसों को अलग करने में प्रभाजी आसवन प्रयुक्त होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">145</div><div class="fact-body"><div class="fact-en">Fractional distillation of liquid air yields Nitrogen (−196°C), Argon (−186°C), and Oxygen (−183°C) in order of boiling points. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">द्रव वायु के प्रभाजी आसवन से नाइट्रोजन (−196°C), आर्गन (−186°C) व ऑक्सीजन (−183°C) मिलती हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">146</div><div class="fact-body"><div class="fact-en">A FRACTIONATING COLUMN packed with glass beads gives repeated cooling/condensation cycles for sharper separation. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">प्रभाजी स्तंभ में काँच के मनके वाष्प को ठंडा व शुद्ध करने की सतह बढ़ाते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">147</div><div class="fact-body"><div class="fact-en">CHROMATOGRAPHY (Greek 'kroma' = color) separates dissolved solutes (dyes, pigments, drugs) with different solubilities/adsorption. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">क्रोमैटोग्राफी (वर्णलेखन) रंगों, स्याही के रंजकों और रक्त से दवाओं को अलग करने की विधि है।</div></div></div>
+<div class="fact-row"><div class="fact-num">148</div><div class="fact-body"><div class="fact-en">Tswett (1903) invented chromatography to separate green leaf plant pigments (chlorophyll, carotene, xanthophyll). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">स्वेट (Tswett) ने पौधों के वर्णक अलग करने के लिए क्रोमैटोग्राफी का आविष्कार किया था।</div></div></div>
+<div class="fact-row"><div class="fact-num">149</div><div class="fact-body"><div class="fact-en">In paper chromatography, the more soluble dye travels FASTEST and farthest up the filter paper strip. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">पेपर क्रोमैटोग्राफी में जो रंग विलायक में अधिक घुलनशील होता है, वह सबसे ऊपर तक जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">150</div><div class="fact-body"><div class="fact-en">Applications of chromatography: separating colors in ink, natural plant pigments, and detecting DRUGS in blood/urine (doping tests). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">डोपिंग टेस्ट में रक्त से नशीले पदार्थों की पहचान क्रोमैटोग्राफी से की जाती है।</div></div></div>
+        </div>
+
+        <div class="ol-block-head" id="ol-151">
+            <h3>Part 4: Distillation, Chromatography &amp; Water Purification</h3>
+            <span>Facts 151–200</span>
+        </div>
+        <div class="facts-list">
+<div class="fact-row"><div class="fact-num">151</div><div class="fact-body"><div class="fact-en">STEAM DISTILLATION extracts heat-sensitive essential oils (rose, eucalyptus, clove oil) that decompose at high boiling points. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">भाप आसवन से गुलाब, लौंग और नीलगिरी जैसे वाष्पशील सुगंधित तेल निकाले जाते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">152</div><div class="fact-body"><div class="fact-en">VACUUM (Reduced-Pressure) distillation lowers boiling point to purify liquids that decompose before boiling (e.g., glycerol). <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">कम दाब आसवन (निर्वात आसवन) का उपयोग उच्च ताप पर टूटने वाले द्रवों (जैसे ग्लिसरॉल) के शोधन में होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">153</div><div class="fact-body"><div class="fact-en">SOLVENT EXTRACTION dissolves one component selectively using a liquid solvent (e.g., extracting oil from seeds or tea from leaves). <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">विलायक निष्कर्षण द्वारा किसी एक घटक को विशेष विलायक में घोला जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">154</div><div class="fact-body"><div class="fact-en">City Water Treatment sequence: Reservoir → Sedimentation → Loading (Alum) → Filtration (sand/gravel/charcoal) → Chlorination. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">शहर जल शुद्धिकरण क्रम: अवसादन → भारण (फिटकरी) → निस्पंदन → क्लोरीनीकरण।</div></div></div>
+<div class="fact-row"><div class="fact-num">155</div><div class="fact-body"><div class="fact-en">Chlorination (adding Cl₂ / bleaching powder) kills harmful bacteria and viruses as the final step of water purification. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">जल शुद्धिकरण के अंतिम चरण में क्लोरीन मिलाकर रोगाणु नष्ट किए जाते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">156</div><div class="fact-body"><div class="fact-en">UV disinfection and ozonation (O₃) purify drinking water WITHOUT leaving chemical chlorine taste. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">UV किरणें व ओज़ोन बिना किसी रासायनिक स्वाद के पानी को कीटाणुरहित करते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">157</div><div class="fact-body"><div class="fact-en">Desalination removes salt from seawater via Reverse Osmosis (RO) or Multi-Stage Flash Distillation. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">समुद्री जल से नमक हटाने (विलवणीकरण) में RO या आसवन का उपयोग होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">158</div><div class="fact-body"><div class="fact-en">To separate salt + sand + water: Filtration (removes sand) → Evaporation/Crystallization (recovers salt). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">नमक + रेत + जल मिश्रण: पहले निस्पंदन (रेत अलग), फिर वाष्पीकरण (नमक प्राप्त)।</div></div></div>
+<div class="fact-row"><div class="fact-num">159</div><div class="fact-body"><div class="fact-en">To separate ammonium chloride (NH₄Cl) + common salt (NaCl): Sublimation (NH₄Cl sublimes, NaCl stays behind). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">नौसादर व नमक के मिश्रण को ऊर्ध्वपातन (Sublimation) से अलग किया जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">160</div><div class="fact-body"><div class="fact-en">To separate acetone (BP 56°C) + water (BP 100°C): Simple Distillation (difference 44°C &gt; 25°C). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">एसीटोन व जल को साधारण आसवन से अलग किया जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">161</div><div class="fact-body"><div class="fact-en">To separate ethanol (BP 78°C) + water (BP 100°C): Fractional Distillation (difference 22°C &lt; 25°C). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">अल्कोहल (78°C) व जल (100°C) को प्रभाजी आसवन से अलग किया जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">162</div><div class="fact-body"><div class="fact-en">To separate kerosene + petrol (boiling points close): Fractional Distillation. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">पेट्रोल व केरोसिन को प्रभाजी आसवन द्वारा अलग किया जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">163</div><div class="fact-body"><div class="fact-en">To separate mustard oil + water: Separating Funnel (immiscible liquids). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">सरसों का तेल व पानी को पृथक्कारी कीप से अलग किया जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">164</div><div class="fact-body"><div class="fact-en">To separate cream/butter from full-cream milk: Centrifugation. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">दूध से क्रीम निकालने के लिए अपकेंद्रण (Centrifugation) विधि प्रयुक्त होती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">165</div><div class="fact-body"><div class="fact-en">To separate different dyes in black fountain-pen ink: Paper Chromatography. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">काली स्याही के विभिन्न रंगों को क्रोमैटोग्राफी से अलग किया जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">166</div><div class="fact-body"><div class="fact-en">To separate iron filings from sulfur powder: Magnetic Separation. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">लोहे की छीलन को गंधक से चुंबकीय पृथक्करण द्वारा अलग किया जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">167</div><div class="fact-body"><div class="fact-en">To obtain pure copper sulfate crystals from impure sample: Crystallization. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">अशुद्ध कॉपर सल्फेट से शुद्ध क्रिस्टल प्राप्त करने की विधि क्रिस्टलीकरण है।</div></div></div>
+<div class="fact-row"><div class="fact-num">168</div><div class="fact-body"><div class="fact-en">To separate dry salt from seawater in coastal pans: Solar Evaporation. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">समुद्र के पानी से नमक सूर्य वाष्पीकरण द्वारा प्राप्त किया जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">169</div><div class="fact-body"><div class="fact-en">Separating components of a compound (like H₂ & O₂ from H₂O) requires CHEMICAL/ELECTROLYTIC methods — never physical! <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">यौगिक के तत्वों को केवल रासायनिक या विद्युत अपघटनी विधियों से अलग किया जा सकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">170</div><div class="fact-body"><div class="fact-en">Activated carbon beds in water purifiers remove dissolved organic odors, pesticides, and residual chlorine via adsorption. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">वॉटर प्यूरीफायर में सक्रिय कार्बन गंध, कीटनाशक व क्लोरीन को अवशोषित कर लेता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">171</div><div class="fact-body"><div class="fact-en">Ultrafiltration (UF) membranes remove bacteria and colloids without electricity. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">अल्ट्राफिल्ट्रेशन झिल्ली बिना बिजली के बैक्टीरिया व कोलाइड हटा देती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">172</div><div class="fact-body"><div class="fact-en">Total Dissolved Solids (TDS) measures mineral/salt content in drinking water in mg/L (ppm). <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">पेयजल में घुले खनिजों की मात्रा को TDS (mg/L या ppm) में मापा जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">173</div><div class="fact-body"><div class="fact-en">In blood banks, centrifugation separates blood into heavy RBCs (bottom), buffy coat WBCs/platelets (middle), and plasma (top). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">ब्लड बैंक में अपकेंद्रण से RBC, WBC/प्लेटलेट्स और प्लाज़्मा अलग किए जाते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">174</div><div class="fact-body"><div class="fact-en">In crude oil refining, LPG gases rise to the TOP (lowest BP); thick BITUMEN (asphalt) stays at the BOTTOM. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">पेट्रोलियम शोधन में LPG सबसे ऊपर और डामर (Bitumen) सबसे नीचे प्राप्त होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">175</div><div class="fact-body"><div class="fact-en">Air separation plants liquefy air at −200°C before fractional distillation. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">वायु के घटकों को अलग करने के लिए पहले इसे −200°C पर द्रवित किया जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">176</div><div class="fact-body"><div class="fact-en">Nitrogen boils FIRST (−196°C) during fractional distillation of liquid air, followed by Argon (−186°C), then Oxygen (−183°C). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">द्रव वायु के आसवन में सबसे पहले नाइट्रोजन (−196°C) और अंत में ऑक्सीजन (−183°C) अलग होती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">177</div><div class="fact-body"><div class="fact-en">Sublimation separates camphor from table salt cleanly in a funnel plugged with cotton. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">ऊर्ध्वपातन में कीप की ठंडी दीवारों पर शुद्ध कपूर जम जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">178</div><div class="fact-body"><div class="fact-en">Adsorption (surface phenomenon) holds molecules on a surface; Absorption (bulk) pulls them throughout the volume. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">अधिशोषण (Adsorption) सतही घटना है, जबकि अवशोषण (Absorption) संपूर्ण आयतन में होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">179</div><div class="fact-body"><div class="fact-en">Silica gel packets inside shoeboxes/electronics keep contents dry by adsorbing atmospheric moisture. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">इलेक्ट्रॉनिक डिब्बों में सिलिका जेल पैकेट नमी सोखने के लिए रखे जाते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">180</div><div class="fact-body"><div class="fact-en">Froth flotation separates sulfide ore particles by wetting them with pine oil while gangue sinks in water. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">झाग प्लवन विधि सल्फाइड अयस्कों को अलग करने की भौतिक पृथक्करण तकनीक है।</div></div></div>
+<div class="fact-row"><div class="fact-num">181</div><div class="fact-body"><div class="fact-en">Heavy water (D₂O) is separated from ordinary water (H₂O) by prolonged fractional distillation or electrolysis. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">भारी जल (D₂O) को सामान्य जल से प्रभाजी आसवन या विद्युत अपघटन से अलग किया जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">182</div><div class="fact-body"><div class="fact-en">Gold panning uses hydraulic gravity washing because gold particles are far denser than river sand. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">नदी की रेत से सोना निकालना गुरुत्वीय पृथक्करण पर आधारित है।</div></div></div>
+<div class="fact-row"><div class="fact-num">183</div><div class="fact-body"><div class="fact-en">Churning curd (bilona) to get butter uses the principle of centrifugation. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">दही मथकर मक्खन निकालना अपकेंद्रण (Centrifugation) सिद्धांत पर आधारित है।</div></div></div>
+<div class="fact-row"><div class="fact-num">184</div><div class="fact-body"><div class="fact-en">Tea strainer separates brewed tea leaves by simple mechanical filtration. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">छलनी से चाय की पत्ती अलग करना साधारण निस्पंदन है।</div></div></div>
+<div class="fact-row"><div class="fact-num">185</div><div class="fact-body"><div class="fact-en">Electrostatic separation separates conducting solids from non-conducting solids using static charges. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">स्थिर विद्युत पृथक्करण चालकता के आधार पर ठोस कण अलग करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">186</div><div class="fact-body"><div class="fact-en">Lyophilization (freeze-drying) dries heat-sensitive foods and vaccines via sublimation of ice under vacuum. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">फ्रीज़-ड्राइंग (ऊर्ध्वपातन) से टीके व कॉफी लंबे समय तक सुरक्षित रहते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">187</div><div class="fact-body"><div class="fact-en">Spinning salad dryers and honey extractors both rely on centrifugal force. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">शहद निकालने की मशीन अपकेंद्रण बल का उपयोग करती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">188</div><div class="fact-body"><div class="fact-en">A Buchner funnel with vacuum suction speeds up laboratory filtration dramatically. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">बकनर कीप से प्रयोगशाला में तेज़ निस्पंदन किया जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">189</div><div class="fact-body"><div class="fact-en">Thin-layer chromatography (TLC) and Gas chromatography (GC) are fast modern lab versions of chromatography. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">TLC व गैस क्रोमैटोग्राफी आधुनिक तेज़ विश्लेषण तकनीकें हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">190</div><div class="fact-body"><div class="fact-en">HPLC (High-Performance Liquid Chromatography) is widely used in pharmaceutical drug purity testing. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">दवाइयों की शुद्धता जाँचने के लिए HPLC क्रोमैटोग्राफी प्रयुक्त होती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">191</div><div class="fact-body"><div class="fact-en">Fractional crystallization separates two salts with different solubilities at different temperatures. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">प्रभाजी क्रिस्टलीकरण भिन्न घुलनशीलता वाले दो लवणों को अलग करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">192</div><div class="fact-body"><div class="fact-en">In liquid-liquid extraction, iodine dissolves far better in organic solvents (CCl₄/hexane) than in pure water. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">आयोडीन जल की तुलना में कार्बनिक विलायकों में अधिक घुलनशील है।</div></div></div>
+<div class="fact-row"><div class="fact-num">193</div><div class="fact-body"><div class="fact-en">Distilled water has zero dissolved minerals and neutral pH 7 — ideal for car batteries and chemistry labs. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">आसुत जल खनिज-रहित व शुद्ध होता है (बैटरी व लैब में प्रयुक्त)।</div></div></div>
+<div class="fact-row"><div class="fact-num">194</div><div class="fact-body"><div class="fact-en">Desiccators use anhydrous CaCl₂ or concentrated H₂SO₄ to keep hygroscopic chemicals dry. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">शुष्कक पात्रों (Desiccators) में नमी रोकने हेतु निर्जल CaCl₂ रखा जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">195</div><div class="fact-body"><div class="fact-en">A mixture of sand, salt, and iron filings needs THREE steps: Magnet → Water+Filtration → Evaporation. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">रेत + नमक + लोहा मिश्रण: चुंबक → जल+निस्पंदन → वाष्पीकरण।</div></div></div>
+<div class="fact-row"><div class="fact-num">196</div><div class="fact-body"><div class="fact-en">Choosing a separation method always depends on which physical property differs (size, density, BP, magnetism, solubility). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">पृथक्करण विधि हमेशा घटकों के भिन्न भौतिक गुण पर निर्भर करती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">197</div><div class="fact-body"><div class="fact-en">Decantation leaves tiny fine particles behind, which is why filtration follows it for clarity. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">निस्तारण के बाद पूर्ण स्वच्छता हेतु निस्पंदन किया जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">198</div><div class="fact-body"><div class="fact-en">Condenser (Liebig condenser) cools hot vapor using circulating cold water around an inner glass tube. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">लीबिग संघनित्र वाष्प को ठंडा कर पुनः द्रव में बदलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">199</div><div class="fact-body"><div class="fact-en">Solid mixtures of two metals cannot be separated physically by magnets unless one is ferromagnetic (Fe, Co, Ni). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">चुंबकीय पृथक्करण केवल लौह-चुंबकीय धातुओं (लोहा, कोबाल्ट, निकल) पर काम करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">200</div><div class="fact-body"><div class="fact-en">Proper waste segregation at source (wet vs dry vs e-waste) is real-world large-scale separation for recycling. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">गीले व सूखे कचरे का पृथक्करण आधुनिक रीसाइक्लिंग का पहला कदम है।</div></div></div>
+        </div>
+
+        <div class="ol-block-head" id="ol-201">
+            <h3>Part 5: High-Yield Rapid-Fire Q&amp;A Drill</h3>
+            <span>Facts 201–250</span>
+        </div>
+        <div class="facts-list">
+<div class="fact-row"><div class="fact-num">201</div><div class="fact-body"><div class="fact-en">What is the 4th state of matter? — Plasma (ionized gas in stars/Sun). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">पदार्थ की चौथी अवस्था क्या है? — प्लाज़्मा।</div></div></div>
+<div class="fact-row"><div class="fact-num">202</div><div class="fact-body"><div class="fact-en">What is the 5th state of matter? — Bose-Einstein Condensate (BEC). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">पदार्थ की पाँचवीं अवस्था क्या है? — बोस-आइंस्टीन कंडेनसेट (BEC)।</div></div></div>
+<div class="fact-row"><div class="fact-num">203</div><div class="fact-body"><div class="fact-en">Which process turns a solid directly into gas? — Sublimation. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">ठोस का सीधे गैस में बदलना क्या कहलाता है? — ऊर्ध्वपातन (Sublimation)।</div></div></div>
+<div class="fact-row"><div class="fact-num">204</div><div class="fact-body"><div class="fact-en">What is Dry Ice chemically? — Solid Carbon Dioxide (CO₂). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">शुष्क बर्फ क्या है? — ठोस कार्बन डाइऑक्साइड (CO₂)।</div></div></div>
+<div class="fact-row"><div class="fact-num">205</div><div class="fact-body"><div class="fact-en">Which process always causes cooling? — Evaporation. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">कौन-सी प्रक्रिया सदैव ठंडक उत्पन्न करती है? — वाष्पीकरण।</div></div></div>
+<div class="fact-row"><div class="fact-num">206</div><div class="fact-body"><div class="fact-en">Why does water stay cool in an earthen pot (matka)? — Slow evaporation through pores. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">मटके में पानी ठंडा क्यों रहता है? — छिद्रों से वाष्पीकरण के कारण।</div></div></div>
+<div class="fact-row"><div class="fact-num">207</div><div class="fact-body"><div class="fact-en">Which burns more severely at 100°C: boiling water or steam? — Steam (extra latent heat of vaporization). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">100°C पर भाप या उबलता पानी — किससे अधिक जलन होगी? — भाप से (गुप्त ऊष्मा के कारण)।</div></div></div>
+<div class="fact-row"><div class="fact-num">208</div><div class="fact-body"><div class="fact-en">What is the latent heat of vaporization of water? — 540 cal/g (22.6 × 10⁵ J/kg). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">जल की वाष्पन गुप्त ऊष्मा कितनी होती है? — 540 cal/g।</div></div></div>
+<div class="fact-row"><div class="fact-num">209</div><div class="fact-body"><div class="fact-en">What is the latent heat of fusion of ice? — 80 cal/g (3.34 × 10⁵ J/kg). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">बर्फ की गलन गुप्त ऊष्मा कितनी होती है? — 80 cal/g।</div></div></div>
+<div class="fact-row"><div class="fact-num">210</div><div class="fact-body"><div class="fact-en">Convert 25°C to Kelvin. — 298 K (25 + 273 = 298). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">25°C को केल्विन में बदलें — 298 K।</div></div></div>
+<div class="fact-row"><div class="fact-num">211</div><div class="fact-body"><div class="fact-en">What is absolute zero temperature? — 0 K (−273.15°C). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">परम शून्य तापमान कितना होता है? — 0 K (−273.15°C)।</div></div></div>
+<div class="fact-row"><div class="fact-num">212</div><div class="fact-body"><div class="fact-en">At what temperature does water have maximum density? — 4°C. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">जल का घनत्व किस तापमान पर अधिकतम होता है? — 4°C पर।</div></div></div>
+<div class="fact-row"><div class="fact-num">213</div><div class="fact-body"><div class="fact-en">Why are raindrops spherical? — Surface tension. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">वर्षा की बूँदें गोल क्यों होती हैं? — पृष्ठ तनाव के कारण।</div></div></div>
+<div class="fact-row"><div class="fact-num">214</div><div class="fact-body"><div class="fact-en">Why does oil rise in a lamp wick? — Capillary action. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">दीपक की बत्ती में तेल ऊपर क्यों चढ़ता है? — केशिकत्व के कारण।</div></div></div>
+<div class="fact-row"><div class="fact-num">215</div><div class="fact-body"><div class="fact-en">Why does food cook slower on high mountains? — Lower pressure lowers water's boiling point below 100°C. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">पहाड़ों पर खाना देर से क्यों पकता है? — कम दाब के कारण क्वथनांक घटना।</div></div></div>
+<div class="fact-row"><div class="fact-num">216</div><div class="fact-body"><div class="fact-en">Why is salt sprinkled on icy roads in winter? — Lowers the freezing point of ice so it melts. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">बर्फीली सड़कों पर नमक क्यों डाला जाता है? — हिमांक घटाने हेतु।</div></div></div>
+<div class="fact-row"><div class="fact-num">217</div><div class="fact-body"><div class="fact-en">Is air a compound or a mixture? — Homogeneous mixture. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">वायु यौगिक है या मिश्रण? — समांगी मिश्रण।</div></div></div>
+<div class="fact-row"><div class="fact-num">218</div><div class="fact-body"><div class="fact-en">What is the particle size range of a colloid? — 1 nm to 1000 nm. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">कोलाइड के कणों का आकार कितना होता है? — 1 nm से 1000 nm।</div></div></div>
+<div class="fact-row"><div class="fact-num">219</div><div class="fact-body"><div class="fact-en">Which mixtures show the Tyndall Effect? — Colloids (and suspensions), NOT true solutions. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">टिंडल प्रभाव कौन दर्शाते हैं? — कोलाइड (वास्तविक विलयन नहीं)।</div></div></div>
+<div class="fact-row"><div class="fact-num">220</div><div class="fact-body"><div class="fact-en">What is the random zig-zag movement of colloidal particles called? — Brownian motion. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">कोलाइडी कणों की अनियमित गति? — ब्राउनियन गति।</div></div></div>
+<div class="fact-row"><div class="fact-num">221</div><div class="fact-body"><div class="fact-en">Which type of colloid is milk? — Emulsion (oil-in-water). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">दूध किस प्रकार का कोलाइड है? — इमल्शन (पायस)।</div></div></div>
+<div class="fact-row"><div class="fact-num">222</div><div class="fact-body"><div class="fact-en">Which type of colloid is fog/cloud? — Liquid-in-gas aerosol. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">कोहरा व बादल किस प्रकार के कोलाइड हैं? — एरोसोल।</div></div></div>
+<div class="fact-row"><div class="fact-num">223</div><div class="fact-body"><div class="fact-en">Which type of colloid is smoke? — Solid-in-gas aerosol. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">धुआँ किस प्रकार का कोलाइड है? — ठोस-गैस एरोसोल।</div></div></div>
+<div class="fact-row"><div class="fact-num">224</div><div class="fact-body"><div class="fact-en">Which type of colloid is cheese/jelly? — Gel. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">पनीर व जेली किस प्रकार के कोलाइड हैं? — जेल (Gel)।</div></div></div>
+<div class="fact-row"><div class="fact-num">225</div><div class="fact-body"><div class="fact-en">Which chemical makes river deltas form? — Coagulation by sea salt ions. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">नदी का डेल्टा किस प्रक्रिया से बनता है? — स्कंदन (Coagulation)।</div></div></div>
+<div class="fact-row"><div class="fact-num">226</div><div class="fact-body"><div class="fact-en">Which method separates cream from milk? — Centrifugation. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">दूध से क्रीम अलग करने की विधि? — अपकेंद्रण (Centrifugation)।</div></div></div>
+<div class="fact-row"><div class="fact-num">227</div><div class="fact-body"><div class="fact-en">Which method separates oil and water? — Separating funnel. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">तेल और पानी अलग करने की विधि? — पृथक्कारी कीप।</div></div></div>
+<div class="fact-row"><div class="fact-num">228</div><div class="fact-body"><div class="fact-en">Which method separates camphor from common salt? — Sublimation. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">नमक से कपूर अलग करने की विधि? — ऊर्ध्वपातन।</div></div></div>
+<div class="fact-row"><div class="fact-num">229</div><div class="fact-body"><div class="fact-en">Which method separates dyes in black ink? — Chromatography. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">स्याही से रंग अलग करने की विधि? — क्रोमैटोग्राफी।</div></div></div>
+<div class="fact-row"><div class="fact-num">230</div><div class="fact-body"><div class="fact-en">Which method separates petrol, diesel & kerosene from crude oil? — Fractional distillation. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">कच्चे तेल से पेट्रोल व डीजल अलग करने की विधि? — प्रभाजी आसवन।</div></div></div>
+<div class="fact-row"><div class="fact-num">231</div><div class="fact-body"><div class="fact-en">Which method separates gases from liquid air? — Fractional distillation. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">द्रव वायु से गैसें अलग करने की विधि? — प्रभाजी आसवन।</div></div></div>
+<div class="fact-row"><div class="fact-num">232</div><div class="fact-body"><div class="fact-en">Which gas boils FIRST from liquid air? — Nitrogen (−196°C). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">द्रव वायु में सबसे पहले कौन-सी गैस उबलती है? — नाइट्रोजन (−196°C)।</div></div></div>
+<div class="fact-row"><div class="fact-num">233</div><div class="fact-body"><div class="fact-en">Which method recovers pure CuSO₄ crystals without charring? — Crystallization. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">शुद्ध क्रिस्टल पाने की सर्वोत्तम विधि? — क्रिस्टलीकरण।</div></div></div>
+<div class="fact-row"><div class="fact-num">234</div><div class="fact-body"><div class="fact-en">What boiling point difference splits simple vs fractional distillation? — 25°C (or 25 K). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">साधारण बनाम प्रभाजी आसवन की सीमा? — 25°C क्वथनांक अंतर।</div></div></div>
+<div class="fact-row"><div class="fact-num">235</div><div class="fact-body"><div class="fact-en">Which method separates acetone (56°C) from water (100°C)? — Simple distillation. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">एसीटोन व जल अलग करने की विधि? — साधारण आसवन।</div></div></div>
+<div class="fact-row"><div class="fact-num">236</div><div class="fact-body"><div class="fact-en">Which method extracts essential oils like rose or clove oil? — Steam distillation. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">गुलाब या लौंग का तेल निकालने की विधि? — भाप आसवन।</div></div></div>
+<div class="fact-row"><div class="fact-num">237</div><div class="fact-body"><div class="fact-en">Which method detects drugs in athletes' blood/urine? — Chromatography. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">डोपिंग टेस्ट में कौन-सी तकनीक प्रयुक्त होती है? — क्रोमैटोग्राफी।</div></div></div>
+<div class="fact-row"><div class="fact-num">238</div><div class="fact-body"><div class="fact-en">Which substance is used for 'loading' muddy water? — Alum (Phitkari). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">गंदे पानी में भारण (Loading) हेतु क्या मिलाया जाता है? — फिटकरी।</div></div></div>
+<div class="fact-row"><div class="fact-num">239</div><div class="fact-body"><div class="fact-en">Which gas disinfects city drinking water in the final step? — Chlorine (Cl₂). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">पेयजल शुद्धिकरण के अंतिम चरण में कौन-सी गैस? — क्लोरीन।</div></div></div>
+<div class="fact-row"><div class="fact-num">240</div><div class="fact-body"><div class="fact-en">What does RO stand for in water purifiers? — Reverse Osmosis. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">RO का पूर्ण रूप क्या है? — रिवर्स ऑस्मोसिस।</div></div></div>
+<div class="fact-row"><div class="fact-num">241</div><div class="fact-body"><div class="fact-en">Which method separates iron filings from sulfur powder? — Magnetic separation. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">लोहे की छीलन व गंधक अलग करने की विधि? — चुंबकीय पृथक्करण।</div></div></div>
+<div class="fact-row"><div class="fact-num">242</div><div class="fact-body"><div class="fact-en">What happens to gas solubility in water when temperature rises? — Decreases. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">ताप बढ़ने पर जल में गैस की घुलनशीलता? — घटती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">243</div><div class="fact-body"><div class="fact-en">Which law links gas solubility to pressure? — Henry's Law. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">गैस की घुलनशीलता और दाब का नियम? — हेनरी का नियम।</div></div></div>
+<div class="fact-row"><div class="fact-num">244</div><div class="fact-body"><div class="fact-en">Which process dries vaccines without heat damage? — Freeze-drying (Lyophilization / Sublimation). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">टीकों को बिना ताप क्षति सुखाने की विधि? — फ्रीज़-ड्राइंग।</div></div></div>
+<div class="fact-row"><div class="fact-num">245</div><div class="fact-body"><div class="fact-en">Why do cotton clothes feel cooler in summer? — Absorb sweat for evaporation. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">गर्मियों में सूती कपड़े आरामदायक क्यों होते हैं? — पसीने के वाष्पीकरण के कारण।</div></div></div>
+<div class="fact-row"><div class="fact-num">246</div><div class="fact-body"><div class="fact-en">In crude oil fractional distillation, which fraction stays at the bottom? — Bitumen (asphalt). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">कच्चे तेल के आसवन में सबसे नीचे क्या बचता है? — डामर (Bitumen)।</div></div></div>
+<div class="fact-row"><div class="fact-num">247</div><div class="fact-body"><div class="fact-en">What is the state change from gas directly to solid called? — Deposition. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">गैस का सीधे ठोस बनना क्या कहलाता है? — निक्षेपण (Deposition)।</div></div></div>
+<div class="fact-row"><div class="fact-num">248</div><div class="fact-body"><div class="fact-en">Which phenomenon explains why perfume spreads across a room? — Diffusion. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">इत्र की खुशबू कमरे में किस क्रिया से फैलती है? — विसरण (Diffusion)।</div></div></div>
+<div class="fact-row"><div class="fact-num">249</div><div class="fact-body"><div class="fact-en">Which type of mixture can be separated by ordinary filter paper? — Suspension. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">साधारण फिल्टर पेपर से कौन अलग हो सकता है? — निलंबन (Suspension)।</div></div></div>
+<div class="fact-row"><div class="fact-num">250</div><div class="fact-body"><div class="fact-en">Who invented chromatography in 1903? — Mikhail Tswett. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">क्रोमैटोग्राफी की खोज किसने की? — मिखाइल स्वेट (1903)।</div></div></div>
+        </div>
+
+        <div class="next-nav-grid">
+            <a class="next-card" href="metals-non-metals-and-materials.html">
+                <i class="fa-solid fa-arrow-left lead"></i>
+                <div><small>Previous Chapter</small><strong>Ch 11: Metals, Non-Metals &amp; Alloys</strong></div>
+            </a>
+            <a class="next-card" href="./">
+                <i class="fa-solid fa-compass lead"></i>
+                <div><small>All 23 Chapters</small><strong>Science Subject Hub</strong></div>
+            </a>
+            <a class="next-card" href="organic-chemistry-fuels-and-combustion.html">
+                <i class="fa-solid fa-arrow-right lead"></i>
+                <div><small>Chemistry Finale</small><strong>Ch 13: Organic Chem &amp; Fuels</strong></div>
+            </a>
+        </div>
+
+    </div>
+</main>
+
+<div id="site-footer"></div>
+<script src="../../js/layout.js"></script>
+<script>
+(function(){
+    function bindHairpin(scroller, thumb, autoToggle) {
+        if (!scroller || !thumb) return;
+        function sync() {
+            var max = scroller.scrollWidth - scroller.clientWidth;
+            if (max <= 2) {
+                thumb.style.width = '100%';
+                thumb.style.transform = 'translate3d(0,0,0)';
+                if (autoToggle) thumb.parentNode.style.display = 'none';
+                return;
+            }
+            if (autoToggle) thumb.parentNode.style.display = '';
+            var ratio = scroller.clientWidth / scroller.scrollWidth;
+            var wPct = Math.max(14, Math.min(100, ratio * 100));
+            var xPct = (scroller.scrollLeft / max) * (100 - wPct);
+            thumb.style.width = wPct.toFixed(1) + '%';
+            thumb.style.transform = 'translate3d(' + xPct.toFixed(2) + '%, 0, 0)';
+        }
+        scroller.addEventListener('scroll', sync, { passive: true });
+        window.addEventListener('resize', sync);
+        sync();
+    }
+    bindHairpin(document.querySelector('.chapter-rail'), document.querySelector('.chapter-rail-box .hairpin-thumb'), false);
+    var tableScrollers = document.querySelectorAll('.table-scroll');
+    for (var i = 0; i < tableScrollers.length; i++) {
+        var next = tableScrollers[i].nextElementSibling;
+        if (next && next.classList.contains('table-hairpin')) {
+            bindHairpin(tableScrollers[i], next.querySelector('.hairpin-thumb'), true);
+        }
+    }
+})();
+</script>
+</body>
+</html>
