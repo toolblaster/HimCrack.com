@@ -1438,6 +1438,13 @@ document.addEventListener('keydown', (e) => {
     if (upgradeModal) upgradeModal.classList.remove('active');
     if (countdownInterval) { clearInterval(countdownInterval); countdownInterval = null; }
 });
+// Global Ctrl+U / Cmd+U shortcut lock (view-source deterrent only)
+document.addEventListener('keydown', (e) => {
+    if ((e.ctrlKey || e.metaKey) && !e.shiftKey && !e.altKey && (e.key || '').toLowerCase() === 'u') {
+        e.preventDefault();
+    }
+});
+
 
 // =========================================================================
 // CENTRALIZED SUB-TOPIC AUTO-RESUME & READING PROGRESS BAR
