@@ -196,58 +196,60 @@
         .hf-count { font-size: 0.74rem; font-weight: 700; color: var(--text-sec); }
 
         .comp-grid {
-            display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 0; padding: 12px;
+            display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 0; padding: 13px;
         }
         .comp-card {
-            display: flex; flex-direction: column; justify-content: space-between; gap: 6px;
-            padding: 10px 12px 9px; height: 100%; box-sizing: border-box;
-            border-radius: 13px; background: var(--card-bg); border: 1px solid var(--card-border);
+            display: flex; flex-direction: column; justify-content: space-between; gap: 8px;
+            padding: 12px 14px 10px; height: 100%; box-sizing: border-box;
+            border-radius: 14px; background: var(--card-bg); border: 1px solid var(--card-border);
             text-decoration: none; color: inherit;
-            box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+            box-shadow: 0 2px 10px rgba(15, 23, 42, 0.045);
             transition: border-color 0.16s ease, box-shadow 0.16s ease;
         }
         .comp-card:hover {
             border-color: var(--primary);
-            box-shadow: 0 5px 15px rgba(37, 99, 235, 0.08);
+            box-shadow: 0 6px 18px rgba(37, 99, 235, 0.09);
         }
         .comp-card.is-hidden { display: none; }
-        .cc-head { display: flex; align-items: flex-start; gap: 9px; }
+        .cc-head { display: flex; align-items: flex-start; gap: 10px; }
         .cc-head-text { flex: 1; min-width: 0; }
-        .cc-title-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 6px; }
         .cc-no {
-            display: inline-block; font-size: 0.62rem; font-weight: 800; letter-spacing: 0.03em;
+            display: inline-block; font-size: 0.64rem; font-weight: 800; letter-spacing: 0.03em;
             color: var(--primary); background: var(--primary-light);
-            padding: 1px 5.5px; border-radius: 5px; margin-right: 5px; vertical-align: 1px;
+            padding: 1.5px 6px; border-radius: 5px; margin-right: 6px; vertical-align: 1px;
         }
         .cc-lvl {
-            display: inline-flex; align-items: center; gap: 4px; flex-shrink: 0;
-            font-size: 0.6rem; font-weight: 800; padding: 1.5px 6.5px; border-radius: 999px;
+            display: inline-flex; align-items: center; gap: 5px; flex-shrink: 0;
+            font-size: 0.64rem; font-weight: 800; padding: 2.5px 9px; border-radius: 999px;
             border: 1px solid var(--card-border); background: var(--input-bg); color: var(--text-sec);
-            white-space: nowrap;
+            white-space: nowrap; margin-left: 2px;
         }
         .cc-icon {
-            width: 31px; height: 31px; border-radius: 9px; flex-shrink: 0;
+            width: 34px; height: 34px; border-radius: 10px; flex-shrink: 0;
             display: inline-flex; align-items: center; justify-content: center;
-            background: var(--primary-light); color: var(--primary); font-size: 0.88rem; margin-top: 1px;
+            background: var(--primary-light); color: var(--primary); font-size: 0.94rem; margin-top: 1px;
         }
         .cc-title {
-            margin: 0; font-size: 0.84rem; font-weight: 800; line-height: 1.25; color: var(--text-main);
-            min-width: 0;
+            margin: 0; font-size: 0.88rem; font-weight: 800; line-height: 1.28; color: var(--text-main);
         }
         .cc-hi {
-            margin: 1px 0 0; font-size: 0.69rem; color: var(--text-sec); line-height: 1.25;
+            margin: 2px 0 0; font-size: 0.72rem; color: var(--text-sec); line-height: 1.3;
             white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
         }
         .cc-desc {
-            margin: 0; font-size: 0.72rem; line-height: 1.35; color: var(--text-sec);
-            display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden;
+            margin: 0; font-size: 0.75rem; line-height: 1.42; color: var(--text-sec);
+            display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
         }
         .cc-meta {
-            display: flex; align-items: center; gap: 9px; padding-top: 6px; margin-top: auto;
-            border-top: 1px dashed var(--card-border); font-size: 0.68rem; font-weight: 700; color: var(--text-sec);
+            display: flex; align-items: center; gap: 13px; flex-wrap: nowrap;
+            padding-top: 9px; margin-top: auto;
+            border-top: 1px dashed var(--card-border); font-size: 0.71rem; font-weight: 700; color: var(--text-sec);
         }
-        .cc-meta i { color: var(--primary); font-size: 0.64rem; }
-        .cc-go { margin-left: auto; color: var(--primary); font-weight: 800; }
+        .cc-meta > span:not(.cc-lvl):not(.cc-go) {
+            display: inline-flex; align-items: center; gap: 4.5px; white-space: nowrap;
+        }
+        .cc-meta i { color: var(--primary); font-size: 0.67rem; }
+        .cc-go { margin-left: auto; color: var(--primary); font-weight: 800; white-space: nowrap; }
 
         .roadmap-strip {
             display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 10px 0 22px;
@@ -287,7 +289,7 @@
         }
         @media (max-width: 600px) {
             .chapters-shell { border-radius: 16px; }
-            .comp-grid { grid-template-columns: 1fr; gap: 7px; padding: 9px; }
+            .comp-grid { grid-template-columns: 1fr; gap: 9px; padding: 10px; }
             .hub-filter-bar {
                 flex-direction: column; align-items: stretch; gap: 8px;
                 padding: 11px 11px 9px;
@@ -303,9 +305,9 @@
                 width: 100%; text-align: center; font-size: 0.7rem;
                 letter-spacing: 0.01em; opacity: 0.85;
             }
-            .comp-card { padding: 9px 11px 8px; border-radius: 12px; gap: 5px; }
-            .cc-title { font-size: 0.81rem; }
-            .cc-desc { font-size: 0.7rem; }
+            .comp-card { padding: 11px 12px 9px; border-radius: 13px; gap: 7px; }
+            .cc-title { font-size: 0.84rem; }
+            .cc-desc { font-size: 0.73rem; }
             .faq-q { padding: 11px 13px; font-size: 0.82rem; }
             .faq-a { padding: 9px 13px 12px; font-size: 0.79rem; }
         }
@@ -399,6 +401,10 @@
             </nav>
         </div>
 
+        <div class="section-heading-divider">
+            <span class="divider-tag"><span class="divider-tag-lead"><i class="fa-solid fa-book-open"></i> Explore All 14</span> <span>Computer Chapters</span></span>
+        </div>
+
         <div class="chapters-shell">
             <div class="hub-filter-bar" aria-label="Filter chapters by difficulty">
                 <div class="hub-filter-pills">
@@ -415,17 +421,15 @@
                 <div class="cc-head">
                     <span class="cc-icon"><i class="fa-solid fa-computer"></i></span>
                     <div class="cc-head-text">
-                        <div class="cc-title-row">
-                            <h3 class="cc-title"><span class="cc-no">01</span>Computer Fundamentals & History</h3>
-                            <span class="cc-lvl lvl-basic-badge"><span class="ch-lvl-dot lvl-basic"></span> Basic</span>
-                        </div>
+                        <h3 class="cc-title"><span class="cc-no">01</span>Computer Fundamentals & History</h3>
                         <p class="cc-hi">कंप्यूटर मूल बातें एवं इतिहास</p>
                     </div>
                 </div>
                 <p class="cc-desc">Generations, CPU, Architecture, Types & Pioneers</p>
                 <div class="cc-meta">
-                    <span><i class="fa-solid fa-bolt"></i> 350 Facts</span>
-                    <span><i class="fa-solid fa-triangle-exclamation"></i> 18 Traps</span>
+                    <span><i class="fa-solid fa-bolt"></i> 350</span>
+                    <span><i class="fa-solid fa-triangle-exclamation"></i> 18</span>
+                    <span class="cc-lvl lvl-basic-badge"><span class="ch-lvl-dot lvl-basic"></span> Basic</span>
                     <span class="cc-go">Open <i class="fa-solid fa-arrow-right"></i></span>
                 </div>
             </a>
@@ -433,17 +437,15 @@
                 <div class="cc-head">
                     <span class="cc-icon"><i class="fa-solid fa-microchip"></i></span>
                     <div class="cc-head-text">
-                        <div class="cc-title-row">
-                            <h3 class="cc-title"><span class="cc-no">02</span>Computer Hardware & Memory</h3>
-                            <span class="cc-lvl lvl-basic-badge"><span class="ch-lvl-dot lvl-basic"></span> Basic</span>
-                        </div>
+                        <h3 class="cc-title"><span class="cc-no">02</span>Computer Hardware & Memory</h3>
                         <p class="cc-hi">हार्डवेयर एवं मेमोरी पदानुक्रम</p>
                     </div>
                 </div>
                 <p class="cc-desc">Input/Output, RAM/ROM, Cache, Registers, SSD/HDD</p>
                 <div class="cc-meta">
-                    <span><i class="fa-solid fa-bolt"></i> 350 Facts</span>
-                    <span><i class="fa-solid fa-triangle-exclamation"></i> 18 Traps</span>
+                    <span><i class="fa-solid fa-bolt"></i> 350</span>
+                    <span><i class="fa-solid fa-triangle-exclamation"></i> 18</span>
+                    <span class="cc-lvl lvl-basic-badge"><span class="ch-lvl-dot lvl-basic"></span> Basic</span>
                     <span class="cc-go">Open <i class="fa-solid fa-arrow-right"></i></span>
                 </div>
             </a>
@@ -451,17 +453,15 @@
                 <div class="cc-head">
                     <span class="cc-icon"><i class="fa-solid fa-code"></i></span>
                     <div class="cc-head-text">
-                        <div class="cc-title-row">
-                            <h3 class="cc-title"><span class="cc-no">03</span>Software & Programming Languages</h3>
-                            <span class="cc-lvl lvl-basic-badge"><span class="ch-lvl-dot lvl-basic"></span> Basic</span>
-                        </div>
+                        <h3 class="cc-title"><span class="cc-no">03</span>Software & Programming Languages</h3>
                         <p class="cc-hi">सॉफ्टवेयर एवं प्रोग्रामिंग भाषाएँ</p>
                     </div>
                 </div>
                 <p class="cc-desc">System/App Software, Compilers, C/C++/Python/Java</p>
                 <div class="cc-meta">
-                    <span><i class="fa-solid fa-bolt"></i> 350 Facts</span>
-                    <span><i class="fa-solid fa-triangle-exclamation"></i> 18 Traps</span>
+                    <span><i class="fa-solid fa-bolt"></i> 350</span>
+                    <span><i class="fa-solid fa-triangle-exclamation"></i> 18</span>
+                    <span class="cc-lvl lvl-basic-badge"><span class="ch-lvl-dot lvl-basic"></span> Basic</span>
                     <span class="cc-go">Open <i class="fa-solid fa-arrow-right"></i></span>
                 </div>
             </a>
@@ -469,17 +469,15 @@
                 <div class="cc-head">
                     <span class="cc-icon"><i class="fa-brands fa-windows"></i></span>
                     <div class="cc-head-text">
-                        <div class="cc-title-row">
-                            <h3 class="cc-title"><span class="cc-no">04</span>Operating System & Windows</h3>
-                            <span class="cc-lvl lvl-med-badge"><span class="ch-lvl-dot lvl-med"></span> Medium</span>
-                        </div>
+                        <h3 class="cc-title"><span class="cc-no">04</span>Operating System & Windows</h3>
                         <p class="cc-hi">ऑपरेटिंग सिस्टम एवं विंडोज़</p>
                     </div>
                 </div>
                 <p class="cc-desc">Scheduling, Deadlock, Paging, Linux & Shortcuts</p>
                 <div class="cc-meta">
-                    <span><i class="fa-solid fa-bolt"></i> 350 Facts</span>
-                    <span><i class="fa-solid fa-triangle-exclamation"></i> 18 Traps</span>
+                    <span><i class="fa-solid fa-bolt"></i> 350</span>
+                    <span><i class="fa-solid fa-triangle-exclamation"></i> 18</span>
+                    <span class="cc-lvl lvl-med-badge"><span class="ch-lvl-dot lvl-med"></span> Medium</span>
                     <span class="cc-go">Open <i class="fa-solid fa-arrow-right"></i></span>
                 </div>
             </a>
@@ -487,17 +485,15 @@
                 <div class="cc-head">
                     <span class="cc-icon"><i class="fa-solid fa-file-word"></i></span>
                     <div class="cc-head-text">
-                        <div class="cc-title-row">
-                            <h3 class="cc-title"><span class="cc-no">05</span>MS Word</h3>
-                            <span class="cc-lvl lvl-med-badge"><span class="ch-lvl-dot lvl-med"></span> Medium</span>
-                        </div>
+                        <h3 class="cc-title"><span class="cc-no">05</span>MS Word</h3>
                         <p class="cc-hi">एमएस वर्ड (Word Processing)</p>
                     </div>
                 </div>
                 <p class="cc-desc">Tabs, Mail Merge, Formatting & 100+ Shortcuts</p>
                 <div class="cc-meta">
-                    <span><i class="fa-solid fa-bolt"></i> 300 Facts</span>
-                    <span><i class="fa-solid fa-triangle-exclamation"></i> 18 Traps</span>
+                    <span><i class="fa-solid fa-bolt"></i> 300</span>
+                    <span><i class="fa-solid fa-triangle-exclamation"></i> 18</span>
+                    <span class="cc-lvl lvl-med-badge"><span class="ch-lvl-dot lvl-med"></span> Medium</span>
                     <span class="cc-go">Open <i class="fa-solid fa-arrow-right"></i></span>
                 </div>
             </a>
@@ -505,17 +501,15 @@
                 <div class="cc-head">
                     <span class="cc-icon"><i class="fa-solid fa-file-excel"></i></span>
                     <div class="cc-head-text">
-                        <div class="cc-title-row">
-                            <h3 class="cc-title"><span class="cc-no">06</span>MS Excel</h3>
-                            <span class="cc-lvl lvl-med-badge"><span class="ch-lvl-dot lvl-med"></span> Medium</span>
-                        </div>
+                        <h3 class="cc-title"><span class="cc-no">06</span>MS Excel</h3>
                         <p class="cc-hi">एमएस एक्सेल (Spreadsheets)</p>
                     </div>
                 </div>
                 <p class="cc-desc">Formulas, VLOOKUP/XLOOKUP, Pivot & Cell Refs</p>
                 <div class="cc-meta">
-                    <span><i class="fa-solid fa-bolt"></i> 350 Facts</span>
-                    <span><i class="fa-solid fa-triangle-exclamation"></i> 18 Traps</span>
+                    <span><i class="fa-solid fa-bolt"></i> 350</span>
+                    <span><i class="fa-solid fa-triangle-exclamation"></i> 18</span>
+                    <span class="cc-lvl lvl-med-badge"><span class="ch-lvl-dot lvl-med"></span> Medium</span>
                     <span class="cc-go">Open <i class="fa-solid fa-arrow-right"></i></span>
                 </div>
             </a>
@@ -523,17 +517,15 @@
                 <div class="cc-head">
                     <span class="cc-icon"><i class="fa-solid fa-file-powerpoint"></i></span>
                     <div class="cc-head-text">
-                        <div class="cc-title-row">
-                            <h3 class="cc-title"><span class="cc-no">07</span>MS PowerPoint</h3>
-                            <span class="cc-lvl lvl-med-badge"><span class="ch-lvl-dot lvl-med"></span> Medium</span>
-                        </div>
+                        <h3 class="cc-title"><span class="cc-no">07</span>MS PowerPoint</h3>
                         <p class="cc-hi">एमएस पावरपॉइंट (Presentations)</p>
                     </div>
                 </div>
                 <p class="cc-desc">Views, Transitions, Animations & Master Slides</p>
                 <div class="cc-meta">
-                    <span><i class="fa-solid fa-bolt"></i> 250 Facts</span>
-                    <span><i class="fa-solid fa-triangle-exclamation"></i> 18 Traps</span>
+                    <span><i class="fa-solid fa-bolt"></i> 250</span>
+                    <span><i class="fa-solid fa-triangle-exclamation"></i> 18</span>
+                    <span class="cc-lvl lvl-med-badge"><span class="ch-lvl-dot lvl-med"></span> Medium</span>
                     <span class="cc-go">Open <i class="fa-solid fa-arrow-right"></i></span>
                 </div>
             </a>
@@ -541,17 +533,15 @@
                 <div class="cc-head">
                     <span class="cc-icon"><i class="fa-solid fa-network-wired"></i></span>
                     <div class="cc-head-text">
-                        <div class="cc-title-row">
-                            <h3 class="cc-title"><span class="cc-no">08</span>Computer Networks</h3>
-                            <span class="cc-lvl lvl-med-badge"><span class="ch-lvl-dot lvl-med"></span> Medium</span>
-                        </div>
+                        <h3 class="cc-title"><span class="cc-no">08</span>Computer Networks</h3>
                         <p class="cc-hi">कंप्यूटर नेटवर्क्स एवं OSI</p>
                     </div>
                 </div>
                 <p class="cc-desc">OSI 7-Layer, TCP/IP, Topologies, Devices & Ports</p>
                 <div class="cc-meta">
-                    <span><i class="fa-solid fa-bolt"></i> 350 Facts</span>
-                    <span><i class="fa-solid fa-triangle-exclamation"></i> 18 Traps</span>
+                    <span><i class="fa-solid fa-bolt"></i> 350</span>
+                    <span><i class="fa-solid fa-triangle-exclamation"></i> 18</span>
+                    <span class="cc-lvl lvl-med-badge"><span class="ch-lvl-dot lvl-med"></span> Medium</span>
                     <span class="cc-go">Open <i class="fa-solid fa-arrow-right"></i></span>
                 </div>
             </a>
@@ -559,17 +549,15 @@
                 <div class="cc-head">
                     <span class="cc-icon"><i class="fa-solid fa-globe"></i></span>
                     <div class="cc-head-text">
-                        <div class="cc-title-row">
-                            <h3 class="cc-title"><span class="cc-no">09</span>Internet, Browser & E-mail</h3>
-                            <span class="cc-lvl lvl-basic-badge"><span class="ch-lvl-dot lvl-basic"></span> Basic</span>
-                        </div>
+                        <h3 class="cc-title"><span class="cc-no">09</span>Internet, Browser & E-mail</h3>
                         <p class="cc-hi">इंटरनेट, ब्राउज़र एवं ई-मेल</p>
                     </div>
                 </div>
                 <p class="cc-desc">URL, Search Engines, SMTP/IMAP/POP3 & Netiquette</p>
                 <div class="cc-meta">
-                    <span><i class="fa-solid fa-bolt"></i> 300 Facts</span>
-                    <span><i class="fa-solid fa-triangle-exclamation"></i> 18 Traps</span>
+                    <span><i class="fa-solid fa-bolt"></i> 300</span>
+                    <span><i class="fa-solid fa-triangle-exclamation"></i> 18</span>
+                    <span class="cc-lvl lvl-basic-badge"><span class="ch-lvl-dot lvl-basic"></span> Basic</span>
                     <span class="cc-go">Open <i class="fa-solid fa-arrow-right"></i></span>
                 </div>
             </a>
@@ -577,17 +565,15 @@
                 <div class="cc-head">
                     <span class="cc-icon"><i class="fa-solid fa-shield-halved"></i></span>
                     <div class="cc-head-text">
-                        <div class="cc-title-row">
-                            <h3 class="cc-title"><span class="cc-no">10</span>Cyber Security</h3>
-                            <span class="cc-lvl lvl-med-badge"><span class="ch-lvl-dot lvl-med"></span> Medium</span>
-                        </div>
+                        <h3 class="cc-title"><span class="cc-no">10</span>Cyber Security</h3>
                         <p class="cc-hi">साइबर सुरक्षा एवं मैलवेयर</p>
                     </div>
                 </div>
                 <p class="cc-desc">Malware, Phishing, Encryption, Firewall & IT Act</p>
                 <div class="cc-meta">
-                    <span><i class="fa-solid fa-bolt"></i> 300 Facts</span>
-                    <span><i class="fa-solid fa-triangle-exclamation"></i> 18 Traps</span>
+                    <span><i class="fa-solid fa-bolt"></i> 300</span>
+                    <span><i class="fa-solid fa-triangle-exclamation"></i> 18</span>
+                    <span class="cc-lvl lvl-med-badge"><span class="ch-lvl-dot lvl-med"></span> Medium</span>
                     <span class="cc-go">Open <i class="fa-solid fa-arrow-right"></i></span>
                 </div>
             </a>
@@ -595,17 +581,15 @@
                 <div class="cc-head">
                     <span class="cc-icon"><i class="fa-solid fa-building-columns"></i></span>
                     <div class="cc-head-text">
-                        <div class="cc-title-row">
-                            <h3 class="cc-title"><span class="cc-no">11</span>Digital Payments & E-Governance</h3>
-                            <span class="cc-lvl lvl-basic-badge"><span class="ch-lvl-dot lvl-basic"></span> Basic</span>
-                        </div>
+                        <h3 class="cc-title"><span class="cc-no">11</span>Digital Payments & E-Governance</h3>
                         <p class="cc-hi">डिजिटल भुगतान एवं ई-गवर्नेंस</p>
                     </div>
                 </div>
                 <p class="cc-desc">UPI, BHIM, AePS, DigiLocker, UMANG & HimSeva</p>
                 <div class="cc-meta">
-                    <span><i class="fa-solid fa-bolt"></i> 250 Facts</span>
-                    <span><i class="fa-solid fa-triangle-exclamation"></i> 18 Traps</span>
+                    <span><i class="fa-solid fa-bolt"></i> 250</span>
+                    <span><i class="fa-solid fa-triangle-exclamation"></i> 18</span>
+                    <span class="cc-lvl lvl-basic-badge"><span class="ch-lvl-dot lvl-basic"></span> Basic</span>
                     <span class="cc-go">Open <i class="fa-solid fa-arrow-right"></i></span>
                 </div>
             </a>
@@ -613,17 +597,15 @@
                 <div class="cc-head">
                     <span class="cc-icon"><i class="fa-solid fa-calculator"></i></span>
                     <div class="cc-head-text">
-                        <div class="cc-title-row">
-                            <h3 class="cc-title"><span class="cc-no">12</span>Number System & Logic Gates</h3>
-                            <span class="cc-lvl lvl-adv-badge"><span class="ch-lvl-dot lvl-adv"></span> Advanced</span>
-                        </div>
+                        <h3 class="cc-title"><span class="cc-no">12</span>Number System & Logic Gates</h3>
                         <p class="cc-hi">नंबर सिस्टम एवं लॉजिक गेट्स</p>
                     </div>
                 </div>
                 <p class="cc-desc">0–15 Bases, Complements, BCD/Gray & 7 Logic Gates</p>
                 <div class="cc-meta">
-                    <span><i class="fa-solid fa-bolt"></i> 200 Facts</span>
-                    <span><i class="fa-solid fa-triangle-exclamation"></i> 18 Traps</span>
+                    <span><i class="fa-solid fa-bolt"></i> 200</span>
+                    <span><i class="fa-solid fa-triangle-exclamation"></i> 18</span>
+                    <span class="cc-lvl lvl-adv-badge"><span class="ch-lvl-dot lvl-adv"></span> Advanced</span>
                     <span class="cc-go">Open <i class="fa-solid fa-arrow-right"></i></span>
                 </div>
             </a>
@@ -631,17 +613,15 @@
                 <div class="cc-head">
                     <span class="cc-icon"><i class="fa-solid fa-database"></i></span>
                     <div class="cc-head-text">
-                        <div class="cc-title-row">
-                            <h3 class="cc-title"><span class="cc-no">13</span>DBMS & SQL</h3>
-                            <span class="cc-lvl lvl-adv-badge"><span class="ch-lvl-dot lvl-adv"></span> Advanced</span>
-                        </div>
+                        <h3 class="cc-title"><span class="cc-no">13</span>DBMS & SQL</h3>
                         <p class="cc-hi">डीबीएमएस एवं एसक्यूएल</p>
                     </div>
                 </div>
                 <p class="cc-desc">ER Model, 1NF–5NF, DDL/DML, Joins, ACID & B+ Tree</p>
                 <div class="cc-meta">
-                    <span><i class="fa-solid fa-bolt"></i> 350 Facts</span>
-                    <span><i class="fa-solid fa-triangle-exclamation"></i> 18 Traps</span>
+                    <span><i class="fa-solid fa-bolt"></i> 350</span>
+                    <span><i class="fa-solid fa-triangle-exclamation"></i> 18</span>
+                    <span class="cc-lvl lvl-adv-badge"><span class="ch-lvl-dot lvl-adv"></span> Advanced</span>
                     <span class="cc-go">Open <i class="fa-solid fa-arrow-right"></i></span>
                 </div>
             </a>
@@ -649,17 +629,15 @@
                 <div class="cc-head">
                     <span class="cc-icon"><i class="fa-solid fa-code"></i></span>
                     <div class="cc-head-text">
-                        <div class="cc-title-row">
-                            <h3 class="cc-title"><span class="cc-no">14</span>Web Technology</h3>
-                            <span class="cc-lvl lvl-adv-badge"><span class="ch-lvl-dot lvl-adv"></span> Advanced</span>
-                        </div>
+                        <h3 class="cc-title"><span class="cc-no">14</span>Web Technology</h3>
                         <p class="cc-hi">वेब टेक्नोलॉजी (HTML/CSS/JS)</p>
                     </div>
                 </div>
                 <p class="cc-desc">HTML5, CSS3, JS ES6+, HTTP, REST, XSS/CSRF & Git</p>
                 <div class="cc-meta">
-                    <span><i class="fa-solid fa-bolt"></i> 350 Facts</span>
-                    <span><i class="fa-solid fa-triangle-exclamation"></i> 18 Traps</span>
+                    <span><i class="fa-solid fa-bolt"></i> 350</span>
+                    <span><i class="fa-solid fa-triangle-exclamation"></i> 18</span>
+                    <span class="cc-lvl lvl-adv-badge"><span class="ch-lvl-dot lvl-adv"></span> Advanced</span>
                     <span class="cc-go">Open <i class="fa-solid fa-arrow-right"></i></span>
                 </div>
             </a>
@@ -690,11 +668,11 @@
         </div>
 
         <div class="faq-list">
-            <details class="faq-item">
+            <details class="faq-item" open>
                 <summary class="faq-q"><span>How many chapters and one-liners are covered in the HimCrack Computer Hub?</span><i class="fa-solid fa-chevron-down"></i></summary>
                 <p class="faq-a">The Computer Hub covers all 14 core syllabus chapters with 4,400 bilingual (English + Hindi) high-yield one-liners, 42 reference cheat-sheets and revision snapshots, and 252 exam traps.</p>
             </details>
-            <details class="faq-item">
+            <details class="faq-item" open>
                 <summary class="faq-q"><span>Which exams is this Computer Knowledge series useful for?</span><i class="fa-solid fa-chevron-down"></i></summary>
                 <p class="faq-a">It is designed as a complete universal guide useful for HPRCA JOA IT, HP Patwari, HRTC Conductor, Police Constable, Panchayat Secretary, Clerk, SSC CGL/CHSL, RRB, Banking, and TCS iON computer-based exams.</p>
             </details>
