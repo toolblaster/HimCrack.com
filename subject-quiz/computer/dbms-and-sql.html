@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Master DBMS &amp; SQL for HPRCA JOA IT, HP Patwari, HRTC Conductor &amp; TCS iON exams. ER Diagrams, Normalization (1NF–BCNF–5NF), SQL DDL/DML/DCL/TCL, Joins, ACID, Indexing &amp; B+ Trees cheat-sheets, 18 exam traps &amp; 350 bilingual one-liners.">
+    <meta name="keywords" content="DBMS and SQL Notes, Normalization 1NF 2NF 3NF BCNF, SQL Commands DDL DML DCL TCL, Joins Subqueries Views, ACID Transactions, B+ Tree Indexing, HPRCA JOA IT Notes, HimCrack">
+    <title>DBMS &amp; SQL | Cheat-Sheet &amp; 350 One-Liners | HimCrack</title>
+
+    <link rel="canonical" href="https://himcrack.com/subject-quiz/computer/dbms-and-sql.html">
+
+    <meta property="og:title" content="DBMS &amp; SQL | Cheat-Sheet &amp; 350 One-Liners | HimCrack">
+    <meta property="og:description" content="Complete HPRCA JOA IT &amp; competitive exam guide: SQL Sublanguages, Normalization, Keys, Joins, ACID Transactions &amp; Indexing cheat-sheets, 18 exam traps &amp; 350 bilingual one-liners.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://himcrack.com/subject-quiz/computer/dbms-and-sql.html">
+    <meta property="og:image" content="https://himcrack.com/js/favicon/web-app-manifest-512x512.png">
+    <meta property="twitter:card" content="summary">
+    <meta property="twitter:title" content="DBMS &amp; SQL | 350 Bilingual One-Liners | HimCrack">
+    <meta property="twitter:description" content="Complete HPRCA &amp; competitive exam cheat-sheet, 18 exam traps, and 350 bilingual one-liners on DBMS &amp; SQL.">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "headline": "DBMS & SQL — Cheat-Sheet, 18 Traps & 350 Bilingual One-Liners",
+      "description": "Hybrid numerical bilingual study guide on Number Systems, Computer Codes, Boolean Algebra, and Logic Gates aligned to HPRCA JOA IT, HP Patwari, HRTC Conductor, Panchayat Secretary, and TCS iON exams.",
+      "url": "https://himcrack.com/subject-quiz/computer/dbms-and-sql.html",
+      "publisher": {
+        "@type": "Organization",
+        "name": "HimCrack",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://himcrack.com/js/favicon/android-chrome-192x192.png"
+        }
+      }
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://himcrack.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Computer", "item": "https://himcrack.com/subject-quiz/computer/" },
+        { "@type": "ListItem", "position": 3, "name": "Number & Logic", "item": "https://himcrack.com/subject-quiz/computer/dbms-and-sql.html" }
+      ]
+    }
+    </script>
+
+    <link rel="apple-touch-icon" sizes="180x180" href="../../js/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="../../js/favicon/web-app-manifest-512x512.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="../../js/favicon/web-app-manifest-192x192.png">
+    <link rel="shortcut icon" href="../../js/favicon/favicon.ico">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Poppins:wght@600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="../../js/style.css">
+    <link rel="stylesheet" href="../../js/subject-subtopic.css">
+
+    <script>
+        document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') || 'light');
+        window.TOPIC_META = {
+            category: 'number-system-and-logic-gates',
+            title: 'Number System & Logic Gates',
+            subtitle: '200 Drills + Solved',
+            iconClass: 'fa-solid fa-binary',
+            headerLink: './',
+            isQuizPage: false,
+            showPrint: false,
+            rootPath: '../..'
+        };
+    </script>
+    <script src="../../js/topic-page-engine.js"></script>
+</head>
+<body>
+
+<div id="site-header"></div>
+
+<main>
+    <div class="top-meta-bar">
+        <nav aria-label="breadcrumb" class="breadcrumb-nav">
+            <ol class="breadcrumb-list">
+                <li class="breadcrumb-item"><a href="../../"><i class="fa-solid fa-house"></i> Home</a></li>
+                <li class="breadcrumb-separator"><i class="fa-solid fa-chevron-right"></i></li>
+                <li class="breadcrumb-item"><a href="./">Computer</a></li>
+                <li class="breadcrumb-separator"><i class="fa-solid fa-chevron-right"></i></li>
+                <li class="breadcrumb-item active" aria-current="page">Number &amp; Logic</li>
+            </ol>
+        </nav>
+    </div>
+
+    <div class="page-header-top">
+        <div class="hero-glass-section" data-ch="13">
+            <div class="chapter-meta-row" aria-label="Chapter metadata">
+                <span class="cm-badge cm-ch"><i class="fa-solid fa-book-open"></i> Chapter 13 of 14</span>
+                <span class="cm-badge cm-basic"><i class="fa-solid fa-layer-group"></i> Advanced</span>
+                <span class="cm-badge cm-priority"><i class="fa-solid fa-fire"></i> High Weightage</span>
+            </div>
+            <h1 class="hero-title">DBMS &amp; SQL</h1>
+            <p class="hero-desc">
+                Complete bilingual database &amp; SQL mastery guide (JOA IT, Patwari, Programmer &amp; TCS iON) — ER Diagrams, Normalization (1NF–BCNF–5NF), SQL DDL/DML/DCL/TCL, Joins, ACID Transactions, Concurrency Control &amp; B+ Tree Indexing Cheat-Sheets, 18 traps &amp; 350 bilingual one-liners.
+                <span class="hi-desc">DBMS एवं SQL संपूर्ण द्विभाषी मार्गदर्शिका — ER डायग्राम, नॉर्मलाइजेशन (1NF–5NF), SQL कमांड्स (DDL/DML/DCL/TCL), जॉइन्स, ACID ट्रांजैक्शन, लॉकिंग व B+ ट्री इंडेक्सिंग चीट-शीट, 18 परीक्षा ट्रैप्स एवं 350 द्विभाषी वन-लाइनर्स।</span>
+            </p>
+
+            <div class="key-indicators-grid">
+                <div class="indicator-card">
+                    <div class="indicator-icon"><i class="fa-solid fa-bolt"></i></div>
+                    <div class="indicator-content">
+                        <div class="indicator-value">350 One-Liners</div>
+                        <div class="indicator-label">Bilingual EN+HI</div>
+                    </div>
+                </div>
+                <div class="indicator-card">
+                    <div class="indicator-icon"><i class="fa-solid fa-chart-line"></i></div>
+                    <div class="indicator-content">
+                        <div class="indicator-value">5–10 Qs</div>
+                        <div class="indicator-label">Exam Weightage</div>
+                    </div>
+                </div>
+                <div class="indicator-card">
+                    <div class="indicator-icon"><i class="fa-solid fa-terminal"></i></div>
+                    <div class="indicator-content">
+                        <div class="indicator-value">5 SQL Groups</div>
+                        <div class="indicator-label">DDL, DML, DQL, DCL, TCL</div>
+                    </div>
+                </div>
+                <div class="indicator-card">
+                    <div class="indicator-icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                    <div class="indicator-content">
+                        <div class="indicator-value">18 Traps</div>
+                        <div class="indicator-label">Avoid Mistakes</div>
+                    </div>
+                </div>
+                <div class="indicator-card">
+                    <div class="indicator-icon"><i class="fa-solid fa-sitemap"></i></div>
+                    <div class="indicator-content">
+                        <div class="indicator-value">1NF → 5NF</div>
+                        <div class="indicator-label">Keys + BCNF Rules</div>
+                    </div>
+                </div>
+                <div class="indicator-card">
+                    <div class="indicator-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <div class="indicator-content">
+                        <div class="indicator-value">189 PYQ / 125 HOT</div>
+                        <div class="indicator-label">+ 36 Trending</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="page-layout">
+
+        <div class="quick-jump-wrap">
+            <span class="qj-label"><i class="fa-solid fa-bolt"></i> Quick Jump:</span>
+            <nav class="oneliner-parts-strip" aria-label="Section navigation">
+                <a class="jump-pill primary" href="#ol-1">1–50 Basics</a>
+                <a class="jump-pill" href="#ol-51">51–100 ER &amp; Keys</a>
+                <a class="jump-pill" href="#ol-101">101–150 Norm</a>
+                <a class="jump-pill" href="#ol-151">151–200 SQL</a>
+                <a class="jump-pill" href="#ol-201">201–250 Joins</a>
+                <a class="jump-pill" href="#ol-251">251–300 ACID</a>
+                <a class="jump-pill" href="#ol-301">301–350 Index</a>
+            </nav>
+        </div>
+
+        <div class="chapter-roadmap-wrap" aria-label="Computer syllabus roadmap">
+            <div class="roadmap-head">
+                <span class="rh-left"><i class="fa-solid fa-layer-group"></i> Computer Syllabus (1–14)</span>
+                <a class="rh-next" href="web-technology.html">Next: Ch 14 Web Technology <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+            <div class="chapter-rail-box">
+                <nav class="chapter-rail" aria-label="Jump to other Computer chapters">
+                <a class="ch-pill" href="computer-fundamentals-and-history.html"><span class="ch-no">01</span> Fundamentals <span class="ch-lvl-dot lvl-basic" title="Basic"></span></a>
+                <a class="ch-pill" href="computer-hardware-and-memory.html"><span class="ch-no">02</span> Hardware &amp; Memory <span class="ch-lvl-dot lvl-basic" title="Basic"></span></a>
+                <a class="ch-pill" href="software-and-programming-languages.html"><span class="ch-no">03</span> Software &amp; Languages <span class="ch-lvl-dot lvl-basic" title="Basic"></span></a>
+                <a class="ch-pill" href="operating-system-and-windows.html"><span class="ch-no">04</span> OS &amp; Windows <span class="ch-lvl-dot lvl-med" title="Medium"></span></a>
+                <a class="ch-pill" href="ms-word.html"><span class="ch-no">05</span> MS Word <span class="ch-lvl-dot lvl-med" title="Medium"></span></a>
+                <a class="ch-pill" href="ms-excel.html"><span class="ch-no">06</span> MS Excel <span class="ch-lvl-dot lvl-med" title="Medium"></span></a>
+                <a class="ch-pill" href="ms-powerpoint.html"><span class="ch-no">07</span> MS PowerPoint <span class="ch-lvl-dot lvl-med" title="Medium"></span></a>
+                <a class="ch-pill" href="computer-networks.html"><span class="ch-no">08</span> Networks <span class="ch-lvl-dot lvl-med" title="Medium"></span></a>
+                <a class="ch-pill" href="internet-browser-and-email.html"><span class="ch-no">09</span> Internet &amp; E-mail <span class="ch-lvl-dot lvl-basic" title="Basic"></span></a>
+                <a class="ch-pill" href="cyber-security.html"><span class="ch-no">10</span> Cyber Security <span class="ch-lvl-dot lvl-med" title="Medium"></span></a>
+                <a class="ch-pill" href="digital-payments-and-e-governance.html"><span class="ch-no">11</span> E-Gov &amp; Payments <span class="ch-lvl-dot lvl-basic" title="Basic"></span></a>
+                <a class="ch-pill" href="number-system-and-logic-gates.html"><span class="ch-no">12</span> Number &amp; Logic <span class="ch-lvl-dot lvl-adv" title="Advanced"></span></a>
+                <a class="ch-pill active" aria-current="page" href="dbms-and-sql.html"><span class="ch-no">13</span> DBMS &amp; SQL <span class="ch-lvl-dot lvl-adv" title="Advanced"></span></a>
+                <a class="ch-pill" href="web-technology.html"><span class="ch-no">14</span> Web Technology <span class="ch-lvl-dot lvl-adv" title="Advanced"></span></a>
+                </nav>
+                <div class="hairpin-track" aria-hidden="true"><div class="hairpin-thumb"></div></div>
+            </div>
+            <a class="roadmap-hub-btn" href="./"><i class="fa-solid fa-compass"></i> Computer Hub</a>
+        </div>
+
+        <div class="section-heading-divider">
+            <span class="divider-tag"><span class="divider-tag-lead"><i class="fa-solid fa-table-cells"></i> Master</span> <span>Cheat-Sheet &amp; Concept Core</span></span>
+        </div>
+
+        <div class="cheat-card">
+            <div class="cheat-card-head">
+                <h2><i class="fa-solid fa-terminal"></i> SQL Sublanguages &amp; Command Matrix (DDL, DML, DQL, DCL, TCL)</h2>
+                <span class="table-swipe-hint">Swipe <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+            <div class="cheat-card-body">
+                <div class="table-scroll">
+                    <table class="cs-table">
+                        <thead>
+                            <tr><th>Sublanguage</th><th>Full Form</th><th>Core Commands</th><th>Rollback?</th><th>Key Exam Fact</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td><strong>DDL</strong></td><td>Data Definition Language</td><td><code>CREATE</code>, <code>ALTER</code>, <code>DROP</code>, <code>TRUNCATE</code>, <code>RENAME</code></td><td>Auto-commit*</td><td>Defines/removes schema; <code>TRUNCATE</code> takes no <code>WHERE</code></td></tr>
+                            <tr><td><strong>DML</strong></td><td>Data Manipulation Language</td><td><code>INSERT</code>, <code>UPDATE</code>, <code>DELETE</code>, <code>MERGE</code></td><td>Yes</td><td>Modifies rows; <code>DELETE</code> fires triggers &amp; supports <code>WHERE</code></td></tr>
+                            <tr><td><strong>DQL</strong></td><td>Data Query Language</td><td><code>SELECT</code></td><td>N/A (Read)</td><td><code>FROM → WHERE → GROUP BY → HAVING → SELECT → ORDER BY</code></td></tr>
+                            <tr><td><strong>DCL</strong></td><td>Data Control Language</td><td><code>GRANT</code>, <code>REVOKE</code></td><td>Auto-commit*</td><td>Controls privileges; <code>WITH GRANT OPTION</code> delegates</td></tr>
+                            <tr><td><strong>TCL</strong></td><td>Transaction Control Language</td><td><code>COMMIT</code>, <code>ROLLBACK</code>, <code>SAVEPOINT</code></td><td>Controls it</td><td>Persists, undoes, or marks partial checkpoints</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="hairpin-track table-hairpin"><div class="hairpin-thumb"></div></div>
+            </div>
+        </div>
+
+        <div class="cheat-card">
+            <div class="cheat-card-head">
+                <h2><i class="fa-solid fa-sitemap"></i> Normalization Forms (1NF → BCNF → 5NF) &amp; Dependency Matrix</h2>
+                <span class="table-swipe-hint">Swipe <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+            <div class="cheat-card-body">
+                <div class="table-scroll">
+                    <table class="cs-table">
+                        <thead>
+                            <tr><th>Normal Form</th><th>Prerequisite</th><th>Removes / Prevents</th><th>Formal Rule</th><th>Guarantee</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td><strong>1NF</strong></td><td>Flat table</td><td>Repeating groups / list cells</td><td>Atomic single value in every cell</td><td>Base relational form</td></tr>
+                            <tr><td><strong>2NF</strong></td><td>1NF</td><td>Partial dependency</td><td>No non-prime on proper subset of key</td><td>Single-col key = auto 2NF</td></tr>
+                            <tr><td><strong>3NF</strong></td><td>2NF</td><td>Transitive dependency</td><td>X→Y: X superkey OR Y prime</td><td>Lossless + Dep-preserving</td></tr>
+                            <tr><td><strong>BCNF</strong></td><td>3NF</td><td>Prime-to-key anomalies</td><td>Every non-trivial X→Y: X superkey</td><td>Lossless (dep-pres. optional)</td></tr>
+                            <tr><td><strong>4NF</strong></td><td>BCNF</td><td>Multivalued dependency (X→→Y)</td><td>Split independent multivalued attrs</td><td>Eliminates MVD tuples</td></tr>
+                            <tr><td><strong>5NF (PJNF)</strong></td><td>4NF</td><td>Non-trivial join dependency</td><td>No spurious rows on 3+ table join</td><td>Lossless projection-join</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="hairpin-track table-hairpin"><div class="hairpin-thumb"></div></div>
+            </div>
+        </div>
+
+        <div class="cheat-card">
+            <div class="cheat-card-head">
+                <h2><i class="fa-solid fa-bolt"></i> Rapid Revision Snapshot (6 High-Yield Anchors)</h2>
+            </div>
+            <div class="cheat-card-body">
+                <div class="mini-grid">
+                    <div class="mini-box">
+                        <h3><i class="fa-solid fa-key"></i> Key Hierarchy</h3>
+                        <ul>
+                            <li><strong>Superkey:</strong> Any unique column set</li>
+                            <li><strong>Candidate:</strong> Minimal superkey</li>
+                            <li><strong>Primary:</strong> Unique + NOT NULL (1/table)</li>
+                            <li><strong>Foreign:</strong> Allows duplicates &amp; NULL</li>
+                        </ul>
+                    </div>
+                    <div class="mini-box">
+                        <h3><i class="fa-solid fa-shield-halved"></i> ACID Pillars</h3>
+                        <ul>
+                            <li><strong>Atomicity:</strong> All or nothing</li>
+                            <li><strong>Consistency:</strong> Valid state → valid state</li>
+                            <li><strong>Isolation:</strong> No uncommitted leak</li>
+                            <li><strong>Durability:</strong> Crash-safe after COMMIT</li>
+                        </ul>
+                    </div>
+                    <div class="mini-box">
+                        <h3><i class="fa-solid fa-code-merge"></i> Relational Algebra</h3>
+                        <ul>
+                            <li><code>σ</code> <strong>Select:</strong> Filters rows</li>
+                            <li><code>π</code> <strong>Project:</strong> Picks columns</li>
+                            <li><code>×</code> <strong>Cartesian</strong> · <code>⋈</code> <strong>Natural Join</strong></li>
+                            <li><code>ρ</code> <strong>Rename</strong> · <code>÷</code> <strong>Division</strong></li>
+                        </ul>
+                    </div>
+                    <div class="mini-box">
+                        <h3><i class="fa-solid fa-shapes"></i> ER Symbols</h3>
+                        <ul>
+                            <li><strong>Rect / Double:</strong> Strong / Weak entity</li>
+                            <li><strong>Oval / Double:</strong> Attr / Multivalued</li>
+                            <li><strong>Dashed Oval:</strong> Derived attribute</li>
+                            <li><strong>Double Line:</strong> Total participation</li>
+                        </ul>
+                    </div>
+                    <div class="mini-box">
+                        <h3><i class="fa-solid fa-lock"></i> Isolation Defaults</h3>
+                        <ul>
+                            <li><strong>Read Uncommitted:</strong> Weakest</li>
+                            <li><strong>Read Committed:</strong> Oracle / Postgres</li>
+                            <li><strong>Repeatable Read:</strong> MySQL InnoDB</li>
+                            <li><strong>Serializable:</strong> Strictest ANSI</li>
+                        </ul>
+                    </div>
+                    <div class="mini-box">
+                        <h3><i class="fa-solid fa-server"></i> RAID Quick Recall</h3>
+                        <ul>
+                            <li><strong>RAID 0:</strong> Striping (speed only)</li>
+                            <li><strong>RAID 1:</strong> Mirroring (2x safety)</li>
+                            <li><strong>RAID 5 / 6:</strong> 1-disk / 2-disk parity</li>
+                            <li><strong>RAID 10:</strong> Mirror + Stripe</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-heading-divider">
+            <span class="divider-tag"><span class="divider-tag-lead"><i class="fa-solid fa-triangle-exclamation"></i> Top 18</span> <span>Exam Traps &amp; Confusions</span></span>
+        </div>
+
+        <div class="traps-grid">
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 1: DELETE vs TRUNCATE vs DROP</div>
+                <p class="trap-desc">DELETE removes rows one-by-one (supports WHERE, rollback, triggers). TRUNCATE wipes all rows fast without WHERE. DROP deletes both data AND table schema permanently.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 2: WHERE vs HAVING</div>
+                <p class="trap-desc">WHERE filters individual rows BEFORE GROUP BY and cannot use aggregate functions. HAVING filters grouped summaries AFTER GROUP BY and supports COUNT/SUM/AVG.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 3: COUNT(*) vs COUNT(col)</div>
+                <p class="trap-desc">COUNT(*) counts every row including NULLs. COUNT(col) skips rows where that column holds NULL — classic MCQ trap.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 4: = NULL Returns UNKNOWN</div>
+                <p class="trap-desc">NULL is never equal to NULL. Always write IS NULL or IS NOT NULL; using = NULL or != NULL returns zero rows.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 5: NOT IN with NULL</div>
+                <p class="trap-desc">If a subquery returns even a single NULL value, NOT IN evaluates to empty! Always prefer NOT EXISTS for anti-joins.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 6: UNION vs UNION ALL</div>
+                <p class="trap-desc">UNION removes duplicate rows (slower, sorts internally). UNION ALL keeps every row including duplicates and runs much faster.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 7: Primary Key vs UNIQUE</div>
+                <p class="trap-desc">A table allows only ONE Primary Key (UNIQUE + NOT NULL). It can have MULTIPLE UNIQUE constraints, which usually permit NULL values.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 8: Candidate Key vs Superkey</div>
+                <p class="trap-desc">Every candidate key is a minimal superkey, but a superkey may contain extra unnecessary columns. Dropping a column from a candidate key breaks uniqueness.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 9: 2NF vs 3NF Dependency</div>
+                <p class="trap-desc">2NF removes PARTIAL dependencies on composite candidate keys. 3NF removes TRANSITIVE dependencies (key → non-prime → non-prime).</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 10: 3NF vs BCNF Guarantee</div>
+                <p class="trap-desc">3NF guarantees BOTH lossless join AND dependency preservation. BCNF guarantees lossless join, NOT always dependency preservation.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 11: RANK() vs DENSE_RANK()</div>
+                <p class="trap-desc">After a tie, RANK() skips numbers (1, 1, 3). DENSE_RANK() never leaves gaps (1, 1, 2). ROW_NUMBER() never ties (1, 2, 3).</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 12: Logical vs Physical Independence</div>
+                <p class="trap-desc">Changing conceptual schema without breaking user views = Logical independence. Changing disk storage/indexes without breaking conceptual schema = Physical independence.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 13: Degree vs Cardinality</div>
+                <p class="trap-desc">Degree (arity) = number of COLUMNS (attributes). Cardinality = number of ROWS (tuples). Mixing these two up is a perennial exam blunder.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 14: B-Tree vs B+ Tree</div>
+                <p class="trap-desc">B-Tree stores data pointers in BOTH internal and leaf nodes. B+ Tree keeps pointers ONLY in linked leaf nodes, making range scans far faster.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 15: Dirty vs Non-Repeatable vs Phantom</div>
+                <p class="trap-desc">Dirty = uncommitted read. Non-repeatable = same row changes value on re-read. Phantom = new rows appear in a re-run range query.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 16: 2PL vs Deadlock</div>
+                <p class="trap-desc">Two-Phase Locking (2PL) guarantees conflict serializability, NOT deadlock freedom. Deadlocks still require Wait-for graph detection or Wait-Die/Wound-Wait.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 17: Clustered vs Non-Clustered Index</div>
+                <p class="trap-desc">Only ONE clustered index exists per table (defines physical row order). Many non-clustered indexes can point separately to those rows.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 18: INNER vs LEFT JOIN Count</div>
+                <p class="trap-desc">INNER JOIN keeps only matched pairs. LEFT JOIN keeps ALL left rows even without a right match, filling right columns with NULL.</p>
+            </div>
+        </div>
+
+        <div class="section-heading-divider">
+            <span class="divider-tag"><span class="divider-tag-lead"><i class="fa-solid fa-bolt"></i> 350</span> <span>Bilingual High-Yield One-Liners</span></span>
+        </div>
+
+        <div class="ol-block-head" id="ol-1">
+            <h3>Part 1: DBMS Basics, 3-Schema Architecture &amp; Data Models</h3>
+            <span>Facts 1–50</span>
+        </div>
+        <div class="facts-list">
+<div class="fact-row"><div class="fact-num">1</div><div class="fact-body"><div class="fact-en">DBMS stands for Database Management System — software used to store, organize, retrieve, and secure structured data. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">DBMS का पूरा नाम Database Management System है, जो structured data को store, manage और retrieve करने का software है।</div></div></div>
+<div class="fact-row"><div class="fact-num">2</div><div class="fact-body"><div class="fact-en">A file processing system suffers from data redundancy, inconsistency, and isolation compared to a DBMS. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">File system की तुलना में DBMS में data duplication, inconsistency और isolation जैसी समस्याएँ दूर हो जाती हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">3</div><div class="fact-body"><div class="fact-en">Data redundancy means the same piece of information is stored unnecessarily in multiple places. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">एक ही data का कई जगह अनावश्यक रूप से store होना data redundancy कहलाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">4</div><div class="fact-body"><div class="fact-en">Data inconsistency occurs when duplicate copies of the same data no longer hold matching values. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">जब duplicate copies में अलग-अलग values आ जाएँ, तो इसे data inconsistency कहते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">5</div><div class="fact-body"><div class="fact-en">ANSI-SPARC 3-schema architecture divides a DBMS into External (View), Conceptual (Logical), and Internal (Physical) levels. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">ANSI-SPARC 3-level architecture में External (View), Conceptual (Logical) और Internal (Physical) levels होते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">6</div><div class="fact-body"><div class="fact-en">Logical data independence lets you alter the conceptual schema without rewriting external user views or apps. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Logical data independence के कारण conceptual schema बदलने पर user views या applications नहीं टूटतीं।</div></div></div>
+<div class="fact-row"><div class="fact-num">7</div><div class="fact-body"><div class="fact-en">Physical data independence allows changing storage structures or indexes without altering the conceptual schema. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Physical data independence के तहत storage structure या index बदलने पर logical schema प्रभावित नहीं होता।</div></div></div>
+<div class="fact-row"><div class="fact-num">8</div><div class="fact-body"><div class="fact-en">Metadata is 'data about data' stored inside the system catalog or data dictionary. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Data dictionary या system catalog में रखा गया 'data about data' ही metadata कहलाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">9</div><div class="fact-body"><div class="fact-en">The DBA (Database Administrator) controls schemas, user permissions, backups, recovery, and performance tuning. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">DBA schema design, access control, backup-recovery और database tuning की जिम्मेदारी संभालता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">10</div><div class="fact-body"><div class="fact-en">A database schema is the static structural blueprint, whereas an instance (state) is the live data at a specific moment. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Schema database का स्थिर ढांचा होता है, जबकि instance किसी खास समय पर मौजूद वास्तविक data है।</div></div></div>
+<div class="fact-row"><div class="fact-num">11</div><div class="fact-body"><div class="fact-en">E.F. Codd introduced the Relational Database Model in 1970 using mathematical set theory and relations. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">E.F. Codd ने 1970 में relational model पेश किया जो mathematical tables (relations) पर आधारित है।</div></div></div>
+<div class="fact-row"><div class="fact-num">12</div><div class="fact-body"><div class="fact-en">Codd proposed 12 rules (numbered 0 to 12, actually 13 rules) to evaluate whether a system is truly relational. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">किसी DBMS के पूरी तरह relational होने की जांच के लिए Codd ने 12 rules (Rule 0 से Rule 12) दिए थे।</div></div></div>
+<div class="fact-row"><div class="fact-num">13</div><div class="fact-body"><div class="fact-en">In relational terminology, a table is called a relation, a row is a tuple, and a column is an attribute. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Relational model में table को relation, row को tuple और column को attribute कहा जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">14</div><div class="fact-body"><div class="fact-en">The degree (arity) of a relation equals its total count of attributes (columns). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">किसी relation की degree (arity) उसके कुल columns (attributes) की संख्या होती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">15</div><div class="fact-body"><div class="fact-en">The cardinality of a relation equals its total count of tuples (rows) at a given point. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">किसी table में मौजूद कुल rows (tuples) की संख्या उसकी cardinality कहलाती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">16</div><div class="fact-body"><div class="fact-en">A domain specifies the legal set of atomic values allowed inside a particular attribute. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Domain किसी column में अनुमत (valid) atomic values का पूरा सेट तय करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">17</div><div class="fact-body"><div class="fact-en">In a relational table, row order and column order do not carry any semantic meaning. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Relational table में rows और columns के क्रम (order) का कोई अर्थपूर्ण महत्व नहीं होता।</div></div></div>
+<div class="fact-row"><div class="fact-num">18</div><div class="fact-body"><div class="fact-en">Hierarchical databases organize records as a strict inverted tree where each child has only one parent. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Hierarchical model में records tree रूप में जुड़े होते हैं और हर child का केवल एक ही parent होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">19</div><div class="fact-body"><div class="fact-en">Network databases represent records as a directed graph permitting a child node to have multiple parents. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Network model graph संरचना पर आधारित है जहाँ एक child के एक से अधिक parents हो सकते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">20</div><div class="fact-body"><div class="fact-en">IDS (Integrated Data Store) by Charles Bachman was an early pioneer of the network database model. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Charles Bachman का IDS (Integrated Data Store) नेटवर्क डेटाबेस मॉडल का शुरुआती उदाहरण था।</div></div></div>
+<div class="fact-row"><div class="fact-num">21</div><div class="fact-body"><div class="fact-en">IBM IMS (Information Management System) is the most famous commercial hierarchical database system. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">IBM का IMS सबसे प्रसिद्ध hierarchical database management system है।</div></div></div>
+<div class="fact-row"><div class="fact-num">22</div><div class="fact-body"><div class="fact-en">DDL, DML, DCL, and TCL are specialized sublanguages used to interact with a DBMS. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">DBMS के साथ काम करने के लिए DDL, DML, DCL और TCL जैसी sublanguages प्रयोग होती हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">23</div><div class="fact-body"><div class="fact-en">A data dictionary stores table definitions, column types, constraints, indexes, and privilege metadata. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Data dictionary में tables, columns, data types, constraints, indexes और user privileges की जानकारी रहती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">24</div><div class="fact-body"><div class="fact-en">Procedural DML tells the DBMS both what data to retrieve and the step-by-step algorithm to get it. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Procedural DML में यह भी बताना पड़ता है कि data क्या चाहिए और उसे कैसे निकाला जाए।</div></div></div>
+<div class="fact-row"><div class="fact-num">25</div><div class="fact-body"><div class="fact-en">Declarative (non-procedural) DML such as SQL only specifies what data is needed, not how to fetch it. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">SQL जैसी non-procedural DML केवल यह बताती है कि कौन-सा data चाहिए, तरीका optimizer तय करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">26</div><div class="fact-body"><div class="fact-en">1-tier architecture puts user interface, business logic, and database on a single machine. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">1-tier architecture में UI, logic और database एक ही computer पर चलते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">27</div><div class="fact-body"><div class="fact-en">2-tier client-server architecture connects client apps directly to the database server using ODBC or JDBC. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">2-tier architecture में client application सीधे ODBC/JDBC के जरिए DB server से जुड़ता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">28</div><div class="fact-body"><div class="fact-en">3-tier web architecture places an application server layer between end-user clients and the database server. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">3-tier architecture में client और database server के बीच एक application server layer होती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">29</div><div class="fact-body"><div class="fact-en">ODBC (Open Database Connectivity) and JDBC (Java Database Connectivity) are standard database API bridges. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">ODBC और JDBC applications को अलग-अलग databases से जोड़ने वाले standard API interfaces हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">30</div><div class="fact-body"><div class="fact-en">An OLTP system handles high-frequency, short read/write operational transactions like ATM withdrawals. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">OLTP (Online Transaction Processing) रोज़मर्रा के तेज़ transactions जैसे banking और booking संभालता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">31</div><div class="fact-body"><div class="fact-en">An OLAP system handles complex read-heavy analytical queries over historical warehouse data. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">OLAP (Online Analytical Processing) ऐतिहासिक data पर complex analysis और reporting के लिए उपयोग होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">32</div><div class="fact-body"><div class="fact-en">NoSQL databases (Document, Key-Value, Column-Family, Graph) handle unstructured or massively scaled web data. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">NoSQL databases जैसे MongoDB, Redis और Neo4j unstructured या large-scale web data के लिए बने हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">33</div><div class="fact-body"><div class="fact-en">MongoDB stores flexible JSON-like documents in collections rather than rigid fixed-schema rows. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">MongoDB fixed tables के बजाय JSON जैसे flexible documents (BSON) को collections में store करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">34</div><div class="fact-body"><div class="fact-en">Redis is an in-memory key-value NoSQL store popular for caching, sessions, and leaderboards. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Redis एक तेज़ in-memory key-value store है जो caching और session management में खूब चलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">35</div><div class="fact-body"><div class="fact-en">Neo4j is a native graph database designed for highly connected relationship queries like social networks. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Neo4j एक graph database है जो social links या recommendation जैसे जुड़े हुए data के लिए बेहतर है।</div></div></div>
+<div class="fact-row"><div class="fact-num">36</div><div class="fact-body"><div class="fact-en">Apache Cassandra uses a wide-column distributed model engineered for high availability with zero single point of failure. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Apache Cassandra एक distributed wide-column database है जो बिना single point of failure के high availability देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">37</div><div class="fact-body"><div class="fact-en">In the CAP theorem, a distributed datastore can simultaneously guarantee at most two of Consistency, Availability, and Partition tolerance. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">CAP theorem के अनुसार distributed system Consistency, Availability और Partition Tolerance में से एक समय पर अधिकतम दो ही दे सकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">38</div><div class="fact-body"><div class="fact-en">An object-oriented DBMS (OODBMS) persists objects directly with inheritance, encapsulation, and polymorphism. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">OODBMS data को objects के रूप में store करता है जिसमें inheritance और encapsulation शामिल रहते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">39</div><div class="fact-body"><div class="fact-en">NULL represents an unknown, missing, or inapplicable value — it is distinct from zero or an empty string. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">NULL का अर्थ अज्ञात या अनुपस्थित मान है; यह 0 या खाली string ('') के बराबर नहीं होता।</div></div></div>
+<div class="fact-row"><div class="fact-num">40</div><div class="fact-body"><div class="fact-en">In SQL three-valued logic (TRUE, FALSE, UNKNOWN), comparing anything directly with NULL via = returns UNKNOWN. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">SQL के three-valued logic में NULL के साथ '=' या '!=' से तुलना करने पर परिणाम UNKNOWN आता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">41</div><div class="fact-body"><div class="fact-en">Always test for missing values using IS NULL or IS NOT NULL instead of = NULL. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">NULL values जांचने के लिए हमेशा IS NULL या IS NOT NULL का उपयोग करें, = NULL काम नहीं करता।</div></div></div>
+<div class="fact-row"><div class="fact-num">42</div><div class="fact-body"><div class="fact-en">A relational database catalog is often queried via INFORMATION_SCHEMA views in modern SQL engines. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">आधुनिक SQL engines में table और column metadata देखने के लिए INFORMATION_SCHEMA views उपलब्ध होते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">43</div><div class="fact-body"><div class="fact-en">The host language in embedded SQL executes procedural code while SQL statements handle set-based retrieval. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Embedded SQL में host language (जैसे C/Java) control logic संभालती है और SQL data queries चलाती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">44</div><div class="fact-body"><div class="fact-en">SQLite is an embedded, serverless relational engine storing an entire database inside a single local file. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">SQLite एक serverless embedded database है जो पूरा database एक ही स्थानीय file में रखता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">45</div><div class="fact-body"><div class="fact-en">PostgreSQL, MySQL, Oracle, and Microsoft SQL Server are leading open-source and enterprise RDBMS platforms. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">MySQL, PostgreSQL, Oracle और MS SQL Server प्रमुख relational database systems हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">46</div><div class="fact-body"><div class="fact-en">Data abstraction hides low-level physical storage complexity so users interact only with clean logical structures. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Data abstraction जटिल physical storage विवरण को छिपाकर user को केवल सरल logical रूप दिखाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">47</div><div class="fact-body"><div class="fact-en">A naive (parametric) user invokes pre-built forms or canned transactions without writing raw SQL. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Naive/parametric users बने-बनाए apps या forms से database का उपयोग करते हैं, वे खुद SQL नहीं लिखते।</div></div></div>
+<div class="fact-row"><div class="fact-num">48</div><div class="fact-body"><div class="fact-en">A sophisticated user writes ad-hoc analytical SQL queries directly without building custom front-end apps. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Sophisticated users बिना GUI app के सीधे ad-hoc SQL queries चलाकर data analyze करते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">49</div><div class="fact-body"><div class="fact-en">A database backup creates an offline copy of data and logs for disaster recovery if storage fails. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Backup data की सुरक्षित प्रतिलिपि रखता है ताकि hardware खराब होने पर उसे restore किया जा सके।</div></div></div>
+<div class="fact-row"><div class="fact-num">50</div><div class="fact-body"><div class="fact-en">A distributed database spreads logically related data across multiple networked sites while presenting a single unified view. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Distributed database अलग-अलग servers पर फैला होता है, लेकिन user को एक ही integrated database जैसा दिखता है।</div></div></div>
+        </div>
+
+        <div class="ol-block-head" id="ol-51">
+            <h3>Part 2: ER Diagrams, Database Keys &amp; Integrity Rules</h3>
+            <span>Facts 51–100</span>
+        </div>
+        <div class="facts-list">
+<div class="fact-row"><div class="fact-num">51</div><div class="fact-body"><div class="fact-en">Peter Chen introduced the Entity-Relationship (ER) model in 1976 for conceptual database modeling. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Peter Chen ने 1976 में conceptual database design के लिए ER (Entity-Relationship) model दिया था।</div></div></div>
+<div class="fact-row"><div class="fact-num">52</div><div class="fact-body"><div class="fact-en">In an ER diagram, a rectangle denotes a strong entity set. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">ER diagram में आयत (rectangle) एक strong entity set को दर्शाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">53</div><div class="fact-body"><div class="fact-en">A double rectangle represents a weak entity set that lacks its own standalone primary key. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Double rectangle एक weak entity set को दिखाता है जिसकी अपनी स्वतंत्र primary key नहीं होती।</div></div></div>
+<div class="fact-row"><div class="fact-num">54</div><div class="fact-body"><div class="fact-en">An ellipse (oval) denotes an attribute attached to an entity or relationship. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">अंडाकार (ellipse/oval) किसी entity या relationship के attribute को दर्शाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">55</div><div class="fact-body"><div class="fact-en">A double ellipse depicts a multivalued attribute such as multiple phone numbers for one person. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Double ellipse multivalued attribute (जैसे एक व्यक्ति के कई phone numbers) को दिखाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">56</div><div class="fact-body"><div class="fact-en">A dashed ellipse marks a derived attribute such as Age computed from Date of Birth. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Dashed ellipse derived attribute को दर्शाता है, जैसे जन्मतिथि से निकलने वाली उम्र (Age)।</div></div></div>
+<div class="fact-row"><div class="fact-num">57</div><div class="fact-body"><div class="fact-en">An underlined attribute name inside an oval indicates a key attribute (primary key). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Oval के अंदर underlined नाम key attribute (primary key) को पहचानता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">58</div><div class="fact-body"><div class="fact-en">A dashed underline marks a discriminator (partial key) of a weak entity set. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Dashed underline weak entity के discriminator (partial key) को दर्शाती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">59</div><div class="fact-body"><div class="fact-en">A diamond shape represents a relationship set connecting two or more entity sets. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Diamond आकार दो या अधिक entities के बीच relationship set को दिखाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">60</div><div class="fact-body"><div class="fact-en">A double diamond represents an identifying relationship linking a weak entity to its owner strong entity. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Double diamond weak entity को उसके owner strong entity से जोड़ने वाले identifying relationship को दिखाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">61</div><div class="fact-body"><div class="fact-en">A double line between an entity and a relationship shows total participation (every entity must participate). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Entity और relationship के बीच double line total participation (हर record की अनिवार्य भागीदारी) दिखाती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">62</div><div class="fact-body"><div class="fact-en">A single line signifies partial participation where only some entities participate in the relationship. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Single line partial participation दर्शाती है जहाँ कुछ ही entities relationship में भाग लेती हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">63</div><div class="fact-body"><div class="fact-en">A composite attribute breaks down into smaller meaningful sub-parts, like Name into First and Last. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Composite attribute छोटे हिस्सों में बंट सकता है, जैसे Name → First Name + Last Name।</div></div></div>
+<div class="fact-row"><div class="fact-num">64</div><div class="fact-body"><div class="fact-en">A simple (atomic) attribute cannot be subdivided further without losing meaning, such as Gender or Age. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Simple (atomic) attribute को आगे छोटे हिस्सों में नहीं तोड़ा जा सकता।</div></div></div>
+<div class="fact-row"><div class="fact-num">65</div><div class="fact-body"><div class="fact-en">Degree of a relationship counts participating entity sets: unary (1), binary (2), ternary (3). <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Relationship की degree उसमें जुड़े entity sets की संख्या है — unary (1), binary (2), ternary (3)।</div></div></div>
+<div class="fact-row"><div class="fact-num">66</div><div class="fact-body"><div class="fact-en">A recursive (unary) relationship links an entity set to itself, such as Employee supervises Employee. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Recursive relationship में एक entity खुद से ही जुड़ती है, जैसे Employee manages Employee।</div></div></div>
+<div class="fact-row"><div class="fact-num">67</div><div class="fact-body"><div class="fact-en">In 1:1 cardinality, one entity in A matches at most one entity in B and vice versa. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">1:1 relationship में A का एक record B के अधिकतम एक record से ही जुड़ता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">68</div><div class="fact-body"><div class="fact-en">In 1:N cardinality, one entity in A links to many in B, while each B links to at most one A. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">1:N relationship में A का एक record B के कई records से, पर B का एक record A के एक ही record से जुड़ता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">69</div><div class="fact-body"><div class="fact-en">When mapping a 1:N relationship to tables, place the primary key of the '1' side as a foreign key on the 'N' side. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">1:N relationship को tables में बदलते समय '1' side की primary key को 'N' side में foreign key बनाते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">70</div><div class="fact-body"><div class="fact-en">In M:N cardinality, every M:N relationship must be converted into a separate junction (bridge) table. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">M:N relationship को relational tables में बदलने के लिए हमेशा एक नई junction/bridge table बनानी पड़ती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">71</div><div class="fact-body"><div class="fact-en">A junction table holds the primary keys of both participating entities as foreign keys forming a composite primary key. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Bridge table में दोनों entities की primary keys foreign key के रूप में मिलकर composite primary key बनाती हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">72</div><div class="fact-body"><div class="fact-en">A weak entity table uses a composite primary key made of the owner's primary key plus its own partial key. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Weak entity की primary key उसके owner की primary key और अपने partial key (discriminator) के मेल से बनती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">73</div><div class="fact-body"><div class="fact-en">A multivalued attribute is mapped to its own separate table containing the entity key and attribute value. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Multivalued attribute के लिए एक अलग table बनाई जाती है जिसमें entity key और attribute value रहते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">74</div><div class="fact-body"><div class="fact-en">A derived attribute is usually omitted from physical table storage to prevent update anomalies. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Update anomalies से बचने के लिए derived attribute को आमतौर पर table में physically store नहीं किया जाता।</div></div></div>
+<div class="fact-row"><div class="fact-num">75</div><div class="fact-body"><div class="fact-en">Generalization is a bottom-up EER process combining similar lower entities into a shared superclass. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Generalization एक bottom-up प्रक्रिया है जिसमें समान sub-entities को मिलाकर एक superclass बनाई जाती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">76</div><div class="fact-body"><div class="fact-en">Specialization is a top-down EER process splitting a superclass into distinct specialized subclasses. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Specialization एक top-down प्रक्रिया है जिसमें एक superclass को अलग-अलग subclasses में बाँटा जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">77</div><div class="fact-body"><div class="fact-en">Aggregation treats a relationship and its connected entities as a higher-level abstract entity. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Aggregation किसी relationship और उससे जुड़ी entities को मिलाकर एक बड़े abstract entity की तरह मानता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">78</div><div class="fact-body"><div class="fact-en">A superkey is any attribute set that uniquely identifies every tuple in a table, even with extra columns. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Superkey attributes का कोई भी ऐसा समूह है जो हर row को अलग पहचान सके (इसमें अतिरिक्त columns हो सकते हैं)।</div></div></div>
+<div class="fact-row"><div class="fact-num">79</div><div class="fact-body"><div class="fact-en">A candidate key is a minimal superkey — dropping any column from it breaks uniqueness. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Candidate key सबसे छोटा (minimal) superkey होता है; इसका एक भी column हटाने पर uniqueness टूट जाती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">80</div><div class="fact-body"><div class="fact-en">Every candidate key is a superkey, but every superkey is not necessarily a candidate key. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">हर candidate key एक superkey होती है, लेकिन हर superkey candidate key नहीं होती।</div></div></div>
+<div class="fact-row"><div class="fact-num">81</div><div class="fact-body"><div class="fact-en">The DBA selects one candidate key as the primary key; the remaining candidate keys are alternate keys. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Candidate keys में से एक primary key बनती है, और बची हुई सभी keys alternate keys कहलाती हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">82</div><div class="fact-body"><div class="fact-en">A primary key enforces both uniqueness and NOT NULL — a table can have only one primary key. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Primary key unique और NOT NULL होती है; एक table में केवल एक ही primary key हो सकती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">83</div><div class="fact-body"><div class="fact-en">A composite key combines two or more columns to uniquely identify a row when no single column suffices. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">जब अकेला column row की पहचान न कर पाए, तो दो या अधिक columns मिलकर composite key बनाते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">84</div><div class="fact-body"><div class="fact-en">A UNIQUE constraint forbids duplicate values yet may permit NULL values depending on the SQL engine. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">UNIQUE constraint duplicate values रोकता है, पर अधिकांश SQL engines में NULL की अनुमति दे सकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">85</div><div class="fact-body"><div class="fact-en">A foreign key in a child table references a primary key or UNIQUE key in a parent table. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Child table की foreign key, parent table की primary key या UNIQUE key को संदर्भित करती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">86</div><div class="fact-body"><div class="fact-en">Unlike a primary key, a foreign key column may contain both duplicate values and NULL values. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Primary key के विपरीत, foreign key में duplicate values और NULL values दोनों हो सकते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">87</div><div class="fact-body"><div class="fact-en">A surrogate key is an artificial system-generated identifier such as AUTO_INCREMENT or UUID with no business meaning. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Surrogate key system द्वारा बनाई गई कृत्रिम key (जैसे AUTO_INCREMENT ID) होती है जिसका कोई business अर्थ नहीं होता।</div></div></div>
+<div class="fact-row"><div class="fact-num">88</div><div class="fact-body"><div class="fact-en">A natural key comes directly from real-world business attributes like Roll Number or ISBN. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Natural key वास्तविक दुनिया के data attribute (जैसे ISBN या Roll Number) से सीधे ली जाती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">89</div><div class="fact-body"><div class="fact-en">A prime attribute belongs to at least one candidate key; any other column is a non-prime attribute. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">जो column किसी भी candidate key का हिस्सा हो उसे prime attribute, और बाकी को non-prime attribute कहते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">90</div><div class="fact-body"><div class="fact-en">Entity integrity rule states that no attribute of a primary key is ever allowed to hold NULL. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Entity integrity rule कहता है कि primary key का कोई भी हिस्सा NULL नहीं हो सकता।</div></div></div>
+<div class="fact-row"><div class="fact-num">91</div><div class="fact-body"><div class="fact-en">Referential integrity rule ensures every non-NULL foreign key value matches an existing parent key value. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Referential integrity सुनिश्चित करती है कि हर non-NULL foreign key का मान parent table में मौजूद हो।</div></div></div>
+<div class="fact-row"><div class="fact-num">92</div><div class="fact-body"><div class="fact-en">Domain integrity guarantees column values satisfy allowed data types, ranges, and CHECK rules. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Domain integrity सुनिश्चित करती है कि हर column में केवल सही data type और अनुमत range की value ही जाए।</div></div></div>
+<div class="fact-row"><div class="fact-num">93</div><div class="fact-body"><div class="fact-en">ON DELETE CASCADE removes all matching child rows automatically when the referenced parent row is deleted. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">ON DELETE CASCADE लगाने पर parent row delete होते ही उससे जुड़ी child rows भी अपने-आप delete हो जाती हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">94</div><div class="fact-body"><div class="fact-en">ON DELETE SET NULL assigns NULL to the child foreign key when its parent row is removed. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">ON DELETE SET NULL करने पर parent row delete होने पर child table की foreign key NULL हो जाती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">95</div><div class="fact-body"><div class="fact-en">ON DELETE RESTRICT (or NO ACTION) blocks deleting a parent row while dependent child rows still exist. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">ON DELETE RESTRICT तब तक parent row delete नहीं होने देता जब तक उसकी child rows मौजूद हों।</div></div></div>
+<div class="fact-row"><div class="fact-num">96</div><div class="fact-body"><div class="fact-en">A table referencing itself through a foreign key is called a self-referencing table (e.g., ManagerID -> EmpID). <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">जिस table की foreign key उसी table की primary key को point करे, उसे self-referencing table कहते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">97</div><div class="fact-body"><div class="fact-en">Total disjoint specialization assigns every superclass entity to at most one subclass with no overlap. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Disjoint specialization में एक entity एक समय पर केवल एक ही subclass से संबंधित हो सकती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">98</div><div class="fact-body"><div class="fact-en">Overlapping specialization lets a single superclass entity belong to two or more subclasses simultaneously. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Overlapping specialization में एक ही entity एक साथ कई subclasses का हिस्सा बन सकती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">99</div><div class="fact-body"><div class="fact-en">In ER notation, arrow lines denote 'one' side while plain lines denote 'many' side in key constraints. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">ER diagram में कई पुस्तकों में तीर (arrow) 'one' side और साधारण रेखा 'many' side दर्शाती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">100</div><div class="fact-body"><div class="fact-en">A table with no candidate key explicitly chosen cannot cleanly satisfy relational entity integrity. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">बिना valid primary key के कोई भी table relational entity integrity को ठीक से पूरा नहीं कर सकती।</div></div></div>
+        </div>
+
+        <div class="ol-block-head" id="ol-101">
+            <h3>Part 3: Normalization (1NF–5NF), FDs &amp; Relational Algebra</h3>
+            <span>Facts 101–150</span>
+        </div>
+        <div class="facts-list">
+<div class="fact-row"><div class="fact-num">101</div><div class="fact-body"><div class="fact-en">Normalization systematically decomposes large tables to reduce data redundancy and prevent anomalies. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Normalization बड़ी tables को छोटे व्यवस्थित हिस्सों में तोड़कर redundancy और anomalies को कम करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">102</div><div class="fact-body"><div class="fact-en">An insertion anomaly occurs when you cannot store a valid new fact without unrelated data being present. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Insertion anomaly तब होती है जब किसी नए data को जोड़ने के लिए अनावश्यक दूसरे data की मजबूरी हो।</div></div></div>
+<div class="fact-row"><div class="fact-num">103</div><div class="fact-body"><div class="fact-en">An update anomaly occurs when modifying one repeated fact requires editing many rows, risking mismatch. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Update anomaly में एक बदलाव कई rows में करना पड़ता है; एक छूटने पर data गलत हो जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">104</div><div class="fact-body"><div class="fact-en">A deletion anomaly occurs when deleting one row accidentally wipes out other valuable independent facts. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Deletion anomaly तब होती है जब एक record हटाने पर साथ जुड़ी दूसरी ज़रूरी जानकारी भी मिट जाए।</div></div></div>
+<div class="fact-row"><div class="fact-num">105</div><div class="fact-body"><div class="fact-en">Functional dependency X -> Y means every pair of rows agreeing on X must also agree on Y. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Functional dependency X -> Y का अर्थ है कि X का एक मान Y के केवल एक ही निश्चित मान को तय करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">106</div><div class="fact-body"><div class="fact-en">In X -> Y, X is called the determinant and Y is called the dependent attribute. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">X -> Y में X को determinant और Y को dependent attribute कहा जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">107</div><div class="fact-body"><div class="fact-en">A trivial functional dependency X -> Y holds whenever Y is a subset of X (e.g., AB -> A). <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">जब Y, X का subset हो (जैसे AB -> A), तो वह trivial functional dependency कहलाती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">108</div><div class="fact-body"><div class="fact-en">Armstrong's three core axioms are Reflexivity, Augmentation, and Transitivity. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Armstrong के तीन मुख्य axioms हैं — Reflexivity, Augmentation और Transitivity।</div></div></div>
+<div class="fact-row"><div class="fact-num">109</div><div class="fact-body"><div class="fact-en">Derived Armstrong rules include Union, Decomposition, and Pseudo-transitivity. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Armstrong के व्युत्पन्न (derived) नियम Union, Decomposition और Pseudo-transitivity हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">110</div><div class="fact-body"><div class="fact-en">Attribute closure X+ lists all attributes functionally determined by X under a given set of FDs. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Attribute closure X+ उन सभी columns का समूह है जिन्हें दिए गए FDs से X के द्वारा पाया जा सकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">111</div><div class="fact-body"><div class="fact-en">X is a superkey of relation R if and only if its attribute closure X+ contains every attribute of R. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">यदि X+ में table के सभी columns आ जाएँ, तो X उस relation का superkey होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">112</div><div class="fact-body"><div class="fact-en">First Normal Form (1NF) requires every table cell to hold a single atomic (indivisible) value. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">1NF (First Normal Form) में हर cell में केवल एक ही atomic value होना चाहिए; कोई list या repeating group नहीं।</div></div></div>
+<div class="fact-row"><div class="fact-num">113</div><div class="fact-body"><div class="fact-en">Violating 1NF commonly happens when multiple comma-separated phone numbers occupy one table cell. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">एक ही cell में comma से अलग कई phone numbers रखना 1NF का सीधा उल्लंघन है।</div></div></div>
+<div class="fact-row"><div class="fact-num">114</div><div class="fact-body"><div class="fact-en">Second Normal Form (2NF) requires 1NF plus zero partial dependencies on any composite candidate key. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">2NF के लिए table 1NF में होनी चाहिए और उसमें कोई partial dependency नहीं होनी चाहिए।</div></div></div>
+<div class="fact-row"><div class="fact-num">115</div><div class="fact-body"><div class="fact-en">Partial dependency occurs when a non-prime attribute depends on only a proper subset of a composite candidate key. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">जब कोई non-prime column composite candidate key के केवल एक हिस्से पर निर्भर हो, उसे partial dependency कहते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">116</div><div class="fact-body"><div class="fact-en">Any 1NF relation whose candidate keys are all single-column keys is automatically in 2NF. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">जिस 1NF table की हर candidate key सिर्फ एक ही column की हो, वह अपने-आप 2NF में होती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">117</div><div class="fact-body"><div class="fact-en">Third Normal Form (3NF) requires 2NF plus zero transitive dependencies of non-prime attributes on keys. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">3NF के लिए table 2NF में होनी चाहिए और किसी भी non-prime column में transitive dependency नहीं होनी चाहिए।</div></div></div>
+<div class="fact-row"><div class="fact-num">118</div><div class="fact-body"><div class="fact-en">Transitive dependency occurs when key -> non-prime A and non-prime A -> non-prime B. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">जब key से non-prime A और A से non-prime B तय हो, तो इसे transitive dependency कहते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">119</div><div class="fact-body"><div class="fact-en">Formally, a table is in 3NF if every non-trivial X -> Y has either X as a superkey or Y as a prime attribute. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">3NF की औपचारिक शर्त: हर non-trivial X -> Y में या तो X superkey हो या Y prime attribute हो।</div></div></div>
+<div class="fact-row"><div class="fact-num">120</div><div class="fact-body"><div class="fact-en">BCNF (Boyce-Codd Normal Form) is a stricter 3NF: for every non-trivial X -> Y, X must be a superkey. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">BCNF की शर्त: हर non-trivial X -> Y में determinant X का superkey होना अनिवार्य है।</div></div></div>
+<div class="fact-row"><div class="fact-num">121</div><div class="fact-body"><div class="fact-en">Every BCNF table is guaranteed to be in 3NF, yet some 3NF tables fail BCNF. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">हर BCNF table अपने-आप 3NF में होती है, लेकिन हर 3NF table का BCNF होना ज़रूरी नहीं है।</div></div></div>
+<div class="fact-row"><div class="fact-num">122</div><div class="fact-body"><div class="fact-en">A relation with only two attributes (binary relation) is always automatically in BCNF. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">केवल दो columns वाला कोई भी relation हमेशा अपने-आप BCNF में होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">123</div><div class="fact-body"><div class="fact-en">Lossless join decomposition ensures joining split tables reconstructs the exact original rows without spurious tuples. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Lossless join decomposition में टूटी tables को वापस join करने पर ठीक वही मूल rows मिलती हैं, कोई अतिरिक्त row नहीं।</div></div></div>
+<div class="fact-row"><div class="fact-num">124</div><div class="fact-body"><div class="fact-en">Decomposition of R into R1 and R2 is lossless if (R1 ∩ R2) is a superkey of R1 or R2. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">R को R1 व R2 में तोड़ना lossless है यदि उनका common column R1 या R2 में से किसी एक का superkey हो।</div></div></div>
+<div class="fact-row"><div class="fact-num">125</div><div class="fact-body"><div class="fact-en">Dependency preservation ensures every original FD can be validated within a single table without expensive joins. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Dependency preservation का अर्थ है कि FDs की जांच बिना costly join किए एक ही table में हो सके।</div></div></div>
+<div class="fact-row"><div class="fact-num">126</div><div class="fact-body"><div class="fact-en">3NF always allows a decomposition that is both lossless-join AND dependency-preserving. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">3NF decomposition हमेशा lossless join और dependency preserving दोनों एक साथ होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">127</div><div class="fact-body"><div class="fact-en">BCNF always guarantees lossless-join decomposition, but dependency preservation is not always possible. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">BCNF lossless join की गारंटी देता है, पर हमेशा dependency preserving नहीं होता।</div></div></div>
+<div class="fact-row"><div class="fact-num">128</div><div class="fact-body"><div class="fact-en">Fourth Normal Form (4NF) eliminates non-trivial multivalued dependencies (X ->-> Y). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">4NF में table BCNF में होनी चाहिए और उसमें कोई non-trivial multivalued dependency (MVD) नहीं होनी चाहिए।</div></div></div>
+<div class="fact-row"><div class="fact-num">129</div><div class="fact-body"><div class="fact-en">Multivalued dependency happens when two independent multi-valued attributes are combined in the same table. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">जब एक ही key से दो स्वतंत्र बहु-मान वाले (multivalued) attributes जुड़े हों, तो MVD बनता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">130</div><div class="fact-body"><div class="fact-en">Fifth Normal Form (5NF / PJNF) eliminates join dependencies that are not implied by candidate keys. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">5NF (Project-Join Normal Form) अनावश्यक join dependencies को खत्म करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">131</div><div class="fact-body"><div class="fact-en">DKNF (Domain-Key Normal Form) is the theoretical ideal where all constraints arise solely from domains and keys. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">DKNF आदर्श स्थिति है जिसमें सभी नियम केवल domains और keys से ही लागू हो जाते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">132</div><div class="fact-body"><div class="fact-en">Denormalization intentionally re-introduces controlled redundancy to accelerate heavy read/reporting queries. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Denormalization में read speed बढ़ाने के लिए जानबूझकर थोड़ी नियंत्रित redundancy वापस लाई जाती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">133</div><div class="fact-body"><div class="fact-en">Over-normalization can degrade read performance because queries must perform many multi-table joins. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">जरूरत से ज़्यादा normalization करने पर कई joins लगते हैं जिससे read queries धीमी हो सकती हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">134</div><div class="fact-body"><div class="fact-en">Relational algebra is a procedural formal query language operating on relations and producing new relations. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Relational algebra एक procedural भाषा है जो relations पर operations चलाकर नया relation देती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">135</div><div class="fact-body"><div class="fact-en">Selection (σ) filters horizontal rows matching a boolean predicate without dropping columns. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Selection (σ) condition के आधार पर rows (tuples) को filter करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">136</div><div class="fact-body"><div class="fact-en">Projection (π) picks specific vertical columns and automatically eliminates duplicate rows in pure algebra. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Projection (π) चुने हुए columns निकालता है और pure algebra में duplicates हटा देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">137</div><div class="fact-body"><div class="fact-en">Union (∪), Intersection (∩), and Set Difference (−) require both relations to be union-compatible. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Union, Intersection और Difference के लिए दोनों tables का union-compatible होना ज़रूरी है।</div></div></div>
+<div class="fact-row"><div class="fact-num">138</div><div class="fact-body"><div class="fact-en">Two relations are union-compatible when they share equal degree and matching column domains in order. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Union-compatibility के लिए दोनों tables में columns की संख्या और क्रमवार domains समान होने चाहिए।</div></div></div>
+<div class="fact-row"><div class="fact-num">139</div><div class="fact-body"><div class="fact-en">Cartesian product (×) combines every row of R with every row of S, yielding |R| × |S| rows. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Cartesian product (×) पहली table की हर row को दूसरी की हर row से जोड़कर |R| × |S| rows बनाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">140</div><div class="fact-body"><div class="fact-en">Rename operator (ρ) assigns a temporary alias to a relation or its attributes in relational algebra. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Rename operator (ρ) किसी table या column को अस्थायी नाम (alias) देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">141</div><div class="fact-body"><div class="fact-en">Division operator (÷) answers 'for all' universal quantifier queries in relational algebra. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Division operator (÷) 'for all' (सभी के लिए) प्रकार की queries हल करने में काम आता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">142</div><div class="fact-body"><div class="fact-en">Natural join (⋈) merges rows automatically on matching values of identically named columns and drops duplicate join columns. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Natural join (⋈) समान नाम वाले columns की matching values पर rows जोड़ता है और duplicate column हटाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">143</div><div class="fact-body"><div class="fact-en">Relational calculus (TRC and DRC) is a non-procedural declarative language specifying what tuples to retrieve. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Relational calculus (Tuple & Domain) एक non-procedural भाषा है जो बताती है कि क्या परिणाम चाहिए।</div></div></div>
+<div class="fact-row"><div class="fact-num">144</div><div class="fact-body"><div class="fact-en">Tuple Relational Calculus (TRC) uses tuple variables such as { t | t ∈ Employee ∧ t.Dept = 'IT' }. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">TRC में tuple variables का उपयोग होता है ताकि शर्त पूरी करने वाली rows चुनी जा सकें।</div></div></div>
+<div class="fact-row"><div class="fact-num">145</div><div class="fact-body"><div class="fact-en">Domain Relational Calculus (DRC) operates using scalar domain variables corresponding to individual attributes. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">DRC में अलग-अलग column values को दर्शाने वाले domain variables का उपयोग होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">146</div><div class="fact-body"><div class="fact-en">QBE (Query By Example) is a classic graphical query interface inspired by Domain Relational Calculus. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">QBE एक graphical query भाषा है जो Domain Relational Calculus से प्रेरित थी।</div></div></div>
+<div class="fact-row"><div class="fact-num">147</div><div class="fact-body"><div class="fact-en">In relational algebra, the degree of R × S equals deg(R) + deg(S). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">R × S की degree दोनों tables की degrees के जोड़ के बराबर होती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">148</div><div class="fact-body"><div class="fact-en">Selection is commutative: σ_c1(σ_c2(R)) produces the exact same rows as σ_c2(σ_c1(R)). <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Selection commutative होता है, इसलिए दो conditions का क्रम बदलने पर भी वही परिणाम मिलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">149</div><div class="fact-body"><div class="fact-en">A canonical (minimal) cover removes redundant attributes and redundant FDs while preserving equivalence. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Minimal (canonical) cover से फालतू FDs और attributes हटाकर सबसे छोटा समतुल्य सेट बनाया जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">150</div><div class="fact-body"><div class="fact-en">In practice, most transactional OLTP databases target 3NF or BCNF as the sweet spot for integrity and speed. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">व्यावहारिक रूप से अधिकांश OLTP databases 3NF या BCNF तक normalize किए जाते हैं।</div></div></div>
+        </div>
+
+        <div class="ol-block-head" id="ol-151">
+            <h3>Part 4: SQL Sublanguages (DDL/DML/DQL/DCL/TCL) &amp; Clauses</h3>
+            <span>Facts 151–200</span>
+        </div>
+        <div class="facts-list">
+<div class="fact-row"><div class="fact-num">151</div><div class="fact-body"><div class="fact-en">SQL stands for Structured Query Language, standardized by ANSI in 1986 and ISO in 1987. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">SQL (Structured Query Language) को ANSI ने 1986 और ISO ने 1987 में मानकीकृत किया।</div></div></div>
+<div class="fact-row"><div class="fact-num">152</div><div class="fact-body"><div class="fact-en">IBM originally developed SQL in the 1970s under the name SEQUEL for System R. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">IBM ने 1970 के दशक में System R के लिए SQL को पहले SEQUEL नाम से विकसित किया था।</div></div></div>
+<div class="fact-row"><div class="fact-num">153</div><div class="fact-body"><div class="fact-en">SQL keywords like SELECT, FROM, and WHERE are case-insensitive across standard engines. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">SQL keywords जैसे SELECT, FROM और WHERE सामान्यतः case-insensitive होते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">154</div><div class="fact-body"><div class="fact-en">DDL (Data Definition Language) defines and alters schema objects: CREATE, ALTER, DROP, TRUNCATE, RENAME. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">DDL commands schema के ढांचे को बदलती हैं — CREATE, ALTER, DROP, TRUNCATE, RENAME।</div></div></div>
+<div class="fact-row"><div class="fact-num">155</div><div class="fact-body"><div class="fact-en">DML (Data Manipulation Language) modifies rows inside tables: INSERT, UPDATE, DELETE, MERGE. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">DML commands table के अंदर मौजूद data बदलती हैं — INSERT, UPDATE, DELETE, MERGE।</div></div></div>
+<div class="fact-row"><div class="fact-num">156</div><div class="fact-body"><div class="fact-en">DQL (Data Query Language) contains SELECT to retrieve rows without changing stored data. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">DQL (SELECT command) केवल data को पढ़ने/निकालने के लिए प्रयोग होती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">157</div><div class="fact-body"><div class="fact-en">DCL (Data Control Language) manages security rights using GRANT and REVOKE. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">DCL commands GRANT और REVOKE द्वारा user permissions नियंत्रित करती हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">158</div><div class="fact-body"><div class="fact-en">TCL (Transaction Control Language) manages commit boundaries via COMMIT, ROLLBACK, and SAVEPOINT. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">TCL commands COMMIT, ROLLBACK और SAVEPOINT द्वारा transactions संभालती हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">159</div><div class="fact-body"><div class="fact-en">DELETE removes selected rows one by one with WHERE, fires triggers, and can be rolled back. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">DELETE WHERE के साथ चुनी हुई rows हटाता है, triggers चलाता है और rollback हो सकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">160</div><div class="fact-body"><div class="fact-en">TRUNCATE wipes every row rapidly, resets auto-increment identity in most engines, and cannot take WHERE. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">TRUNCATE सभी rows एक बार में तेज़ी से हटाता है और इसमें WHERE clause नहीं लग सकती।</div></div></div>
+<div class="fact-row"><div class="fact-num">161</div><div class="fact-body"><div class="fact-en">DROP deletes both the table's rows and its schema definition permanently from the catalog. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">DROP पूरी table के data और उसके structure (schema) दोनों को हमेशा के लिए हटा देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">162</div><div class="fact-body"><div class="fact-en">ALTER TABLE adds, modifies, renames, or drops columns and constraints on an existing table. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">ALTER TABLE मौजूद table में नया column जोड़ने, बदलने, हटाने या constraint लगाने के काम आती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">163</div><div class="fact-body"><div class="fact-en">CHAR(n) allocates fixed-length padded storage, whereas VARCHAR(n) stores variable-length strings. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">CHAR(n) fixed-length space घेरता है जबकि VARCHAR(n) केवल वास्तविक अक्षरों जितनी जगह लेता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">164</div><div class="fact-body"><div class="fact-en">DECIMAL(p, s) or NUMERIC(p, s) stores exact fixed-point numbers ideal for currency without rounding drift. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">पैसों/currency के सटीक मानों के लिए FLOAT के बजाय DECIMAL(p,s) बेहतर होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">165</div><div class="fact-body"><div class="fact-en">BLOB (Binary Large Object) stores raw binary media such as images, audio, or PDFs inside a column. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">BLOB का उपयोग images, audio या PDFs जैसे raw binary files को store करने में होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">166</div><div class="fact-body"><div class="fact-en">CLOB (Character Large Object) stores very large blocks of plain text data inside a database column. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">CLOB बहुत बड़े text documents को column में store करने के काम आता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">167</div><div class="fact-body"><div class="fact-en">DISTINCT removes duplicate rows from the SELECT result set. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">SELECT DISTINCT परिणाम से duplicate rows को हटाकर केवल unique rows दिखाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">168</div><div class="fact-body"><div class="fact-en">Logical SQL execution order runs: FROM/JOIN -> WHERE -> GROUP BY -> HAVING -> SELECT -> DISTINCT -> ORDER BY -> LIMIT. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">SQL की वास्तविक execution क्रम: FROM -> WHERE -> GROUP BY -> HAVING -> SELECT -> ORDER BY -> LIMIT होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">169</div><div class="fact-body"><div class="fact-en">WHERE filters individual rows BEFORE grouping and cannot contain aggregate functions directly. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">WHERE grouping से पहले rows filter करता है और इसमें aggregate functions सीधे नहीं लगते।</div></div></div>
+<div class="fact-row"><div class="fact-num">170</div><div class="fact-body"><div class="fact-en">HAVING filters summarized groups AFTER GROUP BY and supports aggregate conditions like COUNT(*) > 5. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">HAVING, GROUP BY के बाद groups को filter करता है और इसमें SUM/COUNT जैसी शर्तें लगती हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">171</div><div class="fact-body"><div class="fact-en">GROUP BY collapses rows sharing identical values in listed columns into summary rows. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">GROUP BY समान मान वाली rows को इकट्ठा करके summary परिणाम बनाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">172</div><div class="fact-body"><div class="fact-en">ORDER BY sorts output ascending (ASC, default) or descending (DESC) at the end of query execution. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">ORDER BY परिणाम को बढ़ते (ASC — default) या घटते (DESC) क्रम में सजाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">173</div><div class="fact-body"><div class="fact-en">In LIKE pattern matching, % matches zero or more characters while _ matches exactly one character. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">LIKE में '%' शून्य या कई अक्षरों से, और '_' ठीक एक अक्षर से match करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">174</div><div class="fact-body"><div class="fact-en">BETWEEN a AND b checks an inclusive range covering both boundary endpoints a and b. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">BETWEEN a AND b में दोनों सीमांत मान (a और b) शामिल (inclusive) होते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">175</div><div class="fact-body"><div class="fact-en">IN (v1, v2, v3) acts as a clean shorthand for chaining multiple OR equality checks. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">IN (...) कई OR शर्तों को एक साथ संक्षेप में लिखने का आसान तरीका है।</div></div></div>
+<div class="fact-row"><div class="fact-num">176</div><div class="fact-body"><div class="fact-en">COUNT(*) counts every row including NULLs, whereas COUNT(col) skips NULL entries in that column. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">COUNT(*) NULL सहित सभी rows गिनता है, जबकि COUNT(column) NULL मानों को छोड़ देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">177</div><div class="fact-body"><div class="fact-en">SUM, AVG, MIN, and MAX ignore NULL values during aggregation across standard SQL engines. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">SUM, AVG, MIN और MAX functions गणना के समय NULL values को अनदेखा कर देते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">178</div><div class="fact-body"><div class="fact-en">COALESCE(a, b, c) returns the first non-NULL expression in its argument list. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">COALESCE(a, b, c) दी गई list में से पहला non-NULL मान लौटाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">179</div><div class="fact-body"><div class="fact-en">IFNULL(a, b) in MySQL, NVL(a, b) in Oracle, and ISNULL(a, b) in SQL Server replace NULL with a fallback. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">MySQL में IFNULL, Oracle में NVL और SQL Server में ISNULL NULL मान को बदलने के काम आते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">180</div><div class="fact-body"><div class="fact-en">UNION merges two result sets and removes duplicate rows automatically. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">UNION दो queries के परिणाम जोड़कर duplicate rows हटा देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">181</div><div class="fact-body"><div class="fact-en">UNION ALL keeps every row including duplicates and runs faster because it skips sorting/deduping. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">UNION ALL सभी rows (duplicates सहित) रखता है और sorting न होने से UNION से तेज़ चलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">182</div><div class="fact-body"><div class="fact-en">INTERSECT returns only rows common to both queries; EXCEPT (Oracle MINUS) returns rows unique to the first. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">INTERSECT दोनों में समान rows देता है, और EXCEPT/MINUS केवल पहली query में मौजूद rows देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">183</div><div class="fact-body"><div class="fact-en">LIMIT (MySQL/PostgreSQL), FETCH FIRST (ANSI), and TOP (SQL Server) restrict how many rows return. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">MySQL/Postgres में LIMIT, SQL Server में TOP और ANSI SQL में FETCH FIRST rows की संख्या सीमित करते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">184</div><div class="fact-body"><div class="fact-en">CASE WHEN ... THEN ... ELSE ... END provides inline conditional branching inside SELECT or ORDER BY. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">SQL में conditional logic (if-else जैसा) लिखने के लिए CASE WHEN ... END का उपयोग होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">185</div><div class="fact-body"><div class="fact-en">CAST(expr AS type) converts a value explicitly from one SQL data type into another. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">CAST(expr AS type) किसी मान को एक data type से दूसरे data type में बदलने के काम आता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">186</div><div class="fact-body"><div class="fact-en">String functions UPPER(), LOWER(), TRIM(), LENGTH(), and SUBSTRING() clean and slice text values. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Text बदलने व साफ करने के लिए UPPER, LOWER, TRIM, LENGTH और SUBSTRING functions काम आते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">187</div><div class="fact-body"><div class="fact-en">CONCAT(a, b) joins two or more strings; in Oracle/PostgreSQL || acts as the standard concatenation operator. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Strings जोड़ने के लिए CONCAT() या Oracle/PostgreSQL में '||' operator प्रयोग होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">188</div><div class="fact-body"><div class="fact-en">CHECK constraint enforces a row-level boolean validation rule such as CHECK (Salary > 0). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">CHECK constraint हर row पर custom शर्त (जैसे Salary > 0) लागू करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">189</div><div class="fact-body"><div class="fact-en">DEFAULT constraint supplies an automatic value whenever an INSERT omits that column. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">यदि INSERT में कोई column न दिया जाए, तो DEFAULT constraint अपने-आप पूर्वनिर्धारित मान भर देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">190</div><div class="fact-body"><div class="fact-en">CREATE TABLE AS SELECT (CTAS) builds a new table populated immediately from a query's output. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">CREATE TABLE AS SELECT से query के परिणाम को सीधे एक नई table में बनाकर भरा जा सकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">191</div><div class="fact-body"><div class="fact-en">UPDATE without a WHERE clause modifies every single row inside the table — a classic production bug. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">बिना WHERE clause के UPDATE चलाने पर table की सभी rows बदल जाती हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">192</div><div class="fact-body"><div class="fact-en">DELETE without a WHERE clause removes every row in the table while keeping its schema intact. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">बिना WHERE के DELETE करने पर table का सारा data हट जाता है लेकिन structure बचा रहता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">193</div><div class="fact-body"><div class="fact-en">GRANT SELECT, INSERT ON Emp TO user1 grants specific table privileges; REVOKE takes them back. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">GRANT से user को अधिकार दिए जाते हैं और REVOKE से वापस लिए जाते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">194</div><div class="fact-body"><div class="fact-en">WITH GRANT OPTION allows the receiving user to pass that same privilege onward to other users. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">WITH GRANT OPTION मिलने पर user वही अधिकार आगे किसी दूसरे user को भी दे सकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">195</div><div class="fact-body"><div class="fact-en">SAVEPOINT creates a named rollback marker inside a transaction so partial work can be undone safely. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">SAVEPOINT transaction के भीतर एक checkpoint बनाता है ताकि सिर्फ उसके बाद के बदलाव undo किए जा सकें।</div></div></div>
+<div class="fact-row"><div class="fact-num">196</div><div class="fact-body"><div class="fact-en">COMMIT persists all changes of the current transaction permanently to durable storage. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">COMMIT चालू transaction के सभी बदलावों को database में स्थायी रूप से save कर देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">197</div><div class="fact-body"><div class="fact-en">ROLLBACK undoes uncommitted changes back to the transaction start or a named SAVEPOINT. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">ROLLBACK बिना commit किए गए बदलावों को वापस पहले वाली अवस्था में ले आता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">198</div><div class="fact-body"><div class="fact-en">COMMENT syntax uses -- for single-line comments and /* ... */ for multi-line SQL comments. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">SQL में एक लाइन के comment के लिए '--' और बहु-लाइन के लिए '/* ... */' उपयोग होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">199</div><div class="fact-body"><div class="fact-en">Table and column aliases created with AS shorten queries and rename output headers cleanly. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">AS keyword से table या column को छोटा उपनाम (alias) दिया जा सकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">200</div><div class="fact-body"><div class="fact-en">Escaping wildcard characters % or _ inside LIKE uses the ESCAPE clause. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">LIKE pattern में '%' या '_' को सामान्य अक्षर की तरह खोजने के लिए ESCAPE clause लगती है।</div></div></div>
+        </div>
+
+        <div class="ol-block-head" id="ol-201">
+            <h3>Part 5: Joins, Subqueries, Views, Triggers &amp; Window Functions</h3>
+            <span>Facts 201–250</span>
+        </div>
+        <div class="facts-list">
+<div class="fact-row"><div class="fact-num">201</div><div class="fact-body"><div class="fact-en">INNER JOIN returns only rows that have matching key values in both joined tables. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">INNER JOIN केवल उन्हीं rows को लौटाता है जिनका match दोनों tables में मिलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">202</div><div class="fact-body"><div class="fact-en">LEFT OUTER JOIN keeps every row from the left table and fills unmatched right columns with NULL. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">LEFT JOIN बाईं table की सभी rows रखता है और match न होने पर दाईं तरफ NULL भर देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">203</div><div class="fact-body"><div class="fact-en">RIGHT OUTER JOIN keeps every row from the right table and fills unmatched left columns with NULL. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">RIGHT JOIN दाईं table की सभी rows रखता है और match न होने पर बाईं तरफ NULL भर देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">204</div><div class="fact-body"><div class="fact-en">FULL OUTER JOIN retains every row from both tables, inserting NULL wherever a match is missing. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">FULL OUTER JOIN दोनों tables की सभी rows दिखाता है जहाँ match न मिले वहाँ NULL डाल देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">205</div><div class="fact-body"><div class="fact-en">CROSS JOIN yields a pure Cartesian product of every left row paired with every right row. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">CROSS JOIN पहली table की हर row को दूसरी की हर row से जोड़ देता है (कोई ON शर्त नहीं)।</div></div></div>
+<div class="fact-row"><div class="fact-num">206</div><div class="fact-body"><div class="fact-en">A SELF JOIN joins a table to itself using two aliases, ideal for Employee-Manager hierarchies. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">SELF JOIN में एक ही table को अलग-अलग aliases से खुद से जोड़ा जाता है (जैसे Employee-Manager)।</div></div></div>
+<div class="fact-row"><div class="fact-num">207</div><div class="fact-body"><div class="fact-en">NATURAL JOIN matches identically named columns automatically — risky if unrelated columns share a name. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">NATURAL JOIN समान नाम वाले columns को खुद जोड़ता है, पर गलती से अनचाहा column match हो सकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">208</div><div class="fact-body"><div class="fact-en">An equijoin uses only equality (=) comparisons, whereas a theta join may use <, >, <=, >=, or !=. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Equijoin केवल '=' शर्त लगाता है, जबकि theta join में '<, >, != ' जैसी कोई भी तुलना लग सकती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">209</div><div class="fact-body"><div class="fact-en">A subquery (inner query) is a SELECT statement nested inside SELECT, FROM, WHERE, or HAVING. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Subquery एक query के अंदर लिखी गई दूसरी query होती है जो बाहरी query को input देती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">210</div><div class="fact-body"><div class="fact-en">A scalar subquery returns at most one single row and one single column value. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Scalar subquery केवल एक ही row और एक ही column (single value) लौटाती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">211</div><div class="fact-body"><div class="fact-en">A correlated subquery references columns from the outer query and runs once per outer row. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Correlated subquery बाहरी query के column का उपयोग करती है और हर बाहरी row के लिए बार-बार चलती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">212</div><div class="fact-body"><div class="fact-en">EXISTS returns TRUE as soon as the inner subquery finds at least one matching row. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">EXISTS जैसे ही inner query को पहली matching row मिलती है, TRUE लौटाकर रुक जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">213</div><div class="fact-body"><div class="fact-en">NOT IN breaks unexpectedly when the subquery list contains even a single NULL value — prefer NOT EXISTS. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">यदि subquery में एक भी NULL हो तो NOT IN गलत/खाली परिणाम दे सकता है; NOT EXISTS सुरक्षित है।</div></div></div>
+<div class="fact-row"><div class="fact-num">214</div><div class="fact-body"><div class="fact-en">ANY (or SOME) succeeds if the comparison holds for at least one value returned by the subquery. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">ANY/SOME तब TRUE होता है जब तुलना subquery के कम-से-कम एक मान से मेल खा जाए।</div></div></div>
+<div class="fact-row"><div class="fact-num">215</div><div class="fact-body"><div class="fact-en">ALL succeeds only when the comparison holds against every value returned by the subquery. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">ALL तभी TRUE होता है जब तुलना subquery से आए हर एक मान के लिए सही हो।</div></div></div>
+<div class="fact-row"><div class="fact-num">216</div><div class="fact-body"><div class="fact-en">A CTE (Common Table Expression) defined with WITH improves readability of complex multi-step queries. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">WITH keyword से बनने वाला CTE जटिल queries को छोटे साफ हिस्सों में बाँटता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">217</div><div class="fact-body"><div class="fact-en">A recursive CTE references itself to traverse tree structures like org charts or folder paths. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Recursive CTE खुद को call करके tree/hierarchy (जैसे org chart) को आसानी से query करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">218</div><div class="fact-body"><div class="fact-en">A VIEW is a virtual table whose definition is saved as a query rather than duplicated physical rows. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">VIEW एक virtual table है जो केवल query की परिभाषा store करता है, अलग से copy नहीं बनाता।</div></div></div>
+<div class="fact-row"><div class="fact-num">219</div><div class="fact-body"><div class="fact-en">Views enhance security by exposing only permitted columns/rows while hiding sensitive fields. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Views संवेदनशील columns को छिपाकर users को केवल ज़रूरी data दिखाने में मदद करते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">220</div><div class="fact-body"><div class="fact-en">A materialized view stores the precomputed query result physically on disk for fast analytics. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Materialized view query का परिणाम वास्तव में disk पर save रखता है ताकि रिपोर्ट तेज़ खुलें।</div></div></div>
+<div class="fact-row"><div class="fact-num">221</div><div class="fact-body"><div class="fact-en">A simple view on a single table without aggregates or GROUP BY is usually updatable via INSERT/UPDATE. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">बिना GROUP BY या JOIN के एक ही table पर बना साधारण view आमतौर पर updatable होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">222</div><div class="fact-body"><div class="fact-en">A database trigger fires automatically BEFORE or AFTER an INSERT, UPDATE, or DELETE event. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Trigger एक automated script है जो INSERT, UPDATE या DELETE होने पर अपने-आप चलती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">223</div><div class="fact-body"><div class="fact-en">Row-level triggers execute once per affected row; statement-level triggers fire once per SQL statement. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Row-level trigger हर प्रभावित row के लिए, जबकि statement-level trigger पूरी query के लिए एक बार चलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">224</div><div class="fact-body"><div class="fact-en">A stored procedure is precompiled SQL/procedural logic stored inside the DB and invoked via CALL or EXEC. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Stored procedure database में save की गई reusable logic होती है जिसे CALL/EXEC से चलाते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">225</div><div class="fact-body"><div class="fact-en">Stored functions must return a value and can be called inline inside SELECT expressions. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Stored function हमेशा एक मान लौटाता है और सीधे SELECT statement में उपयोग हो सकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">226</div><div class="fact-body"><div class="fact-en">A cursor iterates row by row over a query result set inside procedural SQL (PL/SQL or T-SQL). <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Cursor procedural SQL में result set की एक-एक row को क्रम से process करने के काम आता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">227</div><div class="fact-body"><div class="fact-en">Cursor lifecycle follows four steps: DECLARE, OPEN, FETCH, and CLOSE. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Cursor चार चरणों में काम करता है: DECLARE -> OPEN -> FETCH -> CLOSE।</div></div></div>
+<div class="fact-row"><div class="fact-num">228</div><div class="fact-body"><div class="fact-en">Window functions (OVER, PARTITION BY) compute rankings or running totals without collapsing rows. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Window functions rows को घटाए बिना OVER() और PARTITION BY से ranking या running total निकालते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">229</div><div class="fact-body"><div class="fact-en">ROW_NUMBER() assigns unique sequential numbers (1,2,3,4) even when values tie. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">ROW_NUMBER() समान values होने पर भी लगातार अलग संख्याएँ (1,2,3,4) देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">230</div><div class="fact-body"><div class="fact-en">RANK() leaves gaps after ties (1,1,3), whereas DENSE_RANK() leaves zero gaps (1,1,2). <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">RANK() tie के बाद gap छोड़ता है (1,1,3), जबकि DENSE_RANK() बिना gap के चलता है (1,1,2)।</div></div></div>
+<div class="fact-row"><div class="fact-num">231</div><div class="fact-body"><div class="fact-en">LAG() reads a previous row's value and LEAD() reads a following row's value in the same partition. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">LAG() पिछली row का मान और LEAD() अगली row का मान एक ही query में लाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">232</div><div class="fact-body"><div class="fact-en">A non-equijoin pairs rows using range conditions such as Salary BETWEEN LowGrade AND HighGrade. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Non-equijoin में '=' के बजाय BETWEEN या '<' जैसी range शर्तें प्रयोग होती हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">233</div><div class="fact-body"><div class="fact-en">The Nth highest salary can be written portably using DENSE_RANK() = N or correlated subquery count. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Nवीं सबसे बड़ी salary निकालने के लिए DENSE_RANK() = N सबसे साफ और सटीक तरीका है।</div></div></div>
+<div class="fact-row"><div class="fact-num">234</div><div class="fact-body"><div class="fact-en">WITH CHECK OPTION on a view rejects INSERT/UPDATE operations that violate the view's WHERE clause. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">View पर WITH CHECK OPTION लगाने से ऐसी row insert/update नहीं होती जो view की शर्त तोड़े।</div></div></div>
+<div class="fact-row"><div class="fact-num">235</div><div class="fact-body"><div class="fact-en">SQL injection injects malicious SQL syntax through unvalidated user input strings. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">SQL Injection में attacker बिना जांच किए गए user input के जरिए खतरनाक SQL commands चलाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">236</div><div class="fact-body"><div class="fact-en">Parameterized queries (prepared statements) neutralize SQL injection by separating code from data. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Prepared statements (parameterized queries) SQL code और user data को अलग रखकर SQL injection रोकते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">237</div><div class="fact-body"><div class="fact-en">EXPLAIN (or EXPLAIN ANALYZE) shows the query execution plan, index usage, and estimated row costs. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">EXPLAIN command दिखाती है कि DBMS query चलाने में index इस्तेमाल कर रहा है या full table scan।</div></div></div>
+<div class="fact-row"><div class="fact-num">238</div><div class="fact-body"><div class="fact-en">A full table scan reads every disk block of a table when no usable index exists for the filter. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">सही index न होने पर database पूरी table को शुरू से अंत तक पढ़ता है, जिसे full table scan कहते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">239</div><div class="fact-body"><div class="fact-en">A covering index includes every column referenced by a query so the engine never touches the base table. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Covering index में query के सभी ज़रूरी columns होते हैं जिससे मुख्य table पढ़ने की ज़रूरत नहीं पड़ती।</div></div></div>
+<div class="fact-row"><div class="fact-num">240</div><div class="fact-body"><div class="fact-en">Avoid wrapping indexed columns inside functions (like UPPER(name)) in WHERE clauses or index scans may fail. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">WHERE में indexed column पर function लगाने से कई engines index का उपयोग नहीं कर पाते।</div></div></div>
+<div class="fact-row"><div class="fact-num">241</div><div class="fact-body"><div class="fact-en">A semi-join checks if a matching row exists in the other table without duplicating parent rows (EXISTS / IN). <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Semi-join (EXISTS/IN) केवल यह देखता है कि match मौजूद है या नहीं, बिना duplicate rows बनाए।</div></div></div>
+<div class="fact-row"><div class="fact-num">242</div><div class="fact-body"><div class="fact-en">An anti-join returns rows from the left table with zero matching rows in the right table (NOT EXISTS). <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Anti-join (NOT EXISTS) बाईं table की केवल वे rows लौटाता है जिनका दाईं table में कोई match नहीं।</div></div></div>
+<div class="fact-row"><div class="fact-num">243</div><div class="fact-body"><div class="fact-en">ROLLUP and CUBE extend GROUP BY to generate subtotals and grand totals automatically in reports. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">GROUP BY में ROLLUP और CUBE का उपयोग अपने-आप subtotals और grand totals बनाने के लिए होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">244</div><div class="fact-body"><div class="fact-en">A composite index (a, b) obeys the leftmost prefix rule: it accelerates filters on (a) and (a, b). <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Composite index (a, b) leftmost prefix नियम मानता है — यह (a) और (a, b) queries को तेज़ करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">245</div><div class="fact-body"><div class="fact-en">MySQL InnoDB supports ACID transactions, row-level locking, and foreign keys; older MyISAM lacks all three. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">MySQL का InnoDB ACID, row-locking और foreign keys देता है, जबकि पुराना MyISAM नहीं।</div></div></div>
+<div class="fact-row"><div class="fact-num">246</div><div class="fact-body"><div class="fact-en">JSON columns in PostgreSQL (JSONB) and MySQL store semi-structured attributes alongside relational rows. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">PostgreSQL (JSONB) और MySQL में relational tables के भीतर ही JSON data store और query किया जा सकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">247</div><div class="fact-body"><div class="fact-en">Dynamic SQL builds and executes query strings at runtime when table or filter names vary. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Dynamic SQL runtime पर string के रूप में query तैयार करके execute करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">248</div><div class="fact-body"><div class="fact-en">MERGE (UPSERT) inserts new rows or updates existing rows atomically based on a key match. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">MERGE (UPSERT) key match होने पर row update करता है और न होने पर नई row insert करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">249</div><div class="fact-body"><div class="fact-en">Using SELECT * in production hurts network I/O and prevents covering index optimization. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Production में SELECT * लिखने से अनावश्यक data transfer होता है और query धीमी हो सकती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">250</div><div class="fact-body"><div class="fact-en">A database query optimizer chooses the lowest-cost execution plan using table cardinality statistics. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Query optimizer table statistics की मदद से सबसे कम लागत (cost) वाला execution plan चुनता है।</div></div></div>
+        </div>
+
+        <div class="ol-block-head" id="ol-251">
+            <h3>Part 6: Transactions, ACID, Concurrency Control &amp; Recovery</h3>
+            <span>Facts 251–300</span>
+        </div>
+        <div class="facts-list">
+<div class="fact-row"><div class="fact-num">251</div><div class="fact-body"><div class="fact-en">A transaction is a single logical unit of work that succeeds completely or fails completely. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Transaction कार्य की वह एकल इकाई है जो या तो पूरी तरह सफल होती है या पूरी तरह रद्द।</div></div></div>
+<div class="fact-row"><div class="fact-num">252</div><div class="fact-body"><div class="fact-en">ACID stands for Atomicity, Consistency, Isolation, and Durability. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">ACID के चार स्तंभ हैं: Atomicity, Consistency, Isolation और Durability।</div></div></div>
+<div class="fact-row"><div class="fact-num">253</div><div class="fact-body"><div class="fact-en">Atomicity means 'all or nothing' — if one step fails, every prior change in that transaction rolls back. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Atomicity का नियम है 'सब कुछ या कुछ नहीं'; बीच में error आने पर सारे बदलाव वापस हो जाते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">254</div><div class="fact-body"><div class="fact-en">Consistency guarantees a transaction moves the database from one valid state to another valid state. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Consistency सुनिश्चित करती है कि transaction से पहले और बाद में सभी नियम/constraints सुरक्षित रहें।</div></div></div>
+<div class="fact-row"><div class="fact-num">255</div><div class="fact-body"><div class="fact-en">Isolation ensures concurrent transactions execute without interfering with each other's intermediate state. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Isolation एक साथ चलते transactions के अधूरे बदलावों को एक-दूसरे से छिपाकर रखता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">256</div><div class="fact-body"><div class="fact-en">Durability guarantees once committed, changes survive power failures or system crashes. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Durability का अर्थ है कि COMMIT के बाद बिजली जाने या crash होने पर भी data सुरक्षित रहेगा।</div></div></div>
+<div class="fact-row"><div class="fact-num">257</div><div class="fact-body"><div class="fact-en">The five transaction states are Active, Partially Committed, Committed, Failed, and Aborted. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Transaction की पाँच अवस्थाएँ: Active, Partially Committed, Committed, Failed और Aborted।</div></div></div>
+<div class="fact-row"><div class="fact-num">258</div><div class="fact-body"><div class="fact-en">A dirty read occurs when transaction T2 reads uncommitted changes written by T1 (which later rolls back). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Dirty read में T2 उस अधूरे data को पढ़ लेता है जिसे T1 ने अभी commit भी नहीं किया था।</div></div></div>
+<div class="fact-row"><div class="fact-num">259</div><div class="fact-body"><div class="fact-en">A non-repeatable (fuzzy) read happens when T1 re-reads a row and sees a different committed value from T2. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Non-repeatable read में एक ही transaction दो बार एक row पढ़ने पर अलग मान पाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">260</div><div class="fact-body"><div class="fact-en">A phantom read occurs when T1 re-runs a range query and sees new rows inserted/deleted by T2. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Phantom read में एक ही range query दोबारा चलाने पर किसी अन्य transaction की नई rows दिख जाती हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">261</div><div class="fact-body"><div class="fact-en">Lost update happens when two concurrent transactions overwrite each other's update silently. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Lost update में दो साथ चलते transactions में से एक का किया बदलाव दूसरे से मिट जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">262</div><div class="fact-body"><div class="fact-en">ANSI SQL defines four isolation levels: Read Uncommitted, Read Committed, Repeatable Read, and Serializable. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">चार ANSI isolation levels: Read Uncommitted, Read Committed, Repeatable Read और Serializable।</div></div></div>
+<div class="fact-row"><div class="fact-num">263</div><div class="fact-body"><div class="fact-en">Read Uncommitted is the weakest isolation level and permits dirty, non-repeatable, and phantom reads. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Read Uncommitted सबसे कमज़ोर स्तर है जिसमें dirty, non-repeatable और phantom तीनों anomalies संभव हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">264</div><div class="fact-body"><div class="fact-en">Read Committed prevents dirty reads and is the default level in PostgreSQL and Oracle. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Read Committed dirty reads को रोकता है और यह PostgreSQL व Oracle का default level है।</div></div></div>
+<div class="fact-row"><div class="fact-num">265</div><div class="fact-body"><div class="fact-en">Repeatable Read prevents dirty and non-repeatable reads (default in MySQL InnoDB). <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Repeatable Read dirty और non-repeatable reads रोकता है (MySQL InnoDB का default)।</div></div></div>
+<div class="fact-row"><div class="fact-num">266</div><div class="fact-body"><div class="fact-en">Serializable is the strictest ANSI isolation level — it eliminates all three read anomalies. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Serializable सबसे सख्त स्तर है जो तीनों anomalies को रोकता है पर concurrency कम करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">267</div><div class="fact-body"><div class="fact-en">A serial schedule runs transactions one after another without overlapping instructions. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Serial schedule में एक transaction खत्म होने के बाद ही दूसरा शुरू होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">268</div><div class="fact-body"><div class="fact-en">Conflict serializability checks whether a schedule's precedence graph contains zero cycles. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">यदि precedence graph में कोई cycle न हो, तो schedule conflict serializable होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">269</div><div class="fact-body"><div class="fact-en">Two operations conflict if they belong to different transactions, touch the same item, and at least one is a write. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">दो operations में conflict तब होता है जब वे अलग transactions के हों, एक ही data छुएँ और कम-से-कम एक Write हो।</div></div></div>
+<div class="fact-row"><div class="fact-num">270</div><div class="fact-body"><div class="fact-en">View serializability is broader than conflict serializability — every conflict serializable schedule is view serializable. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">हर conflict serializable schedule view serializable होता है, पर उल्टा ज़रूरी नहीं।</div></div></div>
+<div class="fact-row"><div class="fact-num">271</div><div class="fact-body"><div class="fact-en">A recoverable schedule ensures T2 commits only after T1 commits if T2 read data written by T1. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Recoverable schedule में T2 तब तक commit नहीं कर सकता जब तक T1 (जिसका data T2 ने पढ़ा) commit न हो जाए।</div></div></div>
+<div class="fact-row"><div class="fact-num">272</div><div class="fact-body"><div class="fact-en">Cascading rollback occurs when aborting one transaction forces dependent uncommitted transactions to abort too. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">एक transaction के abort होने से उस पर निर्भर कई अन्य transactions भी abort हो जाएँ तो यह cascading rollback है।</div></div></div>
+<div class="fact-row"><div class="fact-num">273</div><div class="fact-body"><div class="fact-en">Strict schedules forbid reading or overwriting uncommitted writes, preventing both cascading rollbacks and lost updates. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Strict schedule में कोई transaction uncommitted data को न पढ़ सकता है और न बदल सकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">274</div><div class="fact-body"><div class="fact-en">A shared lock (S-lock / read lock) allows multiple concurrent readers but blocks writers. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Shared lock (S-lock) कई transactions को एक साथ data पढ़ने देता है पर लिखने से रोकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">275</div><div class="fact-body"><div class="fact-en">An exclusive lock (X-lock / write lock) allows only one transaction to both read and write. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Exclusive lock (X-lock) एक समय में केवल एक ही transaction को पढ़ने-लिखने का अधिकार देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">276</div><div class="fact-body"><div class="fact-en">Two-Phase Locking (2PL) divides lock usage into a Growing phase (acquire only) and Shrinking phase (release only). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">2PL में पहले growing phase (सिर्फ lock लेना) और फिर shrinking phase (सिर्फ lock छोड़ना) होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">277</div><div class="fact-body"><div class="fact-en">Basic 2PL guarantees conflict serializability, yet it does not by itself prevent deadlocks. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Basic 2PL conflict serializability देता है, पर अकेले deadlock नहीं रोक पाता।</div></div></div>
+<div class="fact-row"><div class="fact-num">278</div><div class="fact-body"><div class="fact-en">Strict 2PL holds all exclusive (X) locks until COMMIT or ABORT, avoiding cascading rollbacks. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Strict 2PL में सभी exclusive locks transaction समाप्त (COMMIT/ABORT) होने तक रखे जाते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">279</div><div class="fact-body"><div class="fact-en">Rigorous 2PL holds both shared (S) and exclusive (X) locks until COMMIT or ABORT. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Rigorous 2PL में shared और exclusive दोनों locks अंत तक नहीं छोड़े जाते।</div></div></div>
+<div class="fact-row"><div class="fact-num">280</div><div class="fact-body"><div class="fact-en">A deadlock arises when two or more transactions wait circularly forever for locks held by one another. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Deadlock तब होता है जब दो या अधिक transactions एक-दूसरे के lock खुलने का अनंत इंतज़ार करें।</div></div></div>
+<div class="fact-row"><div class="fact-num">281</div><div class="fact-body"><div class="fact-en">Wait-for graph detects deadlocks by searching for directed cycles among waiting transactions. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Wait-for graph में cycle मिलने पर deadlock की पुष्टि हो जाती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">282</div><div class="fact-body"><div class="fact-en">Wait-Die is a non-preemptive deadlock prevention rule where older transactions wait and younger ones abort. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Wait-Die में पुराना transaction इंतज़ार करता है और नया transaction abort (die) हो जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">283</div><div class="fact-body"><div class="fact-en">Wound-Wait is a preemptive rule where older transactions abort younger ones while younger ones wait. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Wound-Wait में पुराना transaction नए को abort कर देता है और नया पुराने का इंतज़ार करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">284</div><div class="fact-body"><div class="fact-en">Thomas Write Rule ignores an obsolete write operation in timestamp ordering protocols. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Timestamp ordering में पुराने (obsolete) write को छोड़ देने का नियम Thomas Write Rule कहलाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">285</div><div class="fact-body"><div class="fact-en">MVCC (Multi-Version Concurrency Control) lets readers read old snapshots without blocking active writers. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">MVCC में पुराने snapshots सुरक्षित रहने से readers बिना writers को रोके data पढ़ सकते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">286</div><div class="fact-body"><div class="fact-en">PostgreSQL and MySQL InnoDB use MVCC heavily to maximize concurrent read/write throughput. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">PostgreSQL और MySQL InnoDB उच्च concurrency के लिए MVCC तकनीक का व्यापक उपयोग करते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">287</div><div class="fact-body"><div class="fact-en">Write-Ahead Logging (WAL) forces log records to disk BEFORE modified data pages are flushed. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">WAL नियम के अनुसार modified data disk पर जाने से पहले उसका log record disk पर लिखा जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">288</div><div class="fact-body"><div class="fact-en">A checkpoint marks a safe recovery point so the DBMS avoids replaying the entire log from the beginning. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Checkpoint log में एक सुरक्षित निशान बनाता है ताकि crash के बाद पूरा log शुरू से न पढ़ना पड़े।</div></div></div>
+<div class="fact-row"><div class="fact-num">289</div><div class="fact-body"><div class="fact-en">In Deferred Database Modification (NO-UNDO/REDO), changes touch disk only after commit. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Deferred update में बदलाव commit के बाद ही disk पर जाते हैं, इसलिए crash पर सिर्फ REDO लगता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">290</div><div class="fact-body"><div class="fact-en">In Immediate Database Modification (UNDO/REDO), uncommitted writes may reach disk and require undo on crash. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Immediate update में commit से पहले ही बदलाव disk पर आ सकते हैं, इसलिए UNDO और REDO दोनों लगते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">291</div><div class="fact-body"><div class="fact-en">ARIES is the industry-standard crash recovery algorithm using three phases: Analysis, Redo, and Undo. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">ARIES crash recovery तीन चरणों में होती है: Analysis, Redo और Undo।</div></div></div>
+<div class="fact-row"><div class="fact-num">292</div><div class="fact-body"><div class="fact-en">Shadow paging maintains two page tables (current and shadow) to recover atomically without log replay. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Shadow paging में दो page tables रखी जाती हैं ताकि बिना log replay के recovery हो सके।</div></div></div>
+<div class="fact-row"><div class="fact-num">293</div><div class="fact-body"><div class="fact-en">Lock granularity ranges from fine-grained (row/tuple) for high concurrency to coarse-grained (table/DB). <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Lock granularity row-level (उच्च concurrency) से table/database-level (कम overhead) तक होती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">294</div><div class="fact-body"><div class="fact-en">Lock escalation converts thousands of row locks into a table lock to conserve server memory. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Memory बचाने के लिए बहुत से row locks को एक table lock में बदलना lock escalation कहलाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">295</div><div class="fact-body"><div class="fact-en">Two-Phase Commit (2PC) coordinates atomic commits across distributed databases via Prepare and Commit phases. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Distributed databases में एक साथ commit करने के लिए Two-Phase Commit (Prepare + Commit) लगता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">296</div><div class="fact-body"><div class="fact-en">Starvation happens when a transaction waits indefinitely while others repeatedly claim locks ahead of it. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">जब एक transaction लगातार बाकी transactions की प्राथमिकता के कारण अटका रहे, तो उसे starvation कहते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">297</div><div class="fact-body"><div class="fact-en">Blind write occurs when a transaction writes a value without reading it first. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">बिना पहले पढ़े किसी data item पर सीधे मान लिख देना blind write कहलाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">298</div><div class="fact-body"><div class="fact-en">Database audit logs record who accessed or altered sensitive tables and at what timestamp. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Audit log दर्ज करता है कि किस user ने कब कौन-सा data देखा या बदला।</div></div></div>
+<div class="fact-row"><div class="fact-num">299</div><div class="fact-body"><div class="fact-en">Encryption at rest protects stored data files, while TLS/SSL encrypts database traffic in transit. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Disk पर data सुरक्षित रखने के लिए encryption-at-rest और network में TLS/SSL काम आता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">300</div><div class="fact-body"><div class="fact-en">Row-Level Security (RLS) restricts which table rows a user sees based on session policy rules. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Row-Level Security (RLS) नीति के आधार पर हर user को केवल उसके लिए अनुमत rows दिखाती है।</div></div></div>
+        </div>
+
+        <div class="ol-block-head" id="ol-301">
+            <h3>Part 7: Indexing, B+ Trees, RAID &amp; Data Warehousing</h3>
+            <span>Facts 301–350</span>
+        </div>
+        <div class="facts-list">
+<div class="fact-row"><div class="fact-num">301</div><div class="fact-body"><div class="fact-en">A database index is a secondary search structure trading small write overhead for fast O(log n) reads. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Database index थोड़ी extra जगह और write समय लेकर SELECT queries को बहुत तेज़ (O(log n)) बनाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">302</div><div class="fact-body"><div class="fact-en">A clustered index sorts and stores the table's actual physical rows in index key order (only one per table). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Clustered index में table की वास्तविक rows उसी क्रम में जमा होती हैं; एक table में केवल एक ही होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">303</div><div class="fact-body"><div class="fact-en">A non-clustered index stores sorted key pointers separately from table rows (many allowed per table). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Non-clustered index में keys और pointers अलग होते हैं; एक table में ऐसे कई indexes बन सकते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">304</div><div class="fact-body"><div class="fact-en">Primary index is built on the ordering key of a sequentially sorted data file. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Primary index उस sorted data file के मुख्य ordering key column पर बनता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">305</div><div class="fact-body"><div class="fact-en">A dense index creates an index entry for every single search key value in the data file. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Dense index में data file के हर record/key के लिए एक अलग index entry होती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">306</div><div class="fact-body"><div class="fact-en">A sparse index creates entries only for selected blocks (typically the first record of each disk block). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Sparse index में हर row के लिए नहीं, बल्कि हर disk block की शुरुआत के लिए एक entry होती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">307</div><div class="fact-body"><div class="fact-en">A clustering index is built on a non-key column on which the data file is physically ordered. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Clustering index उस non-key column पर बनता है जिसके अनुसार file के records क्रम से रखे गए हों।</div></div></div>
+<div class="fact-row"><div class="fact-num">308</div><div class="fact-body"><div class="fact-en">A secondary index can be built on any non-ordering candidate or non-key field and must always be dense. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Secondary index किसी भी non-ordering column पर बनता है और यह हमेशा dense होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">309</div><div class="fact-body"><div class="fact-en">A B-Tree stores keys AND row pointers in both internal and leaf nodes. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">B-Tree में keys और data pointers internal तथा leaf दोनों प्रकार के nodes में रखे जाते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">310</div><div class="fact-body"><div class="fact-en">A B+ Tree keeps all data pointers strictly in linked leaf nodes, making range queries blazingly fast. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">B+ Tree में सभी data pointers केवल आपस में जुड़े leaf nodes में रहते हैं, जिससे range search तेज़ होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">311</div><div class="fact-body"><div class="fact-en">Most relational engines (MySQL InnoDB, PostgreSQL, Oracle) use B+ Trees as their default index structure. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">अधिकांश आधुनिक RDBMS (InnoDB, Postgres, Oracle) default index के लिए B+ Tree इस्तेमाल करते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">312</div><div class="fact-body"><div class="fact-en">B-Tree and B+ Tree nodes remain strictly height-balanced, preventing worst-case linear scan degradation. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">B-Tree और B+ Tree हमेशा संतुलित (balanced) रहते हैं ताकि हर खोज लगभग समान समय ले।</div></div></div>
+<div class="fact-row"><div class="fact-num">313</div><div class="fact-body"><div class="fact-en">Static hashing maps search keys straight to fixed buckets in O(1) average time but struggles with growth. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Static hashing O(1) में सीधे bucket खोजती है, पर data बढ़ने पर overflow की समस्या आती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">314</div><div class="fact-body"><div class="fact-en">Extendible hashing grows bucket directories dynamically when buckets overflow. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Extendible hashing data बढ़ने पर directory को आवश्यकतानुसार बड़ा कर लेती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">315</div><div class="fact-body"><div class="fact-en">Hash indexes excel at exact equality (=) lookups but cannot speed up range queries (BETWEEN, <, >). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Hash index सिर्फ '=' खोज के लिए तेज़ है; BETWEEN या '<, >' range queries में काम नहीं करता।</div></div></div>
+<div class="fact-row"><div class="fact-num">316</div><div class="fact-body"><div class="fact-en">Bitmap indexes work best on low-cardinality columns like Gender or Status in read-heavy data warehouses. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Bitmap index कम अलग-अलग मान वाले (low-cardinality) columns जैसे Gender/Status पर warehouse में तेज़ चलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">317</div><div class="fact-body"><div class="fact-en">RAID 0 stripes data across disks for pure speed with zero redundancy. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">RAID 0 data को कई disks पर बाँटकर speed बढ़ाता है पर कोई backup/redundancy नहीं देता।</div></div></div>
+<div class="fact-row"><div class="fact-num">318</div><div class="fact-body"><div class="fact-en">RAID 1 mirrors identical copies of data on paired disks for high fault tolerance. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">RAID 1 दो disks पर एक जैसी copy (mirroring) रखकर डेटा सुरक्षा सुनिश्चित करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">319</div><div class="fact-body"><div class="fact-en">RAID 5 uses block-level striping with distributed parity, surviving any single disk failure. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">RAID 5 striping के साथ distributed parity रखता है और 1 disk खराब होने पर भी सुरक्षित चलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">320</div><div class="fact-body"><div class="fact-en">RAID 6 uses double distributed parity and survives up to two simultaneous disk failures. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">RAID 6 double parity के कारण एक साथ 2 disks खराब होने पर भी data बचाए रखता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">321</div><div class="fact-body"><div class="fact-en">RAID 10 (1+0) combines mirroring and striping for fast database performance plus strong redundancy. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">RAID 10 mirroring और striping दोनों को मिलाकर तेज़ speed और बेहतर सुरक्षा देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">322</div><div class="fact-body"><div class="fact-en">Horizontal partitioning (sharding) splits a table's rows across separate partitions or server nodes. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Horizontal partitioning/sharding एक बड़ी table की rows को अलग-अलग partitions या servers में बाँटती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">323</div><div class="fact-body"><div class="fact-en">Vertical partitioning separates frequently accessed columns from bulky rarely used columns. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Vertical partitioning एक table के columns को उपयोग के आधार पर अलग-अलग हिस्सों में बाँटती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">324</div><div class="fact-body"><div class="fact-en">A Data Warehouse is a subject-oriented, integrated, time-variant, non-volatile repository (Bill Inmon). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Bill Inmon के अनुसार Data Warehouse subject-oriented, integrated, time-variant और non-volatile होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">325</div><div class="fact-body"><div class="fact-en">ETL stands for Extract, Transform, and Load — moving operational data into an analytical warehouse. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">ETL (Extract, Transform, Load) operational data को साफ करके warehouse में भरने की प्रक्रिया है।</div></div></div>
+<div class="fact-row"><div class="fact-num">326</div><div class="fact-body"><div class="fact-en">A Star Schema places a central fact table surrounded by denormalized dimension tables. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Star Schema में केंद्र में एक fact table और चारों ओर denormalized dimension tables होती हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">327</div><div class="fact-body"><div class="fact-en">A Snowflake Schema normalizes dimension tables further into multiple sub-dimension tables. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Snowflake Schema में dimension tables को आगे और छोटे normalized हिस्सों में तोड़ दिया जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">328</div><div class="fact-body"><div class="fact-en">A fact table stores measurable numeric metrics (sales, quantity) and foreign keys to dimensions. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Fact table में संख्यात्मक आँकड़े (जैसे sales, quantity) और dimension tables की foreign keys होती हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">329</div><div class="fact-body"><div class="fact-en">A Data Mart is a focused subset of a data warehouse tailored to one department such as HR or Finance. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Data Mart पूरे warehouse का एक छोटा हिस्सा है जो केवल किसी एक विभाग (जैसे Finance) के लिए होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">330</div><div class="fact-body"><div class="fact-en">Data Mining discovers hidden patterns, clusters, and associations inside large historical datasets. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Data mining बड़े datasets में छिपे patterns, trends और संबंध खोजने की प्रक्रिया है।</div></div></div>
+<div class="fact-row"><div class="fact-num">331</div><div class="fact-body"><div class="fact-en">Apriori algorithm finds frequent itemsets and association rules (e.g., bread -> butter) in market baskets. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Apriori algorithm market basket analysis में साथ बिकने वाली वस्तुओं (association rules) का पता लगाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">332</div><div class="fact-body"><div class="fact-en">OLAP cube operations include Roll-up, Drill-down, Slice, Dice, and Pivot (Rotate). <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">OLAP cube के प्रमुख operations हैं: Roll-up, Drill-down, Slice, Dice और Pivot।</div></div></div>
+<div class="fact-row"><div class="fact-num">333</div><div class="fact-body"><div class="fact-en">Drill-down moves from summary data to finer detail; Roll-up aggregates detail up to summary. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Drill-down बड़े स्तर से विस्तृत data की ओर और Roll-up छोटे से बड़े सारांश की ओर जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">334</div><div class="fact-body"><div class="fact-en">Slice picks a single dimension value from a cube; Dice selects a smaller sub-cube across ranges. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Slice एक dimension की एक value चुनता है, जबकि Dice कई शर्तों से छोटा sub-cube बनाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">335</div><div class="fact-body"><div class="fact-en">Read replicas offload heavy SELECT reporting queries while the primary DB handles writes. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Read replicas SELECT queries का बोझ बाँट लेती हैं जबकि मुख्य server writes संभालता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">336</div><div class="fact-body"><div class="fact-en">Connection pooling reuses open database connections to avoid expensive TCP/auth setup per request. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Connection pooling पहले से खुले DB connections को बार-बार इस्तेमाल कर application speed बढ़ाती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">337</div><div class="fact-body"><div class="fact-en">RPO (Recovery Point Objective) defines the maximum tolerable data loss measured in time. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">RPO बताता है कि crash होने पर अधिकतम कितने समय का data खोना बर्दाश्त किया जा सकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">338</div><div class="fact-body"><div class="fact-en">RTO (Recovery Time Objective) defines the maximum acceptable downtime before service is restored. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">RTO बताता है कि खराबी के बाद database को कितनी देर में वापस चालू करना ज़रूरी है।</div></div></div>
+<div class="fact-row"><div class="fact-num">339</div><div class="fact-body"><div class="fact-en">Full backup copies everything; incremental copies changes since last backup; differential since last full backup. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Full पूरा data, incremental आखिरी backup से बदलाव, और differential आखिरी full backup से बदलाव save करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">340</div><div class="fact-body"><div class="fact-en">RBAC (Role-Based Access Control) assigns database permissions to roles instead of individual user accounts. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">RBAC में permissions सीधे users को नहीं बल्कि roles (जैसे Analyst, Admin) को दी जाती हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">341</div><div class="fact-body"><div class="fact-en">SQLite, DuckDB, and RocksDB are popular embedded engines for local apps and fast analytics. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">SQLite और DuckDB बिना अलग server के सीधे application के भीतर चलने वाले embedded engines हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">342</div><div class="fact-body"><div class="fact-en">Vector databases (pgvector, Pinecone, Milvus) store AI embeddings for fast semantic similarity search. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Vector databases AI embeddings को store करके semantic (अर्थ-आधारित) खोज को तेज़ बनाते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">343</div><div class="fact-body"><div class="fact-en">A cold standby remains offline until failover; a hot standby stays synchronized for instant takeover. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Hot standby live sync रहता है ताकि तुरंत takeover हो सके, जबकि cold standby offline रहता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">344</div><div class="fact-body"><div class="fact-en">Database bloat occurs in MVCC engines when dead tuple versions accumulate until VACUUM reclaims space. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">MVCC databases में पुरानी dead rows साफ करने के लिए VACUUM जैसी cleanup प्रक्रिया चलती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">345</div><div class="fact-body"><div class="fact-en">In MySQL, EXPLAIN shows access types like const, ref, range, index, and ALL (worst full scan). <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">MySQL EXPLAIN में 'const' सबसे तेज़ और 'ALL' सबसे धीमा (full table scan) दर्शाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">346</div><div class="fact-body"><div class="fact-en">Schema migrations (Flyway, Liquibase, Alembic) track version-controlled DDL changes reliably across teams. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Flyway, Liquibase और Alembic जैसे tools database schema बदलावों का version control रखते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">347</div><div class="fact-body"><div class="fact-en">ORM tools (SQLAlchemy, Hibernate, Prisma) map relational table rows to application code objects. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">ORM frameworks SQL tables को application code की classes/objects से स्वतः जोड़ते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">348</div><div class="fact-body"><div class="fact-en">The N+1 query problem happens when an ORM fires one parent query plus N separate child queries in a loop. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">N+1 problem में loop के कारण 1 मुख्य query के साथ हर row के लिए अलग query चलती है; JOIN से इसे ठीक करते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">349</div><div class="fact-body"><div class="fact-en">Zero-downtime DDL changes avoid locking big live tables by migrating via shadow columns or online tools. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Live production tables पर lock से बचने के लिए online schema change या shadow columns उपयोग किए जाते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">350</div><div class="fact-body"><div class="fact-en">ACID relational databases dominate banking/ERPs, while BASE NoSQL stores dominate ultra-scale web feeds. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Banking और ERP में ACID RDBMS, जबकि बड़े web feeds में अक्सर BASE NoSQL databases उपयोग होते हैं।</div></div></div>
+        </div>
+
+        <div class="next-nav-grid">
+            <a class="next-card" href="number-system-and-logic-gates.html">
+                <i class="fa-solid fa-arrow-left lead"></i>
+                <div><small>Previous Chapter</small><strong>Ch 12: Number &amp; Logic</strong></div>
+            </a>
+            <a class="next-card" href="./">
+                <i class="fa-solid fa-compass lead"></i>
+                <div><small>All 14 Chapters</small><strong>Computer Subject Hub</strong></div>
+            </a>
+            <a class="next-card" href="web-technology.html">
+                <i class="fa-solid fa-arrow-right lead"></i>
+                <div><small>Next Chapter</small><strong>Ch 14: Web Technology</strong></div>
+            </a>
+        </div>
+
+    </div>
+</main>
+
+<div id="site-footer"></div>
+<script src="../../js/layout.js"></script>
+<script>
+(function(){
+    function bindHairpin(scroller, thumb, autoToggle) {
+        if (!scroller || !thumb) return;
+        function sync() {
+            var max = scroller.scrollWidth - scroller.clientWidth;
+            if (max <= 2) {
+                thumb.style.width = '100%';
+                thumb.style.transform = 'translate3d(0,0,0)';
+                if (autoToggle) thumb.parentNode.style.display = 'none';
+                return;
+            }
+            if (autoToggle) thumb.parentNode.style.display = '';
+            var ratio = scroller.clientWidth / scroller.scrollWidth;
+            var wPct = Math.max(14, Math.min(100, ratio * 100));
+            var xPct = (scroller.scrollLeft / max) * (100 - wPct);
+            thumb.style.width = wPct.toFixed(1) + '%';
+            thumb.style.transform = 'translate3d(' + xPct.toFixed(2) + '%, 0, 0)';
+        }
+        scroller.addEventListener('scroll', sync, { passive: true });
+        window.addEventListener('resize', sync);
+        sync();
+    }
+    bindHairpin(document.querySelector('.chapter-rail'), document.querySelector('.chapter-rail-box .hairpin-thumb'), false);
+    var tableScrollers = document.querySelectorAll('.table-scroll');
+    for (var i = 0; i < tableScrollers.length; i++) {
+        var next = tableScrollers[i].nextElementSibling;
+        if (next && next.classList.contains('table-hairpin')) {
+            bindHairpin(tableScrollers[i], next.querySelector('.hairpin-thumb'), true);
+        }
+    }
+})();
+</script>
+</body>
+</html>
