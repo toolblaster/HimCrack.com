@@ -326,10 +326,29 @@
         flex-direction: column; align-items: stretch; gap: 8px;
         padding: 10px 11px; border-radius: 16px;
     }
-    .roadmap-head { flex-direction: column; align-items: flex-start; gap: 3px; white-space: normal; }
-    .roadmap-head .rh-next { padding-left: 0; }
+    .roadmap-head {
+        flex-direction: row; align-items: center; justify-content: space-between;
+        gap: 8px; flex-wrap: wrap; white-space: normal;
+        padding-bottom: 6px; border-bottom: 1px dashed var(--card-border);
+    }
+    .roadmap-head .rh-next {
+        padding: 3px 9px; border-radius: 999px;
+        background: var(--primary-light); color: var(--primary);
+        font-size: 0.64rem; line-height: 1.25;
+    }
+    .roadmap-head .rh-next:hover { text-decoration: none; filter: brightness(0.96); }
+    .chapter-rail {
+        -webkit-mask-image: linear-gradient(to right, #000 88%, transparent 100%);
+        mask-image: linear-gradient(to right, #000 88%, transparent 100%);
+        padding-right: 18px;
+    }
     .ch-pill { font-size: 0.7rem; padding: 5px 11px; }
-    .roadmap-hub-btn { width: 100%; padding: 7px 12px; font-size: 0.72rem; }
+    .ch-pill:active { transform: scale(0.97); }
+    .roadmap-hub-btn {
+        width: 100%; min-height: 36px; border-radius: 10px;
+        padding: 7px 12px; font-size: 0.72rem;
+    }
+    .roadmap-hub-btn:active { transform: scale(0.985); }
 }
 @media (max-width: 960px) and (min-width: 641px) {
     .traps-grid { grid-template-columns: repeat(2, 1fr); }
@@ -344,9 +363,20 @@
         flex-direction: column; align-items: stretch; gap: 8px;
         padding: 10px 11px; border-radius: 16px;
     }
-    .oneliner-parts-strip { display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; }
-    .jump-pill { width: 100%; box-sizing: border-box; font-size: 0.7rem; padding: 6.5px 8px; }
-    .jump-pill:last-child { grid-column: 1 / -1; }
+    .qj-label {
+        padding-bottom: 6px; border-bottom: 1px dashed var(--card-border);
+        font-size: 0.72rem; letter-spacing: 0.01em;
+    }
+    .oneliner-parts-strip {
+        display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px;
+        border-radius: 0;
+    }
+    .jump-pill {
+        width: 100%; box-sizing: border-box; font-size: 0.7rem; padding: 6.5px 8px;
+        transition: transform 0.12s ease, background 0.16s, color 0.16s, border-color 0.16s, box-shadow 0.16s;
+    }
+    .jump-pill:active { transform: scale(0.97); }
+    .jump-pill:last-child:nth-child(odd) { grid-column: 1 / -1; }
     .table-swipe-hint { display: inline-flex; align-items: center; gap: 3px; }
     .cheat-card-head { padding: 9px 11px; }
     .cheat-card-head h2 { font-size: 0.86rem; }
