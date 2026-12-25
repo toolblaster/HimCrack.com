@@ -89,7 +89,9 @@
     width: 100%; overflow-x: auto;
     -webkit-overflow-scrolling: touch;
     scrollbar-width: none; -ms-overflow-style: none;
-    scroll-snap-type: x proximity; padding: 2px 0;
+    scroll-snap-type: x proximity; padding: 2px 16px;
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 24px, #000 calc(100% - 24px), transparent 100%);
+    mask-image: linear-gradient(to right, transparent 0%, #000 24px, #000 calc(100% - 24px), transparent 100%);
 }
 .chapter-rail::-webkit-scrollbar { display: none; }
 /* Always-visible 2px custom hairpin scrollbar (never auto-hides on mobile iOS/Android) */
@@ -338,9 +340,9 @@
     }
     .roadmap-head .rh-next:hover { text-decoration: none; filter: brightness(0.96); }
     .chapter-rail {
-        -webkit-mask-image: linear-gradient(to right, #000 88%, transparent 100%);
-        mask-image: linear-gradient(to right, #000 88%, transparent 100%);
-        padding-right: 18px;
+        padding: 2px 14px;
+        -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 18px, #000 calc(100% - 18px), transparent 100%);
+        mask-image: linear-gradient(to right, transparent 0%, #000 18px, #000 calc(100% - 18px), transparent 100%);
     }
     .ch-pill { font-size: 0.7rem; padding: 5px 11px; }
     .ch-pill:active { transform: scale(0.97); }
@@ -357,6 +359,7 @@
     .traps-grid { grid-template-columns: 1fr; }
 }
 @media (max-width: 640px) {
+    .chapter-meta-row { flex-wrap: wrap; row-gap: 4px; }
     .cm-badge { font-size: 0.58rem; padding: 2px 7px; gap: 3px; }
     .cm-badge i { font-size: 0.54rem; }
     .quick-jump-wrap {
@@ -709,4 +712,16 @@ body.ol-filter-saved .ol-block-head:not(.has-saved) {
 }
 @media print {
     .ol-saved-fab { display: none !important; }
+}
+
+/* No Hover Lift/Tilt Lock (keeps all cards steady on hover across subject-quiz pages) */
+.topic-card:hover,
+.comp-card:hover,
+.indicator-card:hover,
+.cheat-card:hover,
+.trap-card:hover,
+.mini-box:hover,
+.next-card:hover,
+.fact-row:hover {
+    transform: none !important;
 }
