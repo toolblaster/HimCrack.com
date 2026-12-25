@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Master Web Technology for HPRCA JOA IT, HP Patwari, Programmer &amp; TCS iON exams. HTML5, CSS3, Flexbox/Grid, JavaScript ES6+, DOM, HTTP/HTTPS, REST APIs, XML/JSON, PHP, Web Security (XSS/CSRF), SEO &amp; Git cheat-sheets, 18 exam traps &amp; 350 bilingual one-liners.">
+    <meta name="keywords" content="Web Technology Notes, HTML5 CSS3 Cheat Sheet, JavaScript ES6 DOM, HTTP Status Codes, REST API JSON XML, XSS CSRF Security, Core Web Vitals SEO, HPRCA JOA IT Notes, HimCrack">
+    <title>Web Technology | Cheat-Sheet &amp; 350 One-Liners | HimCrack</title>
+
+    <link rel="canonical" href="https://himcrack.com/subject-quiz/computer/web-technology.html">
+
+    <meta property="og:title" content="Web Technology | Cheat-Sheet &amp; 350 One-Liners | HimCrack">
+    <meta property="og:description" content="Complete HPRCA JOA IT &amp; competitive exam guide: HTML5, CSS3, JavaScript, HTTP Status Codes, REST/JSON/XML, Web Security &amp; Deployment cheat-sheets, 18 exam traps &amp; 350 bilingual one-liners.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://himcrack.com/subject-quiz/computer/web-technology.html">
+    <meta property="og:image" content="https://himcrack.com/js/favicon/web-app-manifest-512x512.png">
+    <meta property="twitter:card" content="summary">
+    <meta property="twitter:title" content="Web Technology | 350 Bilingual One-Liners | HimCrack">
+    <meta property="twitter:description" content="Complete HPRCA &amp; competitive exam cheat-sheet, 18 exam traps, and 350 bilingual one-liners on Web Technology.">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "headline": "Web Technology — Cheat-Sheet, 18 Traps & 350 Bilingual One-Liners",
+      "description": "Hybrid numerical bilingual study guide on Number Systems, Computer Codes, Boolean Algebra, and Logic Gates aligned to HPRCA JOA IT, HP Patwari, HRTC Conductor, Panchayat Secretary, and TCS iON exams.",
+      "url": "https://himcrack.com/subject-quiz/computer/web-technology.html",
+      "publisher": {
+        "@type": "Organization",
+        "name": "HimCrack",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://himcrack.com/js/favicon/android-chrome-192x192.png"
+        }
+      }
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://himcrack.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Computer", "item": "https://himcrack.com/subject-quiz/computer/" },
+        { "@type": "ListItem", "position": 3, "name": "Number & Logic", "item": "https://himcrack.com/subject-quiz/computer/web-technology.html" }
+      ]
+    }
+    </script>
+
+    <link rel="apple-touch-icon" sizes="180x180" href="../../js/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="../../js/favicon/web-app-manifest-512x512.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="../../js/favicon/web-app-manifest-192x192.png">
+    <link rel="shortcut icon" href="../../js/favicon/favicon.ico">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Poppins:wght@600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="../../js/style.css">
+    <link rel="stylesheet" href="../../js/subject-subtopic.css">
+
+    <script>
+        document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') || 'light');
+        window.TOPIC_META = {
+            category: 'web-technology',
+            title: 'Web Technology',
+            subtitle: '350 One-Liners',
+            iconClass: 'fa-solid fa-code',
+            headerLink: './',
+            isQuizPage: false,
+            showPrint: false,
+            rootPath: '../..'
+        };
+    </script>
+    <script src="../../js/topic-page-engine.js"></script>
+</head>
+<body>
+
+<div id="site-header"></div>
+
+<main>
+    <div class="top-meta-bar">
+        <nav aria-label="breadcrumb" class="breadcrumb-nav">
+            <ol class="breadcrumb-list">
+                <li class="breadcrumb-item"><a href="../../"><i class="fa-solid fa-house"></i> Home</a></li>
+                <li class="breadcrumb-separator"><i class="fa-solid fa-chevron-right"></i></li>
+                <li class="breadcrumb-item"><a href="./">Computer</a></li>
+                <li class="breadcrumb-separator"><i class="fa-solid fa-chevron-right"></i></li>
+                <li class="breadcrumb-item active" aria-current="page">Number &amp; Logic</li>
+            </ol>
+        </nav>
+    </div>
+
+    <div class="page-header-top">
+        <div class="hero-glass-section" data-ch="14">
+            <div class="chapter-meta-row" aria-label="Chapter metadata">
+                <span class="cm-badge cm-ch"><i class="fa-solid fa-book-open"></i> Chapter 14 of 14</span>
+                <span class="cm-badge cm-basic"><i class="fa-solid fa-layer-group"></i> Advanced</span>
+                <span class="cm-badge cm-priority"><i class="fa-solid fa-fire"></i> High Weightage</span>
+            </div>
+            <h1 class="hero-title">Web Technology</h1>
+            <p class="hero-desc">
+                Complete bilingual full-stack web guide (JOA IT, Patwari, Programmer &amp; TCS iON) — HTML5, CSS3, Flexbox/Grid, JavaScript ES6+, DOM, HTTP/HTTPS Status Codes, REST APIs, XML/JSON, PHP, Web Security (XSS/CSRF), SEO, Core Web Vitals &amp; Git Cheat-Sheets, 18 traps &amp; 350 bilingual one-liners.
+                <span class="hi-desc">वेब टेक्नोलॉजी संपूर्ण द्विभाषी मार्गदर्शिका — HTML5, CSS3, JavaScript ES6+, DOM, HTTP/HTTPS स्टेटस कोड्स, REST/JSON/XML, PHP, वेब सुरक्षा (XSS/CSRF), SEO, Core Web Vitals व Git/Docker चीट-शीट, 18 परीक्षा ट्रैप्स एवं 350 द्विभाषी वन-लाइनर्स।</span>
+            </p>
+
+            <div class="key-indicators-grid">
+                <div class="indicator-card">
+                    <div class="indicator-icon"><i class="fa-solid fa-bolt"></i></div>
+                    <div class="indicator-content">
+                        <div class="indicator-value">350 One-Liners</div>
+                        <div class="indicator-label">Bilingual EN+HI</div>
+                    </div>
+                </div>
+                <div class="indicator-card">
+                    <div class="indicator-icon"><i class="fa-solid fa-chart-line"></i></div>
+                    <div class="indicator-content">
+                        <div class="indicator-value">5–10 Qs</div>
+                        <div class="indicator-label">Exam Weightage</div>
+                    </div>
+                </div>
+                <div class="indicator-card">
+                    <div class="indicator-icon"><i class="fa-solid fa-code"></i></div>
+                    <div class="indicator-content">
+                        <div class="indicator-value">HTML · CSS · JS</div>
+                        <div class="indicator-label">Core Web Stack</div>
+                    </div>
+                </div>
+                <div class="indicator-card">
+                    <div class="indicator-icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                    <div class="indicator-content">
+                        <div class="indicator-value">18 Traps</div>
+                        <div class="indicator-label">Avoid Mistakes</div>
+                    </div>
+                </div>
+                <div class="indicator-card">
+                    <div class="indicator-icon"><i class="fa-solid fa-globe"></i></div>
+                    <div class="indicator-content">
+                        <div class="indicator-value">HTTP 1xx–5xx</div>
+                        <div class="indicator-label">Status + REST Matrix</div>
+                    </div>
+                </div>
+                <div class="indicator-card">
+                    <div class="indicator-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <div class="indicator-content">
+                        <div class="indicator-value">146 PYQ</div>
+                        <div class="indicator-label">81 HOT · 123 TR</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="page-layout">
+
+        <div class="quick-jump-wrap">
+            <span class="qj-label"><i class="fa-solid fa-bolt"></i> Quick Jump:</span>
+            <nav class="oneliner-parts-strip" aria-label="Section navigation">
+                <a class="jump-pill primary" href="#ol-1">1–50 HTML5</a>
+                <a class="jump-pill" href="#ol-51">51–100 CSS3</a>
+                <a class="jump-pill" href="#ol-101">101–150 JS</a>
+                <a class="jump-pill" href="#ol-151">151–200 HTTP</a>
+                <a class="jump-pill" href="#ol-201">201–250 XML/JSON</a>
+                <a class="jump-pill" href="#ol-251">251–300 Security</a>
+                <a class="jump-pill" href="#ol-301">301–350 Git/Web</a>
+            </nav>
+        </div>
+
+        <div class="chapter-roadmap-wrap" aria-label="Computer syllabus roadmap">
+            <div class="roadmap-head">
+                <span class="rh-left"><i class="fa-solid fa-layer-group"></i> Computer Syllabus (1–14)</span>
+                <a class="rh-next" href="./">All 14 Chapters Hub <i class="fa-solid fa-compass"></i></a>
+            </div>
+            <div class="chapter-rail-box">
+                <nav class="chapter-rail" aria-label="Jump to other Computer chapters">
+                <a class="ch-pill" href="computer-fundamentals-and-history.html"><span class="ch-no">01</span> Fundamentals <span class="ch-lvl-dot lvl-basic" title="Basic"></span></a>
+                <a class="ch-pill" href="computer-hardware-and-memory.html"><span class="ch-no">02</span> Hardware &amp; Memory <span class="ch-lvl-dot lvl-basic" title="Basic"></span></a>
+                <a class="ch-pill" href="software-and-programming-languages.html"><span class="ch-no">03</span> Software &amp; Languages <span class="ch-lvl-dot lvl-basic" title="Basic"></span></a>
+                <a class="ch-pill" href="operating-system-and-windows.html"><span class="ch-no">04</span> OS &amp; Windows <span class="ch-lvl-dot lvl-med" title="Medium"></span></a>
+                <a class="ch-pill" href="ms-word.html"><span class="ch-no">05</span> MS Word <span class="ch-lvl-dot lvl-med" title="Medium"></span></a>
+                <a class="ch-pill" href="ms-excel.html"><span class="ch-no">06</span> MS Excel <span class="ch-lvl-dot lvl-med" title="Medium"></span></a>
+                <a class="ch-pill" href="ms-powerpoint.html"><span class="ch-no">07</span> MS PowerPoint <span class="ch-lvl-dot lvl-med" title="Medium"></span></a>
+                <a class="ch-pill" href="computer-networks.html"><span class="ch-no">08</span> Networks <span class="ch-lvl-dot lvl-med" title="Medium"></span></a>
+                <a class="ch-pill" href="internet-browser-and-email.html"><span class="ch-no">09</span> Internet &amp; E-mail <span class="ch-lvl-dot lvl-basic" title="Basic"></span></a>
+                <a class="ch-pill" href="cyber-security.html"><span class="ch-no">10</span> Cyber Security <span class="ch-lvl-dot lvl-med" title="Medium"></span></a>
+                <a class="ch-pill" href="digital-payments-and-e-governance.html"><span class="ch-no">11</span> E-Gov &amp; Payments <span class="ch-lvl-dot lvl-basic" title="Basic"></span></a>
+                <a class="ch-pill" href="number-system-and-logic-gates.html"><span class="ch-no">12</span> Number &amp; Logic <span class="ch-lvl-dot lvl-adv" title="Advanced"></span></a>
+                <a class="ch-pill" href="dbms-and-sql.html"><span class="ch-no">13</span> DBMS &amp; SQL <span class="ch-lvl-dot lvl-adv" title="Advanced"></span></a>
+                <a class="ch-pill active" aria-current="page" href="web-technology.html"><span class="ch-no">14</span> Web Technology <span class="ch-lvl-dot lvl-adv" title="Advanced"></span></a>
+                </nav>
+                <div class="hairpin-track" aria-hidden="true"><div class="hairpin-thumb"></div></div>
+            </div>
+            <a class="roadmap-hub-btn" href="./"><i class="fa-solid fa-compass"></i> Computer Hub</a>
+        </div>
+
+        <div class="section-heading-divider">
+            <span class="divider-tag"><span class="divider-tag-lead"><i class="fa-solid fa-table-cells"></i> Master</span> <span>Cheat-Sheet &amp; Concept Core</span></span>
+        </div>
+
+        <div class="cheat-card">
+            <div class="cheat-card-head">
+                <h2><i class="fa-solid fa-server"></i> HTTP Status Codes &amp; Methods Quick-Reference Matrix</h2>
+                <span class="table-swipe-hint">Swipe <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+            <div class="cheat-card-body">
+                <div class="table-scroll">
+                    <table class="cs-table">
+                        <thead>
+                            <tr><th>Code Range</th><th>Category</th><th>Most-Asked Codes</th><th>HTTP Method / Action</th><th>Key Exam Rule</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td><strong>1xx</strong></td><td>Informational</td><td><code>100</code> Continue, <code>101</code> Switching Protocols</td><td>Protocol upgrade (WS)</td><td>Request received, processing continues</td></tr>
+                            <tr><td><strong>2xx</strong></td><td>Success</td><td><code>200</code> OK, <code>201</code> Created, <code>204</code> No Content</td><td><code>GET</code>, <code>POST</code>, <code>DELETE</code></td><td><code>206</code> enables video seeking/resume</td></tr>
+                            <tr><td><strong>3xx</strong></td><td>Redirection</td><td><code>301</code> Permanent, <code>302</code> Temp, <code>304</code> Not Modified</td><td>URL move / Cache hit</td><td><code>301</code> passes SEO equity; <code>304</code> uses cache</td></tr>
+                            <tr><td><strong>4xx</strong></td><td>Client Error</td><td><code>400</code> Bad, <code>401</code> Unauth, <code>403</code> Forbidden, <code>404</code>, <code>429</code></td><td>Auth / Permission / Limit</td><td><code>401</code> = Login needed · <code>403</code> = Denied</td></tr>
+                            <tr><td><strong>5xx</strong></td><td>Server Error</td><td><code>500</code> Internal, <code>502</code> Bad GW, <code>503</code> Unavail, <code>504</code> TO</td><td>Backend / Proxy failure</td><td>Issue lies on server, not user's request</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="hairpin-track table-hairpin"><div class="hairpin-thumb"></div></div>
+            </div>
+        </div>
+
+        <div class="cheat-card">
+            <div class="cheat-card-head">
+                <h2><i class="fa-solid fa-layer-group"></i> HTML vs XML vs JSON vs YAML Comparison Matrix</h2>
+                <span class="table-swipe-hint">Swipe <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+            <div class="cheat-card-body">
+                <div class="table-scroll">
+                    <table class="cs-table">
+                        <thead>
+                            <tr><th>Feature</th><th>HTML5</th><th>XML</th><th>JSON</th><th>YAML</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td><strong>Primary Role</strong></td><td>Display web UI</td><td>Strict data exchange</td><td>REST API data payload</td><td>DevOps/CI configs</td></tr>
+                            <tr><td><strong>Custom Tags?</strong></td><td>No (fixed tags)</td><td>Yes (user-defined)</td><td>Key-value pairs</td><td>Key-value + indent</td></tr>
+                            <tr><td><strong>Case-Sensitive?</strong></td><td>No (lowercase rec.)</td><td>Yes (strict)</td><td>Yes (double quotes)</td><td>Yes (spaces only)</td></tr>
+                            <tr><td><strong>Size &amp; Speed</strong></td><td>Medium</td><td>Verbose / slower</td><td>Compact / blazing fast</td><td>Very readable</td></tr>
+                            <tr><td><strong>Comments?</strong></td><td><code>&lt;!-- ... --&gt;</code></td><td><code>&lt;!-- ... --&gt;</code></td><td>Not allowed</td><td><code># comment</code></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="hairpin-track table-hairpin"><div class="hairpin-thumb"></div></div>
+            </div>
+        </div>
+
+        <div class="cheat-card">
+            <div class="cheat-card-head">
+                <h2><i class="fa-solid fa-bolt"></i> Rapid Revision Snapshot (6 High-Yield Anchors)</h2>
+            </div>
+            <div class="cheat-card-body">
+                <div class="mini-grid">
+                    <div class="mini-box">
+                        <h3><i class="fa-solid fa-box"></i> CSS Box &amp; Specificity</h3>
+                        <ul>
+                            <li><strong>Layers:</strong> Content → Padding → Border → Margin</li>
+                            <li><strong>Sizing:</strong> <code>border-box</code> keeps width fixed</li>
+                            <li><strong>Order:</strong> Tag &lt; Class &lt; ID &lt; Inline &lt; <code>!important</code></li>
+                            <li><strong>Axes:</strong> Flex (1D) vs Grid (2D)</li>
+                        </ul>
+                    </div>
+                    <div class="mini-box">
+                        <h3><i class="fa-solid fa-database"></i> Client Storage</h3>
+                        <ul>
+                            <li><strong>Cookie:</strong> ~4 KB · sent on every request</li>
+                            <li><strong>localStorage:</strong> ~5–10 MB · persistent</li>
+                            <li><strong>sessionStorage:</strong> Tab-scoped only</li>
+                            <li><strong>IndexedDB:</strong> Large structured data</li>
+                        </ul>
+                    </div>
+                    <div class="mini-box">
+                        <h3><i class="fa-solid fa-shield-halved"></i> Web Security Fixes</h3>
+                        <ul>
+                            <li><strong>XSS:</strong> Escape + <code>textContent</code> + CSP</li>
+                            <li><strong>CSRF:</strong> Token + <code>SameSite</code> cookie</li>
+                            <li><strong>SQLi:</strong> Prepared statements</li>
+                            <li><strong>Clickjack:</strong> <code>X-Frame-Options</code></li>
+                        </ul>
+                    </div>
+                    <div class="mini-box">
+                        <h3><i class="fa-solid fa-gauge-high"></i> Core Web Vitals</h3>
+                        <ul>
+                            <li><strong>LCP (Load):</strong> ≤ 2.5 seconds</li>
+                            <li><strong>INP (React):</strong> ≤ 200 ms (replaced FID)</li>
+                            <li><strong>CLS (Shift):</strong> ≤ 0.1 visual stability</li>
+                            <li><strong>Contrast:</strong> WCAG AA ≥ 4.5:1</li>
+                        </ul>
+                    </div>
+                    <div class="mini-box">
+                        <h3><i class="fa-solid fa-network-wired"></i> Key Web Ports</h3>
+                        <ul>
+                            <li><strong>80:</strong> HTTP · <strong>443:</strong> HTTPS (TLS)</li>
+                            <li><strong>53:</strong> DNS · <strong>21/22:</strong> FTP / SSH</li>
+                            <li><strong>3306:</strong> MySQL · <strong>5432:</strong> PostgreSQL</li>
+                            <li><strong>127.0.0.1:</strong> IPv4 · <strong>::1:</strong> IPv6</li>
+                        </ul>
+                    </div>
+                    <div class="mini-box">
+                        <h3><i class="fa-solid fa-code-branch"></i> Git Core Flow</h3>
+                        <ul>
+                            <li><code>git add</code> → Stage changes</li>
+                            <li><code>git commit</code> → Save local snapshot</li>
+                            <li><code>git pull</code> → Fetch + merge remote</li>
+                            <li><code>git push</code> → Upload to GitHub/GitLab</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-heading-divider">
+            <span class="divider-tag"><span class="divider-tag-lead"><i class="fa-solid fa-triangle-exclamation"></i> Top 18</span> <span>Exam Traps &amp; Confusions</span></span>
+        </div>
+
+        <div class="traps-grid">
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 1: HTML vs XML Rules</div>
+                <p class="trap-desc">HTML is forgiving & case-insensitive with fixed tags. XML is strict, case-sensitive, allows custom tags, requires exactly ONE root element, and demands every tag be closed.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 2: GET vs POST</div>
+                <p class="trap-desc">GET appends parameters visibly in URL (idempotent, cacheable, size-limited — never for passwords). POST sends data inside HTTP body (safe for logins & file uploads).</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 3: display: none vs visibility: hidden</div>
+                <p class="trap-desc">display: none removes the element completely AND collapses its space. visibility: hidden hides it visually while leaving an empty gap in layout.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 4: == vs === in JavaScript</div>
+                <p class="trap-desc">== performs loose comparison with type coercion (5 == '5' is true). === checks BOTH value AND type (5 === '5' is false).</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 5: var vs let vs const</div>
+                <p class="trap-desc">var is function-scoped and hoisted as undefined. let and const are block-scoped inside the Temporal Dead Zone; const prevents reassignment.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 6: readonly vs disabled</div>
+                <p class="trap-desc">readonly input stays focusable and IS submitted with the form. disabled input is grayed out and EXCLUDED from form submission.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 7: 401 vs 403 HTTP Status</div>
+                <p class="trap-desc">401 Unauthorized means 'Who are you?' (login/auth required). 403 Forbidden means 'I know you, but permission denied'.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 8: 301 vs 302 Redirect</div>
+                <p class="trap-desc">301 is a PERMANENT redirect (transfers SEO equity). 302 is a TEMPORARY redirect (original URL remains indexed).</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 9: localStorage vs sessionStorage vs Cookie</div>
+                <p class="trap-desc">localStorage persists with no expiry (~5–10 MB). sessionStorage dies on tab close. Cookies are tiny (~4 KB) and travel on every HTTP request.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 10: XSS vs CSRF</div>
+                <p class="trap-desc">XSS injects malicious JavaScript into a site (fix: escaping + CSP). CSRF tricks a logged-in browser into unwanted requests (fix: CSRF token + SameSite).</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 11: Flexbox vs CSS Grid</div>
+                <p class="trap-desc">Flexbox is 1-DIMENSIONAL (row OR column). CSS Grid is 2-DIMENSIONAL (rows AND columns simultaneously).</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 12: em vs rem Units</div>
+                <p class="trap-desc">em scales relative to its immediate parent font-size (compounds when nested). rem always scales relative to the root &lt;html&gt; font-size.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 13: async vs defer Script</div>
+                <p class="trap-desc">async downloads in parallel and executes IMMEDIATELY (may break order). defer downloads in parallel and runs IN ORDER after HTML parsing.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 14: include vs require in PHP</div>
+                <p class="trap-desc">If the file is missing, include emits a warning and continues execution. require throws a fatal error and stops the script immediately.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 15: JSON vs JS Object Literal</div>
+                <p class="trap-desc">JSON requires DOUBLE-quoted keys, forbids single quotes, comments, and trailing commas. JS object literals allow all three.</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 16: LCP vs INP vs CLS</div>
+                <p class="trap-desc">LCP = loading speed (≤ 2.5s). INP = interactivity responsiveness (≤ 200ms, replaced FID). CLS = visual layout stability (≤ 0.1).</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 17: Deep Web vs Dark Web</div>
+                <p class="trap-desc">Deep Web is simply non-indexed private pages (email inbox, banking). Dark Web is a tiny subset reachable only via overlay networks like Tor (.onion).</p>
+            </div>
+            <div class="trap-card">
+                <div class="trap-title"><i class="fa-solid fa-circle-xmark"></i> Trap 18: robots.txt Is NOT Security</div>
+                <p class="trap-desc">robots.txt only politely asks crawlers not to index paths — anyone can still open those URLs. Always protect private routes with real authentication.</p>
+            </div>
+        </div>
+
+        <div class="section-heading-divider">
+            <span class="divider-tag"><span class="divider-tag-lead"><i class="fa-solid fa-bolt"></i> 350</span> <span>Bilingual High-Yield One-Liners</span></span>
+        </div>
+
+        <div class="ol-block-head" id="ol-1">
+            <h3>Part 1: HTML5 Structure, Semantic Tags, Forms &amp; APIs</h3>
+            <span>Facts 1–50</span>
+        </div>
+        <div class="facts-list">
+<div class="fact-row"><div class="fact-num">1</div><div class="fact-body"><div class="fact-en">HTML stands for HyperText Markup Language — the standard language that structures web page content. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">HTML (HyperText Markup Language) वेब पेज का ढाँचा (structure) बनाने की मानक भाषा है।</div></div></div>
+<div class="fact-row"><div class="fact-num">2</div><div class="fact-body"><div class="fact-en">Tim Berners-Lee invented HTML and the World Wide Web at CERN in 1989–1991. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Tim Berners-Lee ने 1989–1991 में CERN में WWW और HTML का आविष्कार किया था।</div></div></div>
+<div class="fact-row"><div class="fact-num">3</div><div class="fact-body"><div class="fact-en">HTML is a markup language, not a programming language — it lacks loops and conditional logic. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">HTML एक markup भाषा है, programming भाषा नहीं; इसमें loops या if-else logic नहीं होता।</div></div></div>
+<div class="fact-row"><div class="fact-num">4</div><div class="fact-body"><div class="fact-en">Every modern HTML5 document begins with &lt;!DOCTYPE html&gt; to trigger standards rendering mode. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">आधुनिक HTML5 दस्तावेज़ की शुरुआत &lt;!DOCTYPE html&gt; से होती है जो browser को standards mode में चलाती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">5</div><div class="fact-body"><div class="fact-en">The root element &lt;html&gt; wraps two primary children: &lt;head&gt; (metadata) and &lt;body&gt; (visible content). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">&lt;html&gt; root tag के अंदर दो मुख्य भाग होते हैं: &lt;head&gt; (metadata) और &lt;body&gt; (दिखने वाला content)।</div></div></div>
+<div class="fact-row"><div class="fact-num">6</div><div class="fact-body"><div class="fact-en">&lt;meta charset='UTF-8'&gt; ensures multilingual characters including Hindi (Devanagari) display properly. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">&lt;meta charset='UTF-8'&gt; से हिंदी (देवनागरी) सहित सभी भाषाओं के अक्षर सही से दिखाई देते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">7</div><div class="fact-body"><div class="fact-en">&lt;meta name='viewport' content='width=device-width, initial-scale=1.0'&gt; enables responsive mobile scaling. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Viewport meta tag से वेबसाइट मोबाइल स्क्रीन के आकार के अनुसार सही से फिट होती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">8</div><div class="fact-body"><div class="fact-en">HTML provides six heading levels from &lt;h1&gt; (most important) to &lt;h6&gt; (smallest/least). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">HTML में &lt;h1&gt; (सबसे मुख्य) से लेकर &lt;h6&gt; (सबसे छोटा) तक 6 heading levels होते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">9</div><div class="fact-body"><div class="fact-en">Block-level elements (&lt;div&gt;, &lt;p&gt;, &lt;section&gt;, &lt;h1&gt;) start on a new line and occupy full available width. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Block-level elements (जैसे &lt;div&gt;, &lt;p&gt;, &lt;h1&gt;) हमेशा नई लाइन से शुरू होते हैं और पूरी चौड़ाई घेरते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">10</div><div class="fact-body"><div class="fact-en">Inline elements (&lt;span&gt;, &lt;a&gt;, &lt;strong&gt;, &lt;em&gt;, &lt;img&gt;) flow within a line and take only content width. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Inline elements (जैसे &lt;span&gt;, &lt;a&gt;, &lt;strong&gt;) उसी लाइन में रहते हैं और केवल ज़रूरी चौड़ाई लेते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">11</div><div class="fact-body"><div class="fact-en">HTML tags are case-insensitive, yet lowercase tags are strongly recommended in modern HTML5. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">HTML tags case-insensitive होते हैं, पर आधुनिक HTML5 में lowercase लिखना सर्वोत्तम माना जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">12</div><div class="fact-body"><div class="fact-en">Void (empty/self-closing) elements like &lt;br&gt;, &lt;hr&gt;, &lt;img&gt;, &lt;input&gt;, &lt;meta&gt;, and &lt;link&gt; need no closing tag. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Empty/void tags जैसे &lt;br&gt;, &lt;hr&gt;, &lt;img&gt;, &lt;input&gt;, &lt;meta&gt;, &lt;link&gt; के लिए closing tag नहीं लगता।</div></div></div>
+<div class="fact-row"><div class="fact-num">13</div><div class="fact-body"><div class="fact-en">HTML comments are written as &lt;!-- comment text --&gt; and remain invisible on the rendered page. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">HTML comment &lt;!-- ... --&gt; के रूप में लिखा जाता है और webpage पर दिखाई नहीं देता।</div></div></div>
+<div class="fact-row"><div class="fact-num">14</div><div class="fact-body"><div class="fact-en">Ordered lists use &lt;ol&gt;, unordered bullet lists use &lt;ul&gt;, and each item uses &lt;li&gt;. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Ordered list के लिए &lt;ol&gt;, bulleted list के लिए &lt;ul&gt; और हर item के लिए &lt;li&gt; प्रयोग होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">15</div><div class="fact-body"><div class="fact-en">Description lists use &lt;dl&gt; (container), &lt;dt&gt; (term), and &lt;dd&gt; (definition/description). <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Description list में &lt;dl&gt; container, &lt;dt&gt; शब्द और &lt;dd&gt; उसकी परिभाषा दर्शाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">16</div><div class="fact-body"><div class="fact-en">Hyperlinks use the anchor tag &lt;a href='URL'&gt;; target='_blank' opens the destination in a new tab. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Hyperlink &lt;a href='...'&gt; से बनता है और target='_blank' लिंक को नई tab में खोलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">17</div><div class="fact-body"><div class="fact-en">Use rel='noopener noreferrer' alongside target='_blank' to prevent tabnabbing security risks. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">target='_blank' के साथ rel='noopener noreferrer' लगाना सुरक्षा के लिए बेहतर माना जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">18</div><div class="fact-body"><div class="fact-en">mailto: and tel: URI schemes inside href open the user's default email client or phone dialer. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">href में mailto: से email app और tel: से phone dialer सीधे खुल जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">19</div><div class="fact-body"><div class="fact-en">The alt attribute on &lt;img&gt; supplies fallback text for broken images, screen readers, and SEO. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">&lt;img&gt; का alt attribute छवि न लोड होने पर text दिखाता है और SEO/accessibility बढ़ाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">20</div><div class="fact-body"><div class="fact-en">HTML tables use &lt;table&gt;, &lt;thead&gt;, &lt;tbody&gt;, &lt;tfoot&gt;, &lt;tr&gt; (row), &lt;th&gt; (header), and &lt;td&gt; (data cell). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">HTML table में &lt;tr&gt; row, &lt;th&gt; heading cell और &lt;td&gt; सामान्य data cell बनाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">21</div><div class="fact-body"><div class="fact-en">colspan merges cells horizontally across columns; rowspan merges cells vertically across rows. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">colspan कई columns को आड़े (horizontal) और rowspan कई rows को खड़े (vertical) जोड़ता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">22</div><div class="fact-body"><div class="fact-en">Semantic HTML5 tags (&lt;header&gt;, &lt;nav&gt;, &lt;main&gt;, &lt;article&gt;, &lt;section&gt;, &lt;aside&gt;, &lt;footer&gt;) clarify meaning. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Semantic HTML5 tags पेज के अलग-अलग भागों का सही अर्थ browser और search engines को बताते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">23</div><div class="fact-body"><div class="fact-en">Use &lt;strong&gt; and &lt;em&gt; for semantic importance/emphasis; &lt;b&gt; and &lt;i&gt; are purely visual styling. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">&lt;strong&gt; व &lt;em&gt; अर्थपूर्ण महत्व दर्शाते हैं जबकि &lt;b&gt; व &lt;i&gt; केवल दिखावट बदलते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">24</div><div class="fact-body"><div class="fact-en">HTML5 native multimedia tags &lt;audio&gt; and &lt;video&gt; play media directly without Flash plugins. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">HTML5 के &lt;audio&gt; और &lt;video&gt; tags बिना किसी plugin के सीधे media चलाते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">25</div><div class="fact-body"><div class="fact-en">&lt;canvas&gt; draws dynamic raster 2D/3D graphics via JavaScript; &lt;svg&gt; renders crisp vector XML graphics. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">&lt;canvas&gt; JS से pixel graphics बनाता है जबकि &lt;svg&gt; XML आधारित scalable vector graphics देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">26</div><div class="fact-body"><div class="fact-en">An &lt;iframe&gt; embeds another external HTML page inside the current webpage document. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">&lt;iframe&gt; एक webpage के भीतर दूसरा webpage दिखाने के लिए उपयोग होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">27</div><div class="fact-body"><div class="fact-en">Entity references display reserved symbols: &lt; (&lt;), &gt; (&gt;), &amp; (&), &copy; (©), &nbsp; (space). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">विशेष चिह्न दिखाने के लिए HTML entities जैसे &lt;, &gt;, &amp;, &copy;, &nbsp; उपयोग होती हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">28</div><div class="fact-body"><div class="fact-en">HTML forms wrap controls inside &lt;form action='URL' method='GET|POST'&gt;. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Web form &lt;form&gt; tag के भीतर action (destination URL) और method (GET/POST) के साथ बनता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">29</div><div class="fact-body"><div class="fact-en">GET appends form fields in the URL query string (visible, cached, length-limited, idempotent). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">GET data को URL में जोड़कर भेजता है — इसलिए password या बड़ा data GET से नहीं भेजना चाहिए।</div></div></div>
+<div class="fact-row"><div class="fact-num">30</div><div class="fact-body"><div class="fact-en">POST sends form data inside the HTTP request body, suitable for passwords, mutations, and file uploads. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">POST data को HTTP request body में भेजता है, जो login forms और file uploads के लिए सही है।</div></div></div>
+<div class="fact-row"><div class="fact-num">31</div><div class="fact-body"><div class="fact-en">File uploads in HTML forms require method='POST' AND enctype='multipart/form-data'. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Form से file upload करने के लिए enctype='multipart/form-data' लगाना अनिवार्य है।</div></div></div>
+<div class="fact-row"><div class="fact-num">32</div><div class="fact-body"><div class="fact-en">HTML5 added native input types: email, url, tel, number, range, date, time, color, and search. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">HTML5 ने email, number, date, range, color और search जैसे नए input types जोड़े।</div></div></div>
+<div class="fact-row"><div class="fact-num">33</div><div class="fact-body"><div class="fact-en">Radio buttons share the same name attribute so the user can pick only one option in the group. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Radio buttons का name समान रखने पर user एक समूह में केवल एक ही विकल्प चुन सकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">34</div><div class="fact-body"><div class="fact-en">Checkboxes allow selecting zero, one, or multiple independent options simultaneously. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Checkboxes से user एक साथ कई विकल्प चुन सकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">35</div><div class="fact-body"><div class="fact-en">&lt;label for='id'&gt; links descriptive text to an input element, improving accessibility and tap targets. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">&lt;label for='id'&gt; text को input से जोड़ता है; label पर click करने से input सक्रिय हो जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">36</div><div class="fact-body"><div class="fact-en">Validation attributes required, minlength, maxlength, pattern, min, and max validate inputs client-side. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">required, pattern, minlength, maxlength आदि browser पर ही form validation करते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">37</div><div class="fact-body"><div class="fact-en">readonly keeps a field visible and submits its value; disabled grays it out and excludes it from submission. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">readonly field का मान form के साथ submit होता है, पर disabled field का मान submit नहीं होता।</div></div></div>
+<div class="fact-row"><div class="fact-num">38</div><div class="fact-body"><div class="fact-en">&lt;select&gt; creates a dropdown menu populated with &lt;option&gt; items; &lt;textarea&gt; captures multi-line text. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Dropdown के लिए &lt;select&gt;/&lt;option&gt; और कई लाइनों के text के लिए &lt;textarea&gt; लगता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">39</div><div class="fact-body"><div class="fact-en">data-* attributes (e.g., data-ch='14') store custom private metadata directly inside HTML elements. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">data-* attributes HTML elements में custom जानकारी रखने का मानक HTML5 तरीका हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">40</div><div class="fact-body"><div class="fact-en">loading='lazy' on &lt;img&gt; and &lt;iframe&gt; defers off-screen downloads to speed up initial page load. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">loading='lazy' स्क्रीन से नीचे की images को तब तक load नहीं होने देता जब तक user scroll न करे।</div></div></div>
+<div class="fact-row"><div class="fact-num">41</div><div class="fact-body"><div class="fact-en">aria-* attributes (Accessible Rich Internet Applications) help screen readers interpret custom widgets. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">ARIA attributes दिव्यांग users के screen readers को custom UI controls समझाने में मदद करते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">42</div><div class="fact-body"><div class="fact-en">The &lt;link&gt; tag lives in &lt;head&gt; for external CSS/favicons; &lt;script&gt; loads JS files (defer or async). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">&lt;link&gt; से CSS/favicon जुड़ता है और &lt;script&gt; से JavaScript files load होती हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">43</div><div class="fact-body"><div class="fact-en">&lt;script defer&gt; downloads in parallel and executes in order AFTER HTML parsing finishes. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">defer attribute script को background में download करता है और HTML पूरा पढ़ने के बाद क्रम से चलाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">44</div><div class="fact-body"><div class="fact-en">&lt;script async&gt; downloads in parallel and executes immediately once ready, potentially out of order. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">async script download होते ही तुरंत चलती है — analytics जैसे स्वतंत्र scripts के लिए ठीक है।</div></div></div>
+<div class="fact-row"><div class="fact-num">45</div><div class="fact-body"><div class="fact-en">The id attribute must be unique across a page; the class attribute can be reused on many elements. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">एक पेज पर id unique होती है, जबकि एक ही class कई elements पर बार-बार लगाई जा सकती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">46</div><div class="fact-body"><div class="fact-en">Favicons are tiny icons declared via &lt;link rel='icon'&gt; displayed on browser tabs and bookmarks. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Browser tab और bookmarks पर दिखने वाला छोटा लोगो favicon कहलाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">47</div><div class="fact-body"><div class="fact-en">HTML5 Storage APIs include localStorage (persistent), sessionStorage (per tab), and IndexedDB (large structured). <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">localStorage स्थायी, sessionStorage tab तक सीमित और IndexedDB बड़े data के लिए होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">48</div><div class="fact-body"><div class="fact-en">Web Workers run heavy JavaScript tasks on background threads without freezing the main UI thread. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Web Workers भारी काम background thread में चलाते हैं ताकि webpage hang न हो।</div></div></div>
+<div class="fact-row"><div class="fact-num">49</div><div class="fact-body"><div class="fact-en">The Geolocation API requests the user's location with explicit browser permission over HTTPS. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Geolocation API user की अनुमति से (केवल HTTPS पर) device की location प्राप्त करती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">50</div><div class="fact-body"><div class="fact-en">W3C (World Wide Web Consortium) and WHATWG maintain open HTML and Web Platform standards. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">W3C और WHATWG खुले web standards (HTML/CSS/DOM) को विकसित और नियंत्रित करते हैं।</div></div></div>
+        </div>
+
+        <div class="ol-block-head" id="ol-51">
+            <h3>Part 2: CSS3, Box Model, Flexbox, Grid &amp; Responsive Design</h3>
+            <span>Facts 51–100</span>
+        </div>
+        <div class="facts-list">
+<div class="fact-row"><div class="fact-num">51</div><div class="fact-body"><div class="fact-en">CSS stands for Cascading Style Sheets — controls colors, fonts, spacing, layout, and animations. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">CSS (Cascading Style Sheets) webpage का रंग, font, spacing और पूरा layout तय करती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">52</div><div class="fact-body"><div class="fact-en">Three ways to attach CSS: Inline (style=''), Internal (&lt;style&gt; in head), and External (.css via &lt;link&gt;). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">CSS लगाने के तीन तरीके: Inline, Internal (&lt;style&gt;) और External (.css file)।</div></div></div>
+<div class="fact-row"><div class="fact-num">53</div><div class="fact-body"><div class="fact-en">External CSS is best practice because one cached stylesheet controls styling across an entire website. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">External CSS सबसे बेहतर है क्योंकि एक ही cached file पूरी वेबसाइट को नियंत्रित करती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">54</div><div class="fact-body"><div class="fact-en">CSS rule syntax combines a Selector with a Declaration Block: selector { property: value; }. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">CSS नियम में selector के बाद curly braces में property: value; लिखा जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">55</div><div class="fact-body"><div class="fact-en">CSS comments use /* comment */ syntax only — // single-line comments are invalid in plain CSS. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">CSS में केवल /* ... */ comment चलता है; // वाला comment काम नहीं करता।</div></div></div>
+<div class="fact-row"><div class="fact-num">56</div><div class="fact-body"><div class="fact-en">Class selector uses a dot (.box), ID selector uses a hash (#header), universal selector uses asterisk (*). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Class के लिए dot (.), ID के लिए hash (#) और सभी elements के लिए (*) selector लगता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">57</div><div class="fact-body"><div class="fact-en">CSS Specificity order (lowest to highest): Type/Element &lt; Class/Attr/Pseudo-class &lt; ID &lt; Inline &lt; !important. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Specificity क्रम: Element &lt; Class/Pseudo-class &lt; ID &lt; Inline style &lt; !important।</div></div></div>
+<div class="fact-row"><div class="fact-num">58</div><div class="fact-body"><div class="fact-en">Combinators: descendant (A B), direct child (A &gt; B), adjacent sibling (A + B), general sibling (A ~ B). <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Combinators: descendant (space), child (&gt;), adjacent sibling (+), general sibling (~)।</div></div></div>
+<div class="fact-row"><div class="fact-num">59</div><div class="fact-body"><div class="fact-en">Pseudo-classes (:hover, :focus, :active, :nth-child()) style elements based on state or position. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Pseudo-classes (:) किसी element की अवस्था या स्थिति (जैसे :hover, :nth-child) को style करती हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">60</div><div class="fact-body"><div class="fact-en">Pseudo-elements (::before, ::after, ::first-line) style virtual sub-parts without extra HTML tags. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Pseudo-elements (::) बिना अतिरिक्त HTML लिखे ::before या ::after जैसा content जोड़ते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">61</div><div class="fact-body"><div class="fact-en">The CSS Box Model consists of four nested layers: Content -&gt; Padding -&gt; Border -&gt; Margin. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">CSS Box Model की चार परतें अंदर से बाहर: Content → Padding → Border → Margin।</div></div></div>
+<div class="fact-row"><div class="fact-num">62</div><div class="fact-body"><div class="fact-en">box-sizing: border-box includes padding and border INSIDE the declared width and height. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">box-sizing: border-box से padding और border तय की गई width/height के भीतर ही शामिल रहते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">63</div><div class="fact-body"><div class="fact-en">By default, content-box adds padding and border ON TOP of declared width, often causing overflow. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Default content-box में padding व border width के ऊपर जुड़ जाते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">64</div><div class="fact-body"><div class="fact-en">Vertical margins between adjacent block siblings collapse into the larger single margin value. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">दो सटे हुए block elements के बीच का top/bottom margin जुड़ने के बजाय बड़े मान के बराबर हो जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">65</div><div class="fact-body"><div class="fact-en">display: none removes the element completely from layout flow; visibility: hidden keeps its empty space. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">display: none element की जगह भी खत्म कर देता है, जबकि visibility: hidden खाली जगह बचाए रखता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">66</div><div class="fact-body"><div class="fact-en">CSS position values are static (default), relative, absolute, fixed, and sticky. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">CSS की 5 position values: static (default), relative, absolute, fixed और sticky।</div></div></div>
+<div class="fact-row"><div class="fact-num">67</div><div class="fact-body"><div class="fact-en">position: relative offsets an element from its normal spot while preserving its original flow space. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">position: relative element को अपनी सामान्य जगह से खिसकाता है और मूल स्थान सुरक्षित रखता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">68</div><div class="fact-body"><div class="fact-en">position: absolute positions relative to the nearest positioned (non-static) ancestor element. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">position: absolute अपने सबसे नज़दीकी positioned ancestor के संदर्भ में स्थित होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">69</div><div class="fact-body"><div class="fact-en">position: fixed pins an element to the browser viewport even while the user scrolls. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">position: fixed element को scroll करने पर भी screen पर एक जगह स्थिर रखता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">70</div><div class="fact-body"><div class="fact-en">position: sticky behaves like relative until scrolling hits a threshold, then sticks like fixed. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">position: sticky सामान्य रहता है और scroll threshold पार करते ही fixed की तरह चिपक जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">71</div><div class="fact-body"><div class="fact-en">z-index controls stacking order along the depth axis — only works on positioned, flex, or grid items. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">z-index यह तय करता है कि कौन-सा element ऊपर दिखेगा (static elements पर काम नहीं करता)।</div></div></div>
+<div class="fact-row"><div class="fact-num">72</div><div class="fact-body"><div class="fact-en">Flexbox (display: flex) is a 1-dimensional layout system operating along a row OR column axis. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Flexbox 1-dimensional layout है जो एक बार में row या column की दिशा में items सजाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">73</div><div class="fact-body"><div class="fact-en">justify-content aligns flex items along the MAIN axis; align-items aligns along the CROSS axis. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Flexbox में justify-content मुख्य अक्ष पर और align-items लंबवत (cross) अक्ष पर align करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">74</div><div class="fact-body"><div class="fact-en">CSS Grid (display: grid) is a 2-dimensional layout engine controlling rows AND columns together. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">CSS Grid 2-dimensional layout है जो rows और columns दोनों को एक साथ नियंत्रित करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">75</div><div class="fact-body"><div class="fact-en">The fr unit in CSS Grid allocates a proportional fraction of remaining free container space. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">CSS Grid में fr unit बचे हुए खाली स्थान का आनुपातिक हिस्सा (fraction) बाँटता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">76</div><div class="fact-body"><div class="fact-en">Absolute CSS units include px; relative units include %, em, rem, vw, vh, and ch. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">em parent font-size, rem root (&lt;html&gt;) font-size, और vw/vh viewport के सापेक्ष होते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">77</div><div class="fact-body"><div class="fact-en">1rem always scales relative to the root &lt;html&gt; font-size (default 16px in most browsers). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">1rem हमेशा root &lt;html&gt; font-size (आमतौर पर 16px) के आधार पर मापा जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">78</div><div class="fact-body"><div class="fact-en">Media queries (@media (max-width: 768px) { ... }) power responsive layouts across screen sizes. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">@media queries अलग-अलग screen आकारों के लिए responsive design लागू करती हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">79</div><div class="fact-body"><div class="fact-en">CSS custom properties (variables) are declared as --primary: #2563eb and read via var(--primary). <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">CSS variables '--name' से बनते हैं और var(--name) से कहीं भी उपयोग किए जाते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">80</div><div class="fact-body"><div class="fact-en">Colors can be defined via Hex (#ff6600), rgb/rgba, hsl/hsla, or modern oklch() functions. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">CSS में रंग Hex, rgb/rgba, hsl/hsla या आधुनिक oklch() से लिखे जा सकते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">81</div><div class="fact-body"><div class="fact-en">RGBA and HSLA accept an alpha opacity channel ranging from 0 (transparent) to 1 (opaque). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">RGBA/HSLA में alpha मान 0 (पूर्ण पारदर्शी) से 1 (पूर्ण अपारदर्शी) तक होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">82</div><div class="fact-body"><div class="fact-en">opacity: 0 fades the entire element AND its children visually, yet the element still captures clicks. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">opacity: 0 element और उसके बच्चों को अदृश्य कर देता है पर वह space घेरता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">83</div><div class="fact-body"><div class="fact-en">overflow: hidden clips excess content; overflow: auto shows scrollbars only when needed. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">overflow: hidden अतिरिक्त content काटता है और overflow: auto जरूरत पड़ने पर scrollbar दिखाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">84</div><div class="fact-body"><div class="fact-en">text-overflow: ellipsis requires both white-space: nowrap and overflow: hidden to truncate cleanly. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Text के अंत में '...' दिखाने के लिए nowrap और overflow: hidden दोनों ज़रूरी हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">85</div><div class="fact-body"><div class="fact-en">CSS transitions animate smooth property changes on state trigger (e.g., hover); @keyframes drives multi-step animations. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">transition hover जैसी घटना पर धीरे बदलाव करता है, जबकि @keyframes बहु-चरणीय animation चलाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">86</div><div class="fact-body"><div class="fact-en">GPU-friendly properties transform and opacity animate smoothly at 60fps without triggering layout reflow. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">transform और opacity GPU पर तेज़ी से चलते हैं क्योंकि वे layout reflow नहीं करते।</div></div></div>
+<div class="fact-row"><div class="fact-num">87</div><div class="fact-body"><div class="fact-en">prefers-reduced-motion media query respects users who disable heavy motion animations for comfort. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">prefers-reduced-motion उन users के लिए animations धीमा/बंद करता है जिन्हें motion से असुविधा होती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">88</div><div class="fact-body"><div class="fact-en">prefers-color-scheme detects OS light or dark mode automatically for theme switching. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">prefers-color-scheme से वेबसाइट अपने-आप device की dark/light theme पहचान सकती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">89</div><div class="fact-body"><div class="fact-en">clamp(min, preferred, max) produces fluid typography that scales smoothly without extra media queries. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">clamp() से font-size mobile से desktop तक अपने-आप सही अनुपात में बदलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">90</div><div class="fact-body"><div class="fact-en">object-fit: cover crops an image proportionally to fill its container box without distortion. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">object-fit: cover छवि को बिना खींचे/बिगाड़े container में पूरा फिट कर देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">91</div><div class="fact-body"><div class="fact-en">aspect-ratio: 16 / 9 reserves responsive box height before media loads, preventing Cumulative Layout Shift. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">aspect-ratio image load होने से पहले सही जगह सुरक्षित रखकर layout shift (CLS) रोकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">92</div><div class="fact-body"><div class="fact-en">pointer-events: none lets mouse clicks pass straight through an overlay element to what sits beneath. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">pointer-events: none से clicks उस element के आर-पार नीचे वाले button तक पहुँच जाते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">93</div><div class="fact-body"><div class="fact-en">Tailwind CSS is a utility-first CSS framework; Bootstrap provides pre-styled responsive components. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Tailwind utility-first CSS framework है और Bootstrap बने-बनाए responsive components देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">94</div><div class="fact-body"><div class="fact-en">Sass/SCSS is a CSS preprocessor adding nesting, variables, mixins, and modules before compiling to CSS. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Sass/SCSS एक preprocessor है जो nesting और mixins जोड़ता है और बाद में सामान्य CSS में बदलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">95</div><div class="fact-body"><div class="fact-en">Critical CSS inlines above-the-fold styles inside &lt;head&gt; to improve First Contentful Paint speed. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Above-the-fold styles को inline करने से webpage पहली नज़र में तेज़ी से खुलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">96</div><div class="fact-body"><div class="fact-en">A CSS reset (or normalize) removes inconsistent default browser margins, paddings, and list styles. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">CSS reset अलग-अलग browsers के default spacing अंतर को बराबर कर देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">97</div><div class="fact-body"><div class="fact-en">@media print tailors page styling specifically for printing PDFs or paper (hiding navbars/buttons). <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">@media print का उपयोग पेज print या PDF बनाते समय navbars छिपाने और layout सुधारने के लिए होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">98</div><div class="fact-body"><div class="fact-en">CSS specificity tie-breaker: when two rules share identical specificity, the LAST rule in source order wins. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">समान specificity होने पर जो नियम CSS file में बाद में लिखा होता है, वही लागू होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">99</div><div class="fact-body"><div class="fact-en">calc(100% - 32px) mixes different CSS units mathematically at runtime inside property values. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">calc() अलग-अलग units (जैसे % और px) को जोड़ने-घटाने की सुविधा देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">100</div><div class="fact-body"><div class="fact-en">Minifying CSS strips whitespace and comments to shrink download size and speed up web performance. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">CSS minification अतिरिक्त spaces व comments हटाकर file size छोटा और page तेज़ करती है।</div></div></div>
+        </div>
+
+        <div class="ol-block-head" id="ol-101">
+            <h3>Part 3: JavaScript ES6+, DOM, Events, Async &amp; Frameworks</h3>
+            <span>Facts 101–150</span>
+        </div>
+        <div class="facts-list">
+<div class="fact-row"><div class="fact-num">101</div><div class="fact-body"><div class="fact-en">JavaScript (ECMAScript) was created by Brendan Eich in 1995 in just 10 days at Netscape. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">JavaScript (ECMAScript) को 1995 में Brendan Eich ने Netscape के लिए बनाया था।</div></div></div>
+<div class="fact-row"><div class="fact-num">102</div><div class="fact-body"><div class="fact-en">JavaScript is single-threaded, dynamically typed, interpreted/JIT-compiled, and completely distinct from Java. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">JavaScript एक single-threaded, dynamically typed भाषा है और इसका Java से कोई सीधा संबंध नहीं।</div></div></div>
+<div class="fact-row"><div class="fact-num">103</div><div class="fact-body"><div class="fact-en">Three variable declarations: var (function-scoped), let (block-scoped, mutable), const (block-scoped, no reassign). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">var function-scoped है; let और const block-scoped हैं (const को reassign नहीं किया जा सकता)।</div></div></div>
+<div class="fact-row"><div class="fact-num">104</div><div class="fact-body"><div class="fact-en">Modern JS prefers const by default, let when reassignment is needed, and avoids var. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">आधुनिक JavaScript में default const, बदलने पर let इस्तेमाल होता है और var से बचा जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">105</div><div class="fact-body"><div class="fact-en">Hoisting moves declarations to scope top: var initializes as undefined; let/const enter the Temporal Dead Zone. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">var hoisting में undefined बनता है, जबकि let/const declaration से पहले ReferenceError देते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">106</div><div class="fact-body"><div class="fact-en">JavaScript has 7 primitive types: string, number, bigint, boolean, undefined, symbol, and null. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">JS के 7 primitive types: string, number, bigint, boolean, undefined, symbol और null।</div></div></div>
+<div class="fact-row"><div class="fact-num">107</div><div class="fact-body"><div class="fact-en">typeof null famously returns 'object' due to a legacy bug from JavaScript's earliest release. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">पुराने legacy bug के कारण typeof null का परिणाम 'object' आता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">108</div><div class="fact-body"><div class="fact-en">== performs loose equality with type coercion; === performs strict equality checking value AND type. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">== केवल मान (type बदलकर) जाँचता है, जबकि === मान और data type दोनों सख्ती से जाँचता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">109</div><div class="fact-body"><div class="fact-en">Falsy values in JS are exactly: false, 0, -0, 0n, '', null, undefined, and NaN. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">JS में ये 8 values falsy होती हैं: false, 0, -0, 0n, '', null, undefined और NaN।</div></div></div>
+<div class="fact-row"><div class="fact-num">110</div><div class="fact-body"><div class="fact-en">Arrow functions (=&gt;) offer concise syntax and lexically inherit 'this' from their surrounding scope. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Arrow functions (=&gt;) छोटा syntax देते हैं और बाहर के scope का 'this' ही उपयोग करते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">111</div><div class="fact-body"><div class="fact-en">A closure lets an inner function remember variables from its outer scope even after the outer returns. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Closure में अंदर का function बाहर के function के variables को बाद में भी याद रखता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">112</div><div class="fact-body"><div class="fact-en">The DOM (Document Object Model) represents an HTML page as a live hierarchical tree of JS objects. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">DOM पूरे HTML पेज को एक tree संरचना में बदलता है जिसे JavaScript से बदला जा सकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">113</div><div class="fact-body"><div class="fact-en">document.querySelector() returns the FIRST matching element; querySelectorAll() returns a NodeList of all. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">querySelector() पहला match देता है, जबकि querySelectorAll() सभी matches की list देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">114</div><div class="fact-body"><div class="fact-en">textContent reads/writes plain text safely; innerHTML parses HTML tags (risks XSS with untrusted input). <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">textContent सुरक्षित plain text देता है; innerHTML HTML parse करता है इसलिए XSS का खतरा रहता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">115</div><div class="fact-body"><div class="fact-en">addEventListener('click', handler) attaches events cleanly without overwriting existing listeners. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">addEventListener() बिना पुराने handlers हटाए नए events जोड़ने का मानक तरीका है।</div></div></div>
+<div class="fact-row"><div class="fact-num">116</div><div class="fact-body"><div class="fact-en">Event bubbling travels UP from target child to parent; event capturing travels DOWN from root to target. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Event bubbling child से parent की ओर ऊपर, और capturing root से child की ओर नीचे जाती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">117</div><div class="fact-body"><div class="fact-en">event.preventDefault() stops default browser behavior such as form submission or link navigation. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">event.preventDefault() form submit या link खुलने जैसी default क्रिया को रोक देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">118</div><div class="fact-body"><div class="fact-en">event.stopPropagation() prevents an event from bubbling further up to ancestor elements. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">event.stopPropagation() event को ऊपर के parent elements तक जाने से रोकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">119</div><div class="fact-body"><div class="fact-en">Event delegation puts one listener on a parent container to handle clicks from many dynamic children. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Event delegation में एक ही parent listener कई dynamic child items के events संभाल लेता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">120</div><div class="fact-body"><div class="fact-en">Array methods map(), filter(), and reduce() transform, select, and aggregate elements immutably. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">map() बदलता है, filter() छाँटता है, और reduce() सभी elements को एक परिणाम में जोड़ता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">121</div><div class="fact-body"><div class="fact-en">JSON.stringify() converts a JS object into a JSON string; JSON.parse() converts JSON text back to an object. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">JSON.stringify object को text में, और JSON.parse JSON text को वापस object में बदलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">122</div><div class="fact-body"><div class="fact-en">Template literals use backticks (`Hello ${name}`) for interpolation and clean multi-line strings. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Backticks (`...`) से strings के अंदर सीधे ${variable} लिखा जा सकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">123</div><div class="fact-body"><div class="fact-en">Spread operator (...) expands arrays/objects; destructuring extracts values cleanly into named variables. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Spread (...) values फैलाता है और destructuring object/array से सीधे variables निकालता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">124</div><div class="fact-body"><div class="fact-en">Optional chaining (?.) safely reads nested properties returning undefined instead of throwing TypeError. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Optional chaining (?.) missing nested property पर error देने के बजाय undefined लौटाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">125</div><div class="fact-body"><div class="fact-en">Nullish coalescing (??) falls back only on null or undefined — unlike || which triggers on 0 or ''. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">?? केवल null या undefined होने पर ही default देता है (0 या '' को नहीं बदलता)।</div></div></div>
+<div class="fact-row"><div class="fact-num">126</div><div class="fact-body"><div class="fact-en">A Promise represents an eventual async result with three states: Pending, Fulfilled, or Rejected. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Promise की तीन अवस्थाएँ होती हैं: Pending, Fulfilled और Rejected।</div></div></div>
+<div class="fact-row"><div class="fact-num">127</div><div class="fact-body"><div class="fact-en">async / await builds readable synchronous-looking syntax directly on top of JavaScript Promises. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">async/await Promises को आसान, पढ़ने योग्य क्रमबद्ध code की तरह लिखने देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">128</div><div class="fact-body"><div class="fact-en">The fetch() API performs modern HTTP requests returning a Promise resolving to a Response object. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">fetch() API सर्वर से data मंगाने के लिए आधुनिक Promise-आधारित तरीका है।</div></div></div>
+<div class="fact-row"><div class="fact-num">129</div><div class="fact-body"><div class="fact-en">AJAX (Asynchronous JavaScript and XML) updates parts of a page without a full browser reload. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">AJAX बिना पूरा पेज reload किए server से data लाकर केवल ज़रूरी हिस्सा update करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">130</div><div class="fact-body"><div class="fact-en">The Event Loop executes synchronous call stack code first, then Microtasks (Promises), then Macrotasks (setTimeout). <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Event Loop पहले सामान्य stack, फिर Microtasks (Promises) और अंत में Macrotasks (setTimeout) चलाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">131</div><div class="fact-body"><div class="fact-en">setTimeout(fn, ms) runs a callback once after delay; setInterval(fn, ms) repeats it periodically. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">setTimeout एक बार देरी से चलता है, जबकि setInterval हर निश्चित समय पर बार-बार चलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">132</div><div class="fact-body"><div class="fact-en">localStorage persists data with no expiration; sessionStorage clears automatically when the tab closes. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">localStorage में data tab बंद करने पर भी रहता है; sessionStorage tab बंद होते ही मिट जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">133</div><div class="fact-body"><div class="fact-en">Same-Origin Policy blocks scripts from reading responses across different scheme, host, or port. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Same-Origin Policy अलग domain/port/protocol से data पढ़ने से रोककर सुरक्षा देती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">134</div><div class="fact-body"><div class="fact-en">CORS (Cross-Origin Resource Sharing) lets servers explicitly whitelist trusted external origins via headers. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">CORS HTTP headers के जरिए सर्वर को तय करने देता है कि कौन-से बाहरी domains data पढ़ सकते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">135</div><div class="fact-body"><div class="fact-en">Debouncing delays execution until user stops typing/resizing; throttling caps execution to once per interval. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Debounce रुकने के बाद चलाता है (search box), throttle निश्चित अंतराल पर सीमित करता है (scroll)।</div></div></div>
+<div class="fact-row"><div class="fact-num">136</div><div class="fact-body"><div class="fact-en">try { ... } catch (err) { ... } finally { ... } handles runtime exceptions cleanly without crashing. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">try-catch-finally runtime errors को पकड़कर सुरक्षित तरीके से संभालता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">137</div><div class="fact-body"><div class="fact-en">ES Modules use import and export keywords to organize code into reusable encapsulated files. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">ES Modules (import/export) बड़े JavaScript code को छोटे reusable files में बाँटते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">138</div><div class="fact-body"><div class="fact-en">TypeScript adds static compile-time typing on top of JavaScript to catch bugs before runtime. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">TypeScript, JavaScript में static type checking जोड़ता है जिससे run होने से पहले errors पकड़े जाते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">139</div><div class="fact-body"><div class="fact-en">Node.js executes JavaScript on the server outside browsers using Google's V8 engine. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Node.js, Chrome के V8 engine के साथ server-side JavaScript चलाने का runtime है।</div></div></div>
+<div class="fact-row"><div class="fact-num">140</div><div class="fact-body"><div class="fact-en">npm (Node Package Manager) installs and manages third-party JavaScript libraries via package.json. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">npm JavaScript packages को install और manage करता है जिसकी सूची package.json में रहती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">141</div><div class="fact-body"><div class="fact-en">React, Vue, and Angular are leading front-end frameworks for building Single Page Applications (SPAs). <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">React, Vue और Angular आधुनिक Single Page Applications (SPA) बनाने के प्रमुख frameworks हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">142</div><div class="fact-body"><div class="fact-en">A Virtual DOM (used by React) diffs UI changes in memory to batch minimal real DOM updates. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Virtual DOM memory में बदलावों की तुलना कर वास्तविक DOM को कम-से-कम बार update करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">143</div><div class="fact-body"><div class="fact-en">PWA (Progressive Web App) combines Service Workers and a manifest to deliver offline, installable apps. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">PWA Service Worker और manifest की मदद से वेबसाइट को app जैसा installable और offline-capable बनाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">144</div><div class="fact-body"><div class="fact-en">WebAssembly (Wasm) runs near-native binary modules compiled from C/C++/Rust inside modern browsers. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">WebAssembly (Wasm) browser में C/C++/Rust जैसे तेज़ binary code को चलाने की अनुमति देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">145</div><div class="fact-body"><div class="fact-en">jQuery popularized concise cross-browser DOM manipulation with $('selector') syntax. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">jQuery ने $('selector') की मदद से आसान DOM और AJAX coding को लोकप्रिय बनाया था।</div></div></div>
+<div class="fact-row"><div class="fact-num">146</div><div class="fact-body"><div class="fact-en">Strict mode ('use strict';) catches silent JS mistakes such as accidental global variables. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">'use strict'; लिखने से JS बिना declare किए global variables जैसी गलतियों पर error देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">147</div><div class="fact-body"><div class="fact-en">window is the global browser object; document, location, history, and navigator live beneath it. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Browser में window मुख्य global object है जिसके अंदर document, history और navigator होते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">148</div><div class="fact-body"><div class="fact-en">console.log(), console.table(), and browser DevTools help inspect errors, network calls, and timing. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Browser DevTools और console.log() errors, network requests और speed जांचने के मुख्य साधन हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">149</div><div class="fact-body"><div class="fact-en">NaN is the only JavaScript value not equal to itself — test using Number.isNaN(). <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">JS में NaN === NaN हमेशा false होता है; इसे जांचने के लिए Number.isNaN() लगाएँ।</div></div></div>
+<div class="fact-row"><div class="fact-num">150</div><div class="fact-body"><div class="fact-en">JavaScript garbage collection automatically frees unreachable objects using mark-and-sweep. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">JS का garbage collector mark-and-sweep से उन objects की memory मुक्त कर देता है जो अब उपयोग में नहीं हैं।</div></div></div>
+        </div>
+
+        <div class="ol-block-head" id="ol-151">
+            <h3>Part 4: HTTP/HTTPS, Status Codes, REST APIs, DNS &amp; Caching</h3>
+            <span>Facts 151–200</span>
+        </div>
+        <div class="facts-list">
+<div class="fact-row"><div class="fact-num">151</div><div class="fact-body"><div class="fact-en">HTTP stands for HyperText Transfer Protocol — stateless request-response protocol on TCP port 80. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">HTTP एक stateless request-response protocol है जो default TCP port 80 पर चलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">152</div><div class="fact-body"><div class="fact-en">HTTPS runs HTTP encrypted inside TLS/SSL over TCP port 443 for confidentiality and integrity. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">HTTPS, TLS/SSL encryption के साथ TCP port 443 पर सुरक्षित संचार करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">153</div><div class="fact-body"><div class="fact-en">HTTP is stateless by design: servers forget previous requests unless cookies, sessions, or tokens track state. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">HTTP stateless है — user की पहचान बनाए रखने के लिए cookies, sessions या tokens लगते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">154</div><div class="fact-body"><div class="fact-en">HTTP/1.1 adds persistent keep-alive; HTTP/2 introduces multiplexing; HTTP/3 runs over QUIC (UDP). <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">HTTP/2 multiplexing देता है और HTTP/3 तेज़ connection के लिए TCP के बजाय QUIC (UDP) पर चलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">155</div><div class="fact-body"><div class="fact-en">Core HTTP methods: GET (read), POST (create), PUT (replace), PATCH (partial update), DELETE (remove). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">मुख्य HTTP methods: GET (पढ़ना), POST (बनाना), PUT (पूरा बदलना), PATCH (आंशिक बदलना), DELETE (हटाना)।</div></div></div>
+<div class="fact-row"><div class="fact-num">156</div><div class="fact-body"><div class="fact-en">Idempotent HTTP methods (GET, PUT, DELETE) yield the same server state even if repeated multiple times. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">GET, PUT और DELETE idempotent होते हैं — इन्हें बार-बार चलाने पर भी अंतिम स्थिति समान रहती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">157</div><div class="fact-body"><div class="fact-en">1xx HTTP codes are Informational; 2xx Success; 3xx Redirection; 4xx Client Error; 5xx Server Error. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">HTTP status वर्ग: 1xx सूचना, 2xx सफलता, 3xx redirect, 4xx client error, 5xx server error।</div></div></div>
+<div class="fact-row"><div class="fact-num">158</div><div class="fact-body"><div class="fact-en">200 OK means success; 201 Created confirms a new resource; 204 No Content returns empty success. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">200 OK सामान्य सफलता, 201 Created नया संसाधन बनना, और 204 बिना body के सफलता दर्शाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">159</div><div class="fact-body"><div class="fact-en">301 Moved Permanently passes SEO link equity; 302 Found is a temporary redirect. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">301 स्थायी redirect (SEO के लिए) है, जबकि 302 अस्थायी redirect होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">160</div><div class="fact-body"><div class="fact-en">304 Not Modified tells the browser to reuse its locally cached copy without re-downloading. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">304 Not Modified browser को अपनी cache की गई copy दोबारा उपयोग करने को कहता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">161</div><div class="fact-body"><div class="fact-en">400 Bad Request flags malformed syntax; 401 Unauthorized means login required; 403 Forbidden denies permission. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">400 गलत अनुरोध, 401 authentication ज़रूरी, और 403 अनुमति नहीं (forbidden) दर्शाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">162</div><div class="fact-body"><div class="fact-en">404 Not Found means missing resource; 429 Too Many Requests signals API rate limiting. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">404 पेज न मिलना और 429 अत्यधिक requests (rate limit) दर्शाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">163</div><div class="fact-body"><div class="fact-en">500 Internal Server Error signals backend crash; 502 Bad Gateway; 503 Service Unavailable; 504 Gateway Timeout. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">500 server bug, 502 bad gateway, 503 service unavailable और 504 timeout दिखाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">164</div><div class="fact-body"><div class="fact-en">URL stands for Uniform Resource Locator: scheme://host:port/path?query#fragment. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">URL के हिस्से: protocol (scheme), domain/host, port, path, query string (?) और fragment (#)।</div></div></div>
+<div class="fact-row"><div class="fact-num">165</div><div class="fact-body"><div class="fact-en">URI is the broader identifier umbrella; every URL is a URI, though a URN identifies by name only. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">हर URL एक URI होता है, पर URN केवल नाम से पहचान बताता है, पता नहीं।</div></div></div>
+<div class="fact-row"><div class="fact-num">166</div><div class="fact-body"><div class="fact-en">DNS (Domain Name System) translates human-friendly domain names into numeric IP addresses on port 53. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">DNS domain names (जैसे himcrack.com) को IP addresses में बदलता है (port 53)।</div></div></div>
+<div class="fact-row"><div class="fact-num">167</div><div class="fact-body"><div class="fact-en">DNS records: A (IPv4), AAAA (IPv6), CNAME (alias), MX (mail server), TXT (verification/SPF). <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">A IPv4, AAAA IPv6, CNAME alias, MX email और TXT verification के लिए उपयोग होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">168</div><div class="fact-body"><div class="fact-en">A static website serves pre-built HTML/CSS/JS files directly; a dynamic site generates pages per request. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Static site बनी-बनाई files सीधे भेजती है; dynamic site हर request पर नया data तैयार करती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">169</div><div class="fact-body"><div class="fact-en">Client-side rendering (CSR) builds HTML in the browser via JS; SSR builds HTML on the server first. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">CSR में HTML browser में बनता है; SSR में server पहले से तैयार HTML भेजता है (SEO के लिए बेहतर)।</div></div></div>
+<div class="fact-row"><div class="fact-num">170</div><div class="fact-body"><div class="fact-en">SSG (Static Site Generation) pre-renders HTML pages once at build time for blazing CDN delivery. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">SSG build के समय ही HTML तैयार कर देता है जिससे CDN पर साइट बेहद तेज़ खुलती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">171</div><div class="fact-body"><div class="fact-en">Cookies store small (~4 KB) key-value data sent automatically with every matching HTTP request. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Cookies (~4 KB) छोटी जानकारी रखती हैं जो हर matching HTTP request के साथ server को जाती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">172</div><div class="fact-body"><div class="fact-en">HttpOnly cookies block JavaScript access (mitigates XSS); Secure sends only over HTTPS; SameSite mitigates CSRF. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">HttpOnly JS से cookie छुपाता है, Secure HTTPS पर भेजता है और SameSite CSRF से बचाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">173</div><div class="fact-body"><div class="fact-en">Sessions store sensitive state on the server and give the browser only an opaque session ID cookie. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Sessions संवेदनशील data server पर रखते हैं और browser में सिर्फ session ID cookie भेजते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">174</div><div class="fact-body"><div class="fact-en">JWT (JSON Web Token) carries signed Header.Payload.Signature claims for stateless API authentication. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">JWT में 3 भाग होते हैं: Header, Payload और Signature (stateless auth के लिए)।</div></div></div>
+<div class="fact-row"><div class="fact-num">175</div><div class="fact-body"><div class="fact-en">REST (Representational State Transfer) designs stateless resource URLs manipulated via standard HTTP verbs. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">REST APIs resources को URLs और मानक HTTP methods (GET/POST/PUT/DELETE) से जोड़ती हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">176</div><div class="fact-body"><div class="fact-en">GraphQL lets clients request the exact nested fields they need via a single /graphql endpoint. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">GraphQL में client एक ही endpoint से केवल उतने ही fields माँग सकता है जितनी ज़रूरत हो।</div></div></div>
+<div class="fact-row"><div class="fact-num">177</div><div class="fact-body"><div class="fact-en">SOAP (Simple Object Access Protocol) is a strict XML-based messaging protocol common in legacy banking. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">SOAP एक सख्त XML-आधारित protocol है जो पुराने enterprise/banking systems में अधिक मिलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">178</div><div class="fact-body"><div class="fact-en">WebSockets (ws:// / wss://) enable full-duplex real-time bidirectional messaging over one persistent TCP connection. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">WebSockets एक ही खुले connection पर वास्तविक समय में दोनों तरफ (full-duplex) संदेश भेजते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">179</div><div class="fact-body"><div class="fact-en">SSE (Server-Sent Events) pushes one-way live updates from server to browser over standard HTTP. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">SSE केवल server से browser की ओर एकतरफ़ा live updates भेजने का हल्का तरीका है।</div></div></div>
+<div class="fact-row"><div class="fact-num">180</div><div class="fact-body"><div class="fact-en">A Reverse Proxy (Nginx, Cloudflare) sits before backend servers handling TLS, caching, and load balancing. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Reverse Proxy (जैसे Nginx, Cloudflare) backend के आगे रहकर SSL, caching और load balancing करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">181</div><div class="fact-body"><div class="fact-en">A CDN (Content Delivery Network) caches static assets at global edge servers close to users. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">CDN website की images/CSS/JS को user के सबसे नज़दीकी edge server पर cache कर speed बढ़ाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">182</div><div class="fact-body"><div class="fact-en">Apache HTTP Server, Nginx, IIS, and Caddy are the most widely deployed web servers globally. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Apache, Nginx, Microsoft IIS और Caddy दुनिया के प्रमुख web server softwares हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">183</div><div class="fact-body"><div class="fact-en">A web browser renders pages via: Parse HTML (DOM) + Parse CSS (CSSOM) -&gt; Render Tree -&gt; Layout -&gt; Paint. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Browser page ऐसे बनाता है: HTML → DOM, CSS → CSSOM, फिर Render Tree → Layout → Paint।</div></div></div>
+<div class="fact-row"><div class="fact-num">184</div><div class="fact-body"><div class="fact-en">MIME types (Content-Type: text/html, application/json, image/webp) inform browsers how to process responses. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">MIME type (Content-Type header) बताता है कि भेजा गया data HTML है, JSON है या image।</div></div></div>
+<div class="fact-row"><div class="fact-num">185</div><div class="fact-body"><div class="fact-en">Cache-Control headers (max-age, no-cache, immutable) govern how browsers and CDNs cache resources. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Cache-Control header तय करता है कि browser कोई file कितनी देर तक cache में रखे।</div></div></div>
+<div class="fact-row"><div class="fact-num">186</div><div class="fact-body"><div class="fact-en">ETag headers uniquely fingerprint a file version so unchanged downloads return 304 Not Modified. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">ETag file के बदलाव की जांच करता है ताकि पुरानी copy बदलने पर ही दोबारा download हो।</div></div></div>
+<div class="fact-row"><div class="fact-num">187</div><div class="fact-body"><div class="fact-en">Gzip and Brotli compress HTTP text responses (HTML/CSS/JS) before transmission to save bandwidth. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Gzip और Brotli text files को compress करके भेजते हैं जिससे webpage तेज़ खुलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">188</div><div class="fact-body"><div class="fact-en">WebP and AVIF are modern image formats offering dramatically smaller file sizes than JPEG/PNG. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">WebP और AVIF आधुनिक image formats हैं जो JPEG/PNG से कहीं कम size में साफ तस्वीर देते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">189</div><div class="fact-body"><div class="fact-en">TLS 1.3 is the fastest, safest transport security version for modern HTTPS websites. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">TLS 1.3 आधुनिक HTTPS के लिए सबसे तेज़ और सुरक्षित encryption संस्करण है।</div></div></div>
+<div class="fact-row"><div class="fact-num">190</div><div class="fact-body"><div class="fact-en">HSTS header forces browsers to always communicate with a domain exclusively over HTTPS. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">HSTS header browser को निर्देश देता है कि वह उस साइट को हमेशा HTTPS से ही खोले।</div></div></div>
+<div class="fact-row"><div class="fact-num">191</div><div class="fact-body"><div class="fact-en">OAuth 2.0 delegates authorization (e.g., 'Sign in with Google') without exposing user passwords. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">OAuth 2.0 बिना password साझा किए सुरक्षित access अनुमति ('Sign in with Google') देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">192</div><div class="fact-body"><div class="fact-en">Webhook sends an automated HTTP POST callback to a URL whenever a specific event occurs. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Webhook किसी event के होते ही तय किए गए URL पर अपने-आप HTTP POST सूचना भेजता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">193</div><div class="fact-body"><div class="fact-en">HTTP Basic Auth sends Base64-encoded user:pass in headers — NEVER safe without HTTPS. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Basic Auth Base64 में password भेजता है जो encrypt नहीं होता, इसलिए बिना HTTPS असुरक्षित है।</div></div></div>
+<div class="fact-row"><div class="fact-num">194</div><div class="fact-body"><div class="fact-en">Content-Security-Policy (CSP) header restricts which script/image domains a page may load to stop XSS. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">CSP header तय करता है कि पेज केवल भरोसेमंद sources से ही scripts/images load कर सके।</div></div></div>
+<div class="fact-row"><div class="fact-num">195</div><div class="fact-body"><div class="fact-en">A headless CMS decouples backend content APIs from whatever frontend web/mobile UI displays them. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Headless CMS content को API के ज़रिए अलग-अलग websites और apps में भेजने की सुविधा देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">196</div><div class="fact-body"><div class="fact-en">Rate limiting protects APIs from abuse and DDoS spikes by capping requests per IP or token. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Rate limiting एक समय सीमा में अत्यधिक API requests को रोककर server को सुरक्षित रखती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">197</div><div class="fact-body"><div class="fact-en">API Gateway unifies authentication, routing, logging, and throttling in front of microservices. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">API Gateway सभी microservices के आगे सुरक्षा, routing और traffic नियंत्रण संभालता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">198</div><div class="fact-body"><div class="fact-en">Long polling holds an HTTP request open until new server data arrives, mimicking real-time push. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Long polling server पर नए data आने तक request खुली रखता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">199</div><div class="fact-body"><div class="fact-en">Subresource Integrity (SRI) checks cryptographic hashes on CDN scripts so tampered files are blocked. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">SRI (integrity hash) जांचता है कि CDN से आई script file रास्ते में बदली तो नहीं गई।</div></div></div>
+<div class="fact-row"><div class="fact-num">200</div><div class="fact-body"><div class="fact-en">robots.txt guides search engine crawlers which site paths should or should not be crawled. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">robots.txt search engine bots को बताता है कि वेबसाइट के कौन-से हिस्से crawl करने हैं।</div></div></div>
+        </div>
+
+        <div class="ol-block-head" id="ol-201">
+            <h3>Part 5: XML, JSON, YAML, PHP, Backend &amp; Structured Data</h3>
+            <span>Facts 201–250</span>
+        </div>
+        <div class="facts-list">
+<div class="fact-row"><div class="fact-num">201</div><div class="fact-body"><div class="fact-en">XML stands for eXtensible Markup Language — strict case-sensitive self-describing data format. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">XML (eXtensible Markup Language) एक सख्त, case-sensitive data exchange format है।</div></div></div>
+<div class="fact-row"><div class="fact-num">202</div><div class="fact-body"><div class="fact-en">Unlike HTML, XML lets authors define custom tags and mandates every opened tag be properly closed. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">HTML के विपरीत XML में खुद के custom tags बनाए जाते हैं और हर tag बंद करना अनिवार्य है।</div></div></div>
+<div class="fact-row"><div class="fact-num">203</div><div class="fact-body"><div class="fact-en">An XML document must have exactly ONE single root element wrapping all nested elements. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">हर सही (well-formed) XML दस्तावेज़ में केवल एक ही root element होना अनिवार्य है।</div></div></div>
+<div class="fact-row"><div class="fact-num">204</div><div class="fact-body"><div class="fact-en">Well-formed XML follows strict syntax rules; valid XML additionally conforms to a DTD or XSD schema. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Well-formed XML syntax में सही होता है; valid XML साथ ही DTD या XSD के नियमों का भी पालन करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">205</div><div class="fact-body"><div class="fact-en">DTD (Document Type Definition) defines allowed elements/attributes; XSD adds strict data typing. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">DTD तत्वों का ढाँचा बताता है, जबकि XSD (XML Schema) सख्त data types भी तय करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">206</div><div class="fact-body"><div class="fact-en">XPath navigates nodes inside XML trees; XSLT transforms XML documents into HTML or other XML. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">XPath XML में nodes खोजता है और XSLT एक XML को HTML या दूसरे format में बदलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">207</div><div class="fact-body"><div class="fact-en">CDATA (&lt;![CDATA[ ... ]]&gt;) tells an XML parser to treat special characters literally without parsing. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">CDATA ब्लॉक के भीतर लिखे विशेष चिह्नों (&lt;, &) को XML parser साधारण text मानता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">208</div><div class="fact-body"><div class="fact-en">JSON stands for JavaScript Object Notation — lightweight text format dominating modern REST APIs. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">JSON (JavaScript Object Notation) आधुनिक REST APIs में सबसे लोकप्रिय हल्का data format है।</div></div></div>
+<div class="fact-row"><div class="fact-num">209</div><div class="fact-body"><div class="fact-en">JSON keys MUST be wrapped in double quotes ('"key"'); single quotes and trailing commas are invalid. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">JSON में keys केवल double quotes में होनी चाहिए; trailing comma या comments अवैध हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">210</div><div class="fact-body"><div class="fact-en">JSON supports 6 value types: string, number, boolean, null, object ({}), and array ([]). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">JSON के 6 valid types: string, number, boolean, null, object और array।</div></div></div>
+<div class="fact-row"><div class="fact-num">211</div><div class="fact-body"><div class="fact-en">Compared to XML, JSON is far less verbose, faster to parse, and maps directly to JS/Python dicts. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">XML की तुलना में JSON छोटा, पढ़ने में आसान और parse करने में कहीं ज़्यादा तेज़ होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">212</div><div class="fact-body"><div class="fact-en">YAML (YAML Ain't Markup Language) uses indentation and dominates DevOps configs (Docker/Kubernetes). <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">YAML indentation पर आधारित है और Docker, Kubernetes व CI/CD config files में खूब चलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">213</div><div class="fact-body"><div class="fact-en">PHP (Hypertext Preprocessor) is a classic server-side scripting language powering WordPress. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">PHP एक लोकप्रिय server-side scripting भाषा है जिस पर WordPress जैसे CMS चलते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">214</div><div class="fact-body"><div class="fact-en">PHP code runs inside &lt;?php ... ?&gt; tags on the server and sends pure HTML back to the client. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">PHP code &lt;?php ... ?&gt; के भीतर server पर चलता है और client को सिर्फ HTML मिलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">215</div><div class="fact-body"><div class="fact-en">In PHP, every variable begins with a dollar sign ($name) and statements end with a semicolon (;). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">PHP में हर variable '$' चिह्न से शुरू होता है और statement ';' पर समाप्त होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">216</div><div class="fact-body"><div class="fact-en">PHP superglobals $_GET, $_POST, $_SESSION, $_COOKIE, and $_SERVER access incoming request data. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">PHP में $_GET, $_POST, $_SESSION और $_COOKIE request/session data संभालते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">217</div><div class="fact-body"><div class="fact-en">include emits a warning and continues if a file is missing; require throws a fatal error and halts. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">File न मिलने पर PHP का include warning देकर आगे बढ़ता है, जबकि require script रोक देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">218</div><div class="fact-body"><div class="fact-en">Python web frameworks Django (batteries-included) and Flask/FastAPI (lightweight) power modern backends. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Django बड़ा full-stack, Flask हल्का micro-framework, और FastAPI आधुनिक तेज़ Python API framework है।</div></div></div>
+<div class="fact-row"><div class="fact-num">219</div><div class="fact-body"><div class="fact-en">ASP.NET (C#), Spring Boot (Java), Express (Node.js), and Laravel (PHP) are major backend frameworks. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">ASP.NET, Spring Boot, Express.js और Laravel प्रमुख server-side web frameworks हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">220</div><div class="fact-body"><div class="fact-en">MVC architecture separates apps into Model (data), View (UI), and Controller (request logic). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">MVC में Model data, View interface और Controller दोनों के बीच की logic संभालता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">221</div><div class="fact-body"><div class="fact-en">Server-side scripts protect secret API keys and DB credentials; client-side code is always visible. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">गोपनीय keys व DB passwords हमेशा server-side पर रखें — client-side JS कोई भी देख सकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">222</div><div class="fact-body"><div class="fact-en">CMS (Content Management System) like WordPress, Drupal, or Joomla manages websites without coding. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">WordPress, Drupal और Joomla बिना coding वेबसाइट बनाने वाले प्रमुख CMS platforms हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">223</div><div class="fact-body"><div class="fact-en">RSS and Atom are XML-based syndication feeds delivering updated blog or news entries automatically. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">RSS और Atom XML आधारित feeds हैं जो नए लेखों/समाचारों की अपडेट अपने-आप भेजते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">224</div><div class="fact-body"><div class="fact-en">Markdown (.md) uses lightweight plain-text syntax converted cleanly into semantic HTML documentation. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Markdown सरल plain-text syntax से साफ HTML दस्तावेज़ बनाने का लोकप्रिय तरीका है।</div></div></div>
+<div class="fact-row"><div class="fact-num">225</div><div class="fact-body"><div class="fact-en">CSV (Comma-Separated Values) exchanges flat tabular data simply without nested hierarchy. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">CSV सादे tabular data (rows/columns) के आदान-प्रदान का सबसे सरल format है।</div></div></div>
+<div class="fact-row"><div class="fact-num">226</div><div class="fact-body"><div class="fact-en">DOM parsers (XML) load the whole tree into memory; SAX parsers stream events using minimal RAM. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">DOM पूरा XML memory में load करता है; SAX क्रम से पढ़कर कम RAM इस्तेमाल करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">227</div><div class="fact-body"><div class="fact-en">A favicon manifest (site.webmanifest) configures app name, theme color, and home-screen icons. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">site.webmanifest file PWA या mobile home-screen shortcut के icons और रंग तय करती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">228</div><div class="fact-body"><div class="fact-en">Open Graph (og:title, og:image) meta tags control rich preview cards when links are shared socially. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Open Graph (og:*) tags से WhatsApp/Twitter/Facebook पर link share करने पर सुंदर preview दिखता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">229</div><div class="fact-body"><div class="fact-en">JSON-LD (&lt;script type='application/ld+json'&gt;) supplies structured Schema.org data for Google rich snippets. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">JSON-LD Google search को structured जानकारी देकर rich snippets और FAQs दिखाने में मदद करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">230</div><div class="fact-body"><div class="fact-en">Canonical tag (&lt;link rel='canonical'&gt;) tells search engines which duplicate URL is the primary page. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Canonical tag search engines को मुख्य URL बताता है ताकि duplicate content penalty न हो।</div></div></div>
+<div class="fact-row"><div class="fact-num">231</div><div class="fact-body"><div class="fact-en">XML Sitemap (sitemap.xml) lists important site URLs and last-modified dates for fast indexing. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">sitemap.xml वेबसाइट के महत्वपूर्ण pages की सूची search engines को तेज़ indexing के लिए देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">232</div><div class="fact-body"><div class="fact-en">WebSockets use the ws:// (unencrypted) and wss:// (encrypted over TLS) URI schemes. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">WebSockets सामान्य रूप में ws:// और सुरक्षित TLS के साथ wss:// protocol का उपयोग करते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">233</div><div class="fact-body"><div class="fact-en">Serverless functions (AWS Lambda, Cloud Functions) execute backend code per request with auto-scaling. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Serverless functions बिना स्थायी server संभाले हर request पर अपने-आप scale होकर चलती हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">234</div><div class="fact-body"><div class="fact-en">A micro-frontend architecture splits a large web UI into independently deployable sub-applications. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Micro-frontend बड़े web interface को कई स्वतंत्र छोटे apps में बाँटने की तकनीक है।</div></div></div>
+<div class="fact-row"><div class="fact-num">235</div><div class="fact-body"><div class="fact-en">YAML indentation strictly uses spaces — tabs are forbidden as indentation in valid YAML. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">YAML में indentation के लिए हमेशा spaces ही उपयोग होते हैं; tabs से syntax error आता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">236</div><div class="fact-body"><div class="fact-en">XHTML combined strict XML syntax rules with HTML vocabularies before HTML5 superseded it. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">HTML5 से पहले XHTML ने HTML में XML जैसे सख्त syntax नियम लागू किए थे।</div></div></div>
+<div class="fact-row"><div class="fact-num">237</div><div class="fact-body"><div class="fact-en">Webhooks require verifying cryptographic HMAC signatures to confirm sender authenticity. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Webhook की सुरक्षा के लिए HMAC signature जांचकर यह पक्का किया जाता है कि संदेश असली sender से आया है।</div></div></div>
+<div class="fact-row"><div class="fact-num">238</div><div class="fact-body"><div class="fact-en">SVG icons stay razor-sharp at any zoom level and scale far better than raster PNG icons. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">SVG vector होने के कारण किसी भी zoom स्तर पर धुंधला नहीं होता।</div></div></div>
+<div class="fact-row"><div class="fact-num">239</div><div class="fact-body"><div class="fact-en">HTTP multipart/form-data separates uploaded binary files and text fields using unique boundary strings. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">multipart/form-data text fields और binary files को boundary string से अलग कर भेजता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">240</div><div class="fact-body"><div class="fact-en">Base64 encoding converts binary bytes into ASCII text (expands payload size by roughly ~33%). <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Base64 binary data को text में बदलता है जिससे file का आकार लगभग 33% बढ़ जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">241</div><div class="fact-body"><div class="fact-en">URL encoding (percent-encoding) converts spaces to %20 and reserved characters safely inside URLs. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">URL में space को %20 और अन्य विशेष चिह्नों को percent-encoding से सुरक्षित रूप में भेजा जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">242</div><div class="fact-body"><div class="fact-en">Content negotiation uses the Accept header so clients ask for JSON, XML, or HTML responses. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Accept header से client सर्वर को बताता है कि उसे जवाब JSON में चाहिए या HTML/XML में।</div></div></div>
+<div class="fact-row"><div class="fact-num">243</div><div class="fact-body"><div class="fact-en">An API key identifies the calling app; an OAuth token authorizes what the signed-in user may access. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">API key app की पहचान करती है, जबकि OAuth token user की अनुमति (authorization) दर्शाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">244</div><div class="fact-body"><div class="fact-en">XML namespaces (xmlns) prevent tag-name collisions when combining vocabularies inside one document. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">XML namespace (xmlns) एक ही file में समान नाम वाले tags के टकराव को रोकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">245</div><div class="fact-body"><div class="fact-en">FastAPI uses Python type hints to auto-generate OpenAPI (Swagger) interactive documentation. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">FastAPI स्वतः interactive OpenAPI (Swagger) दस्तावेज़ तैयार कर देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">246</div><div class="fact-body"><div class="fact-en">Composer is PHP's package manager; pip is Python's; Maven/Gradle are Java's; npm is JavaScript's. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">npm (JS), pip (Python), Composer (PHP) और Maven/Gradle (Java) प्रमुख package managers हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">247</div><div class="fact-body"><div class="fact-en">A web crawler (spider) follows hyperlinks automatically to index pages for search engines. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Web crawler (spider) hyperlinks का पीछा करते हुए search engines के लिए webpages index करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">248</div><div class="fact-body"><div class="fact-en">robots meta tag (&lt;meta name='robots' content='noindex'&gt;) prevents a specific page from appearing in search. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">noindex meta tag किसी पेज को Google search के परिणामों में आने से रोकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">249</div><div class="fact-body"><div class="fact-en">RSS stands for Really Simple Syndication (or RDF Site Summary). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">RSS का पूरा नाम Really Simple Syndication होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">250</div><div class="fact-body"><div class="fact-en">Schema.org is a collaborative vocabulary shared by Google, Bing, Yahoo, and Yandex for structured markup. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Schema.org सभी प्रमुख search engines द्वारा साझा किया जाने वाला structured data मानक है।</div></div></div>
+        </div>
+
+        <div class="ol-block-head" id="ol-251">
+            <h3>Part 6: Web Security (XSS/CSRF), SEO, Core Web Vitals &amp; WCAG</h3>
+            <span>Facts 251–300</span>
+        </div>
+        <div class="facts-list">
+<div class="fact-row"><div class="fact-num">251</div><div class="fact-body"><div class="fact-en">XSS (Cross-Site Scripting) injects malicious JavaScript into pages viewed by unsuspecting users. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">XSS attack में hacker webpage के ज़रिए दूसरे users के browser में खतरनाक JavaScript चला देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">252</div><div class="fact-body"><div class="fact-en">Three XSS types: Stored (saved in DB), Reflected (from URL/query), and DOM-based (client JS flaw). <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">XSS के 3 प्रकार: Stored (DB में save), Reflected (URL के जरिए) और DOM-based।</div></div></div>
+<div class="fact-row"><div class="fact-num">253</div><div class="fact-body"><div class="fact-en">Prevent XSS via context-aware output escaping, textContent instead of innerHTML, and strict CSP. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">XSS रोकने के लिए output escaping, textContent और Content-Security-Policy (CSP) लगाएँ।</div></div></div>
+<div class="fact-row"><div class="fact-num">254</div><div class="fact-body"><div class="fact-en">CSRF (Cross-Site Request Forgery) tricks a logged-in browser into sending unwanted authenticated requests. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">CSRF attack में logged-in user के browser से अनजाने में किसी अन्य साइट से अनुरोध भेज दिया जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">255</div><div class="fact-body"><div class="fact-en">Mitigate CSRF using unpredictable CSRF tokens and SameSite=Lax/Strict cookie attributes. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">CSRF से बचने के लिए anti-CSRF tokens और SameSite cookie attribute उपयोग करें।</div></div></div>
+<div class="fact-row"><div class="fact-num">256</div><div class="fact-body"><div class="fact-en">SQL Injection exploits concatenated user input inside SQL queries; block it with prepared statements. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">SQL Injection रोकने का सबसे पक्का तरीका parameterized queries (prepared statements) है।</div></div></div>
+<div class="fact-row"><div class="fact-num">257</div><div class="fact-body"><div class="fact-en">Clickjacking embeds a victim site inside a hidden &lt;iframe&gt;; defend via X-Frame-Options or CSP frame-ancestors. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Clickjacking छुपी हुई iframe से होता है; इसे X-Frame-Options या frame-ancestors से रोका जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">258</div><div class="fact-body"><div class="fact-en">OWASP Top 10 publishes the world's benchmark list of the ten most critical web application security risks. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">OWASP Top 10 वेब सुरक्षा की 10 सबसे बड़ी कमजोरियों की मानक सूची प्रकाशित करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">259</div><div class="fact-body"><div class="fact-en">IDOR (Insecure Direct Object Reference) exposes another user's record just by changing an ID in the URL. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">URL में ID बदलकर किसी दूसरे user का data दिख जाना IDOR vulnerability कहलाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">260</div><div class="fact-body"><div class="fact-en">SSRF (Server-Side Request Forgery) tricks a backend server into querying internal private network URLs. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">SSRF में attacker server से अंदरूनी private URLs पर अनचाहा अनुरोध भेजवा देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">261</div><div class="fact-body"><div class="fact-en">Path traversal (../../etc/passwd) escapes allowed folders unless file paths are sanitized and validated. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">File paths जांचकर न रखने से '../' के ज़रिए server की गुप्त files पढ़ने का खतरा रहता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">262</div><div class="fact-body"><div class="fact-en">SEO (Search Engine Optimization) improves organic search visibility across Technical, On-Page, and Off-Page pillars. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">SEO के तीन स्तंभ: Technical SEO, On-Page SEO और Off-Page SEO (backlinks)।</div></div></div>
+<div class="fact-row"><div class="fact-num">263</div><div class="fact-body"><div class="fact-en">Core Web Vitals measure real UX across LCP (loading), INP (interactivity), and CLS (visual stability). <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Core Web Vitals में LCP (लोडिंग), INP (प्रतिक्रिया) और CLS (लेआउट स्थिरता) मापे जाते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">264</div><div class="fact-body"><div class="fact-en">Target LCP ≤ 2.5s, INP ≤ 200ms, and CLS ≤ 0.1 for Google's 'Good' Core Web Vitals threshold. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">अच्छे Core Web Vitals मानक: LCP ≤ 2.5s, INP ≤ 200ms और CLS ≤ 0.1।</div></div></div>
+<div class="fact-row"><div class="fact-num">265</div><div class="fact-body"><div class="fact-en">INP (Interaction to Next Paint) replaced FID (First Input Delay) as a Core Web Vital in March 2024. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">मार्च 2024 में INP ने FID की जगह Google Core Web Vitals में ली।</div></div></div>
+<div class="fact-row"><div class="fact-num">266</div><div class="fact-body"><div class="fact-en">Mobile-first indexing means Google primarily crawls and ranks the mobile version of a website. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Mobile-first indexing का मतलब है Google पहले वेबसाइट के mobile संस्करण को देखकर rank तय करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">267</div><div class="fact-body"><div class="fact-en">On-page SEO essentials include unique &lt;title&gt;, meta description, single &lt;h1&gt;, semantic headings, and alt text. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">अच्छा &lt;title&gt;, meta description, एक &lt;h1&gt; और सही alt text मुख्य On-Page SEO कारक हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">268</div><div class="fact-body"><div class="fact-en">Backlinks from authoritative relevant sites boost Off-Page SEO trust; spammy link farms penalize. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">विश्वसनीय वेबसाइटों से मिले backlinks ranking बढ़ाते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">269</div><div class="fact-body"><div class="fact-en">WCAG (Web Content Accessibility Guidelines) define four principles: POUR (Perceivable, Operable, Understandable, Robust). <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">WCAG के चार सिद्धांत हैं — POUR: Perceivable, Operable, Understandable, Robust।</div></div></div>
+<div class="fact-row"><div class="fact-num">270</div><div class="fact-body"><div class="fact-en">WCAG AA normal text requires at least a 4.5:1 foreground-to-background color contrast ratio. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">WCAG AA के अनुसार सामान्य text का background के साथ contrast कम-से-कम 4.5:1 होना चाहिए।</div></div></div>
+<div class="fact-row"><div class="fact-num">271</div><div class="fact-body"><div class="fact-en">Skip-to-content links and full keyboard navigation (Tab/Enter/Esc) improve web accessibility. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Keyboard से पूरी साइट चलाने की सुविधा और सही focus order accessibility के लिए ज़रूरी है।</div></div></div>
+<div class="fact-row"><div class="fact-num">272</div><div class="fact-body"><div class="fact-en">Cookie banners and privacy notices support compliance with GDPR (EU) and India's DPDP Act 2023. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Cookie consent व privacy policy GDPR और भारत के DPDP Act 2023 के पालन में सहायक हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">273</div><div class="fact-body"><div class="fact-en">Never store sensitive passwords in plaintext — hash with slow salted algorithms like Argon2 or bcrypt. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Passwords को हमेशा Argon2 या bcrypt जैसे salted hash से सुरक्षित रखें, plain text में कभी नहीं।</div></div></div>
+<div class="fact-row"><div class="fact-num">274</div><div class="fact-body"><div class="fact-en">Subdomain takeover happens when a dangling CNAME record points to a deleted cloud/GitHub Pages app. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">हटाई गई service की तरफ़ इशारा करता पुराना CNAME record subdomain takeover का खतरा पैदा करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">275</div><div class="fact-body"><div class="fact-en">Mixed content warnings appear when an HTTPS page loads insecure HTTP images, scripts, or stylesheets. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">HTTPS पेज पर HTTP resource load होने पर mixed content warning आती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">276</div><div class="fact-body"><div class="fact-en">CAPTCHA and Turnstile block automated bots from spamming forms, logins, or ticket bookings. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">CAPTCHA/Turnstile स्वचालित bots को login व forms पर spam करने से रोकते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">277</div><div class="fact-body"><div class="fact-en">DDoS protection relies on rate limiting, anycast CDNs, and Web Application Firewalls (WAF). <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">DDoS से बचाव के लिए WAF, rate limiting और CDN filtering उपयोग होती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">278</div><div class="fact-body"><div class="fact-en">A WAF (Web Application Firewall) inspects HTTP traffic to block XSS, SQLi, and bot attacks. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">WAF HTTP traffic की जांच करके SQLi और XSS जैसे हमलों को app तक पहुँचने से पहले रोकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">279</div><div class="fact-body"><div class="fact-en">Strict HTTPS requires renewing TLS certificates automatically — Let's Encrypt provides free trusted certs. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Let's Encrypt वेबसाइटों के लिए निःशुल्क और स्वचालित रूप से renew होने वाले SSL/TLS certificates देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">280</div><div class="fact-body"><div class="fact-en">Lighthouse in Chrome DevTools audits Performance, Accessibility, Best Practices, and SEO scores. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Chrome Lighthouse Performance, Accessibility, Best Practices और SEO को एक साथ परखता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">281</div><div class="fact-body"><div class="fact-en">TTFB (Time To First Byte) measures how quickly the server begins returning the first response byte. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">TTFB मापता है कि request भेजने के बाद server पहला byte कितनी देर में लौटाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">282</div><div class="fact-body"><div class="fact-en">Tree-shaking removes unused exported JavaScript code during bundling to slim down downloads. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Tree-shaking build के दौरान बिना उपयोग किए गए JS code को हटाकर bundle छोटा करती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">283</div><div class="fact-body"><div class="fact-en">Code splitting loads only the JS chunk required for the current route instead of the whole app upfront. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Code splitting से केवल मौजूदा पेज का ज़रूरी JS ही load होता है जिससे पहली load तेज़ होती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">284</div><div class="fact-body"><div class="fact-en">Resource hints preload, preconnect, and dns-prefetch speed up critical fonts, CSS, and API calls. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">preload, preconnect और dns-prefetch महत्वपूर्ण files व domains को पहले से तैयार रखते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">285</div><div class="fact-body"><div class="fact-en">HTTP Strict-Transport-Security, X-Content-Type-Options: nosniff, and Referrer-Policy harden responses. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">nosniff, Referrer-Policy और HSTS आधुनिक वेबसाइटों के मानक सुरक्षा headers हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">286</div><div class="fact-body"><div class="fact-en">Zero-trust web apps validate every request's auth and permissions server-side, never trusting UI hides. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">सिर्फ button छिपाना सुरक्षा नहीं है — हर अधिकार की जांच हमेशा server-side पर होनी चाहिए।</div></div></div>
+<div class="fact-row"><div class="fact-num">287</div><div class="fact-body"><div class="fact-en">Open Redirect flaws let attackers bounce users from a trusted URL to a phishing site via ?next=. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">?next= जैसे URL parameter की जांच न करने पर user को phishing साइट पर redirect किया जा सकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">288</div><div class="fact-body"><div class="fact-en">Session fixation attacks are blocked by regenerating a fresh session ID immediately after login. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Login सफल होते ही नया session ID बनाने से session fixation attack रुक जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">289</div><div class="fact-body"><div class="fact-en">CORS misconfiguration (Access-Control-Allow-Origin: * with credentials) risks cross-origin data leaks. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Credentials के साथ wildcard (*) CORS origin लगाना डेटा सुरक्षा के लिए खतरनाक है।</div></div></div>
+<div class="fact-row"><div class="fact-num">290</div><div class="fact-body"><div class="fact-en">Responsive images use srcset and sizes attributes so mobiles download compact thumbnails, not 4K photos. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">srcset और sizes से mobile पर छोटी file और desktop पर बड़ी स्पष्ट image download होती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">291</div><div class="fact-body"><div class="fact-en">Font-display: swap shows fallback text immediately so slow web fonts never leave invisible text. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">font-display: swap से web font load होने तक text तुरंत पढ़ने योग्य रहता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">292</div><div class="fact-body"><div class="fact-en">HTTP 206 Partial Content enables smooth video seeking and resumable large file downloads. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">HTTP 206 video को बीच से चलाने (seeking) और बड़े download को resume करने देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">293</div><div class="fact-body"><div class="fact-en">Shadow DOM encapsulates a web component's internal HTML and CSS so styles never leak globally. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Shadow DOM component के CSS/HTML को बाकी पेज के styles से अलग और सुरक्षित रखता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">294</div><div class="fact-body"><div class="fact-en">WebRTC enables peer-to-peer audio, video, and screen sharing directly inside browsers without plugins. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">WebRTC बिना plugin के सीधे browser में peer-to-peer video/audio call संभव बनाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">295</div><div class="fact-body"><div class="fact-en">Browser autofill works smoothly when form inputs declare semantic autocomplete attributes. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">सही autocomplete attributes से browser नाम/पता/OTP तेज़ी से भर पाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">296</div><div class="fact-body"><div class="fact-en">Accessibility alt text should be empty (alt='') on purely decorative images so screen readers skip them. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">केवल सजावट वाली छवियों पर alt='' रखना चाहिए ताकि screen reader उन्हें अनदेखा कर सके।</div></div></div>
+<div class="fact-row"><div class="fact-num">297</div><div class="fact-body"><div class="fact-en">Hreflang link tags tell Google which regional or language page version matches a visitor. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">hreflang tags अलग-अलग भाषाओं/देशों वाले pages को search engine से सही से जोड़ते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">298</div><div class="fact-body"><div class="fact-en">Google Search Console monitors indexing errors, sitemaps, queries, and Core Web Vitals free. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Google Search Console वेबसाइट की indexing, search queries और Core Web Vitals मुफ्त में दिखाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">299</div><div class="fact-body"><div class="fact-en">Robots.txt is a crawl guideline, NOT a security wall — protect private pages with authentication. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">robots.txt सुरक्षा दीवार नहीं है; निजी pages को हमेशा login/authentication से ही सुरक्षित रखें।</div></div></div>
+<div class="fact-row"><div class="fact-num">300</div><div class="fact-body"><div class="fact-en">A custom 404 page retains visitors with helpful links while returning the proper HTTP 404 status code. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">अच्छा 404 पेज user को सही navigation देता है और SEO के लिए असली 404 status code लौटाता है।</div></div></div>
+        </div>
+
+        <div class="ol-block-head" id="ol-301">
+            <h3>Part 7: Git, CI/CD, Docker, Hosting, Web 3.0 &amp; Deployment</h3>
+            <span>Facts 301–350</span>
+        </div>
+        <div class="facts-list">
+<div class="fact-row"><div class="fact-num">301</div><div class="fact-body"><div class="fact-en">Git is a distributed version control system created by Linus Torvalds in 2005 for tracking code. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Git एक distributed version control system है जिसे Linus Torvalds ने 2005 में बनाया था।</div></div></div>
+<div class="fact-row"><div class="fact-num">302</div><div class="fact-body"><div class="fact-en">Core Git workflow: Working Directory -&gt; Staging Area (git add) -&gt; Local Repo (git commit) -&gt; Remote (git push). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Git का क्रम: Working Directory → git add (Staging) → git commit (Local) → git push (Remote)।</div></div></div>
+<div class="fact-row"><div class="fact-num">303</div><div class="fact-body"><div class="fact-en">git clone copies a remote repo; git pull fetches and merges latest remote changes. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">git clone repo download करता है और git pull remote के नए बदलाव लाकर merge करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">304</div><div class="fact-body"><div class="fact-en">git branch creates isolated feature lines; git merge combines branch commits back together. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">git branch अलग काम की शाखा बनाता है और git merge उन्हें वापस जोड़ देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">305</div><div class="fact-body"><div class="fact-en">.gitignore lists files like node_modules/, .env, and build artifacts that must never be committed. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">.gitignore उन files (जैसे .env secrets, node_modules) को commit होने से रोकता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">306</div><div class="fact-body"><div class="fact-en">Never commit API keys or database passwords to Git — keep secrets in environment variables. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">API keys या passwords कभी Git में commit न करें; उन्हें environment variables में रखें।</div></div></div>
+<div class="fact-row"><div class="fact-num">307</div><div class="fact-body"><div class="fact-en">GitHub, GitLab, and Bitbucket host Git repositories with pull requests, issues, and CI/CD pipelines. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">GitHub, GitLab और Bitbucket code hosting, PR reviews और CI/CD automation देते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">308</div><div class="fact-body"><div class="fact-en">CI/CD (Continuous Integration / Continuous Deployment) automates testing and shipping every code change. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">CI/CD हर code बदलाव के बाद automatic tests और deployment चलाने की प्रक्रिया है।</div></div></div>
+<div class="fact-row"><div class="fact-num">309</div><div class="fact-body"><div class="fact-en">Docker packages an app plus all dependencies into lightweight portable containers sharing the host OS kernel. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Docker application और उसकी libraries को हल्के containers में पैक करता है ताकि वह हर मशीन पर एक-सा चले।</div></div></div>
+<div class="fact-row"><div class="fact-num">310</div><div class="fact-body"><div class="fact-en">A Docker Image is a read-only blueprint; a Docker Container is a running instance of that image. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Docker Image एक blueprint है और Container उसका चलता हुआ रूप (instance) है।</div></div></div>
+<div class="fact-row"><div class="fact-num">311</div><div class="fact-body"><div class="fact-en">Kubernetes (K8s) orchestrates scaling, load balancing, and self-healing across clusters of containers. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Kubernetes (K8s) बड़े पैमाने पर containers की scaling, networking और auto-recovery संभालता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">312</div><div class="fact-body"><div class="fact-en">Domain Registrar registers a domain name; DNS Host manages records; Web Host stores site files. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Registrar domain नाम बेचता है, DNS Host records संभालता है और Web Host files रखता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">313</div><div class="fact-body"><div class="fact-en">Shared hosting shares one server across many sites; VPS offers isolated virtual resources; Cloud scales elastically. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Shared hosting सस्ती है, VPS अलग virtual संसाधन देता है और Cloud आवश्यकतानुसार खुद scale होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">314</div><div class="fact-body"><div class="fact-en">Static hosts like Firebase Hosting, Netlify, Vercel, and Cloudflare Pages deploy HTTPS + CDN in seconds. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Firebase Hosting, Netlify, Vercel और Cloudflare Pages कुछ ही सेकंड में HTTPS+CDN के साथ साइट live करते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">315</div><div class="fact-body"><div class="fact-en">ICANN oversees global domain name coordination and top-level domains (.com, .org, .in, .gov.in). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">ICANN विश्व स्तर पर domain names और TLDs (.com, .org, .in) की व्यवस्था देखता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">316</div><div class="fact-body"><div class="fact-en">NIXI manages the .in country-code top-level domain (ccTLD) for India. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">भारत के .in country-code domain (ccTLD) का प्रबंधन NIXI करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">317</div><div class="fact-body"><div class="fact-en">.gov.in and .nic.in are strictly reserved for verified Indian government organizations. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">.gov.in और .nic.in domains केवल भारत सरकार के आधिकारिक विभागों के लिए आरक्षित हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">318</div><div class="fact-body"><div class="fact-en">Web 1.0 was static read-only; Web 2.0 added social/UGC interactivity; Web 3.0 emphasizes semantic/decentralized web. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Web 1.0 static, Web 2.0 interactive/social और Web 3.0 semantic/decentralized web को दर्शाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">319</div><div class="fact-body"><div class="fact-en">The Dark Web is reachable only via overlay networks like Tor (.onion) — distinct from the Deep Web. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Deep Web निजी/login-protected pages हैं, जबकि Dark Web Tor जैसे विशेष network (.onion) से खुलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">320</div><div class="fact-body"><div class="fact-en">Search engines index Surface Web pages (publicly linked), not private banking portals (Deep Web). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Search engines केवल सार्वजनिक Surface Web को index करते हैं, निजी Deep Web को नहीं।</div></div></div>
+<div class="fact-row"><div class="fact-num">321</div><div class="fact-body"><div class="fact-en">A Single Page Application (SPA) loads one HTML shell and swaps views dynamically via JS routing. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">SPA एक ही HTML shell load करता है और बिना पेज refresh किए JS से screens बदलता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">322</div><div class="fact-body"><div class="fact-en">Multi-Page Applications (MPA) request a fresh full HTML page from the server on every navigation. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">MPA में हर link click पर server से नया पूरा HTML पेज load होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">323</div><div class="fact-body"><div class="fact-en">Jamstack combines pre-rendered static markup, reusable APIs, and CDN edge delivery for speed. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Jamstack pre-rendered HTML, APIs और CDN को मिलाकर तेज़ व सुरक्षित वेबसाइटें बनाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">324</div><div class="fact-body"><div class="fact-en">Edge computing runs lightweight serverless code near the user to slash network latency. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Edge computing user के नज़दीक code चलाकर response time (latency) काफी कम कर देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">325</div><div class="fact-body"><div class="fact-en">A staging environment mirrors production so teams verify updates safely before public launch. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Staging environment live साइट जैसा परीक्षण स्थान है जहाँ बदलाव पहले जाँचे जाते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">326</div><div class="fact-body"><div class="fact-en">Blue-Green deployment switches live traffic instantaneously between two identical environments for zero downtime. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Blue-Green deployment में दो समान environments होते हैं जिससे बिना downtime update live होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">327</div><div class="fact-body"><div class="fact-en">Canary releases roll a new feature out to a tiny percentage of users first to catch regressions early. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Canary release में नया बदलाव पहले थोड़े प्रतिशत users को दिखाकर सुरक्षित जाँचा जाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">328</div><div class="fact-body"><div class="fact-en">Semantic Versioning (SemVer: MAJOR.MINOR.PATCH) signals breaking changes, features, and bug fixes. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">SemVer (X.Y.Z) में X breaking change, Y नया feature और Z bug fix दर्शाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">329</div><div class="fact-body"><div class="fact-en">A webhook retry policy uses exponential backoff to avoid flooding a temporarily down receiver. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Receiver बंद होने पर exponential backoff समय बढ़ा-बढ़ाकर दोबारा webhook भेजता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">330</div><div class="fact-body"><div class="fact-en">Uptime monitoring (ping/synthetic checks) alerts teams immediately when a website returns 5xx errors. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Uptime monitors साइट बंद या धीमी होने पर तुरंत alert भेजते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">331</div><div class="fact-body"><div class="fact-en">Browser DevTools Network tab reveals HTTP status codes, payload sizes, cache hits, and waterfall timings. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">DevTools का Network tab status codes, file sizes और loading समय (waterfall) दिखाता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">332</div><div class="fact-body"><div class="fact-en">Source maps (.map) let DevTools debug minified production JavaScript using readable original source. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Source maps minified code में error की सही मूल line नंबर ढूँढने में मदद करते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">333</div><div class="fact-body"><div class="fact-en">HTTP/2 eliminates head-of-line blocking at the HTTP layer via binary framing and header compression. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">HTTP/2 एक ही connection पर कई requests एक साथ (multiplexing) और compressed headers से भेजता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">334</div><div class="fact-body"><div class="fact-en">QUIC (HTTP/3) improves mobile reliability across Wi-Fi-to-5G handoffs using connection IDs over UDP. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">HTTP/3 (QUIC) UDP पर चलकर मोबाइल network बदलने पर भी तेज़ और स्थिर connection बनाए रखता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">335</div><div class="fact-body"><div class="fact-en">An IPv4 address has 32 bits (4.3B addresses); IPv6 expands to 128 bits written in hexadecimal. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">IPv4 32-bit का होता है, जबकि IPv6 128-bit hexadecimal address देता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">336</div><div class="fact-body"><div class="fact-en">Localhost maps to IPv4 loopback 127.0.0.1 and IPv6 loopback ::1 during local web development. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Local development में localhost का IPv4 पता 127.0.0.1 और IPv6 पता ::1 होता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">337</div><div class="fact-body"><div class="fact-en">Common dev ports: 80 (HTTP), 443 (HTTPS), 3000/5173 (frontend), 8080/8000 (API), 3306 (MySQL), 5432 (Postgres). <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">प्रमुख ports: 80 HTTP, 443 HTTPS, 3306 MySQL, 5432 PostgreSQL, 8080/3000 dev servers।</div></div></div>
+<div class="fact-row"><div class="fact-num">338</div><div class="fact-body"><div class="fact-en">Proxy forwards client requests outward; Reverse Proxy forwards external requests inward to servers. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Forward proxy client की ओर से और reverse proxy servers की ओर से requests संभालता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">339</div><div class="fact-body"><div class="fact-en">DNS propagation describes the TTL delay before updated domain records refresh globally. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">DNS records बदलने के बाद पूरी दुनिया में update दिखने का समय TTL पर निर्भर करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">340</div><div class="fact-body"><div class="fact-en">A CNAME record points a subdomain to another hostname; you cannot mix CNAME with MX at root apex. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">CNAME एक domain नाम को दूसरे नाम की तरफ़ मोड़ता है (root domain पर सीधे MX के साथ नहीं लगता)।</div></div></div>
+<div class="fact-row"><div class="fact-num">341</div><div class="fact-body"><div class="fact-en">A headless browser (Playwright, Puppeteer) automates rendering, scraping, and end-to-end UI testing. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Playwright और Puppeteer जैसे headless browsers बिना स्क्रीन खोले UI testing करते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">342</div><div class="fact-body"><div class="fact-en">Unit tests verify isolated functions; integration tests verify modules together; E2E tests mimic users. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Unit एक function, integration जुड़े modules और E2E असली user flow की जाँच करता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">343</div><div class="fact-body"><div class="fact-en">Mocking/stubbing replaces live external APIs during tests so test suites stay fast and deterministic. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Testing के दौरान असली API के बजाय mock data से tests तेज़ और भरोसेमंद चलते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">344</div><div class="fact-body"><div class="fact-en">A progressive enhancement strategy ships working core HTML first, layering CSS and JS smoothly. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Progressive enhancement पहले मूल HTML चलाता है और ऊपर से CSS/JS की सुविधाएँ जोड़ता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">345</div><div class="fact-body"><div class="fact-en">Graceful degradation designs full rich features first, ensuring older browsers still keep core usability. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Graceful degradation में पुराने browsers पर भी वेबसाइट का मूल काम चालू रहता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">346</div><div class="fact-body"><div class="fact-en">Responsive web design combines fluid grids, flexible images, and CSS media queries (Ethan Marcotte). <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">Responsive design (Ethan Marcotte) fluid grids, flexible images और media queries से बनता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">347</div><div class="fact-body"><div class="fact-en">Design systems standardize reusable colors, typography, spacing tokens, and accessible UI components. <span class="ol-tag ol-tag-trend">TREND</span></div><div class="fact-hi">Design system पूरे product में एक जैसे रंग, fonts, spacing और reusable components रखता है।</div></div></div>
+<div class="fact-row"><div class="fact-num">348</div><div class="fact-body"><div class="fact-en">Subdomains (docs.example.com) and subdirectories (example.com/docs/) organize large web platforms cleanly. <span class="ol-tag ol-tag-hot">HOT</span></div><div class="fact-hi">Subdomains और subdirectories बड़ी वेबसाइट के अलग-अलग हिस्सों को व्यवस्थित करते हैं।</div></div></div>
+<div class="fact-row"><div class="fact-num">349</div><div class="fact-body"><div class="fact-en">Web standards allow one codebase to run across Chrome, Safari, Firefox, Edge, Android, and iOS. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">खुले Web standards की वजह से एक ही वेबसाइट सभी browsers और devices पर समान रूप से चलती है।</div></div></div>
+<div class="fact-row"><div class="fact-num">350</div><div class="fact-body"><div class="fact-en">HTML structures, CSS styles, JavaScript animates, HTTP transports, and HTTPS secures the modern web. <span class="ol-tag ol-tag-pyq">PYQ</span></div><div class="fact-hi">HTML ढाँचा बनाता है, CSS सजाता है, JS जीवंत करता है, HTTP पहुँचाता है और HTTPS सुरक्षित रखता है।</div></div></div>
+        </div>
+
+        <div class="next-nav-grid">
+            <a class="next-card" href="dbms-and-sql.html">
+                <i class="fa-solid fa-arrow-left lead"></i>
+                <div><small>Previous Chapter</small><strong>Ch 13: DBMS &amp; SQL</strong></div>
+            </a>
+            <a class="next-card" href="./">
+                <i class="fa-solid fa-compass lead"></i>
+                <div><small>All 14 Chapters</small><strong>Computer Subject Hub</strong></div>
+            </a>
+            <a class="next-card" href="computer-fundamentals-and-history.html">
+                <i class="fa-solid fa-rotate-left lead"></i>
+                <div><small>Restart Series</small><strong>Ch 01: Fundamentals</strong></div>
+            </a>
+        </div>
+
+    </div>
+</main>
+
+<div id="site-footer"></div>
+<script src="../../js/layout.js"></script>
+<script>
+(function(){
+    function bindHairpin(scroller, thumb, autoToggle) {
+        if (!scroller || !thumb) return;
+        function sync() {
+            var max = scroller.scrollWidth - scroller.clientWidth;
+            if (max <= 2) {
+                thumb.style.width = '100%';
+                thumb.style.transform = 'translate3d(0,0,0)';
+                if (autoToggle) thumb.parentNode.style.display = 'none';
+                return;
+            }
+            if (autoToggle) thumb.parentNode.style.display = '';
+            var ratio = scroller.clientWidth / scroller.scrollWidth;
+            var wPct = Math.max(14, Math.min(100, ratio * 100));
+            var xPct = (scroller.scrollLeft / max) * (100 - wPct);
+            thumb.style.width = wPct.toFixed(1) + '%';
+            thumb.style.transform = 'translate3d(' + xPct.toFixed(2) + '%, 0, 0)';
+        }
+        scroller.addEventListener('scroll', sync, { passive: true });
+        window.addEventListener('resize', sync);
+        sync();
+    }
+    bindHairpin(document.querySelector('.chapter-rail'), document.querySelector('.chapter-rail-box .hairpin-thumb'), false);
+    var tableScrollers = document.querySelectorAll('.table-scroll');
+    for (var i = 0; i < tableScrollers.length; i++) {
+        var next = tableScrollers[i].nextElementSibling;
+        if (next && next.classList.contains('table-hairpin')) {
+            bindHairpin(tableScrollers[i], next.querySelector('.hairpin-thumb'), true);
+        }
+    }
+})();
+</script>
+</body>
+</html>
