@@ -132,6 +132,8 @@ Edge-cached static asset delivery.
 │   ├── rivers/index.html
 │   └── tourism/index.html
 ├── subject-quiz/
+│   ├── computer/                        # Computer Knowledge Hub (14 Chapters, 4,400 EN+HI One-Liners, 252 Traps, 42 Sheets)
+│   ├── science/                         # General Science Hub (23 Chapters, 6,750 EN+HI One-Liners, 414 Traps, 69 Sheets)
 │   └── general-agriculture/             # Specialized General Agriculture Hub (507+ Bilingual MCQs)
 ├── agriculture-quiz/
 │   └── index.html                       # SEO Redirect to /subject-quiz/general-agriculture/
@@ -539,6 +541,10 @@ Polity: https://himcrack.com/himachal-pradesh-gk/polity/
 Rivers: https://himcrack.com/himachal-pradesh-gk/rivers/
 
 Tourism: https://himcrack.com/himachal-pradesh-gk/tourism/
+
+Computer Knowledge Hub: https://himcrack.com/subject-quiz/computer/
+
+General Science Hub: https://himcrack.com/subject-quiz/science/
 
 General Agriculture Quiz: https://himcrack.com/subject-quiz/general-agriculture/
 
