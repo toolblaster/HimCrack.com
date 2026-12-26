@@ -20,6 +20,7 @@ const SiteConfig = {
         studyNotes: '/study-notes/',
         agriculture: '/subject-quiz/general-agriculture/',
         computer: '/subject-quiz/computer/',
+        science: '/subject-quiz/science/',
         mockPatwari: '/hp-exam-full-mock-test/hp-patwari-mock/',
         mockJoaIt: '/hp-exam-full-mock-test/hp-joa-it-mock/',
         mockPolice: '/hp-exam-full-mock-test/hp-police-constable-mock/',
@@ -107,6 +108,10 @@ function initMobileMenu() {
                     <a href="${SiteConfig.url(SiteConfig.routes.computer)}" class="menu-link">
                         <div class="menu-icon" style="color: #0284c7;"><i class="fa-solid fa-laptop-code"></i></div>
                         <span>Computer</span>
+                    </a>
+                    <a href="${SiteConfig.url(SiteConfig.routes.science)}" class="menu-link">
+                        <div class="menu-icon" style="color: #16a34a;"><i class="fa-solid fa-flask"></i></div>
+                        <span>Science</span>
                     </a>
                     <a href="${SiteConfig.url(SiteConfig.routes.agriculture)}" class="menu-link">
                         <div class="menu-icon icon-green"><i class="fa-solid fa-seedling"></i></div>
@@ -520,9 +525,25 @@ function renderHeader(options = {}) {
         ? SiteConfig.slogan
         : rawSubtitle;
 
+    const getMobileHeaderTitle = (raw) => {
+        const clean = String(raw || '').replace(/\s+/g, ' ').trim();
+        if (clean.length <= 16) return clean;
+        const words = clean.split(' ');
+        const shortWords = words.slice(0, 2);
+        while (shortWords.length > 1 && /^(&|&amp;|and|of|in|for|the|or|-|–|—|\/)$/i.test(shortWords[shortWords.length - 1])) {
+            shortWords.pop();
+        }
+        let result = shortWords.join(' ').replace(/[,:;.\-\/&]+$/, '').trim();
+        if (result.length > 18 && words[0].length >= 3) {
+            result = words[0].replace(/[,:;.\-\/&]+$/, '').trim();
+        }
+        return result || clean;
+    };
+    const mobileTitle = getMobileHeaderTitle(title);
+
     const displayTitleHTML = (title === SiteConfig.brandName)
         ? `<span class="brand-title-inline">${SiteConfig.brandName}<span class="brand-tld">.com</span></span>`
-        : `<span class="brand-title-inline is-page-title">${title}</span>`;
+        : `<span class="brand-title-inline is-page-title"><span class="title-desktop">${title}</span><span class="title-mobile">${mobileTitle}</span></span>`;
 
     let cleanLink = String(rawLink || SiteConfig.root)
         .replace(/\/index\.html$/, '/')
@@ -538,7 +559,7 @@ function renderHeader(options = {}) {
     document.body.style.paddingTop = '0px';
 
     headerEl.innerHTML = `
-        <div class="header-content" style="position: relative; display: flex; align-items: center; justify-content: space-between;">
+        <div class="header-content" style="position: relative; display: flex; align-items: center; justify-content: space-between; gap: 8px;">
             
             <a href="${cleanLink}" class="brand" style="display: inline-flex; align-items: center; gap: 6px; text-decoration: none;">
                 ${/fa-mountain-sun/.test(iconClass) ? HIMCRACK_BRAND_SVG('brand-icon', 'margin:0 !important; flex-shrink:0;' + (isQuizPage ? ' font-size:1.15rem;' : '')) : `<i class="${iconClass} brand-icon" style="margin: 0 !important; flex-shrink: 0; ${isQuizPage ? 'font-size:1.15rem;' : ''}"></i>`}
@@ -549,7 +570,7 @@ function renderHeader(options = {}) {
             </a>
             
             <!-- Right Group: Auth / Dashboard Container + Hamburger -->
-            <div class="header-actions" style="display: flex; align-items: center; gap: 8px;">
+            <div class="header-actions" style="display: flex; align-items: center; gap: 8px; flex-shrink: 0;">
                 <div id="auth-ui-container">
                     <div class="auth-group-wrapper" style="pointer-events: none;">
                         <div class="skeleton-shimmer skeleton-dash-btn" style="width: 110px; height: 28px; border-radius: 14px;"></div>
@@ -638,6 +659,9 @@ function renderHeader(options = {}) {
                 display: inline-flex !important;
                 align-items: center !important;
                 gap: 6px !important;
+                min-width: 0 !important;
+                flex: 1 1 auto !important;
+                overflow: hidden;
             }
             .brand-icon {
                 margin: 0 !important;
@@ -657,6 +681,8 @@ function renderHeader(options = {}) {
                 font-family: 'Inter', system-ui, -apple-system, sans-serif;
                 font-weight: 800;
                 letter-spacing: -0.4px;
+                min-width: 0 !important;
+                overflow: hidden;
             }
             .brand-title-inline {
                 display: inline-flex;
@@ -665,11 +691,15 @@ function renderHeader(options = {}) {
                 color: inherit;
             }
             .brand-title-inline.is-page-title {
-                font-size: 17px;
+                display: block;
+                max-width: 100%;
+                white-space: nowrap;
+                font-size: 15px;
                 font-weight: 800;
                 letter-spacing: -0.3px;
                 line-height: 1.15;
             }
+            .brand-title-inline .title-mobile { display: none; }
             .brand-tld {
                 font-size: 0.78em;
                 font-weight: 700;
@@ -683,6 +713,9 @@ function renderHeader(options = {}) {
                 letter-spacing: 0.1px;
                 color: var(--text-sec);
                 margin-top: 1px;
+                overflow: hidden;
+                text-overflow: ellipsis;
+                white-space: nowrap;
             }
 
             @media (max-width: 600px) {
@@ -693,6 +726,8 @@ function renderHeader(options = {}) {
                 .brand { gap: 5px !important; }
                 .brand-name { font-size: 0.88rem !important; line-height: 1.1 !important; }
                 .brand-title-inline.is-page-title { font-size: 0.88rem; }
+                .brand-title-inline .title-desktop { display: none; }
+                .brand-title-inline .title-mobile { display: inline; }
                 .brand-sub { font-size: 0.62rem !important; display: block; }
                 .brand-icon { font-size: 1.05rem !important; margin: 0 !important; }
                 .header-content { padding: 10px 12px !important; }
@@ -704,7 +739,7 @@ function renderHeader(options = {}) {
                 .auth-group-wrapper { gap: 6px; padding: 3px 5px 3px 3px; }
                 .user-avatar, .logout-icon-btn { width: 26px; height: 26px; }
                 
-                .hamburger-btn { width: 34px; height: 34px; font-size: 1rem; }
+                .hamburger-btn { width: 34px; height: 34px; font-size: 1rem; flex-shrink: 0; }
             }
         </style>
     `;
