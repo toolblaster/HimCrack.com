@@ -2,7 +2,7 @@
    HimCrack Subject-Quiz Sub-Topic Shared Stylesheet (subject-subtopic.css)
    Used by ALL subject-quiz/<subject>/<sub-topic>.html pages.
    Keeps js/style.css & js/topic-page-engine.js untouched.
-   Table-only font cap: .cs-table <= 12.2px desktop / 11.4px mobile.
+   Table-only font cap: .cs-table <= 12.7px desktop / 11.8px mobile.
    ========================================================================== */
 
 .page-layout { width: 100%; max-width: var(--site-width); margin: 0 auto; padding: 0 15px 28px 15px; box-sizing: border-box; }
@@ -203,14 +203,14 @@
 }
 .table-scroll::-webkit-scrollbar { display: none; }
 .table-hairpin { display: none; margin-top: 6px; }
-.cs-table { width: 100%; border-collapse: collapse; font-size: 12.2px; min-width: 550px; }
+.cs-table { width: 100%; border-collapse: collapse; font-size: 12.7px; min-width: 550px; }
 .cs-table th {
-    text-align: left; padding: 8px 10px; font-size: 12px; font-weight: 800;
+    text-align: left; padding: 8px 10px; font-size: 12.5px; font-weight: 800;
     background: var(--input-bg); color: var(--primary);
     border-bottom: 2px solid var(--primary); white-space: nowrap;
 }
 .cs-table td {
-    padding: 7px 10px; font-size: 12.2px; border-bottom: 1px solid var(--card-border);
+    padding: 7px 10px; font-size: 12.7px; border-bottom: 1px solid var(--card-border);
     color: var(--text-body); vertical-align: top; line-height: 1.42;
 }
 .cs-table tbody tr:nth-child(even) td { background: rgba(37, 99, 235, 0.028); }
@@ -273,6 +273,39 @@
 .fact-body { flex: 1; min-width: 0; }
 .fact-en { font-size: 0.84rem; font-weight: 600; color: var(--text-main); line-height: 1.42; }
 .fact-hi { font-family: 'Noto Sans Devanagari', 'Inter', sans-serif; font-size: 0.81rem; color: var(--text-sec); line-height: 1.45; margin-top: 3px; }
+.fact-ex {
+    margin-top: 4px;
+    padding: 4px 8px;
+    border-left: 2.5px solid var(--primary);
+    background: rgba(37, 99, 235, 0.055);
+    border-radius: 0 6px 6px 0;
+    font-family: 'Inter', 'Noto Sans Devanagari', sans-serif;
+    font-size: 0.79rem;
+    font-weight: 500;
+    color: var(--text-main);
+    line-height: 1.42;
+}
+.fact-ex-lbl {
+    display: inline-block;
+    margin-right: 5px;
+    padding: 0 5px;
+    border-radius: 4px;
+    background: var(--primary-light);
+    color: var(--primary);
+    font-size: 0.63rem;
+    font-weight: 800;
+    letter-spacing: 0.3px;
+    text-transform: uppercase;
+    vertical-align: middle;
+}
+[data-theme="dark"] .fact-ex {
+    background: rgba(59, 130, 246, 0.12);
+    border-left-color: #60a5fa;
+}
+[data-theme="dark"] .fact-ex-lbl {
+    background: rgba(59, 130, 246, 0.22);
+    color: #93c5fd;
+}
 
 .ol-tag {
     display: inline-block; vertical-align: middle; margin-left: 5px;
@@ -384,13 +417,14 @@
     .cheat-card-head { padding: 9px 11px; }
     .cheat-card-head h2 { font-size: 0.86rem; }
     .cheat-card-body { padding: 9px 10px; }
-    .cs-table { font-size: 11.4px; min-width: 500px; }
-    .cs-table th { font-size: 11px; padding: 6px 8px; }
-    .cs-table td { font-size: 11.4px; padding: 6px 8px; }
+    .cs-table { font-size: 11.8px; min-width: 500px; }
+    .cs-table th { font-size: 11.4px; padding: 6px 8px; }
+    .cs-table td { font-size: 11.8px; padding: 6px 8px; }
     .mini-grid { grid-template-columns: 1fr; gap: 8px; }
     .fact-row { padding: 8px 9px; gap: 8px; }
     .fact-en { font-size: 0.8rem; }
     .fact-hi { font-size: 0.77rem; }
+    .fact-ex { font-size: 0.75rem; padding: 3.5px 7px; }
 }
 
 /* Compact Hero Indicator Cards Override (scoped higher specificity so it beats
