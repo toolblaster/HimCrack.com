@@ -381,7 +381,7 @@
     }
 
     function init() {
-        var targets = document.querySelectorAll(".fact-en, .trap-desc, .mini-box li, .hero-desc");
+        var targets = document.querySelectorAll(".fact-en, .trap-desc, .mini-box li");
         for (var i = 0; i < targets.length; i++) {
             annotateContainer(targets[i]);
         }
