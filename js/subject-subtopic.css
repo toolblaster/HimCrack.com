@@ -759,3 +759,118 @@ body.ol-filter-saved .ol-block-head:not(.has-saved) {
 .fact-row:hover {
     transform: none !important;
 }
+
+/* Tap/Hover English Grammar Glossary Tooltips (grammar-glossary.js) */
+.gg-term {
+    border-bottom: 2px dotted rgba(37, 99, 235, 0.88);
+    color: #1d4ed8;
+    font-weight: 600;
+    cursor: help;
+    border-radius: 2px;
+    padding: 0 1px;
+    transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+.gg-term:hover, .gg-term:focus-visible {
+    background: rgba(37, 99, 235, 0.09);
+    border-bottom-color: var(--primary);
+    outline: none;
+}
+[data-theme="dark"] .gg-term {
+    border-bottom-color: rgba(96, 165, 250, 0.92);
+    color: #93c5fd;
+}
+[data-theme="dark"] .gg-term:hover, [data-theme="dark"] .gg-term:focus-visible {
+    background: rgba(59, 130, 246, 0.18);
+    border-bottom-color: #93c5fd;
+}
+.gg-tip {
+    position: fixed;
+    z-index: 9999;
+    width: min(290px, calc(100vw - 20px));
+    padding: 9px 11px;
+    border-radius: 10px;
+    background: #0f172a;
+    color: #f8fafc;
+    border: 1px solid rgba(148, 163, 184, 0.25);
+    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.34);
+    font-family: 'Inter', 'Noto Sans Devanagari', sans-serif;
+    font-size: 0.78rem;
+    line-height: 1.42;
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(4px);
+    transition: opacity 0.14s ease, transform 0.14s ease;
+}
+.gg-tip.is-open {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateY(0);
+}
+.gg-tip-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 4px;
+}
+.gg-tip-title {
+    font-size: 0.79rem;
+    font-weight: 700;
+    color: #93c5fd;
+}
+.gg-tip-close {
+    font-family: inherit;
+    background: transparent;
+    border: none;
+    color: #94a3b8;
+    font-size: 1rem;
+    line-height: 1;
+    padding: 0 2px;
+    cursor: pointer;
+}
+.gg-tip-close:hover { color: #f8fafc; }
+.gg-tip-en {
+    font-size: 0.76rem;
+    font-weight: 500;
+    color: #f8fafc;
+    margin-bottom: 3px;
+}
+.gg-tip-hi {
+    font-family: 'Noto Sans Devanagari', 'Inter', sans-serif;
+    font-size: 0.78rem;
+    color: #e2e8f0;
+}
+.gg-tip-ex {
+    margin-top: 5px;
+    padding-top: 4px;
+    border-top: 1px solid rgba(148, 163, 184, 0.22);
+    font-size: 0.74rem;
+    color: #fde68a;
+}
+[data-theme="dark"] .gg-tip {
+    background: #1e293b;
+    border-color: rgba(148, 163, 184, 0.32);
+}
+
+/* Subtle Red / Green highlighting for ❌ Wrong vs ✅ Right inside .fact-ex */
+.ex-bad {
+    color: #b91c1c;
+    background: rgba(220, 38, 38, 0.08);
+    padding: 0 3px;
+    border-radius: 3px;
+}
+.ex-good {
+    color: #15803d;
+    background: rgba(22, 163, 74, 0.09);
+    padding: 0 3px;
+    border-radius: 3px;
+    font-weight: 600;
+}
+[data-theme="dark"] .ex-bad {
+    color: #fca5a5;
+    background: rgba(239, 68, 68, 0.16);
+}
+[data-theme="dark"] .ex-good {
+    color: #86efac;
+    background: rgba(34, 197, 94, 0.16);
+}
