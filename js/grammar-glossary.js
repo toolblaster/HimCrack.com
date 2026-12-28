@@ -10,6 +10,12 @@
     // Dictionary: [regex pattern (case-insensitive, word-bounded), title, Hindi meaning, short example]
     var GLOSSARY = [
         // --- High-Priority Jargon (Difficult) ---
+        // --- Verb Form Codes (V1–V5) ---
+        ["v1", "V1 (Base Form)", "क्रिया का पहला/मूल रूप — Simple Present (I/you/we/they), modals व to+V1 के साथ प्रयुक्त।", "go, play, write, eat"],
+        ["v2", "V2 (Past Form)", "क्रिया का दूसरा रूप — केवल Simple Past सकारात्मक वाक्यों में प्रयुक्त।", "went, played, wrote, ate"],
+        ["v3", "V3 (Past Participle)", "क्रिया का तीसरा रूप — Perfect tenses (has/have/had) और हर Passive Voice वाक्य में अनिवार्य।", "gone, played, written, eaten"],
+        ["v4", "V4 (-ing Form)", "क्रिया का -ing रूप (Present Participle) — Continuous tenses व Gerund में प्रयुक्त।", "going, playing, writing, eating"],
+        ["v5", "V5 (V1 + s/es)", "क्रिया का एकवचन वर्तमान रूप — Simple Present में he/she/it व एकवचन कर्ता के साथ प्रयुक्त।", "goes, plays, writes, eats"],
         ["hyphenated compound(?: modifier| noun)?s?", "Hyphenated Compound", "हाइफ़न (-) से जुड़कर एक शब्द/विशेषण की तरह काम करने वाले शब्द।", "a ten-rupee note · a five-year plan"],
         ["mandative subjunctive", "Mandative Subjunctive", "सलाह/आदेश वाले 'that' उपवाक्य में हर कर्ता के साथ मूल V1 का प्रयोग।", "The doctor advised that he take rest."],
         ["subjunctive(?: mood)?", "Subjunctive", "काल्पनिक इच्छा, शर्त या सुझाव दिखाने वाला क्रिया रूप (जैसे सबके साथ 'were')।", "If I were a bird · I wish he were here"],
