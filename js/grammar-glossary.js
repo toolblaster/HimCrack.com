@@ -124,7 +124,7 @@
         ["complement", "Complement", "वह शब्द जो linking verb के बाद कर्ता/कर्म का अर्थ पूरा करे।", "She became [a doctor]."],
         ["prefix(?:es)?", "Prefix", "उपसर्ग — शब्द के शुरू में जुड़कर अर्थ बदलने वाला शब्दांश।", "un-happy · dis-honest"],
         ["suffix(?:es)?", "Suffix", "प्रत्यय — शब्द के अंत में जुड़कर नया रूप/वर्ग बनाने वाला शब्दांश।", "kind-ness · educa-tion"],
-        ["triggers?", "Exam Trigger", "ऐसा संकेत शब्द जिसे देखते ही सही नियम/काल तुरंत पहचान में आ जाए।", "'ago' → V2 · 'since/for' → Perfect"]
+        ["triggers?", "Exam Trigger", "ऐसा संकेत शब्द जिसे देखते ही सही नियम/काल तुरंत पहचान में आ जाए।", "'ago' → V2 · 'since/for' → Perfect"],
         // --- High-Yield Academic, Exam & Reading Comprehension Terms ---
         ["pronunciation", "Pronunciation", "उच्चारण — किसी शब्द को बोलने का सही तरीका (a/an हमेशा spelling से नहीं, इसी ध्वनि से तय होते हैं)।", "university → 'यु' (a) · honest → 'ऑ' (an)"],
         ["secondary", "Secondary", "द्वितीयक / दूसरा / सहायक — जो मुख्य (primary) नहीं बल्कि दूसरे स्थान या उपयोग वाला हो।", "school (study = primary, visit = secondary)"],
