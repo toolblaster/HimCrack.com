@@ -69,7 +69,7 @@ function initMobileMenu() {
 
     const menuHTML = `
         <div id="mobileMenuOverlay" class="mobile-menu-overlay" onclick="closeSideMenu()" aria-hidden="true"></div>
-        <nav id="mobileSideMenu" class="mobile-side-menu" role="dialog" aria-modal="true" aria-label="Main Navigation" aria-hidden="true" inert>
+        <div id="mobileSideMenu" class="mobile-side-menu" role="dialog" aria-modal="true" aria-label="Main Navigation" aria-hidden="true" inert>
             <div class="side-menu-header">
                 <a href="${SiteConfig.url(SiteConfig.routes.home)}" class="brand" style="text-decoration:none; display:flex; align-items:center; gap:8px;">
                     ${HIMCRACK_BRAND_SVG('brand-icon', 'font-size:1.25rem; margin:0;')}
@@ -177,7 +177,7 @@ function initMobileMenu() {
             <div class="side-menu-footer">
                 &copy; ${new Date().getFullYear()} ${SiteConfig.brandName} &bull; ${SiteConfig.domain}
             </div>
-        </nav>
+        </div>
     `;
 
     const menuCSS = `
