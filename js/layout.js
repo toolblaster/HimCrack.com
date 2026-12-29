@@ -21,6 +21,7 @@ const SiteConfig = {
         agriculture: '/subject-quiz/general-agriculture/',
         computer: '/subject-quiz/computer/',
         science: '/subject-quiz/science/',
+        english: '/subject-quiz/english/',
         mockPatwari: '/hp-exam-full-mock-test/hp-patwari-mock/',
         mockJoaIt: '/hp-exam-full-mock-test/hp-joa-it-mock/',
         mockPolice: '/hp-exam-full-mock-test/hp-police-constable-mock/',
@@ -112,6 +113,10 @@ function initMobileMenu() {
                     <a href="${SiteConfig.url(SiteConfig.routes.science)}" class="menu-link">
                         <div class="menu-icon" style="color: #16a34a;"><i class="fa-solid fa-flask"></i></div>
                         <span>Science</span>
+                    </a>
+                    <a href="${SiteConfig.url(SiteConfig.routes.english)}" class="menu-link">
+                        <div class="menu-icon" style="color: #7c3aed;"><i class="fa-solid fa-book"></i></div>
+                        <span>English</span>
                     </a>
                     <a href="${SiteConfig.url(SiteConfig.routes.agriculture)}" class="menu-link">
                         <div class="menu-icon icon-green"><i class="fa-solid fa-seedling"></i></div>
