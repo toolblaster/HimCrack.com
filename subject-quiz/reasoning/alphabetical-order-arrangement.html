@@ -217,11 +217,50 @@
                     </table>
                 </div>
                 <div class="hairpin-track table-hairpin" aria-hidden="true"><div class="hairpin-thumb"></div></div>
-                <p style="margin:10px 0 0;font-size:12.90px;color:var(--text-secondary,#475569);">
+                <p style="margin:10px 0 0;font-size:12.90px;line-height:1.55;background:rgba(13,148,136,0.06);border:1px solid rgba(13,148,136,0.18);border-radius:8px;padding:8px 12px;color:inherit;opacity:.88;">
+                    <strong>PV (Place Value):</strong> A=1…Z=26 &nbsp;|&nbsp;
                     <strong>EJOTY (×5):</strong> E=5 · J=10 · O=15 · T=20 · Y=25 &nbsp;|&nbsp;
-                    <strong>Mirror Letters (11):</strong> A, H, I, M, O, T, U, V, W, X, Y &nbsp;|&nbsp;
-                    <strong>Vowels:</strong> A, E, I, O, U
+                    <strong>CFILORUX (×3):</strong> C=3 · F=6 · I=9 · L=12 · O=15 · R=18 · U=21 · X=24 &nbsp;|&nbsp;
+                    <strong>Reverse Rank:</strong> 27 − Forward Rank
                 </p>
+                <div style="overflow-x:auto;margin-top:14px;">
+                    <svg viewBox="0 0 720 218" width="100%" style="max-width:720px;display:block;margin:0 auto;font-family:Inter,sans-serif;" role="img" aria-label="Forward, Reverse and Half-Reversal Alphabet Visual Chart">
+                        <rect x="8" y="8" width="704" height="202" rx="14" fill="currentColor" fill-opacity="0.035" stroke="currentColor" stroke-opacity="0.14"/>
+                        <!-- Title label -->
+                        <text x="360" y="29" text-anchor="middle" font-size="11.5" font-weight="800" fill="#1e293b">Forward, Reverse &amp; Half-Reversal Strip (A=1 … Z=26)</text>
+                        <!-- Row 1: Standard A-Z -->
+                        <text x="24" y="59" font-size="10.5" font-weight="700" fill="#334155">Standard</text>
+                        <rect x="112" y="42" width="276" height="28" rx="7" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+                        <text x="250" y="60" text-anchor="middle" font-size="11" font-weight="700" fill="#1e3a8a">1st Half: A(1) ───────→ M(13)</text>
+                        <rect x="394" y="42" width="276" height="28" rx="7" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.4"/>
+                        <text x="532" y="60" text-anchor="middle" font-size="11" font-weight="700" fill="#5b21b6">2nd Half: N(14) ───────→ Z(26)</text>
+                        <!-- Left/Right end badges -->
+                        <text x="112" y="82" font-size="9.5" font-weight="700" fill="#2563eb">L → Start (1)</text>
+                        <text x="670" y="82" text-anchor="end" font-size="9.5" font-weight="700" fill="#7c3aed">← R End (Left = 27 − k)</text>
+
+                        <!-- Row 2: First-Half Reversed -->
+                        <text x="24" y="110" font-size="10.5" font-weight="700" fill="#334155">1st Flip</text>
+                        <rect x="112" y="93" width="276" height="28" rx="7" fill="#fef3c7" stroke="#d97706" stroke-width="1.4"/>
+                        <text x="250" y="111" text-anchor="middle" font-size="11" font-weight="700" fill="#92400e">M(1) ←─── A(13)  ·  Formula: 14 − k</text>
+                        <rect x="394" y="93" width="276" height="28" rx="7" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 2"/>
+                        <text x="532" y="111" text-anchor="middle" font-size="10.5" font-weight="600" fill="#475569">N(14) ──→ Z(26)  (Unchanged)</text>
+
+                        <!-- Row 3: Second-Half Reversed -->
+                        <text x="24" y="146" font-size="10.5" font-weight="700" fill="#334155">2nd Flip</text>
+                        <rect x="112" y="129" width="276" height="28" rx="7" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 2"/>
+                        <text x="250" y="147" text-anchor="middle" font-size="10.5" font-weight="600" fill="#475569">A(1) ──→ M(13)  (Unchanged)</text>
+                        <rect x="394" y="129" width="276" height="28" rx="7" fill="#fce7f3" stroke="#db2777" stroke-width="1.4"/>
+                        <text x="532" y="147" text-anchor="middle" font-size="11" font-weight="700" fill="#9d174d">Z(14) ←─── N(26)  ·  Formula: 40 − k</text>
+
+                        <!-- Bottom Strip: Direction & Middle Rules -->
+                        <rect x="24" y="169" width="218" height="28" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.3"/>
+                        <text x="133" y="187" text-anchor="middle" font-size="10.5" font-weight="700" fill="#166534">Same (L–L / R–R) → SUBTRACT (−)</text>
+                        <rect x="251" y="169" width="218" height="28" rx="8" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.3"/>
+                        <text x="360" y="187" text-anchor="middle" font-size="10.5" font-weight="700" fill="#115e59">Opposite (L–R / R–L) → ADD (+)</text>
+                        <rect x="478" y="169" width="218" height="28" rx="8" fill="#e0e7ff" stroke="#4f46e5" stroke-width="1.3"/>
+                        <text x="587" y="187" text-anchor="middle" font-size="10.5" font-weight="700" fill="#3730a3">Full Z–A: L(k) = A–Z (27 − k)</text>
+                    </svg>
+                </div>
             </div>
         </div>
 
